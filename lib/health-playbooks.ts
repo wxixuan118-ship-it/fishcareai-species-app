@@ -716,6 +716,553 @@ function bulgingEyes(c: Ctx): SectionBlock[] {
     ] },
   ]
 }
+function redStreaks(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' shows red streaks' },
+    { type: 'p', text: 'Red lines under the skin are blood where it should not be visible. That means one of three things: an infection in the bloodstream, a chemical burn that damaged the capillaries, or a normal colour change. The first needs action the same day; the second needs clean water; the third needs nothing.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Streaks along the flanks and fin bases, fish lethargic or off food** — bacterial septicaemia. Treat as urgent.',
+      '**Redness appearing within a day of a water change or a spike** — ammonia or nitrite burn.',
+      '**Red gills only, with gasping** — irritation or gill parasites rather than a body infection.',
+      '**Bright red on fins of a male during spawning** — normal breeding colour, not a symptom.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Suspected septicaemia.** Isolate, keep the water clean, and get a diagnosis the same day — antibiotics are prescription-only and blind dosing wastes the window.',
+      '**Chemical burn.** Partial water changes until ammonia and nitrite read zero, and a dechlorinator if chlorine is possible.',
+      '**Gills only.** Increase surface movement and test the water; gill flukes need a specific diagnosis.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Always an infection** — burns look identical for the first day.',
+      '**Contagious by touch** — septicaemia spreads through the water and shared equipment, not by contact.',
+      '**Something to wait out** — streaks with lethargy is the one case on this site where waiting costs the fish.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Chemical burn: **2–5 days** after the water is corrected.',
+      'Septicaemia: hours to days; early treatment is the whole difference.',
+      'Breeding colour: fades when spawning ends.',
+    ] },
+    { type: 'h2', text: 'When red streaks need help' },
+    { type: 'ul', items: [
+      'Streaks plus lethargy, no appetite, or a swollen body — today.',
+      'Streaks plus open ulcers or frayed fins.',
+      'Several fish affected at once — test the water before treating.',
+    ] },
+  ]
+}
+
+function sunkenBelly(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' has a sunken belly' },
+    { type: 'p', text: 'A hollow belly means the fish has been losing weight for longer than you noticed — usually weeks. The question is not what to feed it but why the food is not becoming body mass: competition, parasites, or a chronic infection.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Eating well, still thin, white stringy waste** — internal parasites; the classic combination.',
+      '**Not eating, thin, listless** — systemic illness rather than hunger.',
+      '**Thin but bright and active, in a busy tank** — competition: it is not getting food at all.',
+      '**Thin with a curved spine** — mycobacteriosis.',
+      '**Thin right after spawning** — normal; females lose condition for a few days.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Competition.** Feed after lights out or target food at the fish\'s corner; check that it actually eats.',
+      '**Parasites.** Needs a specific anthelmintic; a general "internal parasite" product mostly adds stress.',
+      '**Systemic illness.** Isolate, test the water, and get a diagnosis — a fish that has stopped eating needs a cause, not a tonic.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Simple starvation in a well-fed tank** — that is competition, not appetite.',
+      '**Something that fixes itself with more food** — parasites eat the food.',
+      '**A reason to dose the whole tank** — treat the diagnosis, not the symptom.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Competition: **2–3 weeks** of reliable feeding.',
+      'Parasites: 1–2 weeks after correct treatment.',
+      'Mycobacteriosis: progressive.',
+    ] },
+    { type: 'h2', text: 'When a thin ' + c.fish + ' needs help' },
+    { type: 'ul', items: [
+      'Weight loss despite eating for more than two weeks.',
+      'Thin plus curved spine — isolate.',
+      'Several fish thinning at once — parasites or a shared water problem.',
+    ] },
+  ]
+}
+
+function swimmingSideways(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' swims sideways or lists' },
+    { type: 'p', text: 'A fish that cannot hold itself level has a buoyancy problem, and buoyancy problems split into two groups: the gut pressing on the swim bladder (fixable) and damage to the bladder or nerves (often not). Which group you are in depends on how the fish behaves the rest of the time.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Tilts or lists after a big meal, straightens when fasting** — gas in the gut; the fixable group.',
+      '**Cannot stay upright at all, drifts, often at the surface or bottom** — bladder or nerve damage.',
+      '**Listing started after a tank move, a net, or a fall** — injury.',
+      '**Sideways with a swollen body and lifted scales** — dropsy, not a buoyancy problem.',
+      '**Sideways in a balloon-shaped strain** — often structural for that breed.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Gut pressure.** Fast for two to three days, then feed daphnia or a blanched pea. Most cases straighten within a week.',
+      '**Injury.** Clean water, gentle flow, no netting; time is the treatment.',
+      '**Dropsy or a fish that stops eating.** Isolate and treat as the underlying condition, not as buoyancy.',
+      '**Structural.** Nothing corrects it; lower the water level slightly and give the fish resting places near the surface.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**"Swim bladder disease"** — that is a description, not a diagnosis; the cause decides the outcome.',
+      '**Something antibiotics fix** — most buoyancy cases are mechanical.',
+      '**Contagious** — buoyancy problems do not spread.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Gut pressure: **3–7 days**.',
+      'Injury: **1–3 weeks**.',
+      'Structural or nerve damage: often permanent.',
+    ] },
+    { type: 'h2', text: 'When a sideways ' + c.fish + ' needs help' },
+    { type: 'ul', items: [
+      'Scales lifted or body swollen — treat as dropsy today.',
+      'The fish cannot reach food or the surface.',
+      'No improvement after a week of fasting.',
+    ] },
+  ]
+}
+
+function tornFins(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' has torn fins' },
+    { type: 'p', text: 'Torn fins are mechanical damage first and an infection second. Fins tear on decor, in fights, in nets, and from nipping tank mates; bacteria move in afterwards. If the edges are clean, treat the cause. If they are white, ragged and spreading, treat the infection.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Clean tear, sharp edge, fish otherwise fine** — mechanical damage.',
+      '**White or ragged edges that are spreading toward the body** — fin rot: bacterial, and it does not stop on its own.',
+      '**Torn fins on several fish, one fish chasing** — nipping.',
+      '**Ragged with a red base or red streaks** — bacterial infection moving into the body; urgent.',
+      '**Fins dissolving with a fluffy edge** — fungus on damaged tissue.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Mechanical.** Remove or sand the sharp decor, keep the water clean, and the fin regrows in two to four weeks.',
+      '**Nipping.** Separate the nipper or re-scape the tank; fins will not heal while they are being bitten.',
+      '**Fin rot.** Partial changes, low nitrate, and a diagnosis — early cases respond to clean water alone, advanced ones need treatment from a vet.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**A disease that started the problem** — damage comes first.',
+      '**Something salt fixes** — salt does not regrow fin, and it stresses some species.',
+      '**Permanent** — fins regrow if the base is intact.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Clean tear: **2–4 weeks** to regrow.',
+      'Fin rot, caught early: **1–2 weeks**.',
+      'Advanced rot reaching the body: slower, and may not recover.',
+    ] },
+    { type: 'h2', text: 'When torn fins need help' },
+    { type: 'ul', items: [
+      'Edges white and spreading day by day.',
+      'Red streaks at the fin base.',
+      'Fin loss with the fish off food — treat as a systemic infection.',
+    ] },
+  ]
+}
+
+function floating(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' floats' },
+    { type: 'p', text: 'Floating means positive buoyancy: too much gas in the swim bladder, or pressure from the gut. In most cases the fish ate too much or is constipated, and a fast resolves it. The exception is a fish that also has lifted scales — that is fluid, not gas.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Floats after feeding, can still swim down with effort** — gas from food; the common case.',
+      '**Stuck at the surface, cannot descend at all** — bladder problem; worse prognosis.',
+      '**Floating with a swollen body and lifted scales** — dropsy.',
+      '**Floating nose-up, gasping** — oxygen or gill problem as well as buoyancy.',
+      '**Only one fish, the rest fine** — individual, not the tank.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Feed-related.** Fast for 24–48 hours (three days for a large fish), then daphnia or a blanched pea. Do not feed floating food while it is floating.',
+      '**Bladder problem.** Lower the water level slightly, keep the flow gentle, and give it a resting place; there is no reliable home cure.',
+      '**Dropsy.** Isolate, stop feeding; that is a different condition with a poor prognosis.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**"Swim bladder disease"** — a description, not a diagnosis.',
+      '**Something antibiotics fix** — most cases are mechanical or dietary.',
+      '**Contagious** — it does not spread.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Food-related: **1–3 days** after fasting.',
+      'Constipation: **3–5 days**.',
+      'Bladder damage: often does not resolve.',
+    ] },
+    { type: 'h2', text: 'When a floating ' + c.fish + ' needs help' },
+    { type: 'ul', items: [
+      'Scales lifted or body swollen — dropsy.',
+      'Cannot reach food or descend for more than a week.',
+      'Gasping at the surface as well.',
+    ] },
+  ]
+}
+
+function gasping(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' gasps at the surface' },
+    { type: 'p', text: 'Gasping is a fish trying to get oxygen where the water has least of it — at the surface. That points at the water long before it points at the fish: low oxygen, an irritant in the water, or damaged gills.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Every fish at the surface, mouths working** — low oxygen in the whole tank. Act now.',
+      '**One fish gasping, others normal** — that fish\'s gills: parasites, damage, or infection.',
+      '**Gasping started within hours of a water change** — chlorine or a temperature difference.',
+      '**Gasping in warm weather with the filter running** — warm water holds less oxygen; surface movement is the variable.',
+      '**Gasping plus red gills** — irritation; test ammonia before anything else.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Low oxygen.** Break the surface: point the outlet up, add an airstone, and lower the temperature toward the middle of ' + (c.tempRange || 'range') + ' if it is at the top.',
+      '**Chlorine.** Dechlorinator now, and again if unsure.',
+      '**Ammonia or nitrite.** Partial change with dechlorinated water at tank temperature; do not clean filter media in tap water.',
+      '**One fish only.** Quarantine and get a gill diagnosis; flukes need specific treatment.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Normal air-gulping** — some species take air by design; a gulp and back down is not gasping.',
+      '**Ich** — that shows spots; gasping alone is not ich.',
+      '**Something aeration alone fixes** — aeration does nothing for ammonia.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Oxygen: **minutes to hours**.',
+      'Chlorine: **1–3 days** after dechlorination.',
+      'Gill parasites: **1–2 weeks** after correct treatment.',
+    ] },
+    { type: 'h2', text: 'When gasping needs help' },
+    { type: 'ul', items: [
+      'All fish gasping — treat as an oxygen emergency now.',
+      'One fish gasping with red or swollen gills.',
+      'Gasping continues with an airstone running and ammonia at zero.',
+    ] },
+  ]
+}
+function missingScales(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' is missing scales' },
+    { type: 'p', text: 'Scales do not fall off for no reason. Either something took them — a fight, a net, decor, a parasite — or the skin underneath failed and they lifted. The pattern on the body tells you which.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**One patch, edges clean, a fish that was recently netted or moved** — mechanical loss.',
+      '**Scattered patches on one side, with the fish hiding** — nipping or a single beating.',
+      '**Scales lifting and coming away with a swollen body** — dropsy; the scales are a symptom, not the injury.',
+      '**Patch with a red rim or white fuzz** — an infection has started on the bare skin.',
+      '**Scattered loss plus flashing and rubbing** — a parasite, not a fight.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Mechanical.** Clean water, no netting, and time; scales regrow in four to eight weeks.',
+      '**Nipping.** Find the aggressor and separate or re-scape; bare skin on a chased fish keeps reopening.',
+      '**Dropsy or an infected patch.** Isolate and treat the underlying condition; bare skin is an open door.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Shedding** — fish do not shed scales in season.',
+      '**A disease in itself** — the loss is damage; the risk is what moves in afterwards.',
+      '**Permanent** — with clean water and no further damage, scales come back.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Mechanical: **4–8 weeks** to regrow.',
+      'Infected patch: 1–2 weeks after treatment, with a scar possibly remaining.',
+      'Dropsy: does not resolve.',
+    ] },
+    { type: 'h2', text: 'When missing scales need help' },
+    { type: 'ul', items: [
+      'Red rim, white fuzz or bleeding on the bare patch.',
+      'Loss continuing while the tank is calm — look for a parasite.',
+      'Scales lifting across the body with swelling — dropsy.',
+    ] },
+  ]
+}
+
+function spotsOnFins(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' has spots on its fins' },
+    { type: 'p', text: 'Spots confined to fins are a narrower list than spots on the body: ich still starts there, but so do lymphocystis, fin-ray thickening, and the breeding tubercles that appear on some males and are not a disease at all.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Countable grains, fish flashing, spreading to the body** — ich; fins are where it shows first.',
+      '**Cauliflower-like clusters along the fin rays** — lymphocystis: viral, slow, self-limiting.',
+      '**Small hard white nodules along the rays of a male in breeding condition** — tubercles, normal.',
+      '**White fuzzy tufts on a torn fin edge** — fungus on damaged tissue.',
+      '**Thickened, clubbed fin rays without dots** — old damage or genetics, not an infection.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Ich.** Treat the tank: temperature at the top of ' + (c.tempRange || 'range') + ' where safe, gravel vacuuming every second day for two weeks.',
+      '**Lymphocystis.** Nothing; it clears over weeks to months and does not respond to treatment.',
+      '**Tubercles.** Nothing — they are breeding condition.',
+      '**Fungus.** Clean water and remove the cause of the fin damage.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Always ich** — lymphocystis and tubercles are both common and neither is treated.',
+      '**A reason to dose the tank** — treating lymphocystis wastes money and stresses the fish.',
+      '**Contagious (tubercles)** — no.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Ich: spots gone in **5–7 days**, treatment for 14.',
+      'Lymphocystis: weeks to months.',
+      'Tubercles: as long as breeding condition lasts.',
+    ] },
+    { type: 'h2', text: 'When fin spots need help' },
+    { type: 'ul', items: [
+      'Spots spreading onto the body, or the fish flashing constantly.',
+      'Fins fraying at the same time.',
+      'A fish that stops eating with spots present.',
+    ] },
+  ]
+}
+
+function rubbing(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' rubs against things' },
+    { type: 'p', text: 'Rubbing — flashing — is scratching: the fish is trying to dislodge an irritation on its skin or gills. Unlike darting, which is a burst of speed, rubbing is deliberate contact with a surface, and it almost always starts with the water.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Rubbing after a water change** — chlorine or a temperature difference.',
+      '**Rubbing at plants and gravel, gills moving fast** — gill or skin parasites.',
+      '**Rubbing in soft water with clamped fins** — ' + (c.hardness ? 'chemistry: this species wants ' + c.hardness + '.' : 'pH or hardness outside the species range.'),
+      '**One fish rubbing, just after arriving** — transport stress; usually settles in days.',
+      '**Rubbing plus dust or spots in oblique light** — velvet or early ich.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Water.** Partial change with dechlorinated water at tank temperature, then test daily.',
+      '**Chemistry.** Bring pH and hardness into range gradually, not with a single buffer dose.',
+      '**Parasites.** Treat the specific parasite rather than a broad cure; both ich and velvet spread before they are visible.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Grooming** — fish do not groom by scraping their flanks.',
+      '**A behaviour to ignore** — occasional single scrapes are normal; constant rubbing is not.',
+      '**Something antibiotics fix** — most rubbing is water or parasites.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Water: **24–48 hours**.',
+      'Chemistry: **1–2 weeks**.',
+      'Parasites: 1–2 weeks after correct treatment.',
+    ] },
+    { type: 'h2', text: 'When rubbing needs help' },
+    { type: 'ul', items: [
+      'Constant rubbing with rapid breathing.',
+      'Skin damage or open patches from the scraping itself.',
+      'No improvement after a full water change and stable temperature.',
+    ] },
+  ]
+}
+
+function finRot(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' has fin rot' },
+    { type: 'p', text: 'Fin rot is bacterial tissue loss, and it is almost always a water-quality story with an injury on top. Healthy fish in clean water do not get it; damaged fins in dirty water do. That is why the water is the treatment and the antibiotic is the backup.' },
+    { type: 'h2', text: 'How to tell which stage it is' },
+    { type: 'ul', items: [
+      '**White or slightly ragged fin edges, fish still active** — early; water changes often stop it.',
+      '**Fin receding toward the body, edges melted-looking** — advanced; needs treatment, not just water.',
+      '**Red base or red streaks at the fin** — the infection is moving into the body; urgent.',
+      '**Several fish with ragged fins, one nipping** — damage first, rot second.',
+      '**Fins dissolving with white fuzz** — fungus on top of rot.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Early.** Partial changes until ammonia and nitrite are zero and nitrate is under ' + (c.nitrate !== null ? c.nitrate + ' ppm' : 'the species ceiling') + '. Most early rot stops here.',
+      '**Advanced.** Isolate and get a diagnosis; treatment is a veterinary decision, and dosing blind wastes the window.',
+      '**Nipping.** Remove the cause, or the fins never heal.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**A fungus** — fin rot is bacterial; the fuzz that appears later is secondary.',
+      '**Cosmetic** — it reaches the body and kills if left.',
+      '**Fixed by salt alone** — salt does not address the bacteria or the water.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Early: **1–2 weeks** of clean water.',
+      'Advanced: 2–4 weeks with correct treatment.',
+      'Regrowth after the rot stops: **2–4 weeks**.',
+    ] },
+    { type: 'h2', text: 'When fin rot needs help' },
+    { type: 'ul', items: [
+      'Rot reaching the body wall.',
+      'Red streaks at the fin base or on the flanks.',
+      'Fin loss plus a fish that stops eating.',
+    ] },
+  ]
+}
+
+function clampedFins(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' clamps its fins' },
+    { type: 'p', text: 'Clamped fins are the most reliable early warning a fish gives: it holds its fins tight against the body when it is cold, sick, or being bullied. The fin is not the problem — it is the indicator.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Clamped plus hanging near the surface** — water quality or oxygen.',
+      '**Clamped in a tank below ' + (c.tempRange || 'the species range') + '** — cold; the most common and quickest to fix.',
+      '**Clamped with shimmying, appetite normal** — chemistry, especially hardness and pH.',
+      '**Clamped on one fish that is being chased** — stress from harassment.',
+      '**Clamped plus dust on the skin** — velvet.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Temperature.** Bring it into range over a day and stabilise it; a controller prevents the overnight dip behind most cases.',
+      '**Water.** Partial changes until ammonia and nitrite are zero.',
+      '**Chemistry.** Correct pH and hardness gradually; liquid buffers swing, crushed coral holds.',
+      '**Harassment.** Separate or re-scape.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Fin rot** — rot destroys tissue; clamping only folds it.',
+      '**A permanent trait** — a fish that clamps at rest and opens to feed is less sick than it looks.',
+      '**Something antibiotics fix** — clamping is a symptom, not an infection.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Temperature: **hours to a day**.',
+      'Water: **1–3 days**.',
+      'Chemistry: **1–2 weeks**.',
+    ] },
+    { type: 'h2', text: 'When clamped fins need help' },
+    { type: 'ul', items: [
+      'Clamped with rapid breathing and no water problem found.',
+      'Fins starting to fray or whiten at the edges.',
+      'Several fish clamped at once — a shared water cause.',
+    ] },
+  ]
+}
+
+function coughing(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' coughs' },
+    { type: 'p', text: 'Coughing is a gill flush: the fish forces water out to clear something from the gills. Anything in the water that reaches the gills can cause it, which is why coughing is a water test before it is a diagnosis.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Coughing started after a water change or a filter clean** — chlorine, or a bacterial bloom from disturbed media.',
+      '**Coughing plus flashing** — gill parasites or irritation.',
+      '**Coughing plus gasping at the surface** — low oxygen.',
+      '**Coughing with dust or velvet-like coating** — parasites on the gills.',
+      '**Occasional single coughs, fish eating normally** — often normal clearance; watch rather than treat.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Water.** Test ammonia, nitrite and chlorine; change 30% with dechlorinated water at tank temperature.',
+      '**Oxygen.** Increase surface movement and check the temperature is not at the top of ' + (c.tempRange || 'range') + '.',
+      '**Parasites.** Needs a specific diagnosis; gill flukes are not visible to the eye.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Ich** — that shows spots; coughing alone is not ich.',
+      '**A disease of the mouth** — coughing clears the gills, not the throat.',
+      '**Something to medicate immediately** — water first, always.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Water or chlorine: **hours to 2 days**.',
+      'Oxygen: hours.',
+      'Gill parasites: 1–2 weeks after treatment.',
+    ] },
+    { type: 'h2', text: 'When coughing needs help' },
+    { type: 'ul', items: [
+      'Coughing with gasping and red gills.',
+      'Coughing in every fish in the tank — a shared water cause.',
+      'No improvement after a water change and stable temperature.',
+    ] },
+  ]
+}
+
+function mucusCoating(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' has a heavy slime coat' },
+    { type: 'p', text: 'The slime coat is the fish\'s skin barrier. When it thickens or peels, the fish is reacting to something attacking the barrier — a chemical irritant, a parasite, or a pH or salinity shock. The coat is the response, not the disease.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Patchy, peeling, or milky coating after a water change** — chemical irritation: chlorine, or a pH shift.',
+      '**Even grey-white film plus flashing** — velvet or another skin parasite.',
+      '**Coating after a big pH or salinity change** — osmotic shock; the fish is trying to rebuild the barrier.',
+      '**Thick coat on the gills with coughing** — gill irritation.',
+      '**Localised patch on one spot** — damage or a parasite at that site.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Chemical irritation.** Dechlorinator, partial change with matched water, and no further changes for a few days.',
+      '**Parasites.** Treat the specific parasite; a broad cure stresses the damaged barrier further.',
+      '**Osmotic shock.** Correct the value slowly — days, not hours — and keep it stable afterwards.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**A disease of the slime coat itself** — the coat is a response.',
+      '**Contagious** — the irritant is shared, the coating is not.',
+      '**Something to wipe off** — never wipe a fish.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Chemical: **2–5 days** after the water is right.',
+      'Parasites: 1–2 weeks after treatment.',
+      'Osmotic: a week, provided the value stays stable.',
+    ] },
+    { type: 'h2', text: 'When a heavy coat needs help' },
+    { type: 'ul', items: [
+      'Coating plus gasping or coughing.',
+      'Peeling skin with red patches underneath.',
+      'Several fish affected after one water change — suspect the water source itself.',
+    ] },
+  ]
+}
+
+function sinking(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' sinks' },
+    { type: 'p', text: 'Sinking is negative buoyancy: the fish cannot stay up. In small species it is usually constipation or overfeeding pressing on the bladder; in bigger fish it is more often impaction or a damaged bladder. It is the mirror image of floating, with the same underlying question — is this mechanical or damaged?' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Sinks after a meal, swims up with effort** — gut pressure; the fixable group.',
+      '**Sits on the bottom, cannot rise at all** — bladder or nerve damage.',
+      '**Sinking started after a net, a move or a fall** — injury.',
+      '**Sinking with a swollen body** — dropsy or impaction, not simple buoyancy.',
+      '**Sinking plus clamped fins and cold water** — temperature first.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Food-related.** Fast for ' + (c.small ? '24–48 hours' : '2–3 days') + ', then daphnia or a blanched pea; do not feed sinking pellets while it is on the bottom.',
+      '**Injury.** Clean water, gentle flow, and time; no netting unless necessary.',
+      '**Swollen body.** Isolate and treat as impaction or dropsy, not as buoyancy.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**"Swim bladder disease"** — a description, not a diagnosis.',
+      '**Something antibiotics fix** — most cases are mechanical.',
+      '**A reason to stop feeding entirely for a week** — a short fast is a test, not a treatment plan.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Food-related: **1–3 days**.',
+      'Injury: **1–3 weeks**.',
+      'Structural: often permanent; the goal becomes comfort.',
+    ] },
+    { type: 'h2', text: 'When a sinking ' + c.fish + ' needs help' },
+    { type: 'ul', items: [
+      'Cannot rise to feed for more than a week.',
+      'Swollen body or lifted scales.',
+      'Sinking with rapid breathing.',
+    ] },
+  ]
+}
 
 const PLAYBOOKS: Record<string, (c: Ctx) => SectionBlock[]> = {
   bloated,
@@ -734,6 +1281,20 @@ const PLAYBOOKS: Record<string, (c: Ctx) => SectionBlock[]> = {
   jumping,
   'cloudy-eyes': cloudyEyes,
   'bulging-eyes': bulgingEyes,
+  'red-streaks': redStreaks,
+  'sunken-belly': sunkenBelly,
+  'swimming-sideways': swimmingSideways,
+  'torn-fins': tornFins,
+  floating,
+  gasping,
+  'missing-scales': missingScales,
+  'spots-on-fins': spotsOnFins,
+  rubbing,
+  'fin-rot': finRot,
+  'clamped-fins': clampedFins,
+  coughing,
+  'mucus-coating': mucusCoating,
+  sinking,
 }
 
 /**
