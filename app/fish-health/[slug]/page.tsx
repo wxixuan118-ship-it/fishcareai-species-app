@@ -19,6 +19,7 @@ import RelatedHealthLinks from '@/components/RelatedHealthLinks'
 import CalloutBox        from '@/components/CalloutBox'
 import HealthSections    from '@/components/HealthSections'
 import SpeciesFacts      from '@/components/SpeciesFacts'
+import { playbookFor }   from '@/lib/health-playbooks'
 import FaqAccordion      from '@/components/FaqAccordion'
 import TableOfContents   from '@/components/TableOfContents'
 import { fishHealthHref, consolidatedHealthUrl, careGuideHref } from '@/lib/consolidated'
@@ -152,6 +153,11 @@ export default async function FishHealthDiagnosisPage(
   // template below is skipped for those and kept for the other ~7,400 rows.
   const sections = content.sections ?? null
   const hasSections = Boolean(sections && sections.length)
+
+  // Hand-written judgement for this symptom, rendered with the species' numbers.
+  // When a playbook exists it replaces the generated treatment/prevention/seek-help
+  // lists, which are the part reviewers read as filler.
+  const playbook = hasSections ? null : playbookFor(problem.slug, species, fishName)
 
   // Rewritten pages take their contents list from the block body; the ids match
   // the s<index> anchors HealthSections puts on each heading.
@@ -299,7 +305,9 @@ export default async function FishHealthDiagnosisPage(
             </div>
 
             {/* How to Fix */}
-            {!hasSections && content.treatment_steps?.length > 0 && (
+            {playbook && <HealthSections blocks={playbook} />}
+
+            {!hasSections && !playbook && content.treatment_steps?.length > 0 && (
               <>
                 <h2 id="fix">How to Treat {subject}</h2>
                 <NumberedSteps steps={content.treatment_steps} />
@@ -317,7 +325,7 @@ export default async function FishHealthDiagnosisPage(
             )}
 
             {/* Prevention */}
-            {!hasSections && content.prevention && (
+            {!hasSections && !playbook && content.prevention && (
               <>
                 <h2 id="prevention">How to Prevent {subject}</h2>
                 <CalloutBox variant="ok">
@@ -327,7 +335,7 @@ export default async function FishHealthDiagnosisPage(
             )}
 
             {/* When to seek help */}
-            {!hasSections && content.when_to_seek_help && (
+            {!hasSections && !playbook && content.when_to_seek_help && (
               <>
                 <h2 id="seek-help">When to See a Vet</h2>
                 <CalloutBox variant="warn">
