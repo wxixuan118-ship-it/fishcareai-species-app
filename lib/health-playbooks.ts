@@ -392,6 +392,330 @@ function hiding(c: Ctx): SectionBlock[] {
     ] },
   ]
 }
+function paleColor(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' goes pale' },
+    { type: 'p', text: 'Pallor is a stress response before it is a disease: fish pale when blood flow to the skin drops, and that happens with bad water, cold, parasites, or simply being at the bottom of the tank hierarchy. Treat it as a question — pale compared with what? — and check the water before the fish.' },
+    { type: 'h2', text: 'How to tell which cause it is' },
+    { type: 'ul', items: [
+      '**Whole fish pale, fins clamped, hanging near the surface** — water or temperature.',
+      '**Pale with a dusty or powdered look in oblique light** — velvet; it strips colour before it shows spots.',
+      '**Pale patches rather than overall pallor** — injury, columnaris, or a healing wound.',
+      '**Pale and thin despite eating** — parasites or mycobacteriosis.',
+      '**Pale only at night, colour back within an hour of lights on** — normal, not a symptom.',
+      '**One old fish faded over months** — age; this species lives ' + (c.lifespan || 'a few years') + '.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Water.** Partial changes until ammonia and nitrite read zero' + (c.nitrate !== null ? ' and nitrate is under ' + c.nitrate + ' ppm' : '') + '.',
+      '**Temperature.** Bring it into ' + (c.tempRange || 'the species range') + ' and hold it there; pallor from cold reverses within days.',
+      '**Parasites.** Treat the tank for the specific parasite; velvet and ich both spread before they are visible.',
+      '**Diet and age.** A varied diet slows fading but does not reverse it. Do not medicate an old fish.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**A disease on its own** — pallor is a symptom; the cause is upstream.',
+      '**Something antibiotics fix** — most pallor is water, temperature or parasites.',
+      '**Permanent** — colour returns in most non-age cases once the cause is corrected.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Water or temperature: **2–5 days**.',
+      'Parasites: 1–2 weeks after correct treatment.',
+      'Wounds: colour returns as the skin heals, 2–4 weeks.',
+      'Age: no change.',
+    ] },
+    { type: 'h2', text: 'When a pale ' + c.fish + ' needs help' },
+    { type: 'ul', items: [
+      'Pallor plus weight loss plus a curved spine — isolate; treat as mycobacteriosis until proven otherwise.',
+      'Several fish pale at once — a shared water cause; test before treating individuals.',
+      'Pale with open sores, frayed fins or rapid breathing — an infection, not a water problem.',
+    ] },
+  ]
+}
+
+function aggressive(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' is being aggressive' },
+    { type: 'p', text: 'Aggression is behaviour before it is pathology. Almost every case comes down to space, territory, sex ratio, or a tank mate that cannot take the pressure — and the fix is a stocking change, not a treatment. Medication does nothing for a fish defending a territory.' },
+    { type: 'h2', text: 'How to tell which situation it is' },
+    { type: 'ul', items: [
+      '**One fish chasing everything at feeding time** — normal hierarchy, unless there are wounds.',
+      '**Constant pursuit of one individual, which now hides or clamps** — bullying; that fish is being prevented from feeding.',
+      '**Two fish circling, flaring, lip-locking** — a territory or spawning dispute, often one pairing and one intruder.',
+      '**Aggression after a new arrival** — the established fish defending a territory it learned before the newcomer existed.',
+      c.schooling
+        ? '**Nipping in a group kept below six** — schooling fish with too few of their own kind redirect aggression at tank mates.'
+        : '**Aggression in a tank that is too small for the adult size** — a fish that cannot hold a territory will fight for the one it has.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Re-scape the tank.** Move decor and plants before adding fish; it resets territories and is the cheapest fix there is.',
+      '**Separate the target.** Move the bullied fish out, or the aggressor — either way, do not wait for wounds.',
+      '**Check the group.** ' + (c.schooling ? 'Bring schooling fish to six or more so aggression is spread.' : 'Check the adult size of every fish against the tank: ' + (c.minTank ? 'this species alone needs ' + c.minTank + ' L.' : 'most aggression is an adult-size problem.')),
+      '**Feed properly.** Hungry fish are more aggressive; feed twice daily in amounts the tank clears in under two minutes.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**A disease** — there is no treatment for aggression, and medication only adds stress.',
+      '**Something that settles on its own** — it settles after the stocking changes, not with time.',
+      '**A reason to add a "dither fish"** — that works for shy fish, not for a fish that is already attacking.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'After a re-scape: **days**, though the hierarchy is renegotiated each time.',
+      'After removing the aggressor: immediately for the target fish.',
+      'Breeding pairs: until the brood is gone.',
+    ] },
+    { type: 'h2', text: 'When aggressive behaviour needs help' },
+    { type: 'ul', items: [
+      'Wounds, missing scales or torn fins — intervene today; secondary infection follows.',
+      'A fish that has stopped eating and stays hidden — the damage is already done.',
+      'Aggression that continues after re-scaping and separation — the stocking plan is wrong for this tank.',
+    ] },
+  ]
+}
+
+function blackSpots(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' shows black spots' },
+    { type: 'p', text: 'Black is the least alarming colour change in fish. Most black spots are pigment, a healing scar, or a bruise; the one genuine parasite (black spot disease) needs snails and a fish-eating bird to complete its cycle, which is why it is common in ponds and rare indoors.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Flat, part of the pattern, present since you bought the fish** — normal pigmentation. Compare with an older photo.',
+      '**Dark patch where an injury or ammonia burn healed** — melanosis: new skin is dark, then fades over weeks.',
+      '**Raised dots like grains of sand, spreading across the body** — black spot disease (*Neascus*); possible only if the tank has snails.',
+      '**Dark bruises on one side, near a wound** — fighting, not disease.',
+      '**Whole fish darker with dull colour** — water quality or stress, not spots.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Pattern.** Nothing. Take a photo now so future changes are comparable.',
+      '**Healing scar.** Clean water and time; two to four weeks to fade.',
+      '**Suspected *Neascus*.** Remove the snail population, which is the intermediate host; the parasite cannot complete its cycle without the bird, so it dies out.',
+      '**Bruises.** Find the aggressor; the spots resolve once the fighting stops.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Ich** — white, not black.',
+      '**Velvet** — gold dust, not black dots.',
+      '**Something to medicate** — there is no routine treatment for pigmentation, and none is needed.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Pattern: permanent, and not a problem.',
+      'Healing scar: **2–4 weeks**.',
+      'Water-related darkening: **1–2 weeks** after the readings are stable.',
+    ] },
+    { type: 'h2', text: 'When black spots need help' },
+    { type: 'ul', items: [
+      'Raised spots spreading, with a fish that stops eating.',
+      'Spots with open ulcers or fin rot — that is an infection on top.',
+      'Sudden darkening plus lethargy — check the water first, then treat as illness.',
+    ] },
+  ]
+}
+
+function curledBody(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' has a curved body' },
+    { type: 'p', text: 'A bent spine is either structural or temporary. Structural curvature — breeding, a developmental defect, an old injury — never straightens. Temporary curvature comes from cold, bad water or a shock, and does reverse. The first job is deciding which one you are looking at.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Curve developed gradually as the fish grew, appetite and swimming normal** — structural: genetics or development.',
+      '**Curve appeared suddenly, after a cold change or a move** — temperature shock or injury; often reversible.',
+      '**Curve with wasting despite eating** — mycobacteriosis; the one that progresses.',
+      '**Curve plus clamped fins and a fish that hangs** — water quality first.',
+      '**Curve in one fish only, others normal** — individual history, not the tank.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Cold or shock.** Bring the temperature into ' + (c.tempRange || 'range') + ' over a day, not at once, and hold it stable. Many fish recover posture within 48 hours.',
+      '**Water.** Partial changes until ammonia and nitrite are zero' + (c.nitrate !== null ? ' and nitrate is under ' + c.nitrate + ' ppm' : '') + '.',
+      '**Structural curvature.** Nothing to correct. Lower the water slightly or add cover so the fish can rest near the surface, keep the filter gentle, and feed food that is easy to catch.',
+      '**Suspected mycobacteriosis.** Isolate; do not share water or equipment; wash hands after contact. There is no reliable cure, so the decision becomes quality of life.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Swim bladder disease** — that is buoyancy, not spinal shape.',
+      '**Something antibiotics fix** — most curvature is not bacterial.',
+      '**Contagious in an indoor tank** — mycobacteriosis is the exception and the reason to isolate.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Cold or shock: **about 48 hours**.',
+      'Water quality: **1–2 weeks**.',
+      'Structural: never; the goal is comfort.',
+      'Mycobacteriosis: progressive.',
+    ] },
+    { type: 'h2', text: 'When a curved ' + c.fish + ' needs help' },
+    { type: 'ul', items: [
+      'Curve plus weight loss plus normal appetite — isolate and get a diagnosis.',
+      'Several fish bending at once — test temperature and nitrate immediately.',
+      'The fish cannot hold position or feed — quality-of-life decision.',
+    ] },
+  ]
+}
+function fuzzyGrowth(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' has a fuzzy growth' },
+    { type: 'p', text: 'Anything fuzzy is a growth on tissue that was already damaged — fungus colonises dead skin and dead fin edges, it does not break healthy skin. So the useful question is not "what is the fuzz" but "what caused the wound underneath".' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Cottony tuft on a torn fin, a scrape or a bite** — fungus (*Saprolegnia*) on damaged tissue.',
+      '**Whitish saddle across the back with frayed fins, breathing fast** — columnaris, which is bacterial and much faster than fungus.',
+      '**Cauliflower-like clusters on fin edges, growing slowly** — lymphocystis: viral, self-limiting.',
+      '**Many small tufts appearing at once after a water problem** — fungus spreading on skin damaged by ammonia.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Fungus on a wound.** Fix the wound: clean water, partial changes, lower nitrate, and remove whatever is nipping. Fungus clears when the tissue beneath heals.',
+      '**Columnaris.** Acts in hours. Isolate and get a diagnosis the same day — this is not a wait-and-see condition.',
+      '**Lymphocystis.** Nothing; keep the water clean and wait weeks.',
+      '**Ammonia damage.** Partial changes until ammonia reads zero, then let the skin recover. Do not add medication on top of ammonia stress.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**A primary infection** — fungus is nearly always secondary.',
+      '**Something salt fixes** — salt does not repair damaged tissue and stresses scaleless fish.',
+      '**Contagious by itself** — the fungus spreads to damaged tissue, not to intact fish.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Fungus on a small wound: **1–2 weeks** once the water is right.',
+      'Columnaris: hours to days — this is the one that does not wait.',
+      'Lymphocystis: weeks to months.',
+    ] },
+    { type: 'h2', text: 'When a fuzzy growth needs help' },
+    { type: 'ul', items: [
+      'Fuzz spreading quickly, or the fish stops eating — treat as columnaris until disproven.',
+      'Wounds that reopen — find the nipper or the sharp decor.',
+      'White patches over the gills or mouth — urgent.',
+    ] },
+  ]
+}
+
+function jumping(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' jumps' },
+    { type: 'p', text: 'Jumping is an escape behaviour. In a covered tank it is almost always water or chemistry driving the fish to leave; in an open tank it is a lid problem waiting to happen. Work out which before assuming the fish is playing.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Jumping repeatedly at the surface, gasping** — low oxygen or high ammonia; both push fish to the water line.',
+      '**Jumping at the glass or lid when you approach** — startle response; common in new or shy fish.',
+      '**One fish jumping, tank mates calm** — that fish is being chased.',
+      '**Jumping after a water change** — chlorine, temperature difference, or a pH shift.',
+      '**Jumping at night, no other signs** — some species are natural jumpers; check whether yours is one before treating.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Water and oxygen.** Test ammonia and nitrite; add surface movement. Correct anything outside ' + (c.tempRange || 'the species range') + '.',
+      '**Lid.** A lid is not optional for a jumping fish; even a partial cover stops the injury that follows.',
+      '**Harassment.** Identify the chaser and separate; a cornered fish jumps.',
+      '**Startle.** Reduce traffic past the tank, keep the light schedule steady, and add cover so the fish has somewhere to retreat.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**Play** — fish do not jump for fun; they jump to escape something.',
+      '**A disease in itself** — jumping is a symptom of the water or the company.',
+      '**Something a lid alone fixes** — a lid stops the injury, not the cause.',
+    ] },
+    { type: 'h2', text: 'How long until it stops' },
+    { type: 'ul', items: [
+      'Water or oxygen: **hours to a day** after correction.',
+      'Harassment: immediately after separation.',
+      'Startle: **a few days** as the fish settles.',
+    ] },
+    { type: 'h2', text: 'When a jumping ' + c.fish + ' needs help' },
+    { type: 'ul', items: [
+      'Any fish that has jumped out — check for damage and return it to clean water quickly.',
+      'Jumping plus gasping — treat as an oxygen or ammonia emergency today.',
+      'Repeated jumping despite a lid and clean water — the tank is wrong for this species.',
+    ] },
+  ]
+}
+
+function cloudyEyes(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' has cloudy eyes' },
+    { type: 'p', text: 'Cloudiness is a change in the cornea, and it has three common causes: bacteria (often after a water-quality slide), physical damage, and age. One eye or two is the first thing to establish, because it changes the answer.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**Both eyes cloudy, fish otherwise quiet** — usually bacterial, and usually after a water problem.',
+      '**One eye cloudy, no other signs** — often trauma: a scrape, a net, a fight.',
+      '**Cloudy plus bulging** — fluid behind the eye; treat as pop-eye rather than a surface problem.',
+      '**Cloudy in an old fish, slow onset** — age-related change; the eyelids thicken like a cataract.',
+      '**Cloudy with flashing or gill flaring** — parasites on the eye or gills.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Water.** Partial changes until ammonia and nitrite are zero' + (c.nitrate !== null ? ' and nitrate is under ' + c.nitrate + ' ppm' : '') + '. Most cloudy-eye cases are bacterial secondary to water.',
+      '**Trauma.** Clean water and time; a scratched cornea heals in one to two weeks if the water stays clean.',
+      '**Pop-eye.** Isolate and get a vet involved; this needs a diagnosis, not a shelf product.',
+      '**Age.** Nothing to treat; do not medicate an old fish for a cataract.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**A parasite you can see** — most eye cloudiness is not parasitic.',
+      '**Contagious** — cloudy eye itself is not transmitted; the underlying water problem affects the tank.',
+      '**Something to scrub off** — never wipe a fish\'s eye.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Water-related: **1–2 weeks**.',
+      'Trauma: **1–2 weeks**.',
+      'Age: permanent.',
+      'Pop-eye: varies; often weeks.',
+    ] },
+    { type: 'h2', text: 'When cloudy eyes need help' },
+    { type: 'ul', items: [
+      'Both eyes affected with a fish that stops eating.',
+      'Cloudiness plus bulging or scales lifting.',
+      'No improvement a week after the water is corrected.',
+    ] },
+  ]
+}
+
+function bulgingEyes(c: Ctx): SectionBlock[] {
+  return [
+    { type: 'h2', text: 'Why a ' + c.fish + ' has a bulging eye' },
+    { type: 'p', text: 'Pop-eye is fluid or tissue swelling behind the eye. One eye usually means injury or a local infection; both eyes usually means something systemic — bacteria, fluid retention, or long-term water quality. The distinction decides whether you treat the fish or the tank.' },
+    { type: 'h2', text: 'How to tell which it is' },
+    { type: 'ul', items: [
+      '**One eye, after a fight, a net or a jump** — trauma.',
+      '**Both eyes, fish lethargic and off food** — bacterial infection, often following a water-quality slide.',
+      '**Both eyes with scales lifted and body swollen** — dropsy; different prognosis entirely.',
+      '**Bulging with tiny bubbles in the eye or nearby tissue** — gas supersaturation, usually after a pump or filter change.',
+      '**Slow bulge in one eye of an old fish** — tumour or age-related; no treatment changes it.',
+    ] },
+    { type: 'h2', text: 'What to do, by branch' },
+    { type: 'ol', items: [
+      '**Water.** Large partial changes and a filter cleaned only in tank water. This is the first move in every branch.',
+      '**Suspected bacteria.** Isolate, keep the water clean and warm, and get a vet involved — antibiotics are prescription-only in most countries.',
+      '**Dropsy.** Isolate, stop feeding; survival is poor and the decision becomes quality of life.',
+      '**Gas supersaturation.** Turn off the offending pump or venturi for a day and let the water settle.',
+    ] },
+    { type: 'h2', text: 'What it probably is not' },
+    { type: 'ul', items: [
+      '**A natural feature** — some species have prominent eyes, but a change is a change.',
+      '**Something a dye treats** — antibacterial dyes do not penetrate the eye.',
+      '**Contagious** — the underlying infection can spread; the bulge does not.',
+    ] },
+    { type: 'h2', text: 'How long until it improves' },
+    { type: 'ul', items: [
+      'Water quality: **days to a week**.',
+      'Bacterial: **1–3 weeks** with correct treatment.',
+      'Trauma: **1–2 weeks**.',
+      'Dropsy: usually does not resolve.',
+    ] },
+    { type: 'h2', text: 'When a bulging eye needs help' },
+    { type: 'ul', items: [
+      'Both eyes, scales lifted, fish listless — vet today.',
+      'Pop-eye with ulcers or fin rot — systemic infection.',
+      'No improvement one week after the water is right.',
+    ] },
+  ]
+}
 
 const PLAYBOOKS: Record<string, (c: Ctx) => SectionBlock[]> = {
   bloated,
@@ -402,6 +726,14 @@ const PLAYBOOKS: Record<string, (c: Ctx) => SectionBlock[]> = {
   lethargic,
   darting,
   hiding,
+  'pale-color': paleColor,
+  aggressive,
+  'black-spots': blackSpots,
+  'curled-body': curledBody,
+  'fuzzy-growth': fuzzyGrowth,
+  jumping,
+  'cloudy-eyes': cloudyEyes,
+  'bulging-eyes': bulgingEyes,
 }
 
 /**
