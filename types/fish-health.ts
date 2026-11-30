@@ -74,6 +74,7 @@ export type SpeciesBrief = Pick<Species,
   | 'difficulty_level'
   | 'environment'
   | 'physical'
+  | 'behavior'
 >
 
 // ─── Composed page type (content + species + problem joined) ──────────────────

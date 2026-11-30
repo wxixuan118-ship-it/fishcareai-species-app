@@ -22,7 +22,7 @@ export async function getFishHealthPage(slug: string): Promise<FishHealthPage | 
   if (!content) return null
 
   const [species] = await sql`
-    SELECT id, slug, common_name, scientific_name, family, water_type, difficulty_level, environment, physical
+    SELECT id, slug, common_name, scientific_name, family, water_type, difficulty_level, environment, physical, behavior
     FROM species WHERE id = ${content.fish_id} LIMIT 1
   `
   if (!species) return null
