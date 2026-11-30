@@ -381,6 +381,11 @@ p:last-child { margin-bottom: 0; }
 }
 .fqq:hover { background: rgba(42,156,216,.1); }
 .fqa { padding: 0 17px 13px; background: var(--card-bg); font-size: 0.86rem; color: var(--mu); line-height: 1.7; }
+/* Native <details> accordion: answers stay in the DOM for crawlers. */
+.fqi > summary { list-style: none; }
+.fqi > summary::-webkit-details-marker { display: none; }
+.fqi > summary::after { content: '+'; font-weight: 400; margin-left: 12px; }
+.fqi[open] > summary::after { content: '−'; }
 
 /* ── Diseases list ────────────────────────────────────────── */
 .disease-card {

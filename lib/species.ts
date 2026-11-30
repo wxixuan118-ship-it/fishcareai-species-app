@@ -8,23 +8,41 @@ export async function getSpeciesBySlug(slug: string): Promise<Species | null> {
   return rows[0] ?? null
 }
 
+/**
+ * Fallback for the "Related species" block. Most rows ship with an empty
+ * related_species array, which used to leave the page with a dangling heading
+ * and no internal links at all. Same-genus species first, then the rest of the
+ * family, so every profile links into its own cluster.
+ */
+export async function getRelatedSpeciesByTaxonomy(
+  species: Pick<Species, 'slug' | 'family' | 'genus'>,
+  limit = 5
+): Promise<string[]> {
+  if (!species.family && !species.genus) return []
+  const rows = await sql<{ slug: string }[]>`
+    SELECT slug FROM species
+    WHERE published = true
+      AND slug <> ${species.slug}
+      AND (genus = ${species.genus} OR family = ${species.family})
+    ORDER BY (genus = ${species.genus}) DESC NULLS LAST, common_name
+    LIMIT ${limit}
+  `
+  return rows.map((r) => r.slug)
+}
+
+/** The published care-guide row rendered inline on the species profile, if any. */
+export async function getPublishedGuide(speciesId: Species['id']): Promise<SpeciesGuide | null> {
+  const rows = await sql<SpeciesGuide[]>`
+    SELECT * FROM species_guides WHERE species_id = ${speciesId} AND published = true LIMIT 1
+  `
+  return rows[0] ?? null
+}
+
 export async function hasPublishedGuide(speciesId: Species['id']): Promise<boolean> {
   const rows = await sql<{ one: number }[]>`
     SELECT 1 AS one FROM species_guides WHERE species_id = ${speciesId} AND published = true LIMIT 1
   `
   return rows.length > 0
-}
-
-export async function getSpeciesGuide(slug: string): Promise<{ species: Species; guide: SpeciesGuide } | null> {
-  const species = await getSpeciesBySlug(slug)
-  if (!species) return null
-
-  const rows = await sql<SpeciesGuide[]>`
-    SELECT * FROM species_guides WHERE species_id = ${species.id} AND published = true LIMIT 1
-  `
-  const guide = rows[0]
-  if (!guide) return null
-  return { species, guide }
 }
 
 type SpeciesSummary = Pick<
@@ -46,12 +64,3 @@ export async function getAllSpeciesSlugs(): Promise<string[]> {
   return rows.map(r => r.slug)
 }
 
-export async function getAllGuidesSlugs(): Promise<string[]> {
-  const rows = await sql<{ slug: string }[]>`
-    SELECT s.slug
-    FROM species_guides sg
-    JOIN species s ON sg.species_id = s.id
-    WHERE sg.published = true AND s.published = true
-  `
-  return rows.map(r => r.slug)
-}

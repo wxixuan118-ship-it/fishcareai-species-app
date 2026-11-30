@@ -6,7 +6,10 @@
     "dev": "next dev --port 3001",
     "build": "next build",
     "start": "next start -p ${PORT:-3000}",
-    "lint": "next lint"
+    "lint": "next lint",
+    "guides:new": "node scripts/new-guide.mjs",
+    "guides:validate": "node scripts/validate-guides.mjs",
+    "guides:import": "node scripts/import-guides.mjs"
   },
   "dependencies": {
     "@types/pg": "^8.21.0",

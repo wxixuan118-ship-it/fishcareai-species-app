@@ -1,0 +1,125 @@
+{
+  "slug": "tiger-barb",
+  "meta_title": "Tiger Barb Care: Tank Size, Tank Mates & Breeding",
+  "meta_description": "Tiger barbs need 80L+ and a school of six or more to stop fin-nipping. Tank setup, feeding, safe tank mates, breeding and the diseases to watch for.",
+  "tank_setup": {
+    "min_size_liters": 80,
+    "min_size_gallons": 21,
+    "substrate": "Sand or fine gravel. A dark substrate makes the black banding read much stronger than white gravel does.",
+    "plants": "Java fern, Anubias and Vallisneria survive; soft-leaved stems such as Cabomba are usually shredded. Tie epiphytes to wood instead of planting them, so the barbs cannot uproot them.",
+    "decor": "Bogwood, rounded rocks and two or three caves at the ends of the tank, with a long open lane at mid-water. Tiger barbs cruise all day and use every centimetre you give them.",
+    "filtration": "A cycled sponge or canister filter turning the water over five to six times an hour, with moderate surface movement. They tolerate gentle current but tire in a torrent.",
+    "lighting": "Moderate, eight hours a day on a timer. Strong light plus a bare tank makes the school skittish.",
+    "lid": "A tight-fitting lid. Tiger barbs are strong jumpers, particularly in the first fortnight after a move."
+  },
+  "feeding_guide": {
+    "diet_type": "Omnivore — takes dry, frozen and vegetable food, and eats anything small enough to swallow",
+    "frequency": "Twice a day, with one fasting day a week",
+    "portion": "Only what the school clears in two minutes. A tiger barb's stomach is roughly the size of its eye, and it will keep eating long after it has had enough.",
+    "staple": "A 1 mm sinking pellet with fish meal or whole fish as the first ingredient, alternated with a spirulina flake two or three times a week so the school gets plant matter.",
+    "treats": [
+      "frozen bloodworm",
+      "brine shrimp",
+      "daphnia",
+      "blanched courgette",
+      "shelled pea"
+    ],
+    "avoid": [
+      "flake-only diets, which leave barbs thin and pale over a few months",
+      "feeding more than the school clears in two minutes",
+      "live tubifex from an unverified source, a common route for parasites"
+    ],
+    "fasting": "Skip one day a week. Tiger barbs are greedy, and constant feeding is the usual cause of bloating and constipation."
+  },
+  "tank_mates": {
+    "compatible": [
+      "Corydoras catfish",
+      "Zebra loach and yo-yo loach",
+      "Rainbowfish",
+      "Rosy barb and other barbs",
+      "Zebra danio",
+      "Bristlenose pleco"
+    ],
+    "incompatible": [
+      "Betta fish",
+      "Guppies and other long-finned fish",
+      "Angelfish and discus",
+      "Fancy goldfish",
+      "Small shrimp and fry"
+    ],
+    "notes": "Tiger barbs are not aggressive fish so much as busy ones with a taste for fin edges. Keep them in a school of six to ten and the nipping stays inside the group; drop to three or four and the weakest fish absorbs it. Slow, long-finned tank mates are the ones that suffer, so avoid bettas, guppies, angelfish and fancy goldfish entirely. Bottom dwellers and fast mid-water schoolers are safe because they neither look nor move like a rival barb.",
+    "min_tank_for_community": 120
+  },
+  "common_diseases": [
+    {
+      "name": "Ich (white spot disease)",
+      "symptoms": "Fine white cysts the size of salt grains on fins, gills and body, fish flashing against decor, clamped fins and a loss of appetite.",
+      "cause": "The parasite Ichthyophthirius multifiliis, usually carried in on new fish or plants. Cold water or a sudden temperature drop lets it take hold.",
+      "treatment": "Raise the temperature gradually to 28–30°C with extra surface movement, treat with a malachite green or formalin remedy for the full 10–14 day cycle, and vacuum the gravel every few days to remove the cysts that drop off. Treat the whole tank, not just the affected fish."
+    },
+    {
+      "name": "Fin rot",
+      "symptoms": "Frayed or ragged fin edges, often white or red at the margin, spreading toward the body if untreated.",
+      "cause": "Bacterial infection that starts in a nip wound or in damaged fins, almost always on top of poor water quality or a school that is too small.",
+      "treatment": "Fix the cause first: test ammonia and nitrite, do a 30–50% water change and increase water changes for a fortnight. If the erosion keeps spreading after the water is clean, use an antibacterial treatment in a hospital tank."
+    },
+    {
+      "name": "Swim bladder trouble and constipation",
+      "symptoms": "Fish floating tail-down or struggling to hold depth, a visibly swollen belly, stringy droppings.",
+      "cause": "Overfeeding dry food, especially a diet with no vegetable matter, plus the greediness that makes tiger barbs overeat.",
+      "treatment": "Fast the fish for two or three days, then feed a shelled blanched pea. Rehydrate dry food before feeding and keep one fasting day a week from then on. Persistent buoyancy problems after a fast point to a bacterial infection and need a vet or a hospital tank."
+    },
+    {
+      "name": "Dropsy",
+      "symptoms": "Swollen body with scales standing out like a pinecone, sunken eyes, lethargy and loss of appetite.",
+      "cause": "Fluid accumulation from organ failure, usually the end stage of a bacterial infection or long-term poor water quality. It is a symptom, not a disease in its own right.",
+      "treatment": "Prognosis is poor once scales stand out. Isolate the fish, keep the water pristine and treat with a broad-spectrum antibiotic, but be prepared to euthanise humanely if the swelling does not respond within a few days."
+    }
+  ],
+  "breeding": {
+    "difficulty": "Moderate — they spawn readily, but the adults eat the eggs",
+    "process": "Condition a group on frozen and live food for two weeks, then move one ripe female and two males into a bare 20–40L breeding tank with a marble layer or a clump of Java moss on the bottom. A cool 20% water change at the end of the day usually triggers spawning at first light. The pair scatter 300–500 eggs among the marbles, and the eggs that fall between them are the ones that survive.",
+    "separation": "Take both adults out as soon as spawning finishes — they will eat every egg they can find, usually within a couple of hours.",
+    "egg_care": "Eggs hatch in 24–48 hours at 26°C. Keep the tank dim, run a gentle air-driven sponge filter and remove any egg that turns white with fungus.",
+    "fry_care": "Fry are free-swimming three to five days after hatching and need infusoria or microworms at first, moving to brine shrimp nauplii and crushed flake after a week. Change 20% of the water daily once they are feeding.",
+    "setup": "Bare 20–40L tank, sponge filter with the air turned low, no substrate other than marbles or moss, temperature held at 26°C, and a tight lid because the fry are small enough to climb the glass."
+  },
+  "maintenance_schedule": "Change 25–30% of the water every week with dechlorinated, temperature-matched water and vacuum the gravel at the same time. Test ammonia, nitrite and nitrate weekly for the first two months, then fortnightly. Rinse the filter media in old tank water, never under the tap, once a month. Check the heater against a separate thermometer each month and top up evaporation with dechlorinated water rather than replacing a water change with it.",
+  "common_mistakes": [
+    "Buying three or four tiger barbs because the tank looks full enough — the school needs six, and ten is better",
+    "Keeping them with bettas, guppies or angelfish, then blaming the barbs for the fin damage that follows",
+    "Feeding flake food only, which leaves the school thin and washes nitrate up fast",
+    "Skipping the lid, then finding a dried barb on the floor a week later",
+    "Treating fin rot with medication before testing ammonia and nitrite"
+  ],
+  "faq": [
+    {
+      "q": "How many tiger barbs should I keep together?",
+      "a": "Six is the minimum and ten is better. The aggression is a schooling behaviour: in a large group it is spread across the school and the fish spend their time sorting out a pecking order instead of chasing tank mates. In a group of three or four the weakest fish takes all of it, which is where the reputation for nipping comes from."
+    },
+    {
+      "q": "What tank size do tiger barbs need?",
+      "a": "At least 80 litres (21 gallons) for a school of six, and 120 litres or more if you want them in a community tank. They are active mid-water swimmers that use the full length of the tank, so footprint matters more than height. A tall narrow tank wastes the space they actually swim in."
+    },
+    {
+      "q": "Why do my tiger barbs nip other fish?",
+      "a": "Three things cause it: a school that is too small, a tank with nothing to do in it, and tank mates with long flowing fins that look like a rival barb. Fix the school size first, add plants and driftwood to break up sight lines, and move bettas, guppies and angelfish out of the tank. Nipping at a fish's fins is rarely solved by anything except removing the target."
+    },
+    {
+      "q": "How long do tiger barbs live?",
+      "a": "Five to seven years is typical in a well-maintained tank, and fish that are never overfed sometimes reach eight. Most of the difference comes down to water quality and diet rather than genetics, and a barb kept in a small tank with poor filtration rarely makes it past three."
+    },
+    {
+      "q": "Can tiger barbs live with bettas?",
+      "a": "No. A betta's long fins are exactly what tiger barbs target, and a betta in a tank with a barb school is usually shredded within a week. The same applies to guppies, angelfish and fancy goldfish. Keep barbs with fast, short-finned schooling fish and bottom dwellers instead."
+    },
+    {
+      "q": "Are tiger barbs good for beginners?",
+      "a": "Yes, with two conditions: a tank of at least 80 litres and a school of six or more. They are hardy, eat almost anything and tolerate a wide temperature and pH range, which is what makes them a classic first fish. Get the school size and the tank size wrong and they become a lesson in aggression instead."
+    },
+    {
+      "q": "What is the difference between green, albino and GloFish tiger barbs?",
+      "a": "They are colour forms of the same species. Green or moss barbs are a naturally occurring morph with a greenish body and less distinct banding, albino barbs lack the black pigment, and GloFish barbs are a genetically modified line bred to fluoresce. Care, size and temperament are identical for all three."
+    }
+  ]
+}

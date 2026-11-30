@@ -41,7 +41,9 @@ const MERGED_CARE_GUIDES: Record<string, string> = {
 
 /** Main-site URL that replaced /species/<slug>/care-guide, or null if the guide still lives here. */
 export const consolidatedCareGuideUrl = (slug: string): string | null => MERGED_CARE_GUIDES[slug] ?? null
-export const careGuideHref = (slug: string) => consolidatedCareGuideUrl(slug) ?? `/species/${slug}/care-guide`
+// 2026-11-30: care-guide content renders inside the species profile and
+// /species/<slug>/care-guide 308s there, so link straight at the profile.
+export const careGuideHref = (slug: string) => consolidatedCareGuideUrl(slug) ?? `/species/${slug}`
 
 /** New URL for a merged /fish-health/<slug> page, or null if it still lives here. */
 export function consolidatedHealthUrl(slug: string): string | null {

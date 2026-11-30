@@ -1,7 +1,7 @@
 import { notFound } from 'next/navigation'
-import { careGuideHref } from '@/lib/consolidated'
 import type { Metadata } from 'next'
-import { getSpeciesBySlug, hasPublishedGuide } from '@/lib/species'
+import { getSpeciesBySlug, getPublishedGuide, getRelatedSpeciesByTaxonomy } from '@/lib/species'
+import { faqSchemaFor, guideTocItems } from '@/lib/guide-sections'
 import { resolveSpeciesTitle, SPECIES_META_OVERRIDES } from '@/lib/species-meta'
 import { hasClownfishHealthGuide, mainSiteGuide } from '@/lib/main-site-guides'
 import SpeciesHero from '@/components/SpeciesHero'
@@ -10,6 +10,7 @@ import TableOfContents from '@/components/TableOfContents'
 import WaterParamsTable from '@/components/WaterParamsTable'
 import CalloutBox from '@/components/CalloutBox'
 import RelatedSpeciesLinks from '@/components/RelatedSpeciesLinks'
+import SpeciesGuideSections from '@/components/guide/SpeciesGuideSections'
 import { cleanAppearance, cleanOrigin } from '@/lib/species-fields'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.fishcareai.com'
@@ -18,16 +19,10 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.fishcareai.com
 // pages must render per-request rather than being statically generated.
 export const dynamic = 'force-dynamic'
 
-const TOC_ITEMS = [
-  { id: 'overview',        label: 'Overview' },
-  { id: 'classification',  label: 'Classification' },
-  { id: 'habitat',         label: 'Natural Habitat' },
-  { id: 'appearance',      label: 'Appearance' },
-  { id: 'behavior',        label: 'Behavior' },
-  { id: 'water',           label: 'Water Requirements' },
-  { id: 'facts',           label: 'Interesting Facts' },
-  { id: 'related',         label: 'Related Species' },
-]
+interface TocItem { id: string; label: string }
+
+/** JSONB columns are typed as strings but come back from the driver as unknown. */
+const asText = (value: unknown): string => (typeof value === 'string' ? value.trim() : '')
 
 // ── Dynamic metadata ──────────────────────────────────────────────────────────
 export async function generateMetadata(
@@ -76,13 +71,52 @@ export default async function SpeciesEncyclopediaPage(
   if (!species) notFound()
 
   const canonical   = `${SITE_URL}/species/${species.slug}`
-  const guideUrl    = careGuideHref(species.slug)
 
   // The care-guide route 404s unless a published species_guides row exists,
   // so only link to it when there is one.
-  const hasGuide    = await hasPublishedGuide(species.id)
+  const guide       = await getPublishedGuide(species.id)
   const mainGuide   = mainSiteGuide(species.slug)
   const origin      = cleanOrigin(species.slug, species.origin)
+
+  // Empty fields used to render as an empty <p> under a heading — worse than no
+  // section at all. Skip the heading, the paragraph and its table-of-contents
+  // entry together when there is nothing to say.
+  const overviewText   = asText(species.sections?.overview)
+  const habitatText    = asText(species.sections?.habitat)
+  const appearanceText = asText(cleanAppearance(species))
+  const behaviorText   = asText(species.sections?.behavior_detail)
+  const facts          = (Array.isArray(species.sections?.interesting_facts)
+    ? species.sections.interesting_facts
+    : []
+  ).filter((fact): fact is string => typeof fact === 'string' && fact.trim().length > 0)
+  const hasBehaviorTable =
+    Boolean(species.behavior?.temperament) ||
+    Boolean(species.behavior?.activity_level) ||
+    typeof species.behavior?.schooling === 'boolean'
+  const behaviorNotes = asText(species.behavior?.notes)
+  const hasBehaviorSection = Boolean(behaviorText || hasBehaviorTable || behaviorNotes)
+  // The coloration callout is appearance content too — keep the section when it is
+  // the only thing we have, instead of leaving it floating under another heading.
+  const colorNote = asText(species.physical?.color)
+  const hasAppearanceSection = Boolean(appearanceText || colorNote)
+
+  // Most rows ship an empty related_species array, which left a dangling heading
+  // and zero internal links. Fall back to the same genus, then the same family.
+  const relatedSlugs = species.related_species?.length
+    ? species.related_species
+    : await getRelatedSpeciesByTaxonomy(species)
+
+  const tocItems = [
+    overviewText && { id: 'overview', label: 'Overview' },
+    { id: 'classification', label: 'Classification' },
+    habitatText && { id: 'habitat', label: 'Natural Habitat' },
+    hasAppearanceSection && { id: 'appearance', label: 'Appearance' },
+    hasBehaviorSection && { id: 'behavior', label: 'Behavior' },
+    { id: 'water', label: 'Water Requirements' },
+    ...(guide ? guideTocItems(guide) : []),
+    facts.length > 0 && { id: 'facts', label: 'Interesting Facts' },
+    relatedSlugs.length > 0 && { id: 'related', label: 'Related Species' },
+  ].filter((item): item is TocItem => Boolean(item))
 
   // Schema.org JSON-LD
   const breadcrumbSchema = {
@@ -109,6 +143,8 @@ export default async function SpeciesEncyclopediaPage(
     mainEntityOfPage: canonical,
   }
 
+  const faqSchema = guide ? faqSchemaFor(guide) : null
+
   return (
     <>
       {/* JSON-LD */}
@@ -116,6 +152,12 @@ export default async function SpeciesEncyclopediaPage(
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
@@ -131,8 +173,12 @@ export default async function SpeciesEncyclopediaPage(
           <article className="artc" id="article">
 
             {/* Overview */}
-            <h2 id="overview">{species.common_name} Overview</h2>
-            <p>{species.sections.overview}</p>
+            {overviewText && (
+              <>
+                <h2 id="overview">{species.common_name} Overview</h2>
+                <p>{overviewText}</p>
+              </>
+            )}
 
             {mainGuide && (
               <CalloutBox variant="ok">
@@ -149,12 +195,21 @@ export default async function SpeciesEncyclopediaPage(
               </CalloutBox>
             )}
 
-            <CalloutBox>
-              <strong>Quick fact:</strong>{' '}
-              {species.scientific_name} belongs to the family{' '}
-              <em>{species.family}</em>. Care level:{' '}
-              <strong>{species.difficulty_level}</strong>.
-            </CalloutBox>
+            {(species.family || species.difficulty_level) && (
+              <CalloutBox>
+                <strong>Quick fact:</strong>{' '}
+                {species.family ? (
+                  <>
+                    {species.scientific_name} belongs to the family <em>{species.family}</em>.
+                  </>
+                ) : (
+                  <>{species.scientific_name}.</>
+                )}
+                {species.difficulty_level && (
+                  <> Care level: <strong>{species.difficulty_level}</strong>.</>
+                )}
+              </CalloutBox>
+            )}
 
             {/* Classification */}
             <h2 id="classification">{species.common_name} Scientific Classification</h2>
@@ -186,50 +241,64 @@ export default async function SpeciesEncyclopediaPage(
             </table>
 
             {/* Habitat */}
-            <h2 id="habitat">{species.common_name} Natural Habitat</h2>
-            <p>{species.sections.habitat}</p>
+            {habitatText && (
+              <>
+                <h2 id="habitat">{species.common_name} Natural Habitat</h2>
+                <p>{habitatText}</p>
+              </>
+            )}
 
             {/* Appearance */}
-            <h2 id="appearance">{species.common_name} Appearance &amp; Size</h2>
-            <p>{cleanAppearance(species)}</p>
-            {species.physical?.color && (
-              <CalloutBox>
-                <strong>Coloration:</strong> {species.physical.color}
-              </CalloutBox>
+            {hasAppearanceSection && (
+              <>
+                <h2 id="appearance">{species.common_name} Appearance &amp; Size</h2>
+                {appearanceText && <p>{appearanceText}</p>}
+                {colorNote && (
+                  <CalloutBox>
+                    <strong>Coloration:</strong> {colorNote}
+                  </CalloutBox>
+                )}
+              </>
             )}
 
             {/* Behavior */}
-            <h2 id="behavior">{species.common_name} Behavior &amp; Temperament</h2>
-            <p>{species.sections.behavior_detail}</p>
-            {species.behavior && (
-              <table className="ptbl">
-                <thead>
-                  <tr>
-                    <th>Trait</th>
-                    <th>Value</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {species.behavior.temperament && (
-                    <tr><td>Temperament</td><td>{species.behavior.temperament}</td></tr>
-                  )}
-                  <tr>
-                    <td>Schooling</td>
-                    <td>{species.behavior.schooling ? 'Yes' : 'No'}</td>
-                  </tr>
-                  {species.behavior.activity_level && (
-                    <tr>
-                      <td>Activity level</td>
-                      <td style={{ textTransform: 'capitalize' }}>{species.behavior.activity_level}</td>
-                    </tr>
-                  )}
-                </tbody>
-              </table>
-            )}
-            {species.behavior?.notes && (
-              <CalloutBox variant="warn">
-                <strong>Important:</strong> {species.behavior.notes}
-              </CalloutBox>
+            {hasBehaviorSection && (
+              <>
+                <h2 id="behavior">{species.common_name} Behavior &amp; Temperament</h2>
+                {behaviorText && <p>{behaviorText}</p>}
+                {hasBehaviorTable && (
+                  <table className="ptbl">
+                    <thead>
+                      <tr>
+                        <th>Trait</th>
+                        <th>Value</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {species.behavior?.temperament && (
+                        <tr><td>Temperament</td><td>{species.behavior.temperament}</td></tr>
+                      )}
+                      {typeof species.behavior?.schooling === 'boolean' && (
+                        <tr>
+                          <td>Schooling</td>
+                          <td>{species.behavior.schooling ? 'Yes' : 'No'}</td>
+                        </tr>
+                      )}
+                      {species.behavior?.activity_level && (
+                        <tr>
+                          <td>Activity level</td>
+                          <td style={{ textTransform: 'capitalize' }}>{species.behavior.activity_level}</td>
+                        </tr>
+                      )}
+                    </tbody>
+                  </table>
+                )}
+                {behaviorNotes && (
+                  <CalloutBox variant="warn">
+                    <strong>Important:</strong> {behaviorNotes}
+                  </CalloutBox>
+                )}
+              </>
             )}
 
             {/* Water requirements */}
@@ -239,39 +308,30 @@ export default async function SpeciesEncyclopediaPage(
               <strong>Important:</strong> Always dechlorinate tap water before adding it to the tank. Chlorine and chloramines damage a fish&apos;s gills and reduce life expectancy.
             </CalloutBox>
 
+            {/* Care guide blocks — the same row that used to power /care-guide */}
+            {guide && <SpeciesGuideSections guide={guide} name={species.common_name} />}
+
             {/* Interesting facts */}
-            {species.sections.interesting_facts?.length > 0 && (
+            {facts.length > 0 && (
               <>
                 <h2 id="facts">Interesting Facts About {species.common_name}</h2>
                 <ul>
-                  {species.sections.interesting_facts.map((fact, i) => (
+                  {facts.map((fact, i) => (
                     <li key={i}>{fact}</li>
                   ))}
                 </ul>
               </>
             )}
 
-            {/* CTA — only when a published care guide exists */}
-            {hasGuide && (
-              <div className="cta-box">
-                <h4>📋 Full Care Guide</h4>
-                <p>
-                  Ready to set up a tank for your {species.common_name}? The complete care guide covers
-                  tank setup, feeding schedule, common diseases, tank mates, and breeding.
-                </p>
-                <a className="btn" href={guideUrl}>
-                  Read {species.common_name} Care Guide →
-                </a>
-              </div>
+            {/* Related — heading only when there is something to show under it */}
+            {relatedSlugs.length > 0 && (
+              <h2 id="related">Species Related to {species.common_name}</h2>
             )}
-
-            {/* Related */}
-            <h2 id="related">Species Related to {species.common_name}</h2>
             <RelatedSpeciesLinks
               currentSlug={species.slug}
-              relatedSlugs={species.related_species}
+              relatedSlugs={relatedSlugs}
               speciesName={species.common_name}
-              hasGuide={hasGuide}
+              hasGuide={false}
               mainGuide={mainGuide}
             />
 
@@ -293,7 +353,7 @@ export default async function SpeciesEncyclopediaPage(
           {/* ── Sidebar ─────────────────────────────────── */}
           <aside className="sp-sidebar">
             <QuickFactsCard species={species} />
-            <TableOfContents items={TOC_ITEMS} />
+            <TableOfContents items={tocItems} />
           </aside>
         </div>
       </div>

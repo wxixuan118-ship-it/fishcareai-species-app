@@ -1,25 +1,19 @@
 import type { MetadataRoute } from 'next'
 import sql from '@/lib/db'
-import { consolidatedCareGuideUrl } from '@/lib/consolidated'
+import { STATIC_SPECIES_LASTMOD, STATIC_SPECIES_SLUGS } from '@/lib/static-species'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.fishcareai.com'
 
 export const dynamic = 'force-dynamic'
 
-
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [speciesRows, guideRows] = await Promise.all([
-    sql<{ slug: string; updated_at: Date | null }[]>`
-      SELECT slug, updated_at
-      FROM species WHERE published = true ORDER BY common_name
-    `,
-    sql<{ slug: string; updated_at: Date | null }[]>`
-      SELECT s.slug, GREATEST(sg.updated_at, s.updated_at) AS updated_at
-      FROM species_guides sg
-      JOIN species s ON sg.species_id = s.id
-      WHERE sg.published = true AND s.published = true
-    `,
-  ])
+  // 2026-11-30: only the species profiles are listed. /species/<slug>/care-guide
+  // 308s to the profile (the guide blocks render there), and a sitemap must not
+  // list redirects.
+  const speciesRows = await sql<{ slug: string; updated_at: Date | null }[]>`
+    SELECT slug, updated_at
+    FROM species WHERE published = true ORDER BY common_name
+  `
 
   const encyclopediaUrls: MetadataRoute.Sitemap = speciesRows.map((r) => ({
     url: `${SITE_URL}/species/${r.slug}`,
@@ -28,12 +22,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }))
 
-  const guideUrls: MetadataRoute.Sitemap = guideRows.filter((r) => !consolidatedCareGuideUrl(r.slug)).map((r) => ({
-    url: `${SITE_URL}/species/${r.slug}/care-guide`,
-    lastModified: r.updated_at ?? new Date(),
-    changeFrequency: 'monthly',
-    priority: 0.9,
-  }))
+  // The statically served profiles never pass through this app, so a missing or
+  // unpublished DB row used to drop them from the sitemap even though nginx
+  // returns 200 for them. Add whichever ones the query did not already cover.
+  const listed = new Set(speciesRows.map((r) => r.slug))
+  for (const slug of STATIC_SPECIES_SLUGS) {
+    if (listed.has(slug)) continue
+    encyclopediaUrls.push({
+      url: `${SITE_URL}/species/${slug}`,
+      lastModified: STATIC_SPECIES_LASTMOD,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    })
+  }
 
-  return [...encyclopediaUrls, ...guideUrls]
+  return encyclopediaUrls
 }

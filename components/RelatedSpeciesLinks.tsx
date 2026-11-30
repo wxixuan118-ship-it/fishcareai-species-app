@@ -19,9 +19,14 @@ function slugToLabel(slug: string): string {
 }
 
 export default function RelatedSpeciesLinks({ currentSlug, relatedSlugs, speciesName, hasGuide = false, mainGuide = null }: Props) {
+  // Only head the block when at least one specific link exists. Without this the
+  // component rendered a heading over two generic nav links, directly under an
+  // empty "Species Related to X" heading.
+  const hasSpecificLinks = hasGuide || Boolean(mainGuide) || relatedSlugs.length > 0
+
   return (
     <div style={{ marginTop: 32 }}>
-      <h2>Related Species & Guides</h2>
+      {hasSpecificLinks && <h2>Related Species &amp; Guides</h2>}
       <div className="guide-links" style={{ marginTop: 12 }}>
         {/* Link to own care guide — only when one is published */}
         {hasGuide && (
@@ -35,7 +40,7 @@ export default function RelatedSpeciesLinks({ currentSlug, relatedSlugs, species
           </a>
         )}
         {/* Related species encyclopedia pages */}
-        {relatedSlugs.slice(0, 3).map((slug) => (
+        {relatedSlugs.slice(0, 5).map((slug) => (
           <a key={slug} href={`/species/${slug}`}>
             🐟 {slugToLabel(slug)}
           </a>
