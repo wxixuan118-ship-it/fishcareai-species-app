@@ -40,7 +40,7 @@ export default async function SpeciesIndexPage() {
             Aquarium Species A–Z
           </h1>
           <p style={{ color: 'rgba(255,255,255,.75)', maxWidth: 560, fontSize: '1rem', margin: 0 }}>
-            {species.length}+ freshwater and saltwater species profiles — water parameters, tank size, diet, compatibility, and care difficulty.
+            {species.length} freshwater and saltwater species profiles — water parameters, tank size, diet, compatibility, and care difficulty.
           </p>
         </div>
       </div>

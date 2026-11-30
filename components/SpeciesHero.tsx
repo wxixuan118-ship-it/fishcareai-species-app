@@ -9,6 +9,16 @@ interface Props {
   species: Species
 }
 
+/**
+ * The species table stores bare numbers ("20-25", "10"). Print them with the
+ * unit the schema documents so a page never shows a size without one.
+ */
+function withUnit(value: string | undefined | null, unit: string): string {
+  const v = String(value ?? '').trim()
+  if (!v) return ''
+  return /[a-zA-Z]/.test(v) ? v : v + ' ' + unit
+}
+
 const DIFFICULTY_LABEL: Record<string, string> = {
   beginner: 'Beginner',
   intermediate: 'Intermediate',
@@ -71,12 +81,12 @@ export default function SpeciesHero({ species }: Props) {
           )}
           {species.physical?.size_cm && (
             <div className="sp-meta-item">
-              📏 <strong>Size:</strong>&nbsp;{species.physical.size_cm}
+              📏 <strong>Size:</strong>&nbsp;{withUnit(species.physical.size_cm, 'cm')}
             </div>
           )}
           {species.physical?.lifespan_years && (
             <div className="sp-meta-item">
-              ⏳ <strong>Lifespan:</strong>&nbsp;{species.physical.lifespan_years}
+              ⏳ <strong>Lifespan:</strong>&nbsp;{withUnit(species.physical.lifespan_years, 'years')}
             </div>
           )}
           {diffLabel && (
