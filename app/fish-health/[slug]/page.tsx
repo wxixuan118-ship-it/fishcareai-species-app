@@ -18,6 +18,7 @@ import NumberedSteps     from '@/components/NumberedSteps'
 import RelatedHealthLinks from '@/components/RelatedHealthLinks'
 import CalloutBox        from '@/components/CalloutBox'
 import HealthSections    from '@/components/HealthSections'
+import SpeciesFacts      from '@/components/SpeciesFacts'
 import FaqAccordion      from '@/components/FaqAccordion'
 import TableOfContents   from '@/components/TableOfContents'
 import { fishHealthHref, consolidatedHealthUrl, careGuideHref } from '@/lib/consolidated'
@@ -260,6 +261,10 @@ export default async function FishHealthDiagnosisPage(
                 <a href={overviewHref}>{fishName} Health Problems: Symptoms, Diseases &amp; Treatment</a>.
               </CalloutBox>
             )}
+
+            {/* Per-species numbers: size, lifespan, water range. Rendered for the
+                legacy template only — rewritten pages carry their own baseline table. */}
+            {!hasSections && <SpeciesFacts species={species} fishName={fishName} />}
 
             {/* Long-form body for rewritten pages */}
             {hasSections && sections && <HealthSections blocks={sections} />}
