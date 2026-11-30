@@ -17,6 +17,7 @@ import CausesGrid        from '@/components/CausesGrid'
 import NumberedSteps     from '@/components/NumberedSteps'
 import RelatedHealthLinks from '@/components/RelatedHealthLinks'
 import CalloutBox        from '@/components/CalloutBox'
+import HealthSections    from '@/components/HealthSections'
 import FaqAccordion      from '@/components/FaqAccordion'
 import TableOfContents   from '@/components/TableOfContents'
 import { fishHealthHref, consolidatedHealthUrl, careGuideHref } from '@/lib/consolidated'
@@ -146,15 +147,24 @@ export default async function FishHealthDiagnosisPage(
   const overviewHref = healthOverviewHref(species.slug)
   const treatmentGuide = treatmentGuideFor(problem.slug, species.water_type)
 
-  const tocItems = buildTocItems({
-    causes:      (content.common_causes?.length ?? 0) > 0,
-    diagnose:    (content.diagnosis_steps?.length ?? 0) > 0,
-    fix:         (content.treatment_steps?.length ?? 0) > 0,
-    prevention:  Boolean(content.prevention),
-    'seek-help': Boolean(content.when_to_seek_help),
-    related:     relatedLinks.length > 0,
-    faq:         (content.faq?.length ?? 0) > 0,
-  })
+  // 2026-11-30: rewritten pages carry a block body; the legacy field-by-field
+  // template below is skipped for those and kept for the other ~7,400 rows.
+  const sections = content.sections ?? null
+  const hasSections = Boolean(sections && sections.length)
+
+  // Rewritten pages take their contents list from the block body; the ids match
+  // the s<index> anchors HealthSections puts on each heading.
+  const tocItems = hasSections && sections
+    ? sections.flatMap((block, i) => (block.type === 'h2' ? [{ id: 's' + i, label: block.text }] : []))
+    : buildTocItems({
+        causes:      (content.common_causes?.length ?? 0) > 0,
+        diagnose:    (content.diagnosis_steps?.length ?? 0) > 0,
+        fix:         (content.treatment_steps?.length ?? 0) > 0,
+        prevention:  Boolean(content.prevention),
+        'seek-help': Boolean(content.when_to_seek_help),
+        related:     relatedLinks.length > 0,
+        faq:         (content.faq?.length ?? 0) > 0,
+      })
 
   // ── JSON-LD ─────────────────────────────────────────────────────────────────
   const breadcrumbSchema = {
@@ -251,8 +261,11 @@ export default async function FishHealthDiagnosisPage(
               </CalloutBox>
             )}
 
+            {/* Long-form body for rewritten pages */}
+            {hasSections && sections && <HealthSections blocks={sections} />}
+
             {/* Common Causes */}
-            {content.common_causes?.length > 0 && (
+            {!hasSections && content.common_causes?.length > 0 && (
               <>
                 <h2 id="causes">{subject}: Common Causes</h2>
                 <CausesGrid causes={content.common_causes} />
@@ -260,7 +273,7 @@ export default async function FishHealthDiagnosisPage(
             )}
 
             {/* How to Diagnose */}
-            {content.diagnosis_steps?.length > 0 && (
+            {!hasSections && content.diagnosis_steps?.length > 0 && (
               <>
                 <h2 id="diagnose">How to Diagnose the Cause</h2>
                 <p>Follow these steps in order. Stop when you identify a likely cause and move to treatment.</p>
@@ -281,7 +294,7 @@ export default async function FishHealthDiagnosisPage(
             </div>
 
             {/* How to Fix */}
-            {content.treatment_steps?.length > 0 && (
+            {!hasSections && content.treatment_steps?.length > 0 && (
               <>
                 <h2 id="fix">How to Treat {subject}</h2>
                 <NumberedSteps steps={content.treatment_steps} />
@@ -299,7 +312,7 @@ export default async function FishHealthDiagnosisPage(
             )}
 
             {/* Prevention */}
-            {content.prevention && (
+            {!hasSections && content.prevention && (
               <>
                 <h2 id="prevention">How to Prevent {subject}</h2>
                 <CalloutBox variant="ok">
@@ -309,11 +322,17 @@ export default async function FishHealthDiagnosisPage(
             )}
 
             {/* When to seek help */}
-            {content.when_to_seek_help && (
+            {!hasSections && content.when_to_seek_help && (
               <>
                 <h2 id="seek-help">When to See a Vet</h2>
                 <CalloutBox variant="warn">
-                  <strong>See a vet if:</strong> {content.when_to_seek_help}
+                  {/* 数据里约 3/4 的 when_to_seek_help 自带 "If …" 开头，
+                      再加前缀会渲染成 "See a vet if: If …"，所以先看开头。 */}
+                  {/^if\b/i.test(content.when_to_seek_help.trim()) ? (
+                    content.when_to_seek_help
+                  ) : (
+                    <><strong>See a vet if:</strong> {content.when_to_seek_help}</>
+                  )}
                 </CalloutBox>
               </>
             )}
@@ -341,14 +360,17 @@ export default async function FishHealthDiagnosisPage(
             )}
 
             {/* FAQ */}
-            {content.faq?.length > 0 && (
+            {!hasSections && content.faq?.length > 0 && (
               <>
                 <h2 id="faq">Frequently Asked Questions</h2>
                 <FaqAccordion items={content.faq} />
               </>
             )}
 
-            {/* Editorial note */}
+            {/* Editorial note — legacy template only. Rewritten pages carry their own
+                review date, sources and disclaimer inside the block body, so this
+                shared boilerplate would just repeat it. */}
+            {!hasSections && (
             <div className="abox" style={{ marginTop: 32 }}>
               <div className="aav">✓</div>
               <div>
@@ -379,6 +401,7 @@ export default async function FishHealthDiagnosisPage(
                 </p>
               </div>
             </div>
+            )}
 
           </article>
 

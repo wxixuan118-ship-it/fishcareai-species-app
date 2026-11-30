@@ -95,6 +95,44 @@ export async function getHealthPagesByFish(fishSlug: string): Promise<HealthPage
   }))
 }
 
+export type MergedSymptomGuide = {
+  slug: string
+  problem_name: string
+  urgency: 'monitor' | 'urgent' | 'emergency'
+  intro: string | null
+  when_to_seek_help: string | null
+}
+
+/**
+ * 2026-11-30: content for the generic symptom families that are being folded
+ * into the species hub (see lib/health-merge.ts). The hub renders these inline
+ * so a 301 into the hub lands on real coverage instead of a bare link grid.
+ * Only called when NEXT_PUBLIC_HEALTH_MERGE=on.
+ */
+export async function getMergedSymptomGuides(fishSlug: string): Promise<MergedSymptomGuide[]> {
+  const rows = await sql`
+    SELECT
+      fhc.slug,
+      hp.problem_name,
+      hp.urgency,
+      fhc.intro,
+      fhc.when_to_seek_help
+    FROM fish_health_content fhc
+    JOIN species s ON fhc.fish_id = s.id
+    JOIN health_problems hp ON fhc.problem_id = hp.id
+    WHERE s.slug = ${fishSlug} AND fhc.published = true
+      AND fhc.slug <> ALL(${RETIRED})
+    ORDER BY hp.problem_name
+  `
+  return rows.map(r => ({
+    slug:              r.slug as string,
+    problem_name:      r.problem_name as string,
+    urgency:           r.urgency as 'monitor' | 'urgent' | 'emergency',
+    intro:             (r.intro as string | null) ?? null,
+    when_to_seek_help: (r.when_to_seek_help as string | null) ?? null,
+  }))
+}
+
 type HealthProblemSummary = Pick<
   HealthProblem,
   'id' | 'slug' | 'problem_name' | 'category' | 'description' | 'urgency'

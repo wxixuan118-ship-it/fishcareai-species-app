@@ -1,4 +1,5 @@
 import type { Species } from './species'
+import type { SectionBlock } from '@/lib/health-sections'
 
 // ─── Problem-level types ──────────────────────────────────────────────────────
 
@@ -52,6 +53,8 @@ export interface FishHealthContent {
   when_to_seek_help: string | null
   related_slugs:     string[]
   faq:               Array<{ q: string; a: string }>
+  /** Long-form body for rewritten pages; null/absent means the legacy template. */
+  sections?:          SectionBlock[] | null
   meta_title:        string | null
   meta_description:  string | null
   published:         boolean

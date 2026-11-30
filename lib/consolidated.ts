@@ -1,3 +1,5 @@
+import { mergedSymptomHub } from './health-merge'
+
 // Health pages that were merged into static guides on the main site.
 // nginx on www.fishcareai.com 301s these URLs before they reach this app; the
 // helpers below keep the app from linking to them or listing them in sitemaps,
@@ -44,6 +46,9 @@ export const careGuideHref = (slug: string) => consolidatedCareGuideUrl(slug) ??
 /** New URL for a merged /fish-health/<slug> page, or null if it still lives here. */
 export function consolidatedHealthUrl(slug: string): string | null {
   if (MERGED_HEALTH[slug]) return MERGED_HEALTH[slug]
+  // 2026-11-30: generic symptom pages fold into the species hub (flag-gated).
+  const genericHub = mergedSymptomHub(slug)
+  if (genericHub) return genericHub
   const m = CLOWNFISH_PAGE.exec(slug)
   if (!m) return null
   const section = CLOWNFISH_SECTION[m[2]]

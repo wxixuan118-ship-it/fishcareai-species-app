@@ -1,6 +1,7 @@
 import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
-import { getHealthPagesByFish } from '@/lib/fish-health'
+import { getHealthPagesByFish, getMergedSymptomGuides } from '@/lib/fish-health'
+import { HEALTH_MERGE_ENABLED, isMergedSymptom } from '@/lib/health-merge'
 import type { HealthPageSummary, ProblemCategory } from '@/types/fish-health'
 import sql from '@/lib/db'
 import { healthHref, consolidatedFishUrl } from '@/lib/consolidated'
@@ -124,6 +125,16 @@ export default async function FishHealthListPage(
   const pages = await getHealthPagesByFish(params.slug)
   if (!pages.length) notFound()
 
+  // 2026-11-30: generic symptom families (coughing, hiding, floating…) are being
+  // folded into this hub — their own URLs 301 here, so they must not appear as
+  // cards pointing back at this page. They are rendered inline further down.
+  const foldedGuides = HEALTH_MERGE_ENABLED
+    ? (await getMergedSymptomGuides(params.slug)).filter((g) => isMergedSymptom(g.slug))
+    : []
+  const listed = HEALTH_MERGE_ENABLED
+    ? pages.filter((p) => !isMergedSymptom(p.slug))
+    : pages
+
   const fish      = species.common_name
   const guide     = mainSiteGuide(species.slug)
   const canonical = `${SITE_URL}/fish-health/fish/${species.slug}`
@@ -133,10 +144,10 @@ export default async function FishHealthListPage(
   // section so every guide is still listed exactly once.
   const grouped = CATEGORY_SECTIONS.map((section) => ({
     ...section,
-    pages: pages.filter((p) => (p.category ?? 'disease') === section.key),
+    pages: listed.filter((p) => (p.category ?? 'disease') === section.key),
   })).filter((section) => section.pages.length > 0)
 
-  const emergencies = pages.filter((p) => p.urgency === 'emergency').length
+  const emergencies = listed.filter((p) => p.urgency === 'emergency').length
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -155,7 +166,7 @@ export default async function FishHealthListPage(
     url: canonical,
     image: imgSrc,
     about: { '@type': 'Thing', name: fish, alternateName: species.scientific_name },
-    hasPart: pages.map((p) => ({
+    hasPart: listed.map((p) => ({
       '@type': 'Article',
       headline: `${fish} ${p.problem_name}`,
       url: `${SITE_URL}/fish-health/${p.slug}`,
@@ -211,7 +222,7 @@ export default async function FishHealthListPage(
         </div>
 
         <p style={{ marginBottom: 28, maxWidth: 760 }}>
-          {pages.length} {fish} health problems, grouped by what you can see: a change in behaviour,
+          {listed.length} {fish} health problems, grouped by what you can see: a change in behaviour,
           a visible change to the body, or the signature of a specific disease.
           {emergencies > 0 && ` ${emergencies} of them are marked Emergency — those need action the same day.`}
           {' '}Each guide lists the likely causes in order, a step-by-step diagnosis, the treatment
@@ -229,6 +240,31 @@ export default async function FishHealthListPage(
           </section>
         ))}
 
+        {foldedGuides.length > 0 && (
+          <section style={{ marginBottom: 36, maxWidth: 760 }}>
+            <h2 style={{ marginBottom: 8 }}>{fish} Symptoms Answered on This Page</h2>
+            <p style={{ marginBottom: 20 }}>
+              These behaviours and body changes look much the same across species and are usually
+              sorted out at the tank first, so they are answered here rather than on a page of their own.
+            </p>
+            {foldedGuides.map((guide) => (
+              <div key={guide.slug} id={guide.slug} style={{ marginBottom: 26 }}>
+                <h3 style={{ marginBottom: 6 }}>
+                  {guide.problem_name}
+                  {guide.urgency === 'emergency' && (
+                    <span className="bdg bdng" style={{ marginLeft: 8 }}>Emergency</span>
+                  )}
+                </h3>
+                {guide.intro && <p style={{ marginBottom: 8 }}>{guide.intro}</p>}
+                {guide.when_to_seek_help && (
+                  <p style={{ marginBottom: 8 }}>
+                    <strong>When to get help:</strong> {guide.when_to_seek_help}
+                  </p>
+                )}
+              </div>
+            ))}
+          </section>
+        )}
         <section style={{ marginBottom: 36, maxWidth: 760 }}>
           <h2 style={{ marginBottom: 8 }}>{fish} Health Problems: What to Do First</h2>
           <p style={{ marginBottom: 12 }}>
