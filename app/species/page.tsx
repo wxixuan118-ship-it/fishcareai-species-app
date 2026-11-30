@@ -7,7 +7,7 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.fishcareai.com
 export const metadata: Metadata = {
   title: 'Aquarium Fish Encyclopedia A–Z',
   alternates: { canonical: `${SITE_URL}/species` },
-  description: 'Browse 48+ freshwater and saltwater fish species profiles. Filter A–Z, find water parameters, tank size, diet, and care difficulty for every species.',
+  description: 'Browse 257 freshwater and saltwater fish species profiles. Filter A–Z, find water parameters, tank size, diet, and care difficulty for every species.',
 }
 
 // The DB isn't reachable during the platform's Docker build step, so this
