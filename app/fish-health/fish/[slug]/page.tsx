@@ -2,7 +2,9 @@ import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { getHealthPagesByFish, getMergedSymptomGuides } from '@/lib/fish-health'
 import { HEALTH_MERGE_ENABLED, isMergedSymptom } from '@/lib/health-merge'
-import type { HealthPageSummary, ProblemCategory } from '@/types/fish-health'
+import { hubSections } from '@/lib/hub-content'
+import HealthSections from '@/components/HealthSections'
+import type { HealthPageSummary, ProblemCategory, SpeciesBrief } from '@/types/fish-health'
 import sql from '@/lib/db'
 import { healthHref, consolidatedFishUrl } from '@/lib/consolidated'
 import { mainSiteGuide } from '@/lib/main-site-guides'
@@ -117,8 +119,9 @@ export default async function FishHealthListPage(
   const merged = consolidatedFishUrl(params.slug)
   if (merged) permanentRedirect(merged)
 
-  const [species] = await sql<{ common_name: string; scientific_name: string; slug: string }[]>`
-    SELECT common_name, scientific_name, slug FROM species WHERE slug = ${params.slug} LIMIT 1
+  const [species] = await sql<SpeciesBrief[]>`
+    SELECT id, common_name, scientific_name, slug, family, water_type, difficulty_level, environment, physical, behavior
+    FROM species WHERE slug = ${params.slug} LIMIT 1
   `
   if (!species) notFound()
 
@@ -265,23 +268,8 @@ export default async function FishHealthListPage(
             ))}
           </section>
         )}
-        <section style={{ marginBottom: 36, maxWidth: 760 }}>
-          <h2 style={{ marginBottom: 8 }}>{fish} Health Problems: What to Do First</h2>
-          <p style={{ marginBottom: 12 }}>
-            Test ammonia, nitrite, nitrate, pH and temperature before you reach for any medication.
-            A large share of {fish} health problems clear up within days once the water is corrected,
-            and treating a healthy tank with medication only adds stress.
-          </p>
-          <p style={{ marginBottom: 12 }}>
-            If the water tests clean, isolate the affected fish in a quarantine tank so you can
-            observe it, feed it and medicate it without dosing the whole community. Then match what
-            you see against the guides above.
-          </p>
-          <p>
-            Anything marked <strong>Emergency</strong> — gasping, floating, sudden bloating — needs
-            action today. For everything else, give a correct treatment 48 hours; if there is no
-            improvement, consult an aquatic veterinarian.
-          </p>
+        <section style={{ marginBottom: 8, maxWidth: 760 }}>
+          <HealthSections blocks={hubSections(species, fish, listed, healthHref)} />
         </section>
 
         <div className="cta-box" style={{ marginTop: 48 }}>
