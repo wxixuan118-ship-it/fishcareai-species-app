@@ -12,6 +12,7 @@ import CalloutBox from '@/components/CalloutBox'
 import RelatedSpeciesLinks from '@/components/RelatedSpeciesLinks'
 import SpeciesGuideSections from '@/components/guide/SpeciesGuideSections'
 import { cleanAppearance, cleanOrigin } from '@/lib/species-fields'
+import COMPAT_HUB_SLUGS from '@/lib/compat-hubs.json'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.fishcareai.com'
 
@@ -334,6 +335,24 @@ export default async function SpeciesEncyclopediaPage(
               hasGuide={false}
               mainGuide={mainGuide}
             />
+
+            {/* Compatibility hub — only the species that actually have one.
+                2026-12-01: species pages previously had no link into the 3,279
+                pair pages, so the pair long tail got almost no internal equity. */}
+            {(COMPAT_HUB_SLUGS as string[]).includes(species.slug) && (
+              <>
+                <h2 id="tank-mates">Tank Mates for {species.common_name}</h2>
+                <p>
+                  Which fish actually work with a {species.common_name} — scored pairs, tank-size notes
+                  and the combinations to avoid.
+                </p>
+                <p>
+                  <a href={`/compatibility/${species.slug}/`} style={{ color: 'var(--p)', fontWeight: 600 }}>
+                    Browse {species.common_name} compatibility →
+                  </a>
+                </p>
+              </>
+            )}
 
             {/* Editorial note */}
             <div className="abox" style={{ marginTop: 32 }}>
