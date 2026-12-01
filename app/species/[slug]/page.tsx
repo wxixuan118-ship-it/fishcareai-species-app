@@ -13,6 +13,9 @@ import RelatedSpeciesLinks from '@/components/RelatedSpeciesLinks'
 import SpeciesGuideSections from '@/components/guide/SpeciesGuideSections'
 import { cleanAppearance, cleanOrigin } from '@/lib/species-fields'
 import COMPAT_HUB_SLUGS from '@/lib/compat-hubs.json'
+import HealthSections from '@/components/HealthSections'
+import { getSpeciesHealthProblems } from '@/lib/species-health'
+import { speciesSections } from '@/lib/species-page-content'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.fishcareai.com'
 
@@ -107,6 +110,8 @@ export default async function SpeciesEncyclopediaPage(
     ? species.related_species
     : await getRelatedSpeciesByTaxonomy(species)
 
+  const speciesProblems = await getSpeciesHealthProblems(species.slug)
+
   const tocItems = [
     overviewText && { id: 'overview', label: 'Overview' },
     { id: 'classification', label: 'Classification' },
@@ -114,6 +119,7 @@ export default async function SpeciesEncyclopediaPage(
     hasAppearanceSection && { id: 'appearance', label: 'Appearance' },
     hasBehaviorSection && { id: 'behavior', label: 'Behavior' },
     { id: 'water', label: 'Water Requirements' },
+    { id: 'keep-healthy', label: 'Keeping It Healthy' },
     ...(guide ? guideTocItems(guide) : []),
     facts.length > 0 && { id: 'facts', label: 'Interesting Facts' },
     relatedSlugs.length > 0 && { id: 'related', label: 'Related Species' },
@@ -308,6 +314,11 @@ export default async function SpeciesEncyclopediaPage(
             <CalloutBox variant="warn">
               <strong>Important:</strong> Always dechlorinate tap water before adding it to the tank. Chlorine and chloramines damage a fish&apos;s gills and reduce life expectancy.
             </CalloutBox>
+
+            {/* Keeping it healthy — data-driven blocks for the 222 thin profiles */}
+            <section id="keep-healthy">
+              <HealthSections blocks={speciesSections(species, speciesProblems)} />
+            </section>
 
             {/* Care guide blocks — the same row that used to power /care-guide */}
             {guide && <SpeciesGuideSections guide={guide} name={species.common_name} />}
