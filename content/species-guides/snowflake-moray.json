@@ -1,0 +1,125 @@
+{
+  "slug": "snowflake-moray",
+  "meta_title": "Snowflake Moray Care: Tank Size, Diet & Tank Mates",
+  "meta_description": "Snowflake morays need 250L+, a bolted lid and no ornamental shrimp. Tank setup, feeding schedule, safe tank mates and the health problems to watch for.",
+  "tank_setup": {
+    "min_size_liters": 250,
+    "min_size_gallons": 66,
+    "substrate": "Sand or fine crushed coral at least 5 cm deep. Snowflake morays burrow tail-first when startled, and a bare tank leaves them with nowhere to retreat.",
+    "plants": "No plants. This is a marine predator tank — use live rock instead, which doubles as cover and as biological filtration.",
+    "decor": "30 kg or more of live rock stacked into caves and ledges, with at least two openings per cave. A moray wedged into a dead-end cave will excavate the rockwork to get out.",
+    "filtration": "A large protein skimmer plus a sump or canister rated well above the tank volume. Morays are messy eaters and produce a heavy bioload, so oversize the skimmer rather than the pump.",
+    "lighting": "Standard reef or fish-only lighting is fine. The fish is nocturnal and will find the shaded side of the rockwork regardless.",
+    "lid": "A weighted, escape-proof lid with no gaps wider than a centimetre. Snowflake morays are the classic carpet-surfing casualty — they push lids open and get through holes you would not expect."
+  },
+  "feeding_guide": {
+    "diet_type": "Carnivore — crustaceans in the wild, meaty frozen food in the aquarium",
+    "frequency": "Every two to three days, one or two thumb-sized pieces per sitting",
+    "portion": "One piece roughly the size of the moray's head at a time, and stop once the bulge behind the head is visible. A moray will keep eating past that point and regurgitate the surplus a day later.",
+    "staple": "Thawed raw shrimp, squid and clam, plus silversides or lancefish for whole-prey nutrition. Soak dry-frozen food in a vitamin supplement once a week.",
+    "treats": [
+      "whole prawn",
+      "squid tentacle",
+      "clam on the half shell",
+      "silversides",
+      "crab leg"
+    ],
+    "avoid": [
+      "feeding by hand without tongs — a moray cannot see the difference between a shrimp and a finger",
+      "live feeder fish, which carry parasites and teach it to hunt tank mates",
+      "feeding daily, which fouls the water faster than any filter can compensate"
+    ],
+    "fasting": "One skipped feed a week is normal and keeps the fish from becoming obese. A moray that refuses food for more than a week usually has a water-quality or mouth problem, not a hunger strike."
+  },
+  "tank_mates": {
+    "compatible": [
+      "Lionfish",
+      "Groupers",
+      "Triggerfish",
+      "Large angelfish",
+      "Squirrelfish",
+      "Tangs of a similar body size"
+    ],
+    "incompatible": [
+      "Cleaner shrimp and peppermint shrimp",
+      "Small gobies and blennies",
+      "Seahorses and pipefish",
+      "Any fish small enough to fit in its mouth",
+      "Hermit crabs and small snails"
+    ],
+    "notes": "The rule is simple: anything that fits in the mouth gets eaten, and the mouth is bigger than it looks. Snowflake morays are otherwise calm and can share a tank with fish that are too large to swallow and too boisterous to be intimidated. Two morays in one tank usually fight, so keep one unless the tank is very large. Cleaner shrimp are the most common expensive mistake — the moray eats them within days.",
+    "min_tank_for_community": 300
+  },
+  "common_diseases": [
+    {
+      "name": "Marine ich (Cryptocaryon irritans)",
+      "symptoms": "Fine white spots on the skin, rapid breathing, rubbing against rockwork, cloudy eyes and a sudden refusal to feed.",
+      "cause": "A ciliate parasite introduced with an unquarantined fish. Marine ich is far more aggressive than the freshwater version and can kill a moray within a week.",
+      "treatment": "Treat in a quarantine tank with copper or chloroquine at the correct dose for the full 30-day fallow period, and leave the display tank fishless for 76 days. Do not rely on reef-safe remedies — they suppress rather than cure, and a moray's scaleless skin absorbs medications faster than most fish."
+    },
+    {
+      "name": "Marine velvet (Amyloodinium ocellatum)",
+      "symptoms": "A velvety gold-brown dusting on the skin, laboured breathing, clamped gills and a moray that hangs at the surface gasping.",
+      "cause": "A dinoflagellate parasite that attacks the gills first. It spreads through a tank in days.",
+      "treatment": "Copper in a quarantine tank is the reliable route; freshwater dips buy hours, not days. Velvet is usually fatal once breathing is affected, so treat at the first sign of dusting rather than waiting for confirmation."
+    },
+    {
+      "name": "Bacterial infection of the mouth or skin",
+      "symptoms": "Red or white lesions around the mouth, frayed skin, a moray that stops eating and holds its mouth open.",
+      "cause": "A wound from rockwork, an escape attempt or a feeder that fought back. Scaleless skin infections spread quickly in a tank with high nitrate.",
+      "treatment": "Move the fish to a hospital tank and treat with a broad-spectrum antibiotic. Keep the water spotless and lower nitrate in the display, because the initial wound almost always comes from poor conditions plus an injury."
+    },
+    {
+      "name": "Escape injuries and carpet surfing",
+      "symptoms": "Found on the floor, dried skin, scrapes along the body, lethargy after being returned to the tank.",
+      "cause": "A gap in the lid, a lid without weight, or a moray spooked by a water change.",
+      "treatment": "Return the fish to the tank quickly and keep the lights off for a day. Treat any abrasions as an open wound and watch for infection over the next week. The real treatment is a bolted lid — this is the most common way snowflake morays die in captivity."
+    }
+  ],
+  "breeding": {
+    "difficulty": "Not bred in home aquaria",
+    "process": "Snowflake morays have not been bred in captivity. They are sequential hermaphrodites, and spawning in the wild is tied to water temperature and lunar cycles that a home tank does not reproduce. Everything offered for sale is wild-caught or, rarely, tank-raised from wild broodstock.",
+    "separation": "Nothing to separate — the fish is not bred in captivity, and adults tolerate each other only in a tank far larger than most keepers run.",
+    "egg_care": "Not documented in captivity. Wild larvae pass through a long planktonic leptocephalus stage that has never been reared at home.",
+    "fry_care": "There is no home-reared fry stage to feed. Wild larvae spend months as planktonic leptocephali before settling, a phase no home aquarium has ever replicated.",
+    "setup": "Buy a captive-acclimated juvenile rather than planning to breed. Ask the shop to feed it in front of you; a moray that eats frozen food on the first day saves weeks of live-food conditioning."
+  },
+  "maintenance_schedule": "Change 20–25% of the water every two weeks and siphon the substrate, because morays leave large waste and uneaten food in the rockwork. Clean the protein skimmer cup weekly. Test pH, alkalinity and nitrate every week — nitrate climbs faster in a predator tank than the fish-only charts suggest. Rinse mechanical filter media every fortnight in old tank water. Check the lid and every cable entry point monthly; a moray that has already escaped once will try again.",
+  "common_mistakes": [
+    "Buying a moray before checking that the lid has no gaps — the most common cause of death",
+    "Adding cleaner shrimp because they look good in the shop, then wondering where they went",
+    "Feeding by hand instead of with long tongs, and getting bitten",
+    "Keeping it in a tank under 250 litres, where nitrate and waste build faster than the skimmer can handle",
+    "Skipping quarantine, which is how marine ich and velvet get into a display tank"
+  ],
+  "faq": [
+    {
+      "q": "How big does a snowflake moray get?",
+      "a": "Around 60–75 cm (24–30 inches) in the aquarium, with wild specimens recorded up to about 100 cm. Most of the growth happens in the first two years, and a fish bought at 20 cm will need the full-size tank long before it reaches adult length. Plan for the adult size from day one — upgrading a tank with a moray in it is stressful for both of you."
+    },
+    {
+      "q": "What size tank does a snowflake moray need?",
+      "a": "250 litres (about 66 gallons) is the working minimum for one fish, and 300 litres or more is better once you add rockwork and tank mates. The footprint matters more than height: morays patrol along the bottom and need horizontal rock structures. A tall narrow tank with the same volume gives the fish nowhere to explore."
+    },
+    {
+      "q": "Why did my snowflake moray eat my cleaner shrimp?",
+      "a": "Because it is a crustacean specialist. Snowflake morays hunt shrimp and crabs in the wild, and a cleaner shrimp in a home tank is food that cannot run. No amount of feeding changes that — the fish is not being aggressive, it is behaving normally. Keep ornamental shrimp in a separate tank."
+    },
+    {
+      "q": "Can a snowflake moray live with a lionfish or grouper?",
+      "a": "Yes, and that combination is one of the classic predator-tank mixes. Both fish are large enough not to be swallowed and neither is intimidated by the moray. The problems come from the other direction: a grouper that grows faster than expected will eventually eat anything the moray would have eaten, so the tank has to be sized for the largest fish, not the current one."
+    },
+    {
+      "q": "Are snowflake morays reef safe?",
+      "a": "No, not in the usual sense. They leave corals alone, so a reef tank can work if the fish is well fed, but they will eat ornamental shrimp, small crabs and any fish that fits in the mouth. Most reef keepers treat them as fish-only-tank animals for that reason."
+    },
+    {
+      "q": "How often should I feed a snowflake moray?",
+      "a": "Every two to three days, with one or two thumb-sized pieces of meaty food per sitting. Morays are ambush predators with slow metabolisms, and daily feeding is the fastest route to obesity and nitrate problems. If the fish looks thin, increase the portion size rather than the frequency."
+    },
+    {
+      "q": "Do snowflake morays bite people?",
+      "a": "They can, and they do not let go quickly, because their teeth point backwards to hold prey. They are not aggressive toward hands, but they cannot see well and will strike at anything that smells like food. Always feed with long tongs and never put a hand in the tank while food is in the water."
+    }
+  ]
+}

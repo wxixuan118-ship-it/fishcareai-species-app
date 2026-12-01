@@ -1,0 +1,124 @@
+{
+  "slug": "white-cloud-mountain-minnow",
+  "meta_title": "White Cloud Mountain Minnow Care: Cool Water Setup",
+  "meta_description": "White cloud minnows need 18–22°C water, a 40L+ tank and a school of six. Setup, feeding, tank mates, breeding and why warm tanks shorten their lives.",
+  "tank_setup": {
+    "min_size_liters": 45,
+    "min_size_gallons": 12,
+    "substrate": "Any fine gravel or sand. A dark substrate shows off the white-edged fins, and the fish spend most of their time in the lower half of the tank.",
+    "plants": "Java moss, hornwort and floating plants. The minnows spawn among fine-leaved plants, and the cover is what keeps a school from hiding behind the filter all day.",
+    "decor": "Driftwood and a few rounded stones to break up sight lines, with open water along the front. No decoration is essential — this is a fish that looks better in a planted, uncluttered tank.",
+    "filtration": "A gentle sponge or small canister filter, turned down so the surface is rippled rather than churned. The species comes from slow, cool streams and fights strong current.",
+    "lighting": "Moderate, six to eight hours a day. Bright light on a bare tank washes out the iridescent stripe that gives the fish its name.",
+    "lid": "A plain lid is enough. Minnows jump occasionally when startled but are not the escape artists that barbs are."
+  },
+  "feeding_guide": {
+    "diet_type": "Omnivore — micro-predator in the wild, takes dry, frozen and vegetable matter in the tank",
+    "frequency": "Twice a day in small amounts, with one fasting day a week",
+    "portion": "A pinch that the school clears in ninety seconds. Their mouths are tiny, so most overfeeding is food that is simply too large to eat.",
+    "staple": "A micro pellet or crushed flake ground fine enough for a 3 cm fish, supplemented with daphnia or baby brine shrimp for protein and a spirulina flake for plant matter.",
+    "treats": [
+      "daphnia",
+      "baby brine shrimp",
+      "cyclops",
+      "blanched spinach",
+      "micro worms"
+    ],
+    "avoid": [
+      "standard 2 mm pellets, which the fish cannot fit in their mouths",
+      "feeding more than the school clears in ninety seconds",
+      "leaving flake on the surface, where it fouls the water instead of feeding anything"
+    ],
+    "fasting": "One day a week with no food keeps the school active and reduces the waste load in a small, cool tank where the filter is deliberately gentle."
+  },
+  "tank_mates": {
+    "compatible": [
+      "Zebra danio",
+      "Cherry barb",
+      "Corydoras catfish",
+      "Amano shrimp",
+      "Nerite snails",
+      "Other cool-water cyprinids"
+    ],
+    "incompatible": [
+      "Bettas and other tropical fish that need 26°C+",
+      "Angelfish and discus",
+      "Large or boisterous cichlids",
+      "Goldfish, which outgrow the tank and eat the plants"
+    ],
+    "notes": "The constraint is temperature, not temperament. White cloud minnows are peaceful and ignore everything that is not food, but they need water in the 18–22°C range, and most community fish sold alongside them want 25°C or more. Build the tank around cool-water species — danios, cherry barbs, corydoras — rather than trying to compromise at 24°C. A school of eight or more also looks better and keeps the fish out in the open.",
+    "min_tank_for_community": 60
+  },
+  "common_diseases": [
+    {
+      "name": "Ich (white spot disease)",
+      "symptoms": "White cysts like salt grains on the fins and body, flashing against plants, clamped fins and a school that stops feeding.",
+      "cause": "The ciliate Ichthyophthirius multifiliis, brought in on a new fish or plant. Cool water slows the parasite's life cycle but does not stop it, and a chilled tank makes the fish more susceptible.",
+      "treatment": "Raise the temperature to 24–25°C for the duration of treatment — above the parasite's reproductive optimum — and treat with a malachite green or formalin remedy for 10–14 days. Vacuum the substrate every few days to remove the cysts that drop off, and treat the whole tank rather than the affected fish."
+    },
+    {
+      "name": "Fin rot",
+      "symptoms": "Ragged, white-edged fins that spread toward the body, often with a loss of colour in the tail.",
+      "cause": "A bacterial infection that follows a nip, a scrape or a spike in ammonia. Overstocked cool-water tanks are the usual setting because the filter is running gently and the bioload is underestimated.",
+      "treatment": "Test ammonia and nitrite, do a 30–50% water change and increase the frequency for two weeks. If the erosion continues on clean water, treat with a broad-spectrum antibacterial in a hospital tank and keep the water at 22°C during recovery."
+    },
+    {
+      "name": "Dropsy",
+      "symptoms": "A swollen body with scales standing out like a pinecone, sunken eyes and a fish that hangs at the surface away from the school.",
+      "cause": "Fluid retention from organ failure, usually the end stage of a bacterial infection or long-term poor water quality. It is a symptom rather than a disease in its own right.",
+      "treatment": "Prognosis is poor once the scales stand out. Isolate the fish, keep the water pristine and treat with a broad-spectrum antibiotic, but be prepared to euthanise humanely if the swelling does not respond within a few days."
+    },
+    {
+      "name": "Heat stress",
+      "symptoms": "Rapid breathing, a school that huddles near the filter outlet, loss of appetite and a shortened lifespan with no other visible sign.",
+      "cause": "Water held above about 25°C for weeks at a time. The species is a subtropical stream fish and its metabolism does not cope with tropical temperatures.",
+      "treatment": "There is no medication for it. Lower the temperature to 18–22°C, increase surface movement and stop feeding for two days. If the tank sits in a warm room, move it or run a small fan across the surface rather than fighting the room with a chiller."
+    }
+  ],
+  "breeding": {
+    "difficulty": "Easy — one of the simplest egg scatterers to breed",
+    "process": "Condition a group on live or frozen food for two weeks, then move two females and three males into a 20-litre bare tank with a clump of Java moss or a spawning mop. A cool 20% water change at the end of the day usually triggers spawning at first light, when the males chase the females through the plants and the pair scatters 100–300 eggs among the fine leaves.",
+    "separation": "Net the adults out as soon as the eggs are laid — they eat them within hours. Two days of heavy feeding before the spawn makes the eggs easier to see against the glass.",
+    "egg_care": "Eggs hatch in 48–72 hours at 20–22°C. Keep the tank dim and aerated, and remove any egg that turns white with fungus so it does not spread to the rest of the clutch.",
+    "fry_care": "Fry are free-swimming three to four days after hatching and are small enough to need infusoria or microworms for the first week, then baby brine shrimp and finely crushed flake. Change 20% of the water every day once they are feeding, because a 20-litre tank with a few hundred fry fouls quickly.",
+    "setup": "A bare 20-litre tank, a sponge filter with the air turned low, Java moss or a spawning mop, no substrate to siphon around, and a stable 20–22°C — warm enough for the eggs, cool enough for the adults."
+  },
+  "maintenance_schedule": "Change 25% of the water every week with dechlorinated water matched to the tank temperature, and rinse the sponge filter in old tank water every second week. Test ammonia and nitrite weekly for the first month, then nitrate fortnightly. Keep the heater off unless the room drops below about 16°C — this is one of the few aquarium fish that is genuinely better off unheated. Trim floating plants monthly so light still reaches the lower half of the tank.",
+  "common_mistakes": [
+    "Running the tank at 26°C because it is next to a betta tank, which shortens the school's lifespan",
+    "Buying four minnows for a 30 cm tank — six is the minimum for natural schooling behaviour",
+    "Feeding standard pellets the fish cannot fit in their mouths",
+    "Using a filter that churns the surface, which exhausts a fish from slow-moving streams",
+    "Assuming they are disposable because they are cheap, and skipping quarantine"
+  ],
+  "faq": [
+    {
+      "q": "What temperature do white cloud mountain minnows need?",
+      "a": "18–22°C (64–72°F) is the sweet spot, and they will tolerate down to about 10°C for short periods. They can survive at 25°C but do not thrive there — keepers who run them warm report shorter lives and more disease. This is one of the very few fish that is better kept without a heater in a normal room."
+    },
+    {
+      "q": "How many white cloud minnows should I keep together?",
+      "a": "Six is the minimum and eight to ten looks better. They are a schooling fish and a group of three or four spends its time hiding rather than swimming in the open. A tight school is also the whole visual appeal of the species, so the group size matters more here than for many community fish."
+    },
+    {
+      "q": "What tank size do white cloud minnows need?",
+      "a": "45 litres (about 12 gallons) for a school of six, and 60 litres for a community setup. They are small but active, and a long tank suits them better than a cube with the same volume. A 45 cm footprint is enough for a single-species school, but a community tank wants more room for the corydoras and barbs."
+    },
+    {
+      "q": "Can white cloud minnows live with bettas?",
+      "a": "Not comfortably. Bettas need 26–28°C and white clouds do best at 18–22°C, so one of the two is always kept outside its range. The same conflict rules out most community tropicals. Build a cool-water community instead, with danios, cherry barbs and corydoras."
+    },
+    {
+      "q": "Can white cloud minnows live in a pond?",
+      "a": "Yes, in a sheltered pond that does not freeze solid, and they will overwinter outdoors in mild climates. They need a planted area for cover and a pond that is deep enough not to ice over completely. Do not mix them with goldfish, which will eat both the minnows and the plants."
+    },
+    {
+      "q": "Are white cloud mountain minnows endangered in the wild?",
+      "a": "The wild population in Guangdong is small and was considered critically endangered after habitat loss around White Cloud Mountain, though surveys have since found additional sites. The aquarium trade is almost entirely captive-bred, which is one reason the species is cheap and widely available. Buying tank-bred fish here is the norm rather than a premium choice."
+    },
+    {
+      "q": "How long do white cloud mountain minnows live?",
+      "a": "Five to seven years in a cool, well-maintained tank. Fish kept at tropical temperatures typically live half as long, and the decline is gradual enough that keepers rarely connect it to the heater. The golden and long-finned varieties have the same lifespan as the wild-type fish."
+    }
+  ]
+}
