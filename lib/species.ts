@@ -1,11 +1,12 @@
 import sql from './db'
+import { applySpeciesCorrections } from './species-corrections'
 import type { Species, SpeciesGuide } from '@/types/species'
 
 export async function getSpeciesBySlug(slug: string): Promise<Species | null> {
   const rows = await sql<Species[]>`
     SELECT * FROM species WHERE slug = ${slug} AND published = true LIMIT 1
   `
-  return rows[0] ?? null
+  return rows[0] ? applySpeciesCorrections(rows[0]) : null
 }
 
 /**
@@ -51,10 +52,11 @@ type SpeciesSummary = Pick<
 >
 
 export async function getAllSpecies(): Promise<SpeciesSummary[]> {
-  return await sql<SpeciesSummary[]>`
+  const rows = await sql<SpeciesSummary[]>`
     SELECT slug, common_name, scientific_name, water_type, difficulty_level, family
     FROM species WHERE published = true ORDER BY common_name
   `
+  return rows.map(applySpeciesCorrections)
 }
 
 export async function getAllSpeciesSlugs(): Promise<string[]> {

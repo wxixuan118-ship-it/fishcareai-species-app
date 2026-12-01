@@ -25,7 +25,9 @@ const NATIVE_RANGE: Record<string, string> = {
   'discus': 'Amazon basin, South America',
   'dwarf-chain-loach': 'Thailand and Myanmar',
   'dwarf-gourami': 'South Asia (India, Bangladesh, Pakistan)',
+  'ember-tetra': 'Araguaia River basin, Brazil',
   'fairy-cichlid': 'Lake Tanganyika, East Africa',
+  'featherfin-catfish': 'White Nile, Niger, Volta, Chad, Kwa Ibo and Cross basins, Africa',
   'forktail-blue-eye': 'Papua New Guinea',
   'frontosa-cichlid': 'Lake Tanganyika, East Africa',
   'german-blue-ram': 'Orinoco basin (Venezuela, Colombia)',
@@ -77,6 +79,18 @@ export function cleanOrigin(slug: string, raw: string | null | undefined): strin
   }
   if (parts.length === 0) return null
   return parts.slice(0, 3).join(', ')
+}
+
+// Fallback generator text: "X originates from A|B|C. It inhabits freshwater
+// environments and is adapted to the water conditions found in its native range."
+const RAW_HABITAT_RE = /^.+? originates from (.+)\. It inhabits .+? environments and is adapted to the water conditions found in its native range\.?$/
+
+/** Habitat paragraph with a raw distribution list replaced by the native range. */
+export function cleanHabitat(species: Species): string {
+  const text = typeof species.sections?.habitat === 'string' ? species.sections.habitat.trim() : ''
+  if (!text.includes('|') || !RAW_HABITAT_RE.test(text)) return text
+  const range = cleanOrigin(species.slug, species.origin)
+  return range ? `Native range: ${range}.` : ''
 }
 
 /** Short form for the hero tag line: drop the parenthetical. */

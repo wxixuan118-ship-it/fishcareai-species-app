@@ -1,5 +1,6 @@
 
 import type { SectionBlock } from '@/lib/health-sections'
+import { correctionFor } from '@/lib/species-corrections'
 import type { Species } from '@/types/species'
 import type { SpeciesHealthProblem } from '@/lib/species-health'
 
@@ -9,6 +10,12 @@ type Env = {
 }
 
 const num = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : null)
+
+/** The DB stores some sizes as bare numbers ("4-6"); those are centimetres. */
+const sizeWithUnit = (raw: unknown) => {
+  const value = String(raw).trim().replace(/\.$/, '')
+  return /(?:cm|mm|inch(?:es)?|in\b|feet|ft|\dm\b|metres?|meters?)/i.test(value) ? value : value + ' cm'
+}
 
 /**
  * 2026-12-01: species profiles averaged 595 words — the thinnest section left.
@@ -66,12 +73,12 @@ export function speciesSections(species: Species, problems: SpeciesHealthProblem
     blocks.push({ type: 'h2', text: 'Tank size for a ' + name })
     blocks.push({
       type: 'p',
-      text: 'The minimum usually quoted for this species is ' + tank + ' L, and that figure is for one adult with normal filtration and weekly water changes. It is a floor, not a target: a pair needs meaningfully more volume, and a tank at the minimum leaves no room for a hospital tank or for the fish\'s adult size.',
+      text: correctionFor(species.slug)?.tankNote ?? 'The minimum usually quoted for this species is ' + tank + ' L, and that figure is for one adult with normal filtration and weekly water changes. It is a floor, not a target: a pair needs meaningfully more volume, and a tank at the minimum leaves no room for a hospital tank or for the fish\'s adult size.',
     })
     blocks.push({
       type: 'ul',
       items: [
-        '**Stocking is about adult size, not the size in the shop.** ' + (species.physical?.size_cm ? 'This species reaches ' + species.physical.size_cm + '.' : 'Check the adult size above before you buy tank mates.'),
+        '**Stocking is about adult size, not the size in the shop.** ' + (species.physical?.size_cm ? 'Adult size: ' + sizeWithUnit(species.physical.size_cm) + '.' : 'Check the adult size above before you buy tank mates.'),
         '**Filtration matters more than litres.** A filter rated for the volume is not always rated for the fish — waste output scales with body mass.',
         '**Leave headroom.** A tank run at its limit has no capacity to absorb a missed water change or a feeding mistake.',
       ],

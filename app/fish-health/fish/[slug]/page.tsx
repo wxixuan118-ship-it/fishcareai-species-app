@@ -1,3 +1,4 @@
+import { applySpeciesCorrections } from '@/lib/species-corrections'
 import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { getHealthPagesByFish, getMergedSymptomGuides } from '@/lib/fish-health'
@@ -119,11 +120,12 @@ export default async function FishHealthListPage(
   const merged = consolidatedFishUrl(params.slug)
   if (merged) permanentRedirect(merged)
 
-  const [species] = await sql<SpeciesBrief[]>`
+  const [row] = await sql<SpeciesBrief[]>`
     SELECT id, common_name, scientific_name, slug, family, water_type, difficulty_level, environment, physical, behavior
     FROM species WHERE slug = ${params.slug} LIMIT 1
   `
-  if (!species) notFound()
+  if (!row) notFound()
+  const species = applySpeciesCorrections(row)
 
   const pages = await getHealthPagesByFish(params.slug)
   if (!pages.length) notFound()

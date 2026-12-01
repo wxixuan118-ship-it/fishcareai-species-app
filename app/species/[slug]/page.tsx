@@ -11,7 +11,8 @@ import WaterParamsTable from '@/components/WaterParamsTable'
 import CalloutBox from '@/components/CalloutBox'
 import RelatedSpeciesLinks from '@/components/RelatedSpeciesLinks'
 import SpeciesGuideSections from '@/components/guide/SpeciesGuideSections'
-import { cleanAppearance, cleanOrigin } from '@/lib/species-fields'
+import { correctionFor } from '@/lib/species-corrections'
+import { cleanAppearance, cleanHabitat, cleanOrigin } from '@/lib/species-fields'
 import COMPAT_HUB_SLUGS from '@/lib/compat-hubs.json'
 import HealthSections from '@/components/HealthSections'
 import { getSpeciesHealthProblems } from '@/lib/species-health'
@@ -86,7 +87,7 @@ export default async function SpeciesEncyclopediaPage(
   // section at all. Skip the heading, the paragraph and its table-of-contents
   // entry together when there is nothing to say.
   const overviewText   = asText(species.sections?.overview)
-  const habitatText    = asText(species.sections?.habitat)
+  const habitatText    = cleanHabitat(species)
   const appearanceText = asText(cleanAppearance(species))
   const behaviorText   = asText(species.sections?.behavior_detail)
   const facts          = (Array.isArray(species.sections?.interesting_facts)
@@ -109,6 +110,8 @@ export default async function SpeciesEncyclopediaPage(
   const relatedSlugs = species.related_species?.length
     ? species.related_species
     : await getRelatedSpeciesByTaxonomy(species)
+
+  const sources = correctionFor(species.slug)?.sources ?? []
 
   const speciesProblems = await getSpeciesHealthProblems(species.slug)
 
@@ -362,6 +365,20 @@ export default async function SpeciesEncyclopediaPage(
                     Browse {species.common_name} compatibility →
                   </a>
                 </p>
+              </>
+            )}
+
+            {/* Sources — profiles with sourced corrections */}
+            {sources.length > 0 && (
+              <>
+                <h2 id="sources">Sources</h2>
+                <ul>
+                  {sources.map((source) => (
+                    <li key={source.href}>
+                      <a href={source.href} target="_blank" rel="noopener">{source.label}</a>
+                    </li>
+                  ))}
+                </ul>
               </>
             )}
 

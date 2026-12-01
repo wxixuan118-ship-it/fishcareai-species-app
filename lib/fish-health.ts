@@ -1,4 +1,5 @@
 import sql from './db'
+import { applySpeciesCorrections } from './species-corrections'
 import { RETIRED_HEALTH_SLUGS, isRetiredHealth, consolidatedFishUrl } from './consolidated'
 import type {
   FishHealthPage,
@@ -34,7 +35,7 @@ export async function getFishHealthPage(slug: string): Promise<FishHealthPage | 
 
   return {
     content: content as FishHealthContent,
-    species: species as SpeciesBrief,
+    species: applySpeciesCorrections(species as SpeciesBrief),
     problem: problem as HealthProblem,
   }
 }
