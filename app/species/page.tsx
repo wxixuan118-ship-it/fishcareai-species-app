@@ -1,4 +1,5 @@
 import { getAllSpecies } from '@/lib/species'
+import { STATIC_SPECIES_CARDS } from '@/lib/static-species'
 import SpeciesGrid from '@/components/SpeciesGrid'
 import type { Metadata } from 'next'
 
@@ -16,6 +17,11 @@ export const dynamic = 'force-dynamic'
 
 export default async function SpeciesIndexPage() {
   const species = await getAllSpecies()
+
+  // Profiles served as static HTML and absent from the table never reached this
+  // page; list the ones the table does not already contain.
+  const listed = new Set(species.map((s) => s.slug))
+  const staticCards = STATIC_SPECIES_CARDS.filter((card) => !listed.has(card.slug))
 
   return (
     <main>
@@ -40,7 +46,7 @@ export default async function SpeciesIndexPage() {
             Aquarium Species A–Z
           </h1>
           <p style={{ color: 'rgba(255,255,255,.75)', maxWidth: 560, fontSize: '1rem', margin: 0 }}>
-            {species.length} freshwater and saltwater species profiles — water parameters, tank size, diet, compatibility, and care difficulty.
+            {species.length + staticCards.length} freshwater and saltwater species profiles — water parameters, tank size, diet, compatibility, and care difficulty.
           </p>
         </div>
       </div>
@@ -52,6 +58,35 @@ export default async function SpeciesIndexPage() {
         <div style={{ textAlign: 'center', padding: '80px 24px', color: '#5A7A94' }}>
           <p>No species profiles available yet. Check back soon.</p>
         </div>
+      )}
+
+      {/* Profiles that live outside the table */}
+      {staticCards.length > 0 && (
+        <section className="con" style={{ paddingBottom: 72 }}>
+          <h2 style={{ fontSize: '1.15rem', color: '#0F3D5E', margin: '0 0 6px' }}>
+            Also in the encyclopedia
+          </h2>
+          <p style={{ color: '#5A7A94', fontSize: '.9rem', margin: '0 0 18px' }}>
+            These profiles are maintained as standalone pages rather than database rows.
+          </p>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(240px,1fr))', gap: 12 }}>
+            {staticCards.map((card) => (
+              <a
+                key={card.slug}
+                href={`/species/${card.slug}`}
+                style={{
+                  display: 'block', padding: '14px 16px', borderRadius: 10,
+                  border: '1px solid #D0E4F0', background: '#fff',
+                  textDecoration: 'none', color: 'inherit',
+                }}
+              >
+                <strong style={{ display: 'block', color: '#0F3D5E', fontSize: '.95rem' }}>{card.name}</strong>
+                <em style={{ display: 'block', color: '#1B5E8B', fontSize: '.82rem', marginTop: 2 }}>{card.scientific}</em>
+                <span style={{ display: 'block', color: '#5A7A94', fontSize: '.78rem', marginTop: 4 }}>{card.family}</span>
+              </a>
+            ))}
+          </div>
+        </section>
       )}
     </main>
   )
