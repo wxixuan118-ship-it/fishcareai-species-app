@@ -75,6 +75,21 @@ export function hubSections(species: SpeciesBrief, fish: string, pages: HealthPa
     })
   }
 
+  blocks.push({ type: 'h2', text: 'If the water tests clean and the fish is still off' })
+  blocks.push({
+    type: 'p',
+    text: 'Clean water is the first answer, not the only one. When the readings are right and the ' + c.fish + ' has not improved in two days, move to observation:',
+  })
+  blocks.push({
+    type: 'ul',
+    items: [
+      '**Isolate it.** A separate tank or a breeder box lets you watch feeding and waste without dosing the whole community.',
+      '**Keep the temperature steady** at the middle of ' + (c.tempRange || 'the species range') + ' — under-heating and swings hide as illness.',
+      '**Feed lightly and watch.** Whether it eats, and what the waste looks like, is the single most useful diagnostic you have.',
+      '**Photograph it.** A dated photo is the only way to tell a worsening lesion from one that is quietly healing.',
+    ],
+  })
+
   blocks.push({ type: 'h2', text: 'When a ' + c.fish + ' needs a vet, not a water change' })
   blocks.push({
     type: 'ul',
