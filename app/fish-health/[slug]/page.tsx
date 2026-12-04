@@ -116,6 +116,19 @@ function treatmentGuideFor(problemSlug: string, waterType: string | null) {
   if (!marine && (problemSlug === 'fin-rot' || problemSlug === 'torn-fins')) {
     return { lead: 'For fins that keep fraying or show a white or red edge, follow the', href: '/guides/fin-rot-treatment/', label: 'fin rot treatment plan', tail: ': water changes, when to use an antibiotic and when to stop.' }
   }
+  // Generic eye / black spot guides (2026-12-04): GSC sent species-neutral queries
+  // ("fish with popped out eyes", "cloudy eye fish") to random species pages.
+  if (problemSlug === 'bulging-eyes') {
+    return { lead: 'One bulging eye is usually an injury; both eyes point to the water or an infection. Follow the', href: '/guides/pop-eye-treatment/', label: 'pop-eye treatment guide', tail: ': what to do day by day, when an antibiotic is needed and how long the eye takes to go down.' }
+  }
+  if (problemSlug === 'cloudy-eyes') {
+    return { lead: 'Most cloudy eyes clear once the water is fixed. Follow the', href: '/guides/cloudy-eye-treatment/', label: 'cloudy eye treatment plan', tail: ', which also shows how to tell a surface film from a cataract.' }
+  }
+  if (problemSlug === 'black-spots') {
+    return marine
+      ? { lead: 'Tiny black dots on a saltwater fish that is scratching can be black ich. The', href: '/guides/black-spot-disease/', label: 'black spot guide', tail: ' shows how to tell it from natural color and when to quarantine.' }
+      : { lead: 'Black spots are often harmless fluke larvae, healing ammonia burns or natural color. The', href: '/guides/black-spot-disease/', label: 'black spot disease guide', tail: ' shows how to tell them apart and when to treat.' }
+  }
   return null
 }
 
@@ -314,7 +327,7 @@ export default async function FishHealthDiagnosisPage(
               </>
             )}
 
-            {/* Day-by-day treatment schedules on the website (ich / fin rot pages only) */}
+            {/* Treatment guides on the website (ich, fin rot, pop-eye, cloudy eye, black spots) */}
             {treatmentGuide && (
               <CalloutBox>
                 {treatmentGuide.lead}{' '}
