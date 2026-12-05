@@ -36,6 +36,8 @@ export default function Footer() {
             <a href={`${SITE_URL}/privacy/`}>Privacy Policy</a>
             <a href={`${SITE_URL}/terms/`}>Terms</a>
             <a href={`${SITE_URL}/editorial-policy/`}>Editorial Policy</a>
+            <a href={`${SITE_URL}/affiliate-disclosure/`}>Affiliate Disclosure</a>
+            <a href={`${SITE_URL}/disclaimer/`}>Disclaimer</a>
           </div>
         </div>
 
@@ -46,7 +48,10 @@ export default function Footer() {
           <a href={`${SITE_URL}/about/`}>About</a>
           <a href={`${SITE_URL}/contact/`}>Contact</a>
           <a href={`${SITE_URL}/editorial-policy/`}>Editorial Policy</a>
+          <a href={`${SITE_URL}/affiliate-disclosure/`}>Affiliate Disclosure</a>
           <a href={`${SITE_URL}/privacy/`}>Privacy</a>
+          <a href={`${SITE_URL}/terms/`}>Terms</a>
+          <a href={`${SITE_URL}/disclaimer/`}>Disclaimer</a>
           <a href={`${SITE_URL}/image-credits/`}>Image Credits</a>
         </nav>
       </div>
