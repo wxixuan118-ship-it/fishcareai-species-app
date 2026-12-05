@@ -5,10 +5,12 @@ import {
   getRelatedHealthPages,
 } from '@/lib/fish-health'
 import {
-  buildFishHealthDescription,
-  buildFishHealthTitle,
+  HEALTH_META_OVERRIDES,
   buildSearchPhrase,
   buildSubject,
+  resolveFishHealthDescription,
+  resolveFishHealthHeading,
+  resolveFishHealthTitle,
 } from '@/lib/fish-health-meta'
 import { hasPublishedGuide } from '@/lib/species'
 import HealthHero        from '@/components/HealthHero'
@@ -19,6 +21,8 @@ import RelatedHealthLinks from '@/components/RelatedHealthLinks'
 import CalloutBox        from '@/components/CalloutBox'
 import HealthSections    from '@/components/HealthSections'
 import SpeciesFacts      from '@/components/SpeciesFacts'
+import MedicationSafetyBox from '@/components/MedicationSafetyBox'
+import FormattedText     from '@/components/FormattedText'
 import { playbookFor }   from '@/lib/health-playbooks'
 import FaqAccordion      from '@/components/FaqAccordion'
 import TableOfContents   from '@/components/TableOfContents'
@@ -43,13 +47,14 @@ export function generateStaticParams(): { slug: string }[] {
 // from the same conditions — a link to a section that never rendered is a dead
 // anchor for both readers and crawlers.
 const TOC_LABELS: Record<string, string> = {
-  causes:      'Common Causes',
-  diagnose:    'How to Diagnose',
-  fix:         'How to Fix',
-  prevention:  'Prevention',
-  'seek-help': 'When to Seek Help',
-  related:     'Related Problems',
-  faq:         'FAQ',
+  causes:              'Common Causes',
+  diagnose:            'How to Diagnose',
+  fix:                 'How to Fix',
+  'medication-safety': 'Medication Safety',
+  prevention:          'Prevention',
+  'seek-help':         'When to Seek Help',
+  related:             'Related Problems',
+  faq:                 'FAQ',
 }
 
 function buildTocItems(present: Record<string, boolean>) {
@@ -62,6 +67,8 @@ function buildTocItems(present: Record<string, boolean>) {
 export async function generateMetadata(
   { params }: { params: { slug: string } }
 ): Promise<Metadata> {
+  if (consolidatedHealthUrl(params.slug)) return {}
+
   const page = await getFishHealthPage(params.slug)
   if (!page) return { title: 'Health Guide Not Found' }
 
@@ -71,8 +78,13 @@ export async function generateMetadata(
   const canonical   = `${SITE_URL}/fish-health/${content.slug}`
 
   const subject = buildSubject(fishName, problem.slug, probName)
-  const title = buildFishHealthTitle(subject, buildSearchPhrase(fishName, problem.slug))
-  const description = buildFishHealthDescription({
+  const title = resolveFishHealthTitle(
+    content.slug,
+    content.meta_title,
+    subject,
+    buildSearchPhrase(fishName, problem.slug),
+  )
+  const description = resolveFishHealthDescription(content.slug, content.meta_description, {
     subject,
     causes: content.common_causes,
     treatmentStepCount: content.treatment_steps?.length,
@@ -147,12 +159,22 @@ export default async function FishHealthDiagnosisPage(
   const fishName  = species.common_name
   const probName  = problem.problem_name
   const subject   = buildSubject(fishName, problem.slug, probName)
-  const title = buildFishHealthTitle(subject, buildSearchPhrase(fishName, problem.slug))
-  const description = buildFishHealthDescription({
+  const title = resolveFishHealthTitle(
+    content.slug,
+    content.meta_title,
+    subject,
+    buildSearchPhrase(fishName, problem.slug),
+  )
+  const heading = resolveFishHealthHeading(content.slug, content.meta_title)
+  const description = resolveFishHealthDescription(content.slug, content.meta_description, {
     subject,
     causes: content.common_causes,
     treatmentStepCount: content.treatment_steps?.length,
   })
+  const overrideLead = HEALTH_META_OVERRIDES[content.slug]?.introLead
+  const introText = overrideLead && content.intro && !/dojo loach/i.test(content.intro)
+    ? `${overrideLead} ${content.intro}`
+    : (content.intro || overrideLead || null)
 
   // Fetch related pages (non-blocking — empty array on failure)
   const relatedLinks = await getRelatedHealthPages(content.related_slugs ?? [])
@@ -177,13 +199,14 @@ export default async function FishHealthDiagnosisPage(
   const tocItems = hasSections && sections
     ? sections.flatMap((block, i) => (block.type === 'h2' ? [{ id: 's' + i, label: block.text }] : []))
     : buildTocItems({
-        causes:      (content.common_causes?.length ?? 0) > 0,
-        diagnose:    (content.diagnosis_steps?.length ?? 0) > 0,
-        fix:         (content.treatment_steps?.length ?? 0) > 0,
-        prevention:  Boolean(content.prevention),
-        'seek-help': Boolean(content.when_to_seek_help),
-        related:     relatedLinks.length > 0,
-        faq:         (content.faq?.length ?? 0) > 0,
+        causes:              (content.common_causes?.length ?? 0) > 0,
+        diagnose:            (content.diagnosis_steps?.length ?? 0) > 0,
+        fix:                 (content.treatment_steps?.length ?? 0) > 0,
+        'medication-safety': true,
+        prevention:          Boolean(content.prevention),
+        'seek-help':         Boolean(content.when_to_seek_help),
+        related:             relatedLinks.length > 0,
+        faq:                 (content.faq?.length ?? 0) > 0,
       })
 
   // ── JSON-LD ─────────────────────────────────────────────────────────────────
@@ -225,6 +248,22 @@ export default async function FishHealthDiagnosisPage(
     })),
   } : null
 
+  const toIso = (value: unknown): string | undefined => {
+    if (!value) return undefined
+    const d = value instanceof Date ? value : new Date(String(value))
+    return Number.isNaN(d.getTime()) ? undefined : d.toISOString()
+  }
+  const publishedIso = toIso(content.created_at)
+  const updatedIso   = toIso(content.updated_at) ?? publishedIso
+  const updatedLabel = updatedIso
+    ? new Date(updatedIso).toLocaleDateString('en-US', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+        timeZone: 'UTC',
+      })
+    : null
+
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -232,10 +271,22 @@ export default async function FishHealthDiagnosisPage(
     description,
     url: canonical,
     image: `${SITE_URL}/assets/encyclopedia/real/${species.slug}-wikimedia-real.jpg`,
-    datePublished: content.created_at,
-    dateModified:  content.updated_at,
-    author:    { '@type': 'Organization', name: 'FishCare AI Editorial Team' },
-    publisher: { '@type': 'Organization', name: 'FishCare AI', url: SITE_URL },
+    ...(publishedIso ? { datePublished: publishedIso } : {}),
+    ...(updatedIso ? { dateModified: updatedIso } : {}),
+    author: {
+      '@type': 'Organization',
+      name: 'FishCare AI Editorial Team',
+      url: `${SITE_URL}/about/`,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'FishCare AI',
+      url: SITE_URL,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${SITE_URL}/assets/fishcare-logo.svg`,
+      },
+    },
   }
 
   return (
@@ -257,8 +308,11 @@ export default async function FishHealthDiagnosisPage(
         scientificName={species.scientific_name}
         problemName={probName}
         subject={subject}
+        heading={heading}
         urgency={problem.urgency}
         category={problem.category}
+        updatedAt={updatedIso ?? null}
+        sourcesHref={hasSections ? `${SITE_URL}/editorial-policy/` : '#sources'}
       />
 
       {/* Body */}
@@ -268,7 +322,11 @@ export default async function FishHealthDiagnosisPage(
           <article className="artc" id="article">
 
             {/* Introduction */}
-            {content.intro && <p style={{ fontSize: '1rem', lineHeight: 1.8 }}>{content.intro}</p>}
+            {introText && (
+              <p style={{ fontSize: '1rem', lineHeight: 1.8 }}>
+                <FormattedText text={introText} />
+              </p>
+            )}
 
             {/* Urgency banner (visible only for urgent/emergency) */}
             <UrgencyBanner urgency={problem.urgency} fishName={fishName} />
@@ -326,6 +384,9 @@ export default async function FishHealthDiagnosisPage(
                 <NumberedSteps steps={content.treatment_steps} />
               </>
             )}
+
+            {/* Species-physiology medication, salt, copper & heat safety rules */}
+            <MedicationSafetyBox species={species} problemSlug={problem.slug} />
 
             {/* Treatment guides on the website (ich, fin rot, pop-eye, cloudy eye, black spots) */}
             {treatmentGuide && (
@@ -397,18 +458,24 @@ export default async function FishHealthDiagnosisPage(
                 review date, sources and disclaimer inside the block body, so this
                 shared boilerplate would just repeat it. */}
             {!hasSections && (
-            <div className="abox" style={{ marginTop: 32 }}>
+            <div className="abox" id="sources" style={{ marginTop: 32 }}>
               <div className="aav">✓</div>
               <div>
-                <strong>Editorial review</strong>
+                <strong>
+                  Editorial review &amp; sources
+                  {updatedLabel ? ` · Updated ${updatedLabel}` : ''}
+                </strong>
                 <p>
-                  This guide was reviewed for biological accuracy and practical aquarium care guidance.
-                  Always test water parameters before treating a sick fish — poor water quality is the
-                  most common root cause. Consult an aquatic veterinarian if symptoms persist after
-                  48 hours of correct treatment.
+                  Reviewed by the{' '}
+                  <a href={`${SITE_URL}/editorial-policy/`}>FishCare AI Editorial Team</a>{' '}
+                  for species-specific husbandry accuracy ({fishName}, <em>{species.scientific_name}</em>).
+                  This guide is educational and is not a substitute for veterinary diagnosis — always
+                  verify water chemistry first and consult an aquatic veterinarian if symptoms persist
+                  or worsen after 48 hours. Spot an error?{' '}
+                  <a href={`${SITE_URL}/contact/`}>Send a correction</a>.
                 </p>
                 <p style={{ fontSize: '0.82rem', marginTop: 8 }}>
-                  <strong>Sources:</strong>{' '}
+                  <strong>Primary references:</strong>{' '}
                   <a
                     href="https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
                     target="_blank"
@@ -423,6 +490,14 @@ export default async function FishHealthDiagnosisPage(
                     rel="noopener"
                   >
                     UF/IFAS Extension — Fish Health Management
+                  </a>
+                  {' · '}
+                  <a
+                    href={`https://www.fishbase.se/search.php`}
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    FishBase Species &amp; Habitat Records
                   </a>
                 </p>
               </div>

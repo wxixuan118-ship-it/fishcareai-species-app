@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   },
   description: 'Comprehensive fish species profiles and care guides for freshwater and saltwater aquarium fish.',
   robots: { index: true, follow: true },
+  other: {
+    'google-adsense-account': 'ca-pub-6697313643773879',
+  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

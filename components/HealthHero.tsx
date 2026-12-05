@@ -12,8 +12,31 @@ interface Props {
   problemName:    string
   /** "Neon Tetra Hiding Constantly" — the phrase the title, H1 and headings share */
   subject:        string
+  /** Optional editorial H1 override when meta_title / HEALTH_META_OVERRIDES replaces the formula */
+  heading?:       string
   urgency:        Urgency
   category:       string
+  /** ISO timestamp of the latest content revision */
+  updatedAt?:     string | null
+  /** Editorial review attribution shown in the hero byline */
+  reviewedBy?:    string
+  /** Anchor or URL for the sources link in the hero byline */
+  sourcesHref?:   string
+}
+
+function formatReviewDate(iso?: string | null): { iso: string; label: string } | null {
+  if (!iso) return null
+  const parsed = new Date(iso)
+  if (Number.isNaN(parsed.getTime())) return null
+  return {
+    iso: parsed.toISOString(),
+    label: parsed.toLocaleDateString('en-US', {
+      year: 'numeric',
+      month: 'short',
+      day: 'numeric',
+      timeZone: 'UTC',
+    }),
+  }
 }
 
 const URGENCY_LABEL: Record<Urgency, string> = {
@@ -28,11 +51,16 @@ export default function HealthHero({
   scientificName,
   problemName,
   subject,
+  heading,
   urgency,
   category,
+  updatedAt,
+  reviewedBy = 'FishCare AI Editorial Team',
+  sourcesHref = '#sources',
 }: Props) {
   const imgSrc     = `${SITE_URL}/assets/encyclopedia/real/${fishSlug}-wikimedia-real.jpg`
   const fallbackSrc = `${SITE_URL}/assets/encyclopedia/generated-species/${fishSlug}-fishcare-ai-fallback.svg`
+  const reviewedDate = formatReviewDate(updatedAt)
 
   return (
     <section className="sp-hero">
@@ -66,7 +94,7 @@ export default function HealthHero({
           {URGENCY_LABEL[urgency]} · {category}
         </div>
 
-        <h1>{subject}? Causes &amp; Fast Fixes</h1>
+        <h1>{heading ?? `${subject}? Causes & Fast Fixes`}</h1>
         <div className="sci-name">{scientificName}</div>
 
         <div className="sp-meta-row">
@@ -81,6 +109,42 @@ export default function HealthHero({
           </div>
           <div className="sp-meta-item" style={{ textTransform: 'capitalize' }}>
             ⚡ <strong>Urgency:</strong>&nbsp;{urgency}
+          </div>
+        </div>
+
+        <div
+          className="sp-meta-row"
+          style={{
+            marginTop: 10,
+            paddingTop: 10,
+            borderTop: '1px solid rgba(255,255,255,.14)',
+            fontSize: '0.8rem',
+            color: 'rgba(234,251,255,.82)',
+          }}
+        >
+          <div className="sp-meta-item">
+            ✓ <strong>Reviewed by:</strong>&nbsp;
+            <a
+              href={`${SITE_URL}/editorial-policy/`}
+              style={{ color: '#8FF0E2', textDecoration: 'underline' }}
+            >
+              {reviewedBy}
+            </a>
+          </div>
+          {reviewedDate && (
+            <div className="sp-meta-item">
+              🗓️ <strong>Updated:</strong>&nbsp;
+              <time dateTime={reviewedDate.iso}>{reviewedDate.label}</time>
+            </div>
+          )}
+          <div className="sp-meta-item">
+            📚{' '}
+            <a
+              href={sourcesHref}
+              style={{ color: '#8FF0E2', textDecoration: 'underline' }}
+            >
+              Veterinary &amp; aquaculture sources
+            </a>
           </div>
         </div>
       </div>
