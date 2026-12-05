@@ -15,6 +15,7 @@ import { correctionFor } from '@/lib/species-corrections'
 import { cleanAppearance, cleanHabitat, cleanOrigin } from '@/lib/species-fields'
 import COMPAT_HUB_SLUGS from '@/lib/compat-hubs.json'
 import HealthSections from '@/components/HealthSections'
+import FormattedText from '@/components/FormattedText'
 import { getSpeciesHealthProblems } from '@/lib/species-health'
 import { speciesSections } from '@/lib/species-page-content'
 
@@ -186,7 +187,7 @@ export default async function SpeciesEncyclopediaPage(
             {overviewText && (
               <>
                 <h2 id="overview">{species.common_name} Overview</h2>
-                <p>{overviewText}</p>
+                <p><FormattedText text={overviewText} /></p>
               </>
             )}
 
@@ -254,7 +255,7 @@ export default async function SpeciesEncyclopediaPage(
             {habitatText && (
               <>
                 <h2 id="habitat">{species.common_name} Natural Habitat</h2>
-                <p>{habitatText}</p>
+                <p><FormattedText text={habitatText} /></p>
               </>
             )}
 
@@ -262,10 +263,10 @@ export default async function SpeciesEncyclopediaPage(
             {hasAppearanceSection && (
               <>
                 <h2 id="appearance">{species.common_name} Appearance &amp; Size</h2>
-                {appearanceText && <p>{appearanceText}</p>}
+                {appearanceText && <p><FormattedText text={appearanceText} /></p>}
                 {colorNote && (
                   <CalloutBox>
-                    <strong>Coloration:</strong> {colorNote}
+                    <strong>Coloration:</strong> <FormattedText text={colorNote} />
                   </CalloutBox>
                 )}
               </>
@@ -275,7 +276,7 @@ export default async function SpeciesEncyclopediaPage(
             {hasBehaviorSection && (
               <>
                 <h2 id="behavior">{species.common_name} Behavior &amp; Temperament</h2>
-                {behaviorText && <p>{behaviorText}</p>}
+                {behaviorText && <p><FormattedText text={behaviorText} /></p>}
                 {hasBehaviorTable && (
                   <table className="ptbl">
                     <thead>
@@ -305,7 +306,7 @@ export default async function SpeciesEncyclopediaPage(
                 )}
                 {behaviorNotes && (
                   <CalloutBox variant="warn">
-                    <strong>Important:</strong> {behaviorNotes}
+                    <strong>Important:</strong> <FormattedText text={behaviorNotes} />
                   </CalloutBox>
                 )}
               </>
@@ -332,7 +333,7 @@ export default async function SpeciesEncyclopediaPage(
                 <h2 id="facts">Interesting Facts About {species.common_name}</h2>
                 <ul>
                   {facts.map((fact, i) => (
-                    <li key={i}>{fact}</li>
+                    <li key={i}><FormattedText text={fact} /></li>
                   ))}
                 </ul>
               </>

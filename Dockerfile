@@ -3,6 +3,8 @@ WORKDIR /app
 COPY package*.json ./
 RUN npm ci
 COPY . .
+ARG NEXT_PUBLIC_HEALTH_MERGE=on
+ENV NEXT_PUBLIC_HEALTH_MERGE=$NEXT_PUBLIC_HEALTH_MERGE
 RUN npm run build
 
 FROM node:20-alpine AS runner

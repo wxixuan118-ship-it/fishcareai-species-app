@@ -124,7 +124,7 @@ export default function SpeciesGrid({ species }: { species: SpeciesRow[] }) {
                 src={`/assets/encyclopedia/real/${sp.slug}-wikimedia-real.jpg`}
                 alt={sp.common_name}
                 width={400} height={260}
-                style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center' }}
                 onError={e => {
                   ;(e.currentTarget as HTMLImageElement).style.display = 'none'
                 }}
