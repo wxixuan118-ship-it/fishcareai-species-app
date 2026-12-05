@@ -35,7 +35,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           src="/assets/site-compliance.js?v=20261206"
           strategy="afterInteractive"
         />
-        <Script src="/assets/app-cta.js?v=20261107" strategy="afterInteractive" />
+        <Script src="/assets/app-cta.js?v=20261205b" strategy="afterInteractive" />
       </body>
     </html>
   )
