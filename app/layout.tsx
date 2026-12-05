@@ -32,10 +32,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* GA4 + Clarity + cookie consent, shared with the static site.
             data-global-chrome="false" keeps this app's own NavBar/Footer. */}
         <Script
-          src="/assets/site-compliance.js?v=20260923-analytics"
+          src="/assets/site-compliance.js?v=20261205b"
           strategy="afterInteractive"
         />
-        <Script src="/assets/app-cta.js?v=20261107" strategy="afterInteractive" />
+        <Script src="/assets/app-cta.js?v=20261205b" strategy="afterInteractive" />
       </body>
     </html>
   )
