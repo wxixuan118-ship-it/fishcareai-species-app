@@ -11,8 +11,44 @@ type FishHealthMetaInput = {
 const MAX_DESCRIPTION_LENGTH = 160
 const MAX_TITLE_LENGTH = 60
 
+const BRAND_SUFFIX = /\s*[|\-–—:]\s*fishcare\s*ai\s*$/i
+// Pre-2026-09-20 generator wrote "<Problem> in <Fish>? Causes & Fast Fixes" into DB columns;
+// ignore those legacy values so untouched rows keep the search-led formula below.
+const LEGACY_DB_TITLE = /\bin\s+.+\?\s*Causes\s*&\s*(?:Fast\s+)?Fixes$/i
+const LEGACY_DB_DESC = /^.+\s+in\s+.+\s+is usually caused by\s+/i
+
 function clean(value: string): string {
   return value.replace(/\s+/g, ' ').trim()
+}
+
+export function stripBrand(title: string): string {
+  let out = clean(title)
+  while (BRAND_SUFFIX.test(out)) out = out.replace(BRAND_SUFFIX, '')
+  return out.trim()
+}
+
+export interface HealthMetaOverride {
+  title: string
+  heading?: string
+  description?: string
+  introLead?: string
+}
+
+/**
+ * Per-slug metadata overrides (following SPECIES_META_OVERRIDES in species-meta.ts).
+ * Wins over both DB columns and the formula so calibrated titles ship with code.
+ */
+export const HEALTH_META_OVERRIDES: Record<string, HealthMetaOverride> = {
+  // 2026-12-05: searchers type "dojo loach skinny" / "dojo loach skinny disease"
+  // rather than "weather loach sunken belly" (see reports/weather-loach-plan-2026-11-03.md).
+  'weather-loach-sunken-belly': {
+    title: 'Dojo Loach Skinny or Sunken Belly: Skinny Disease?',
+    heading: 'Dojo Loach Skinny or Sunken Belly: Skinny Disease?',
+    description:
+      'A skinny or sunken-bellied dojo loach (weather loach) usually points to internal parasites ("skinny disease") or food competition. Diagnosis and fixes.',
+    introLead:
+      'A dojo loach (also sold as a weather loach) looking skinny or developing a sunken belly is often a sign of internal parasites — commonly called loach skinny disease — or being outcompeted at feeding time.',
+  },
 }
 
 function clipAtWord(value: string, maxLength: number): string {
@@ -84,4 +120,53 @@ export function buildFishHealthDescription({
   const cause = clipAtWord(rawCause, Math.max(12, causeBudget)) || fallbackCause
 
   return `${lead}${cause}.${suffix}`
+}
+
+export function resolveFishHealthTitle(
+  slug: string,
+  metaTitle: string | null | undefined,
+  subject: string,
+  searchPhrase: string,
+): string {
+  const override = HEALTH_META_OVERRIDES[slug]
+  if (override?.title) return override.title
+
+  const stored = metaTitle ? stripBrand(metaTitle) : ''
+  if (stored && stored.length <= MAX_TITLE_LENGTH && !LEGACY_DB_TITLE.test(stored)) {
+    return stored
+  }
+
+  return buildFishHealthTitle(subject, searchPhrase)
+}
+
+export function resolveFishHealthHeading(
+  slug: string,
+  metaTitle: string | null | undefined,
+): string | undefined {
+  const override = HEALTH_META_OVERRIDES[slug]
+  if (override?.heading) return override.heading
+  if (override?.title) return override.title
+
+  const stored = metaTitle ? stripBrand(metaTitle) : ''
+  if (stored && stored.length <= MAX_TITLE_LENGTH && !LEGACY_DB_TITLE.test(stored)) {
+    return stored
+  }
+
+  return undefined
+}
+
+export function resolveFishHealthDescription(
+  slug: string,
+  metaDescription: string | null | undefined,
+  input: FishHealthMetaInput,
+): string {
+  const override = HEALTH_META_OVERRIDES[slug]
+  if (override?.description) return override.description
+
+  const stored = metaDescription ? clean(metaDescription) : ''
+  if (stored && stored.length <= MAX_DESCRIPTION_LENGTH && !LEGACY_DB_DESC.test(stored)) {
+    return stored
+  }
+
+  return buildFishHealthDescription(input)
 }

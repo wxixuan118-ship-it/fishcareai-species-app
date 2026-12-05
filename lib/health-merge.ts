@@ -13,8 +13,8 @@
 //   node adsense-audit/apply-gsc-keep.mjs --gsc gsc.csv --out adsense-audit/merge-list-final.csv
 // then rebuild lib/merged-symptoms.json from the keep=merge rows.
 //
-// Gated by NEXT_PUBLIC_HEALTH_MERGE so the redirects can be switched on together
-// with the hub-side sections that absorb the content, not before.
+// Gated by NEXT_PUBLIC_HEALTH_MERGE (enabled by default as of 2026-12-05 once
+// hub-side sections landed; set NEXT_PUBLIC_HEALTH_MERGE=off to roll back).
 
 import MERGED_SLUGS from './merged-symptoms.json'
 
@@ -42,9 +42,9 @@ const SORTED_FAMILIES = [...FAMILIES].sort((a, b) => b.length - a.length)
  * NEXT_PUBLIC_ so the value is inlined at build time on both the server and the
  * two client components that build health links — otherwise the client would
  * render old hrefs next to server-rendered hub hrefs (hydration mismatch).
- * Flipping it therefore means: set the env var, redeploy.
+ * Enabled by default; set NEXT_PUBLIC_HEALTH_MERGE=off and redeploy to roll back.
  */
-export const HEALTH_MERGE_ENABLED = process.env.NEXT_PUBLIC_HEALTH_MERGE === 'on'
+export const HEALTH_MERGE_ENABLED = process.env.NEXT_PUBLIC_HEALTH_MERGE !== 'off'
 
 /** The family a slug belongs to, or null. Independent of the flag. */
 export function symptomFamily(slug: string): string | null {

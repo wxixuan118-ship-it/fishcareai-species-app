@@ -141,6 +141,9 @@ export const RETIRED_HEALTH_SLUGS: readonly string[] = [
   'venustus-cichlid-sinking',
   'watchman-goby-rubbing',
   'zebra-pleco-bulging-eyes',
+  // 2026-12-05: GSC "Discovered - currently not indexed" — zero autocomplete demand
+  // under both "weather loach" and "dojo loach" (see reports/weather-loach-plan-2026-11-03.md).
+  'weather-loach-fuzzy-growth',
 ]
 
 const RETIRED_HEALTH = new Set(RETIRED_HEALTH_SLUGS)
