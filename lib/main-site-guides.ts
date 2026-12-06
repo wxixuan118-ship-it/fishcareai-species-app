@@ -87,28 +87,6 @@ const MAIN_SITE_GUIDES: Record<string, MainSiteGuide> = {
     label: 'Clownfish Care Guide',
     summary: 'tank size, saltwater parameters, diet, lifespan, anemones, tank mates and breeding',
   },
-  'bala-shark':        templated('bala-shark-care-guide', 'Bala Shark'),
-  'blue-tang':         templated('blue-tang-care-guide', 'Blue Tang'),
-  'bristlenose-pleco': templated('bristlenose-pleco-care-guide', 'Bristlenose Pleco'),
-  'cardinal-tetra':    templated('cardinal-tetra-care-guide', 'Cardinal Tetra'),
-  'firefish-goby':     templated('firefish-care-guide', 'Firefish'),
-  'german-blue-ram':   templated('german-blue-ram-care-guide', 'German Blue Ram'),
-  'julii-cory':        templated('julii-cory-care-guide', 'Julii Cory'),
-  'neon-tetra':        templated('neon-tetra-care-guide', 'Neon Tetra'),
-  otocinclus:          templated('otocinclus-care-guide', 'Otocinclus'),
-  'panda-cory':        templated('panda-cory-care-guide', 'Panda Cory'),
-  platy:               templated('platy-care-guide', 'Platy'),
-  'pygmy-cory':        templated('pygmy-cory-care-guide', 'Pygmy Cory'),
-  'yellow-tang':       templated('yellow-tang-care-guide', 'Yellow Tang'),
-}
-
-// Main-site guides built from one template, which all cover the same ground.
-function templated(dir: string, name: string): MainSiteGuide {
-  return {
-    href: `/guides/${dir}/`,
-    label: `${name} Care Guide`,
-    summary: 'tank size, temperature, water quality, feeding, tank mates and a setup checklist',
-  }
 }
 
 export const mainSiteGuide = (slug: string): MainSiteGuide | null => MAIN_SITE_GUIDES[slug] ?? null
