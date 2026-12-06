@@ -82,6 +82,12 @@ export default async function SpeciesEncyclopediaPage(
   // so only link to it when there is one.
   const guide       = await getPublishedGuide(species.id)
   const mainGuide   = mainSiteGuide(species.slug)
+  const waterText   = (species.water_type || '').toLowerCase()
+  const isBrackish  = waterText.includes('brackish')
+  const isMarine    = waterText.includes('salt') || waterText.includes('marine')
+  const identifyHref = isMarine
+    ? '/identify/saltwater-fish-identification'
+    : '/identify/freshwater-fish-identification'
   const origin      = cleanOrigin(species.slug, species.origin)
 
   // Empty fields used to render as an empty <p> under a heading — worse than no
@@ -368,6 +374,35 @@ export default async function SpeciesEncyclopediaPage(
                 </p>
               </>
             )}
+
+            {/* Next steps — health hub, tools and photo identification.
+                2026-12-06: app-rendered profiles had care-guide and tank-mate
+                entry points only; the static profiles also carry health,
+                stocking and identify links. */}
+            <section id="next-steps">
+              <h2>Where to Go Next</h2>
+              <ul style={{ listStyle: 'none', padding: 0, margin: '12px 0 0', display: 'grid', gap: 10 }}>
+                {speciesProblems.length > 0 && (
+                  <li>
+                    <a href={`/fish-health/fish/${species.slug}`} style={{ color: 'var(--p)', fontWeight: 600 }}>
+                      🩺 {species.common_name} health problems
+                    </a>
+                  </li>
+                )}
+                <li>
+                  <a href="/tools/fish-tank-stocking-calculator/" style={{ color: 'var(--p)', fontWeight: 600 }}>
+                    📐 Stocking calculator
+                  </a>
+                </li>
+                {!isBrackish && (
+                  <li>
+                    <a href={identifyHref} style={{ color: 'var(--p)', fontWeight: 600 }}>
+                      🔍 Identify a {isMarine ? 'saltwater' : 'freshwater'} fish from a photo
+                    </a>
+                  </li>
+                )}
+              </ul>
+            </section>
 
             {/* Sources — profiles with sourced corrections */}
             {sources.length > 0 && (
