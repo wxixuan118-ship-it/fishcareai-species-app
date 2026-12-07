@@ -36,5 +36,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })
   }
 
-  return encyclopediaUrls
+  // The A–Z index itself is served by this app too; list it first.
+  return [
+    { url: `${SITE_URL}/species`, changeFrequency: 'weekly', priority: 0.9 },
+    ...encyclopediaUrls,
+  ]
 }

@@ -40,6 +40,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }))
 
   return [
+    // The /fish-health hub is served by this app and was in no sitemap.
+    { url: `${SITE_URL}/fish-health`, changeFrequency: 'weekly', priority: 0.9 },
     ...fishListingUrls,
     ...healthUrls,
   ]

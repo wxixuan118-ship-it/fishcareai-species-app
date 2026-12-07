@@ -5,10 +5,16 @@ import type { Metadata } from 'next'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.fishcareai.com'
 
+const PAGE_TITLE = 'Aquarium Fish Encyclopedia A–Z'
+const PAGE_DESCRIPTION = 'Browse 257 freshwater and saltwater fish species profiles. Filter A–Z, find water parameters, tank size, diet, and care difficulty for every species.'
+const CANONICAL = `${SITE_URL}/species`
+
 export const metadata: Metadata = {
-  title: 'Aquarium Fish Encyclopedia A–Z',
-  alternates: { canonical: `${SITE_URL}/species` },
-  description: 'Browse 257 freshwater and saltwater fish species profiles. Filter A–Z, find water parameters, tank size, diet, and care difficulty for every species.',
+  title: PAGE_TITLE,
+  alternates: { canonical: CANONICAL },
+  description: PAGE_DESCRIPTION,
+  openGraph: { type: 'website', title: PAGE_TITLE, description: PAGE_DESCRIPTION, url: CANONICAL },
+  twitter: { card: 'summary', title: PAGE_TITLE, description: PAGE_DESCRIPTION },
 }
 
 // The DB isn't reachable during the platform's Docker build step, so this
@@ -23,8 +29,40 @@ export default async function SpeciesIndexPage() {
   const listed = new Set(species.map((s) => s.slug))
   const staticCards = STATIC_SPECIES_CARDS.filter((card) => !listed.has(card.slug))
 
+  const entries = [
+    ...species.map((s) => ({ name: s.common_name, slug: s.slug })),
+    ...staticCards.map((c) => ({ name: c.name, slug: c.slug })),
+  ]
+  const breadcrumbSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+      { '@type': 'ListItem', position: 2, name: 'Encyclopedia', item: CANONICAL },
+    ],
+  }
+  const collectionSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: PAGE_TITLE,
+    description: PAGE_DESCRIPTION,
+    url: CANONICAL,
+    mainEntity: {
+      '@type': 'ItemList',
+      numberOfItems: entries.length,
+      itemListElement: entries.map((e, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: e.name,
+        url: `${SITE_URL}/species/${e.slug}`,
+      })),
+    },
+  }
+
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
       {/* Hero */}
       <div style={{
         background: 'linear-gradient(135deg,#0B3250 0%,#1B5E8B 65%,#2E84C0 100%)',

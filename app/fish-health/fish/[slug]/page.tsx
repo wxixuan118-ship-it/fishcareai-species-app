@@ -84,10 +84,15 @@ export async function generateMetadata(
   const description = withSci.length <= 160
     ? withSci
     : `All the common ${name} health problems ${tail}`
+  const title = `${name} Health Problems & Symptoms`
+  const canonical = `${SITE_URL}/fish-health/fish/${params.slug}`
+  const image = `${SITE_URL}/assets/encyclopedia/real/${params.slug}-wikimedia-real.jpg`
   return {
-    title: `${name} Health Problems & Symptoms`,
+    title,
     description,
-    alternates: { canonical: `${SITE_URL}/fish-health/fish/${params.slug}` },
+    alternates: { canonical },
+    openGraph: { type: 'website', title, description, url: canonical, images: [{ url: image }] },
+    twitter: { card: 'summary_large_image', title, description, images: [image] },
   }
 }
 
