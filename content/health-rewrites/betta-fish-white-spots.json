@@ -1,0 +1,167 @@
+{
+ "slug": "betta-fish-white-spots",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Fish White Spots: Ich, Velvet or Columnaris?",
+ "meta_description": "White spots on a betta are usually ich, but velvet and columnaris look similar and need different care. How to tell them apart, treat at 26–28 °C, and when to worry.",
+ "intro": "White spots on a betta are most often ich, a parasite that shows up after a chill or a new fish. But bettas are also prone to velvet, which looks like gold dust, and to columnaris, which makes white patches rather than spots. The three need different handling, so look closely before you treat.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which white spots does your betta have?"
+  },
+  {
+   "type": "p",
+   "text": "A betta's dark, single-colored body and long fins make spots easy to see, which helps. Shine a torch from the side in a dim room and look at the size, the shape and where the marks sit."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "How fast it moves"
+   ],
+   "rows": [
+    [
+     "Separate raised dots like grains of salt on the body and fins; the fish flicks against decor",
+     "**Ich** (*Ichthyophthirius*)",
+     "Spreads over 3–5 days"
+    ],
+    [
+     "A fine gold or rust-colored dust, best seen with a torch; fins clamped, breathing fast",
+     "**Velvet** (*Oodinium*)",
+     "Can kill within days; act today"
+    ],
+    [
+     "Flat grey-white patches on the back, lips or fin edges, sometimes with a fuzzy edge",
+     "**Columnaris** (bacterial)",
+     "Fast in warm, dirty water"
+    ],
+    [
+     "A white cotton tuft on a torn fin or wound",
+     "**Fungus** on damaged tissue",
+     "Slow; follows an injury"
+    ],
+    [
+     "One or two small white flecks that never change",
+     "Pigment, or a healed scale",
+     "Not a disease"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Velvet deserves a special mention for bettas: it is one of the most common killers of shop bettas, and in normal light it can look like a dull, greyish sheen rather than spots. If the torch shows a golden shimmer, treat it as velvet, not ich."
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas get white spots"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Cold water.** Bettas are tropical fish kept at **24–28 °C**, yet many live in unheated bowls. A betta that drops to 20–22 °C overnight loses the immune response that normally keeps ich at bay.",
+    "**Small, unfiltered tanks.** In a 2–5 litre cup ammonia builds within a day or two. The minimum for one betta is **19 L (5 US gal)** with a heater and a gentle filter.",
+    "**A new arrival.** Spots that appear one to two weeks after buying the betta, or after adding a new plant or snail, usually came with it.",
+    "**Stress from flaring.** A betta that can see its reflection or another male all day flares constantly, and a stressed fish is an easier host."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat a betta with white spots"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the heater and the water first.** Ammonia and nitrite should read 0, and nitrate should be under **20 ppm**. Do a 30% water change with water matched to the tank temperature.",
+    "**For ich:** raise the temperature slowly over a day to **28 °C** and hold it there. Bettas tolerate this well. Use an ich medication at the dose on the label, and keep treating for a week after the last spot falls off; the free-swimming stage you cannot see is the one the treatment kills. The [ich treatment schedule](/guides/ich-treatment/) has the day-by-day plan.",
+    "**For velvet:** the same warmth, plus darkness: cover the tank for the treatment period, because the parasite relies partly on light. Velvet needs a medication sold for it, and it usually takes 10–14 days.",
+    "**For columnaris:** do not raise the temperature, because heat speeds this bacterium up. Keep the water around 25–26 °C, change 30% every two days, and use an antibacterial treatment if patches spread or reach the gills.",
+    "**Reduce flow and flaring.** Bettas tire easily in a current, and a sick betta should rest. Block the view of any mirror or neighbour."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What it probably is not"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Bubble nest debris.** Males blowing a nest sometimes carry small bubbles on the lips; these pop and vanish.",
+    "**Normal fin rays.** The pale tips of fin rays on a red or blue betta are pigment, evenly spaced and present on both sides.",
+    "**Old-age greying.** Older bettas fade around the head over months; it is even, not spotted."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How long recovery takes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ich: spots drop within 3–5 days at 28 °C; finish the full course of about 10–14 days.",
+    "Velvet: 10–14 days of treatment in darkness.",
+    "Columnaris: often 5–10 days once the water is clean and the treatment starts early."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help the same day if:** the betta is breathing fast at the bottom and no longer rising for air, the gold dust covers the gills, or white patches are spreading on the mouth. Velvet and columnaris can kill a betta within 48 hours."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can a betta recover from ich on its own?",
+     "a": "Rarely. A warm, clean tank slows ich down, but in a small betta tank the parasite usually keeps multiplying. Raise the temperature to 28 °C and treat."
+    },
+    {
+     "q": "Is aquarium salt enough for betta ich?",
+     "a": "Salt can ease the irritation, but it is not a reliable cure on its own, and long salt baths stress a betta. Use a proper ich treatment and fix the temperature."
+    },
+    {
+     "q": "Do I need to treat the whole tank?",
+     "a": "Yes. Ich and velvet live in the water and the gravel between hosts, so moving only the fish leaves the tank infected. Treat the tank, or treat the fish elsewhere and leave the tank empty and warm for two weeks."
+    },
+    {
+     "q": "Why does my betta have white spots only on its head?",
+     "a": "Spots only around the head and gill covers are still usually ich. Flat white patches on the lips are more often columnaris, which needs cooler water and an antibacterial instead."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment schedule",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Betta fish care guide",
+     "url": "/guides/betta-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

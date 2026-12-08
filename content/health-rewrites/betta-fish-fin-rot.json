@@ -1,0 +1,149 @@
+{
+ "slug": "betta-fish-fin-rot",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Fin Rot vs Tail Biting: Causes and Treatment",
+ "meta_description": "Ragged betta fins come from fin rot, tail biting or snags on decor. How to tell which, what to change, when to use medicine and how long fins take to regrow.",
+ "intro": "Bettas have the longest fins in most tanks, so they show fin damage first. Ragged fins on a betta come from three things: fin rot (a bacterial infection), tail biting (the betta chewing its own fins) and tears from sharp decor. Each one looks different, and only the first needs medicine.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fin rot, tail biting or a tear?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Look at the fin edge",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Dark, white or red edge that creeps back a little every day; fin looks melted or ragged",
+     "**Fin rot.** Bacteria are eating the tissue, usually because the water is dirty or the betta is cold."
+    ],
+    [
+     "Clean, U-shaped bites; a large piece gone overnight; edges otherwise healthy",
+     "**Tail biting.** The betta is biting its own tail, mostly from stress or boredom."
+    ],
+    [
+     "A straight split between two rays, or a hole in the middle of the fin",
+     "**A tear,** often from plastic plants, rough rocks or a filter intake."
+    ],
+    [
+     "Fin shortening plus a red base and streaks into the body",
+     "**Advanced fin rot.** The infection is moving toward the body; treat today."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A simple test for decor: drag a pair of tights across every plant and ornament. Anything that snags the fabric will snag a betta's fins. Silk or live plants are safer."
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas get fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Small tanks.** Bettas are often kept in containers far below the **19 L (5 US gal)** minimum. Waste builds fast in a small volume, and the long fins sit in it all day.",
+    "**Cold water.** Below **24 °C** a betta's defences slow, and fin rot often starts in winter in unheated tanks.",
+    "**Heavy fins.** Halfmoon, rosetail and other long-finned types carry so much fin that the edges are always under strain and heal slowly.",
+    "**Fin-nipping tank mates.** Tetras, barbs and some danios nip at slow, trailing fins. A betta that shares a tank should only share it with peaceful, short-finned fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat betta fin rot"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Clean the water.** Change 30–50% and test: ammonia and nitrite at 0, nitrate under **20 ppm**. In a small tank, repeat every two to three days.",
+    "**Warm it up.** Set the heater to **26–27 °C**. Warmth speeds up healing, and a betta at the bottom of its range recovers slowly.",
+    "**Remove snags and calm the tank.** Swap rough decor, lower the filter flow, and give the betta places to rest near the surface, such as a leaf hammock or floating plants.",
+    "**Watch the edge for a week.** If the rot stops, the damaged edge becomes clean and a clear rim appears: that is regrowth.",
+    "**Use an antibacterial only if it keeps going.** If the edge keeps receding after a week of clean water, or reaches the body, use an aquarium antibiotic for fin rot at the label dose. The [fin rot treatment plan](/guides/fin-rot-treatment/) covers the options."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is tail biting instead"
+  },
+  {
+   "type": "p",
+   "text": "Tail biting is behavioural, so medicine does nothing. Bettas that bite usually have a tank that is too bright, too bare, too strongly filtered, or a fin load they find heavy. Add cover and floating plants, lower the flow, and keep the water spotless so the bitten edges do not become infected. Many biters stop once the tank is calmer."
+  },
+  {
+   "type": "h2",
+   "text": "How long betta fins take to grow back"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Clean water stops early fin rot within about a week.",
+    "Regrowth shows as a thin, clear rim and takes **4–8 weeks** for most of the length to return.",
+    "New fin can come back a different color, or slightly curled. That is normal and is not a sign the rot is back."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act today if:** the rot has reached the body, the base of the fins is red, the betta has stopped eating, or the edges show white fuzz. That means a deeper infection, sometimes with fungus on top."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can betta fin rot heal on its own?",
+     "a": "Early fin rot often stops once the water is clean and warm. It does not heal on its own in a dirty, cold tank, and advanced rot needs treatment."
+    },
+    {
+     "q": "Is fin rot contagious to other fish?",
+     "a": "The bacteria that cause it are present in most tanks. What spreads is the cause: the same dirty water affects every fish in the tank."
+    },
+    {
+     "q": "Should I use aquarium salt for betta fin rot?",
+     "a": "Salt is not a cure for the bacteria. Clean water and warmth do most of the work, and a proper antibacterial is the next step if the rot keeps going."
+    },
+    {
+     "q": "Why do my betta's fins look curled after healing?",
+     "a": "Regrown fin tissue is thinner at first and can curl or grow back unevenly. Keep the water clean and it usually straightens over the following weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment plan",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Betta tank setup",
+     "url": "/guides/betta-fish-care/tank-setup/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

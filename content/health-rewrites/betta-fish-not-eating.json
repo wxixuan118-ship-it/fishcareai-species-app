@@ -1,0 +1,159 @@
+{
+ "slug": "betta-fish-not-eating",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Fish Not Eating? 7 Causes and What to Do",
+ "meta_description": "A betta that stops eating is often cold, newly moved, overfed or given food it dislikes. How long a betta can safely fast, what to check first and when it is illness.",
+ "intro": "Bettas stop eating more often than most fish, and usually for a simple reason: the water is too cold, the fish has just been moved, or the food is wrong. A healthy adult betta can go several days without food without harm, so you have time to find the cause rather than force-feed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Start with these three checks"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Temperature.** A betta below about **24 °C** slows its digestion and often refuses food. Check the thermometer in the morning, when the tank is coldest.",
+    "**Ammonia.** In a small tank, uneaten pellets break down into ammonia within a day. Test for ammonia and nitrite; both must be 0.",
+    "**What the betta does with the food.** A betta that grabs a pellet and spits it out is not ill: the pellet is too large, too hard, or not to its taste."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The usual causes in bettas"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "New tank or recent move",
+     "Hides, pale stripes, stopped eating 1–3 days after arriving",
+     "Wait. Offer one or two pellets a day and remove leftovers."
+    ],
+    [
+     "Cold water",
+     "Sits low, moves slowly, fins clamped",
+     "Heater to **26 °C**."
+    ],
+    [
+     "Overfeeding or constipation",
+     "Belly round, few droppings, spits food",
+     "Fast 2–3 days, then feed daphnia."
+    ],
+    [
+     "Food it dislikes",
+     "Takes and spits pellets, keen on live food",
+     "Try a different pellet, or frozen bloodworm and brine shrimp."
+    ],
+    [
+     "Poor water",
+     "Lethargy, clamped fins, red gills",
+     "Water change and test."
+    ],
+    [
+     "Illness",
+     "Spots, ragged fins, pinecone scales, white stringy poop",
+     "Treat the illness; appetite returns after."
+    ],
+    [
+     "Old age",
+     "Betta over 3 years, slow and thinner over months",
+     "Soft, easy foods; keep the water very clean."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Bettas live **2–4 years**, and most are already around a year old when bought. A slow, gradual loss of appetite in a fish you have kept for two or three years is often age, not disease."
+  },
+  {
+   "type": "h2",
+   "text": "How to get a betta eating again"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "Fix the temperature and the water first; most bettas start eating within a day or two of that.",
+    "Feed one or two pieces at a time at the same spot and the same time each day. Remove anything not eaten within five minutes.",
+    "Offer a different food: frozen brine shrimp, daphnia or bloodworms are rarely refused.",
+    "Turn off strong filter flow during feeding. Bettas are weak swimmers and lose food that drifts away.",
+    "If the belly is round, fast for two to three days before trying again. See the [betta feeding guide](/guides/betta-fish-care/feeding/) for portion sizes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What it probably is not"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**A betta \"on hunger strike\" for no reason.** There is almost always a cause in the water, the food or the fish's recent history.",
+    "**A betta building a nest.** Males busy with a bubble nest may eat less for a day or two, but they keep eating."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Seek help if:** the betta has not eaten for more than a week in warm, clean water, is visibly losing weight behind the head, or shows other symptoms such as pinecone scales, white stringy waste or lying on its side."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How long can a betta go without eating?",
+     "a": "A healthy adult can go several days, and often a week or more, without harm. That is why short fasts are safe. A betta that refuses food for over a week needs a closer look."
+    },
+    {
+     "q": "Why does my betta spit out its food?",
+     "a": "The pellet is usually too big or too hard. Soak pellets for a minute, break them, or switch to a smaller pellet made for bettas."
+    },
+    {
+     "q": "My new betta is not eating. Is that normal?",
+     "a": "Yes. Moving to a new tank is stressful, and many bettas skip food for one to three days. Keep the water warm and clean, and offer a little food once a day."
+    },
+    {
+     "q": "Can I feed my betta flakes?",
+     "a": "Bettas can eat flakes, but many prefer pellets or frozen food, and flakes foul a small tank quickly. Feed only what is eaten in a couple of minutes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Betta feeding guide",
+     "url": "/guides/betta-fish-care/feeding/"
+    },
+    {
+     "label": "Betta temperature guide",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

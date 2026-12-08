@@ -25,6 +25,7 @@ import MedicationSafetyBox from '@/components/MedicationSafetyBox'
 import FormattedText     from '@/components/FormattedText'
 import { playbookFor }   from '@/lib/health-playbooks'
 import { speciesRiskSection } from '@/lib/species-risk'
+import { getHealthRewrite, withRewrite, faqFromSections } from '@/lib/health-rewrites'
 import FaqAccordion      from '@/components/FaqAccordion'
 import TableOfContents   from '@/components/TableOfContents'
 import { fishHealthHref, consolidatedHealthUrl, careGuideHref } from '@/lib/consolidated'
@@ -74,7 +75,8 @@ export async function generateMetadata(
   const page = await getFishHealthPage(params.slug)
   if (!page) return { title: 'Health Guide Not Found' }
 
-  const { content, species, problem } = page
+  const { species, problem } = page
+  const content = withRewrite(page.content, await getHealthRewrite(page.content.slug))
   const fishName    = species.common_name
   const probName    = problem.problem_name
   const canonical   = `${SITE_URL}/fish-health/${content.slug}`
@@ -156,7 +158,9 @@ export default async function FishHealthDiagnosisPage(
   const page = await getFishHealthPage(params.slug)
   if (!page) notFound()
 
-  const { content, species, problem } = page
+  const { species, problem } = page
+  // A hand-written body from content/health-rewrites replaces the template.
+  const content = withRewrite(page.content, await getHealthRewrite(page.content.slug))
   const canonical = `${SITE_URL}/fish-health/${content.slug}`
   const fishName  = species.common_name
   const probName  = problem.problem_name
@@ -250,10 +254,12 @@ export default async function FishHealthDiagnosisPage(
     })),
   } : null
 
-  const faqSchema = !hasSections && faqItems.length > 0 ? {
+  // Rewritten bodies carry their FAQ as a block; the schema mirrors what is shown.
+  const schemaFaq = hasSections ? faqFromSections(sections) : faqItems
+  const faqSchema = schemaFaq.length > 0 ? {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: faqItems.map((item) => ({
+    mainEntity: schemaFaq.map((item) => ({
       '@type': 'Question',
       name: item.q,
       acceptedAnswer: { '@type': 'Answer', text: item.a },

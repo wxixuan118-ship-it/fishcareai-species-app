@@ -1,0 +1,149 @@
+{
+ "slug": "betta-fish-bloated",
+ "updated": "2026-12-08",
+ "meta_title": "Bloated Betta: Overfeeding, Constipation or Dropsy?",
+ "meta_description": "Most bloated bettas are overfed or constipated and recover after a short fast. How to tell food bloat from eggs or dropsy, what to feed after, and when it is serious.",
+ "intro": "Most bloated bettas have simply eaten too much, or too much dry food that swells in the gut. A short fast fixes that. A smaller number are females full of eggs, and a few have dropsy, where the scales lift like a pine cone. Look at the scales and the swimming before you do anything else.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of bloat is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Round belly after a meal, scales flat, betta active",
+     "**Food bloat.** Normal after a big feed; should shrink by morning."
+    ],
+    [
+     "Round belly, few or no droppings for days, still active",
+     "**Constipation**, often from dry pellets or freeze-dried food."
+    ],
+    [
+     "Belly swollen, betta floats tilted or struggles to stay level",
+     "**Swim bladder trouble**, usually a result of the above."
+    ],
+    [
+     "Female with vertical stripes, a small white tube under the belly",
+     "**Eggs.** Females carry eggs and may become round; usually harmless."
+    ],
+    [
+     "Scales lifted all over like a pine cone, eyes may bulge",
+     "**Dropsy**: fluid from an internal infection. Serious."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas bloat so easily"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tiny stomachs, big appetites.** A betta will eat whatever is offered. Two or three pellets twice a day is enough for most adults.",
+    "**Dry food that expands.** Pellets and freeze-dried bloodworms swell with water after they are eaten. Soaking them first helps.",
+    "**Little exercise.** Long-finned bettas move slowly, and in cool water their digestion slows further. At **24–28 °C** food passes through in a day or two; colder than that, it sits."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two to three days.** A healthy betta handles this easily.",
+    "**Keep it warm.** Set the heater to **26–27 °C** to keep digestion moving.",
+    "**Then feed something soft and high in fibre:** a few daphnia, which are the usual choice for constipated bettas. Return to soaked pellets in small amounts.",
+    "**Lower the water level if it floats.** A betta struggling to stay level does better in shallower water until the swelling goes down.",
+    "**Check the water.** Ammonia and nitrite at 0, nitrate under **20 ppm**. Poor water slows recovery from everything."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If the scales are lifted"
+  },
+  {
+   "type": "p",
+   "text": "Pine-coned scales mean dropsy, which is fluid building up because the kidneys or other organs are failing, usually from a bacterial infection. Move the betta to a separate container with clean, warm water, stop feeding, and use an antibacterial meant for internal infections if you can get one. Be prepared: once the scales lift, many bettas do not recover. The other fish in the tank are not at direct risk, but the water problem that weakened this one should be fixed."
+  },
+  {
+   "type": "h2",
+   "text": "How long recovery takes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Food bloat: gone overnight.",
+    "Constipation: usually 2–3 days with a fast and daphnia.",
+    "Egg-carrying females: stay round until they release or reabsorb the eggs, over a week or two.",
+    "Dropsy: often does not resolve."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the scales are lifting, the betta has stopped eating and is lying on the bottom, the belly is still hard after three days of fasting, or the bloating is lopsided."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated betta FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I know if my betta is constipated?",
+     "a": "A round belly with few or no droppings for a couple of days, in a betta that is still active, is the usual sign. A short fast followed by daphnia usually clears it."
+    },
+    {
+     "q": "Can I feed a betta a pea for constipation?",
+     "a": "Peas are a goldfish remedy. Bettas are carnivores and many will not eat them. Daphnia is the better choice."
+    },
+    {
+     "q": "Is my female betta bloated or full of eggs?",
+     "a": "A female carrying eggs has an even, rounded belly, often with vertical stripes and a small white tube under her body. She eats and swims normally."
+    },
+    {
+     "q": "Is dropsy contagious?",
+     "a": "Dropsy is a symptom of an internal infection, not one disease, and it rarely spreads directly. The same poor conditions can affect other fish, so fix the water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Betta feeding guide",
+     "url": "/guides/betta-fish-care/feeding/"
+    },
+    {
+     "label": "Betta fish care guide",
+     "url": "/guides/betta-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}
