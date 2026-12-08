@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-global-chrome="false">
+    <html lang="en" data-global-chrome="false" data-adsense-content="true">
       <head>
         {/* Shared navbar look, served by the www site (same file as every static page). */}
         {/* eslint-disable-next-line @next/next/no-css-tags */}
