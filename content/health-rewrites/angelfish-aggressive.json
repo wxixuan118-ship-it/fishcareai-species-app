@@ -1,0 +1,157 @@
+{
+ "slug": "angelfish-aggressive",
+ "updated": "2026-12-08",
+ "meta_title": "Aggressive Angelfish: Pairing, Territory and Small Fish",
+ "meta_description": "Angelfish are cichlids and get territorial as they pair and breed. Why angels fight, why they eat small fish, and how to keep a calm angelfish tank.",
+ "intro": "Angelfish look graceful, but they are cichlids, and cichlids defend territory. Young angels in a group usually get along. As they mature, they pair off, and the pair claims part of the tank to breed. Other angels get chased and nipped. Angels also eat small fish once they are large enough, which surprises owners who added neons to a tank of young angels.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Two angels guarding a spot, chasing others away",
+     "**Breeding pair**"
+    ],
+    [
+     "Angels locking jaws",
+     "**Territory fight**"
+    ],
+    [
+     "Small fish disappearing",
+     "**Predation**"
+    ],
+    [
+     "One angel bullying all the others",
+     "**Dominance**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pairs and territory"
+  },
+  {
+   "type": "p",
+   "text": "A group of five or six young angels usually produces a pair. Once paired, the pair cleans a flat surface, such as a leaf, slate or the glass, and lays eggs. They defend that spot fiercely. In a small tank, the rest of the angels have nowhere to go. Move the pair to its own tank or rehome some angels."
+  },
+  {
+   "type": "h2",
+   "text": "Angels and small fish"
+  },
+  {
+   "type": "p",
+   "text": "Adult angelfish eat neon tetras, small guppies and fry. Small fish added to a tank of large angels often disappear. Choose larger tank mates, or add small fish only while the angels are small, knowing they may be eaten later. See [angelfish tank mates](/guides/angelfish-tank-mates/)."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Identify the pair** and move it if needed.",
+    "**Add plants and wood** to break lines of sight.",
+    "**Rearrange the decor** to reset territories.",
+    "**Choose larger tank mates.**",
+    "**Give angels space:** a tall tank, at least **45 cm** deep."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Plan for pairing in groups.",
+    "Avoid small tank mates.",
+    "Give angels a large, tall tank.",
+    "Avoid overcrowding."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** an angel is badly injured, or one is constantly targeted."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Telling males from females"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish are hard to sex until they spawn. Then a small breeding tube appears just in front of the anal fin: blunt and rounded on the female, thinner and pointed on the male. Mature males often have a steeper forehead, but it is not reliable. That is why keepers raise a group of young angels and let pairs form naturally."
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive angelfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my angelfish fighting?",
+     "a": "Usually territory or pairing."
+    },
+    {
+     "q": "Do angelfish eat neon tetras?",
+     "a": "Adult angels often do."
+    },
+    {
+     "q": "How many angelfish should I keep?",
+     "a": "One pair, or a group of five or six in a large tank."
+    },
+    {
+     "q": "Why is my angelfish attacking others?",
+     "a": "It is likely defending a breeding site."
+    },
+    {
+     "q": "Can I keep two angelfish?",
+     "a": "Yes, but if they are not a pair, one may bully the other."
+    },
+    {
+     "q": "Do angelfish get more aggressive with age?",
+     "a": "Often, as they mature and pair off. Young angels are usually peaceful."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "How big angelfish get",
+     "url": "/guides/how-big-do-angelfish-get/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

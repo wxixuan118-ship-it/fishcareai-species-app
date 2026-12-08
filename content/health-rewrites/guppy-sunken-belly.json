@@ -1,0 +1,165 @@
+{
+ "slug": "guppy-sunken-belly",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Sunken Belly: Worms, Fish TB or After Giving Birth",
+ "meta_description": "A guppy with a hollow belly may have just given birth, or may carry Camallanus worms or fish TB. How to tell which, what to treat, and when it is serious.",
+ "intro": "A female guppy that has just given birth looks suddenly thin, and that is normal. A guppy that slowly becomes thin over weeks, with a sunken belly and a pinched look behind the head, is a different matter. In guppies, the two most common causes of wasting are Camallanus worms, which come from shops, and fish tuberculosis, which is common in mass-bred stock.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Female thin right after giving birth",
+     "**Normal after birth**"
+    ],
+    [
+     "Thin, red threads hanging from the vent",
+     "**Camallanus worms**"
+    ],
+    [
+     "Thin, curved spine, slow decline over weeks",
+     "**Fish TB**"
+    ],
+    [
+     "Thin, white stringy waste",
+     "**Internal parasites**"
+    ],
+    [
+     "Thin, never gets food",
+     "**Outcompeted at feeding**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Camallanus worms"
+  },
+  {
+   "type": "p",
+   "text": "Camallanus are red, thread-like worms that live in the gut and hang out of the vent, especially after the guppy eats. Infected guppies eat but lose weight. Treat the whole tank with levamisole or flubendazole, then repeat after two to three weeks to catch newly hatched worms. Vacuum the substrate after each dose. The worms spread when fish eat their larvae, so do not skip the second round."
+  },
+  {
+   "type": "h2",
+   "text": "Fish TB"
+  },
+  {
+   "type": "p",
+   "text": "Fish tuberculosis causes slow wasting, a bent spine, sores and bulging eyes. There is no reliable cure. Remove guppies with clear signs, take out dead fish quickly, and wear gloves if you have cuts on your hands, because it can cause skin infections in people."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether the female has just given birth.** If so, feed well and give her peace.",
+    "**Look at the vent** for red threads, especially after feeding or at night.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Deworm the tank** if you see worms or several guppies are thin.",
+    "**Feed small meals two or three times a day.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new guppies for two to four weeks.",
+    "Consider a preventive dewormer for shop guppies.",
+    "Remove dead fish quickly.",
+    "Avoid overcrowding."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several guppies are wasting, spines curve, or guppies are dying one after another."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "After birth: a few days.",
+    "Worms: one to two weeks of treatment, then a few weeks to regain weight.",
+    "Fish TB: does not recover."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my guppy so thin?",
+     "a": "Often worms or fish TB. A female may just have given birth."
+    },
+    {
+     "q": "What are the red threads from my guppy?",
+     "a": "Camallanus worms. Treat the whole tank."
+    },
+    {
+     "q": "Is a thin guppy after birth normal?",
+     "a": "Yes. She fills out again within days."
+    },
+    {
+     "q": "Can fish TB spread to people?",
+     "a": "Rarely, through cuts. Wear gloves."
+    },
+    {
+     "q": "How do I treat worms in guppies?",
+     "a": "Levamisole or flubendazole, then repeat after two to three weeks."
+    },
+    {
+     "q": "Can a thin guppy recover?",
+     "a": "If the cause is worms or food, yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

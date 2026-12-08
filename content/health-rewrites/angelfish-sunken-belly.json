@@ -1,0 +1,169 @@
+{
+ "slug": "angelfish-sunken-belly",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Sunken Belly: Flagellates, Worms or Bullying",
+ "meta_description": "A thin angelfish with a hollow belly often has internal flagellates or worms, or is bullied away from food. What to check and how to help it regain weight.",
+ "intro": "Angelfish wasting is common enough that many keepers recognise it at a glance: a sunken belly, a pinched area behind the head, and an angel that hangs back at feeding time. The usual cause is internal parasites, especially flagellates, which many angelfish carry without symptoms until stress lets them multiply. Worms and bullying are the other common reasons.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Thin, white stringy waste, eating less",
+     "**Internal flagellates**"
+    ],
+    [
+     "Thin despite eating well",
+     "**Worms** such as Capillaria"
+    ],
+    [
+     "Thin, chased away at feeding, torn fins",
+     "**Bullying**"
+    ],
+    [
+     "Thin, pits on the head",
+     "**Flagellates** (hole in the head)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Internal flagellates"
+  },
+  {
+   "type": "p",
+   "text": "Flagellates are tiny parasites that live in the gut. When they multiply, the angel stops absorbing food, loses weight and passes white, stringy waste. Treat with metronidazole, mixed into food if the angel still eats or added to the water of a hospital tank if it does not. Treat early: an angel that has stopped eating is much harder to save."
+  },
+  {
+   "type": "h2",
+   "text": "Worms"
+  },
+  {
+   "type": "p",
+   "text": "Capillaria and other gut worms cause wasting in angels that are still eating well. Levamisole, flubendazole or fenbendazole are used. Many breeders deworm new angels as a routine."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch a meal.** Is the angel chased away?",
+    "**Look at the waste.** White and stringy means flagellates.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Treat flagellates with metronidazole,** worms with a dewormer.",
+    "**Feed soft, rich food** such as frozen mysis and brine shrimp in small amounts."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new angels and deworm them.",
+    "Feed a varied diet.",
+    "Keep nitrate low.",
+    "Watch for bullying."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the angel stops eating, or several angels are wasting."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hole in the head"
+  },
+  {
+   "type": "p",
+   "text": "Some thin angels develop small pits on the head and along the lateral line. This is often called hole in the head, and it is linked to internal flagellates, poor water and poor diet. Treat with metronidazole, improve the water, and feed a varied, vitamin-rich diet. The pits often heal, sometimes with scars."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Flagellates: one to two weeks of treatment, then weeks to regain weight.",
+    "Worms: one to two weeks.",
+    "Bullying: improves once separated."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish thin?",
+     "a": "Usually internal flagellates or worms, sometimes bullying."
+    },
+    {
+     "q": "What treats internal flagellates?",
+     "a": "Metronidazole, ideally in food."
+    },
+    {
+     "q": "What is hole in the head?",
+     "a": "Pits on the head, linked to flagellates and poor water."
+    },
+    {
+     "q": "Should I deworm new angelfish?",
+     "a": "Many breeders do."
+    },
+    {
+     "q": "Can a thin angelfish recover?",
+     "a": "Yes, if treated before it stops eating."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "What angelfish eat",
+     "url": "/guides/what-do-angelfish-eat/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

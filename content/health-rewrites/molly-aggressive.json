@@ -1,0 +1,170 @@
+{
+ "slug": "molly-aggressive",
+ "updated": "2026-12-08",
+ "meta_title": "Aggressive Mollies: Males Fighting and Chasing Females",
+ "meta_description": "Male mollies chase females and fight each other, and some mollies nip tank mates in crowded tanks. How to balance the sexes and calm a molly tank.",
+ "intro": "Mollies are usually peaceful, but male mollies can be pushy. They chase females constantly, fight with each other, and in a crowded tank some mollies nip smaller fish. Most aggression in a molly tank comes from too many males, too little space, or both.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Males chasing females constantly",
+     "**Mating behaviour**"
+    ],
+    [
+     "Males fighting, torn fins",
+     "**Rivalry**"
+    ],
+    [
+     "Mollies nipping smaller fish",
+     "**Crowding or food competition**"
+    ],
+    [
+     "Adults eating fry",
+     "**Normal predation**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Male mollies"
+  },
+  {
+   "type": "p",
+   "text": "Male mollies, especially sailfins, display and fight for females. Two or three males in a small tank will fight. Keep two or three females per male, and give the tank space: mollies grow to **10–15 cm** and need at least **110 L**."
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies chase"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Mating.**",
+    "**Rivalry.**",
+    "**Crowding.**",
+    "**Food competition.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Balance the sexes:** two or three females per male.",
+    "**Rehome extra males.**",
+    "**Add dense plants.**",
+    "**Give mollies space.**",
+    "**Feed enough,** with plant matter."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Plan the ratio.",
+    "Give mollies a large tank.",
+    "Rehome fry.",
+    "Feed a varied diet."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** females are thin and hiding, or fish are injured."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sailfin males"
+  },
+  {
+   "type": "p",
+   "text": "Sailfin males raise their huge dorsal fin to display to females and to warn off rivals. Most displays end without contact. In a tank with two males, though, one usually becomes dominant and the other spends its days hiding, clamped and pale. With three or more males the attention spreads out and fights become less intense, as long as there are enough females and plenty of plants."
+  },
+  {
+   "type": "h2",
+   "text": "Mollies with other fish"
+  },
+  {
+   "type": "p",
+   "text": "Mollies get on with most peaceful fish of a similar size: platies, swordtails, larger tetras and rainbowfish. In a crowded tank, some mollies nip slow, long-finned fish such as fancy guppies or bettas. Male mollies also chase female platies and other livebearers. And if you keep mollies in brackish water, check that their tank mates can tolerate salt."
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive molly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my mollies chasing each other?",
+     "a": "Males chase females and fight each other."
+    },
+    {
+     "q": "How many females per male molly?",
+     "a": "Two or three."
+    },
+    {
+     "q": "Are mollies aggressive?",
+     "a": "Not usually. Males can be pushy."
+    },
+    {
+     "q": "Do mollies eat their fry?",
+     "a": "Yes. Provide plants for fry."
+    },
+    {
+     "q": "How big a tank do mollies need?",
+     "a": "At least 110 L."
+    },
+    {
+     "q": "Why is my female molly chasing other fish?",
+     "a": "Females sometimes chase over food or space, especially in a crowded tank. More room and plants usually calm it down."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

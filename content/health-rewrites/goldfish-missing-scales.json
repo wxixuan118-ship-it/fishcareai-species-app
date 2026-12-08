@@ -1,0 +1,172 @@
+{
+ "slug": "goldfish-missing-scales",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Missing Scales: Spawning, Injury or Ulcers",
+ "meta_description": "Goldfish lose scales in spawning chases, on rough decor or from ulcers. Scales grow back, but pearlscales regrow flat. How to help healing and spot infection.",
+ "intro": "Goldfish lose scales more often than most aquarium fish, and the most common reason is spawning. In spring, male goldfish chase females hard and push them into plants and decor, knocking scales off. Rough decor, netting and rubbing from parasites are other causes. A bare patch that turns red and open is different: that may be an ulcer, which needs treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Female missing scales in spring, males chasing her",
+     "**Spawning damage**"
+    ],
+    [
+     "Small clean bare patch",
+     "**Injury**"
+    ],
+    [
+     "Red, open sore where scales were",
+     "**Ulcer**"
+    ],
+    [
+     "Scales lost with rubbing and flashing",
+     "**Parasites**"
+    ],
+    [
+     "Pearlscale lost pearl scales",
+     "**Injury**; they regrow flat"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spawning"
+  },
+  {
+   "type": "p",
+   "text": "Male goldfish chase females relentlessly when spawning, often for hours. Males show white breeding tubercles on the gill covers and the front of the pectoral fins. Females lose scales and sometimes get torn fins. If a female is badly battered, separate her for a few days. Spawning usually happens in spring or after a large water change."
+  },
+  {
+   "type": "h2",
+   "text": "Ulcers"
+  },
+  {
+   "type": "p",
+   "text": "Ulcers start as a red patch, the scales lift and fall away, and an open sore forms. They are caused by bacteria, often Aeromonas, usually after poor water or an injury. They are common in pond goldfish in spring. Treat with clean water, aquarium salt and an antibacterial, and test the water."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Separate a battered female** if needed.",
+    "**Remove rough decor.**",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Add aquarium salt** at **1–3 g per litre** to support healing.",
+    "**Treat an ulcer with an antibacterial.** See the [goldfish injuries guide](/guides/goldfish-care/injuries/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pearlscale goldfish"
+  },
+  {
+   "type": "p",
+   "text": "Pearlscales have domed, pearl-like scales. A lost pearl scale regrows as an ordinary flat scale, so a pearlscale that loses scales will slowly look patchy. Use smooth decor and soft plants to protect them."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Small patches: two to four weeks.",
+    "Ulcers: four to eight weeks with treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** a bare patch turns into an open red sore, or several goldfish are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Use smooth decor and soft plants.",
+    "Separate a battered female during spawning.",
+    "Keep the water clean.",
+    "Quarantine new goldfish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do goldfish scales grow back?",
+     "a": "Yes, usually within weeks."
+    },
+    {
+     "q": "Why is my goldfish losing scales?",
+     "a": "Usually spawning or injury."
+    },
+    {
+     "q": "Do pearlscale scales grow back?",
+     "a": "They grow back flat, not domed."
+    },
+    {
+     "q": "What is a goldfish ulcer?",
+     "a": "An open red sore caused by bacteria. Treat it."
+    },
+    {
+     "q": "Can salt help goldfish scales grow back?",
+     "a": "It helps healing, along with clean water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish injuries",
+     "url": "/guides/goldfish-care/injuries/"
+    },
+    {
+     "label": "Goldfish breeding",
+     "url": "/guides/goldfish-care/breeding/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "goldfish-rapid-breathing",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Breathing Fast: Oxygen, Nitrite or Gill Flukes",
+ "meta_description": "Goldfish breathe fast when oxygen is low, nitrite or ammonia is high, or flukes damage the gills. How to tell which, add oxygen quickly and fix the cause.",
+ "intro": "Goldfish need a lot of oxygen and produce a lot of waste, so fast breathing is common in goldfish tanks. When a goldfish's gill covers move quickly and widely, even while it rests, it is struggling to get enough oxygen. The three usual causes are low oxygen in warm or crowded water, ammonia or nitrite, and gill flukes. Nitrite deserves a special mention, because it stops the blood carrying oxygen even when the water has plenty.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "All goldfish breathing fast, warm water, crowded tank",
+     "**Low oxygen**"
+    ],
+    [
+     "Fast breathing, brown-tinged gills, new tank",
+     "**Nitrite poisoning**"
+    ],
+    [
+     "Fast breathing, red gills",
+     "**Ammonia**"
+    ],
+    [
+     "One goldfish breathing fast, rubbing, one gill held open",
+     "**Gill flukes**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Nitrite and brown blood"
+  },
+  {
+   "type": "p",
+   "text": "Nitrite enters the blood through the gills and changes haemoglobin into a form that cannot carry oxygen. The gills turn brownish, and the goldfish breathes fast even in well-aerated water. It is common in new tanks. Large water changes and aquarium salt at about **1 g per litre** help: the chloride in salt blocks nitrite from entering the gills."
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish breathe fast"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Warm water** holds less oxygen. Goldfish do best below about **24 °C**.",
+    "**Crowding.** Goldfish need a lot of water.",
+    "**Nitrite and ammonia** in new or overloaded tanks.",
+    "**Gill flukes,** very common in goldfish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add oxygen:** an air stone, or point the filter outlet at the surface.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Change 30–50%** if anything is off, and add salt if nitrite is present.",
+    "**Lower the temperature** if it is above 24 °C.",
+    "**Treat flukes with praziquantel** if one goldfish rubs and breathes fast. See [goldfish rubbing](/fish-health/goldfish-rubbing)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Give goldfish plenty of water and strong filtration.",
+    "Add surface movement.",
+    "Cycle new tanks before adding goldfish.",
+    "Quarantine new goldfish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** goldfish are breathing fast at the surface, lying on the bottom, or dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Low oxygen: hours.",
+    "Ammonia or nitrite: a day or two.",
+    "Gill flukes: one to two weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish breathing fast FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my goldfish breathing fast?",
+     "a": "Usually low oxygen, nitrite, ammonia or gill flukes."
+    },
+    {
+     "q": "What is brown blood disease?",
+     "a": "Nitrite poisoning. The gills turn brownish."
+    },
+    {
+     "q": "Can salt help with nitrite?",
+     "a": "Yes, it blocks nitrite from entering the gills."
+    },
+    {
+     "q": "Do goldfish need an air pump?",
+     "a": "It helps, especially in warm or crowded tanks."
+    },
+    {
+     "q": "Is fast breathing the same as gasping?",
+     "a": "No. See [goldfish gasping](/fish-health/goldfish-gasping)."
+    },
+    {
+     "q": "Do goldfish breathe faster in summer?",
+     "a": "Yes, warm water holds less oxygen. Add aeration."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Goldfish water parameters",
+     "url": "/guides/goldfish-care/water-parameters/"
+    },
+    {
+     "label": "Goldfish gasping guide",
+     "url": "/guides/goldfish-care/gasping/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

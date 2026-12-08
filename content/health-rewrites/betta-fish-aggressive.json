@@ -1,0 +1,158 @@
+{
+ "slug": "betta-fish-aggressive",
+ "updated": "2026-12-08",
+ "meta_title": "Aggressive Betta: Flaring, Fighting and Tank Mates",
+ "meta_description": "Bettas are naturally territorial. When flaring is normal, why two males cannot share a tank, which tank mates work, and when aggression signals stress.",
+ "intro": "Bettas earned the name Siamese fighting fish. Males are bred to defend territory, and they attack other male bettas, fish that look like bettas, and sometimes anything with long, colorful fins. That is normal behaviour, not illness. The questions that matter are whether the aggression is hurting anyone, including the betta itself, and whether the tank gives it enough space and cover.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is normal?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Flaring gills and fins at its reflection for a minute or two",
+     "**Normal display**"
+    ],
+    [
+     "Flaring at you when you approach",
+     "**Normal**; bettas recognise their owners"
+    ],
+    [
+     "Flaring for hours, not eating, torn fins",
+     "**Constant stress**"
+    ],
+    [
+     "Attacking tank mates, chasing them into corners",
+     "**Territorial aggression**"
+    ],
+    [
+     "Two males in one tank",
+     "**Will fight, often to death**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Flaring"
+  },
+  {
+   "type": "p",
+   "text": "A betta flares by spreading its gill covers and fins to look bigger. Short bursts of flaring are healthy and even good exercise. Some keepers use a mirror for a minute a day. Constant flaring is different: a betta that flares at its reflection all day tires itself out, stops eating and may start biting its own tail. Cover reflective glass, add plants and dim harsh lighting."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Never another male betta.** Divided tanks work only with a solid, opaque divider.",
+    "**Avoid long-finned, colorful fish** such as fancy guppies; bettas see them as rivals.",
+    "**Avoid fin nippers** such as tiger barbs.",
+    "**Possible tank mates** in a tank of at least 40 L: small schooling fish like rasboras, corydoras and nerite snails. Shrimp are often eaten.",
+    "**Every betta is different.** Some tolerate tank mates, others attack everything."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Separate fish that are being chased** or have torn fins.",
+    "**Cover reflections** if the betta flares constantly.",
+    "**Add plants and caves** so tank mates can hide.",
+    "**Give the betta its own tank** if it will not tolerate tank mates.",
+    "**Watch for stress signs:** clamped fins, loss of color and not eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Female bettas"
+  },
+  {
+   "type": "p",
+   "text": "Female bettas are also territorial. Groups of females, called sororities, can work in large, heavily planted tanks with five or more females, but fights are common and some females have to be removed. A sorority is not a beginner's setup."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** a betta stops eating, has torn fins from fighting, or flares constantly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive betta FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my betta so aggressive?",
+     "a": "Bettas are naturally territorial, especially males."
+    },
+    {
+     "q": "Can two male bettas live together?",
+     "a": "No. They will fight."
+    },
+    {
+     "q": "Is flaring bad for bettas?",
+     "a": "Short bursts are fine. Constant flaring is stressful."
+    },
+    {
+     "q": "What fish can live with a betta?",
+     "a": "Small schooling fish, corydoras and snails, in a large tank."
+    },
+    {
+     "q": "Why is my betta attacking its tank mates?",
+     "a": "It sees them as rivals. Separate them."
+    },
+    {
+     "q": "Can female bettas live together?",
+     "a": "Sometimes, in large planted tanks, but fights are common."
+    },
+    {
+     "q": "Will my betta attack snails or shrimp?",
+     "a": "Many bettas eat shrimp and pick at snail antennae. Nerite snails usually cope best."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Betta tank mates",
+     "url": "/guides/betta-fish-care/tank-mates/"
+    },
+    {
+     "label": "Betta male vs female",
+     "url": "/guides/betta-fish-care/male-vs-female/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

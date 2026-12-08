@@ -1,0 +1,174 @@
+{
+ "slug": "goldfish-sunken-belly",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Sunken Belly: Competition, Parasites or Spawning",
+ "meta_description": "A goldfish with a hollow belly may be outcompeted at feeding, carrying parasites, recovering after spawning, or ill. What to check first and how to help it.",
+ "intro": "Goldfish are normally round, and fancy goldfish especially so, which makes a hollow or sunken belly easy to spot. In goldfish, the most common causes are food competition, where slow fancy goldfish lose out to faster tank mates, internal parasites, and the temporary thinness of a female after spawning. Long-term wasting, despite eating, points to chronic disease.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One slow fancy goldfish thin, others round",
+     "**Outcompeted at feeding**"
+    ],
+    [
+     "Female suddenly thin after a spawning chase",
+     "**Laid eggs**"
+    ],
+    [
+     "Thin despite eating, white stringy waste",
+     "**Internal parasites**"
+    ],
+    [
+     "Thin, curved spine, slow decline",
+     "**Chronic infection**"
+    ],
+    [
+     "Thin, sitting on the bottom, poor water",
+     "**Stress, not eating**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fancy and single-tail goldfish together"
+  },
+  {
+   "type": "p",
+   "text": "Common, comet and shubunkin goldfish swim fast and eat fast. Fancy goldfish, such as orandas, ryukins and telescopes, are slow and often have poor eyesight. In a mixed tank the fancy goldfish lose out at every meal and slowly become thin. Keep fancy goldfish only with other fancy goldfish, or feed them separately. The [goldfish types guide](/guides/goldfish-care/types/) explains which are which."
+  },
+  {
+   "type": "h2",
+   "text": "Other causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Spawning.** A female that has just laid hundreds of eggs looks thin for a few days.",
+    "**Internal parasites,** especially in goldfish from ponds.",
+    "**Chronic disease,** such as fish tuberculosis.",
+    "**Poor water,** which makes goldfish stop eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch a meal.** Does the thin goldfish get any food?",
+    "**Feed sinking food** so slow fish can eat from the bottom.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Look at the waste.** White, stringy waste suggests parasites; use a dewormer or medicated food.",
+    "**Separate a thin fancy goldfish** to feed it alone if needed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep fancy and single-tail goldfish apart.",
+    "Feed two small meals a day.",
+    "Quarantine new goldfish.",
+    "Keep the water clean. See [goldfish not eating](/fish-health/goldfish-not-eating)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "After spawning: a few days.",
+    "Competition: weight returns in two to four weeks once the fish eats.",
+    "Parasites: one to two weeks of treatment, then weeks to regain weight."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the goldfish keeps losing weight while eating, or has a curved spine or sores."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my goldfish thin?",
+     "a": "Often it is outcompeted at feeding or has internal parasites."
+    },
+    {
+     "q": "Can fancy goldfish live with comets?",
+     "a": "It is better not to. Comets eat faster and grow much larger."
+    },
+    {
+     "q": "Why is my female goldfish thin after spawning?",
+     "a": "She has just laid eggs. She will fill out again within days."
+    },
+    {
+     "q": "What should I feed a thin goldfish?",
+     "a": "Sinking pellets, gel food and frozen foods, in small portions."
+    },
+    {
+     "q": "Can goldfish get worms?",
+     "a": "Yes, especially goldfish from ponds."
+    },
+    {
+     "q": "How fast will my goldfish regain weight?",
+     "a": "Usually within a few weeks once it eats well."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish feeding guide",
+     "url": "/guides/goldfish-care/feeding/"
+    },
+    {
+     "label": "Goldfish types",
+     "url": "/guides/goldfish-care/types/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "molly-rapid-breathing",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Breathing Fast: Ammonia at High pH or Low Oxygen",
+ "meta_description": "Mollies breathe fast when ammonia rises, which is more toxic in their high-pH water, or when oxygen is low in a crowded tank. What to check and how to fix it.",
+ "intro": "Mollies breathing fast are usually reacting to the water. Their need for hard, alkaline water makes ammonia more dangerous for them than for soft-water fish, and their habit of filling a tank with fry makes crowding and low oxygen common. Very pregnant females may also breathe a little harder. Fast breathing across several mollies is almost always the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several mollies breathing fast",
+     "**Ammonia or nitrite**"
+    ],
+    [
+     "Breathing fast, crowded tank, warm water",
+     "**Low oxygen**"
+    ],
+    [
+     "One molly breathing fast, rubbing",
+     "**Gill parasites**"
+    ],
+    [
+     "Heavily pregnant female breathing a little harder",
+     "**Late pregnancy**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia at high pH"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia is more toxic at high pH. At **pH 8**, about ten times more of the ammonia in the water is in its toxic form than at pH 7. Mollies need pH 7.5–8.5, so a level of ammonia that a soft-water fish might tolerate can burn a molly's gills. In a molly tank, the only safe ammonia reading is zero."
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies breathe fast"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia** at high pH.",
+    "**Crowding.** Mollies breed fast.",
+    "**Warm water.**",
+    "**Gill parasites.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite.** Any ammonia matters.",
+    "**Change 30–50%** of the water, matched for pH and temperature.",
+    "**Add surface movement.**",
+    "**Rehome fry** if the tank is crowded.",
+    "**Look for rubbing** and white spots. See [molly rubbing](/fish-health/molly-rubbing)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Avoid overstocking.",
+    "Test ammonia weekly.",
+    "Add an air stone in warm weather.",
+    "Feed only what mollies eat in two minutes."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** mollies breathe fast at the surface, or are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Nitrite stops the blood carrying oxygen, so fish breathe fast even in well-aerated water, and the gills look brownish. It is common in new tanks. Mollies tolerate aquarium salt well, and salt at about **1–2 g per litre** blocks nitrite from entering the gills while you change water."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ammonia or nitrite: a day or two after the water is fixed.",
+    "Low oxygen: hours.",
+    "Gill parasites: one to two weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly breathing fast FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my mollies breathing fast?",
+     "a": "Usually ammonia, nitrite or low oxygen."
+    },
+    {
+     "q": "Is ammonia more dangerous for mollies?",
+     "a": "Yes, because of their high-pH water."
+    },
+    {
+     "q": "Do pregnant mollies breathe faster?",
+     "a": "Late in pregnancy, a little. Several mollies breathing fast points to the water."
+    },
+    {
+     "q": "Do mollies need an air pump?",
+     "a": "It helps in crowded or warm tanks."
+    },
+    {
+     "q": "Is fast breathing the same as gasping?",
+     "a": "No. See [molly gasping](/fish-health/molly-gasping)."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

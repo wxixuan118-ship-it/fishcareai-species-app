@@ -1,0 +1,168 @@
+{
+ "slug": "angelfish-missing-scales",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Missing Scales: Fights, Panic or Ulcers",
+ "meta_description": "Angelfish lose scales in fights, when panicking at lights-on, or from ulcers. How to tell injury from infection, help the patch heal and stop it happening.",
+ "intro": "Angelfish lose scales mainly in two ways: in fights, when rivals lock jaws and ram each other, and in panics, when a startled angel crashes into the glass or decor. Netting causes damage too. A clean bare patch heals; a patch that turns red and open may be an ulcer.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Bare patches on the sides, a pair has formed",
+     "**Fighting**"
+    ],
+    [
+     "Bare patch after lights came on suddenly",
+     "**Panic injury**"
+    ],
+    [
+     "Red, open sore",
+     "**Ulcer**"
+    ],
+    [
+     "Bare patches with rubbing",
+     "**Parasites**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fighting"
+  },
+  {
+   "type": "p",
+   "text": "Angels lock jaws and push, and they ram rivals with their mouths. Pairs defending a spawning site attack any angel that comes close. Scales come off during these fights. Rearrange the decor, add plants to break lines of sight, or move the pair to its own tank."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Separate fighters** if one angel is getting the worst of it.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Keep the temperature at 26–28 °C.**",
+    "**Watch the patch.** If it turns red and open, treat with an antibacterial.",
+    "**Turn on room lights before the tank light.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Give angels a tall tank with plants.",
+    "Move breeding pairs.",
+    "Use a container instead of a net.",
+    "Avoid sudden light changes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Small patches: two to four weeks.",
+    "Ulcers: four to eight weeks with treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** a bare patch turns into an open sore, or the angel stops eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Netting angelfish"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish have tall bodies and long fins that catch in net mesh. A thrashing angel loses scales and slime coat quickly. Guide the angel into a container or a large bag instead, or use two nets: one to guide, one to catch. Moving decor first gives the angel fewer places to crash into."
+  },
+  {
+   "type": "h2",
+   "text": "Ulcers"
+  },
+  {
+   "type": "p",
+   "text": "A red, open patch where scales were is an ulcer. Move the angel to a hospital tank, keep the water very clean and use an antibacterial. Angels heal slowly when stressed, so keep the hospital tank dim and quiet."
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do angelfish scales grow back?",
+     "a": "Yes, usually within weeks."
+    },
+    {
+     "q": "Why are my angelfish fighting?",
+     "a": "Usually a pair defending territory."
+    },
+    {
+     "q": "Why does my angelfish panic?",
+     "a": "Sudden light or movement. Turn room lights on first."
+    },
+    {
+     "q": "What is an ulcer?",
+     "a": "An open sore caused by bacteria. Treat it."
+    },
+    {
+     "q": "Should I separate fighting angels?",
+     "a": "If one is getting hurt, yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "slug": "betta-fish-missing-scales",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Missing Scales: Injury, Jumping or Infection",
+ "meta_description": "A betta missing scales has usually hurt itself on decor, the lid or a jump. Scales grow back. How to tell injury from infection and help the patch heal.",
+ "intro": "A patch of missing scales on a betta looks worrying, especially on a metallic or dragon scale betta where the gap stands out. In most cases it is an injury: bettas jump, dart into decor, and scrape themselves on rough ornaments or the heater. Scales grow back. The thing to watch is whether the bare patch stays clean or turns red, white or fuzzy, which would mean infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Injury or infection?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Small bare patch, clean, betta active",
+     "**Injury**"
+    ],
+    [
+     "Bare patch after the betta was found out of the water or on the lid",
+     "**Jumping injury**"
+    ],
+    [
+     "Bare patch turning red, white or fuzzy",
+     "**Infection** of the wound"
+    ],
+    [
+     "Scales lost with rubbing and clamped fins",
+     "**Parasites** such as velvet"
+    ],
+    [
+     "Scales raised rather than missing",
+     "**Dropsy**, not lost scales"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas lose scales"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Jumping.** Bettas jump, especially from tanks with no lid or a low water line.",
+    "**Rough decor.** Plastic plants, sharp rocks and ornaments with rough edges.",
+    "**Heaters.** Bettas rest against heaters and can burn or scrape themselves if there is no guard.",
+    "**Fights.** Two bettas, or a betta and a nippy tank mate.",
+    "**Rubbing.** Velvet and ich make bettas scrape against objects."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dragon scale bettas"
+  },
+  {
+   "type": "p",
+   "text": "Dragon scale bettas have thick, opaque, metallic scales. A lost scale leaves an obvious dark gap, which is normal after injury and fills in over a few weeks. Dragon scale bettas can also develop an overgrowth of the metallic layer, sometimes called dragon scale disease, that spreads over the eyes. That is a genetic issue, not missing scales."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find the cause.** Check the lid, the heater and the decor.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Keep the temperature at 26–27 °C** to support healing.",
+    "**Watch the patch daily.** Red, white or fuzzy edges mean infection; treat with an antibacterial or antifungal.",
+    "**Look for velvet** if the betta also rubs. See [betta rubbing](/fish-health/betta-fish-rubbing)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Use a lid and keep the water a few centimetres below it.",
+    "Choose silk or live plants.",
+    "Use a heater with a guard, or place it where the betta cannot rest against it.",
+    "Keep one male betta per tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A small patch: scales regrow in two to four weeks.",
+    "Larger areas: one to two months.",
+    "Regrown scales may look slightly different in color or shine."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the bare area turns red, white or fuzzy, or the scales stand out like a pinecone."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do betta scales grow back?",
+     "a": "Yes, usually within a few weeks."
+    },
+    {
+     "q": "Why is my betta missing scales?",
+     "a": "Usually injury from jumping, decor or the heater."
+    },
+    {
+     "q": "Can velvet make a betta lose scales?",
+     "a": "Velvet makes bettas rub, and rubbing can remove scales."
+    },
+    {
+     "q": "Is it dropsy?",
+     "a": "Dropsy raises scales; it does not remove them."
+    },
+    {
+     "q": "Should I use salt for missing scales?",
+     "a": "Clean water is usually enough. Salt can help a little."
+    },
+    {
+     "q": "Will regrown scales look the same?",
+     "a": "Often close, but sometimes lighter or a different shade."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Betta tank setup",
+     "url": "/guides/betta-fish-care/tank-setup/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

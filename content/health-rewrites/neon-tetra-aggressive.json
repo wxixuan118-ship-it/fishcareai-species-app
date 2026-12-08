@@ -1,0 +1,165 @@
+{
+ "slug": "neon-tetra-aggressive",
+ "updated": "2026-12-08",
+ "meta_title": "Aggressive Neon Tetras: Chasing and Nipping in Small Groups",
+ "meta_description": "Neon tetras are peaceful, but in small groups they chase and nip each other. Why it happens, how school size fixes it, and when it means stress or illness.",
+ "intro": "Neon tetras are among the most peaceful aquarium fish, so a neon chasing others stands out. Most of the time the cause is a school that is too small: with only a few fish, neons squabble and establish a pecking order. Chasing at feeding time is common too. In larger schools, the chasing spreads out and becomes harmless.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Short chases, no damage",
+     "**Normal sparring**"
+    ],
+    [
+     "Chasing in a group of three or four",
+     "**School too small**"
+    ],
+    [
+     "Chasing at feeding time",
+     "**Food competition**"
+    ],
+    [
+     "Nipping at a slow, long-finned fish",
+     "**Opportunistic nipping**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "School size"
+  },
+  {
+   "type": "p",
+   "text": "Neons are schooling fish. In groups of eight to ten or more, they spread out and settle. In groups of three or four, they are stressed and pick on each other. Adding more neons is usually the fix."
+  },
+  {
+   "type": "h2",
+   "text": "Why neons chase"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Small schools.**",
+    "**Food competition.**",
+    "**Stress** from bright, bare tanks.",
+    "**Breeding behaviour** in mature fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Increase the school** to eight to ten or more.",
+    "**Add plants** for cover.",
+    "**Feed in several places.**",
+    "**Watch long-finned tank mates** for nipping."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep a school of eight to ten or more.",
+    "Plant the tank.",
+    "Avoid long-finned tank mates if neons nip.",
+    "Feed enough."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** one neon is constantly targeted and has torn fins."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neons as victims"
+  },
+  {
+   "type": "p",
+   "text": "Neons are far more often the target of aggression than the cause. Large angelfish, cichlids and big barbs chase and eat them, and fin-nipping fish such as tiger barbs harass them. If your neons are hiding, pale and losing fins, look at the tank mates before blaming the neons. Good companions are other small, peaceful fish: rasboras, small tetras, corydoras and dwarf gouramis."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding chases"
+  },
+  {
+   "type": "p",
+   "text": "Mature neons sometimes chase each other in the morning, when males pursue females that are ready to spawn. Females look plumper from above. These chases are short and cause no damage. Neons scatter their eggs and eat them, so you rarely see fry in a community tank."
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive neon tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my neon tetras chasing each other?",
+     "a": "Usually because the school is too small."
+    },
+    {
+     "q": "How many neons should I keep?",
+     "a": "Eight to ten or more."
+    },
+    {
+     "q": "Do neon tetras nip fins?",
+     "a": "Rarely, but they may nip slow, long-finned fish."
+    },
+    {
+     "q": "Are neon tetras aggressive?",
+     "a": "Not usually."
+    },
+    {
+     "q": "Can neons live with bettas?",
+     "a": "Often, in a large tank, but watch for nipping."
+    },
+    {
+     "q": "Why are my neons chasing each other in the morning?",
+     "a": "Often breeding behaviour. It is brief and harmless."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Neon tetra tank size calculator",
+     "url": "/calculators/neon-tetra-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

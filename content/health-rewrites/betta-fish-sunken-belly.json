@@ -1,0 +1,174 @@
+{
+ "slug": "betta-fish-sunken-belly",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Sunken Belly: Not Eating, Parasites or Old Age",
+ "meta_description": "A betta with a sunken, hollow belly is not getting enough food, is carrying internal parasites, or is old. How to tell which and help a thin betta gain weight.",
+ "intro": "A healthy betta has a gently rounded belly after a meal and a flat one before it. A belly that curves inward, with the body looking pinched behind the head, means the betta is losing condition. In bettas the usual reasons are simple: it has not been eating, often because the water is cold or the food is wrong. Less often the cause is internal parasites, a chronic infection, or old age.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Thin, refusing food, tank under 24 °C",
+     "**Cold water**, so it is not eating"
+    ],
+    [
+     "Thin, eating normally, white stringy waste",
+     "**Internal parasites**"
+    ],
+    [
+     "New betta, very thin from the shop",
+     "**Underfed in the store**"
+    ],
+    [
+     "Slowly thinning, betta over three years old",
+     "**Old age**"
+    ],
+    [
+     "Thin, curved spine, sores, slow decline",
+     "**Chronic infection** such as fish TB"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas get thin"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Not eating.** Cold water, stress and food the betta does not like are the most common reasons. Some bettas refuse pellets they have not seen before.",
+    "**Underfeeding.** A betta stomach is small, but feeding once every few days is not enough.",
+    "**Internal parasites.** Worms and flagellates take nutrition and cause white, stringy waste.",
+    "**Age.** Bettas live about three to five years. Old bettas lose muscle along the back."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Shop bettas"
+  },
+  {
+   "type": "p",
+   "text": "Bettas sold in cups are often underfed for weeks. A new betta that looks thin usually fills out within a month in a warm, filtered tank with regular meals. Start with small amounts of a quality pellet and add frozen bloodworms or brine shrimp a few times a week. If it eats well but stays thin after a month, consider internal parasites."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature:** **26–27 °C**. A cold betta will not eat.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Feed two small meals a day,** two or three pellets each, plus frozen food a few times a week.",
+    "**Look at the waste.** White, stringy waste suggests internal parasites; a medicated food or a dewormer helps.",
+    "**If the betta will not eat at all,** see [betta not eating](/fish-health/betta-fish-not-eating)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Feed every day, in small portions.",
+    "Keep the tank heated and filtered.",
+    "Rotate pellets with frozen foods.",
+    "Quarantine new bettas before adding tank mates."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Underfeeding or cold: weight returns over two to four weeks.",
+    "Internal parasites: one to two weeks of treatment, then a few weeks to regain weight.",
+    "Old age: does not reverse."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the betta keeps losing weight while eating, has a curved spine, or develops sores."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my betta have a sunken belly?",
+     "a": "Usually it has not been eating enough. Check the temperature and the food."
+    },
+    {
+     "q": "How much should I feed my betta?",
+     "a": "Two or three pellets twice a day, plus frozen food a few times a week."
+    },
+    {
+     "q": "Can internal parasites make a betta thin?",
+     "a": "Yes, often with white, stringy waste."
+    },
+    {
+     "q": "How long can a betta go without food?",
+     "a": "A healthy adult can go a week or more, but regular meals keep it in condition."
+    },
+    {
+     "q": "Why is my new betta so thin?",
+     "a": "Shop bettas are often underfed. Most fill out in a few weeks."
+    },
+    {
+     "q": "Is a thin betta dying?",
+     "a": "Not necessarily. Many recover once they eat well."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Betta feeding guide",
+     "url": "/guides/betta-fish-care/feeding/"
+    },
+    {
+     "label": "Betta water temperature",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

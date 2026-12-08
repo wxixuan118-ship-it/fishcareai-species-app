@@ -1,0 +1,168 @@
+{
+ "slug": "molly-missing-scales",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Missing Scales: Males Chasing, Injury or Infection",
+ "meta_description": "Missing scales on a molly usually come from males chasing females, or from injury. When bare patches turn white or red, think infection. What to do.",
+ "intro": "Mollies lose scales mainly from physical damage. Male mollies chase females constantly, and females end up pushed into decor and nipped. Fights between males damage scales too. A clean bare patch heals; one that spreads, turns white or red, or looks fuzzy may be columnaris or another infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Female with bare patches, males chasing her",
+     "**Harassment**"
+    ],
+    [
+     "Male with bare patches, other males present",
+     "**Fighting**"
+    ],
+    [
+     "White, spreading patch",
+     "**Columnaris**"
+    ],
+    [
+     "Red, open sore",
+     "**Ulcer**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Harassment"
+  },
+  {
+   "type": "p",
+   "text": "Male mollies chase females constantly. With too few females, each one gets battered. Keep at least two or three females per male, add dense plants, and remove extra males. Heavily pregnant females especially need a break."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Balance the sexes.**",
+    "**Test the water:** ammonia and nitrite at 0, pH **7.5–8.5**.",
+    "**Add aquarium salt** at **2 g per litre** to support healing.",
+    "**Watch the patch.** If it turns white and spreads, treat for columnaris. See [molly fuzzy growth](/fish-health/molly-fuzzy-growth).",
+    "**Treat ulcers** with an antibacterial."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep two or three females per male.",
+    "Use dense plants.",
+    "Keep the water hard and clean.",
+    "Quarantine new mollies."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Small patches: two to four weeks.",
+    "Columnaris: one to two weeks of treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** bare patches spread, or several mollies are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ulcers in mollies"
+  },
+  {
+   "type": "p",
+   "text": "A bare patch that turns red and open is an ulcer, usually caused by bacteria such as Aeromonas. In mollies, ulcers are more common in soft or dirty water, because their skin and slime coat weaken. Move the molly to a hospital tank, add aquarium salt, keep the water very clean, and use an antibacterial."
+  },
+  {
+   "type": "h2",
+   "text": "Helping scales heal"
+  },
+  {
+   "type": "p",
+   "text": "Hard water, a little salt, a stable temperature around **26 °C** and a varied diet with plant foods all help scales regrow. Check the patch every day. A clean patch should slowly fill in over two to four weeks; one that spreads or changes color needs treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Molly missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do molly scales grow back?",
+     "a": "Yes, usually within weeks."
+    },
+    {
+     "q": "Why is my female molly missing scales?",
+     "a": "Usually harassment by males."
+    },
+    {
+     "q": "Can salt help mollies heal?",
+     "a": "Yes, mollies tolerate salt well."
+    },
+    {
+     "q": "How many females per male molly?",
+     "a": "Two or three."
+    },
+    {
+     "q": "Can columnaris cause missing scales?",
+     "a": "Yes."
+    },
+    {
+     "q": "Why do my mollies keep getting sores?",
+     "a": "Soft or dirty water and harassment are the usual reasons. Fix the water and balance the sexes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "slug": "guppy-missing-scales",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Missing Scales: Chasing, Injury or Infection",
+ "meta_description": "Missing scales on a guppy usually come from chasing or netting. When bare patches turn white, red or fuzzy, think infection. What to check and how to help.",
+ "intro": "Guppies have small, fine scales, so a missing patch is easy to overlook until it turns white or red. Most missing scales on guppies come from physical damage: males chasing females into decor, netting, or a scrape on rough ornaments. A bare patch that spreads, turns grey-white or fuzzy, or comes with wasting points to infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Female with bare patches, males chasing her",
+     "**Harassment**"
+    ],
+    [
+     "Small clean patch after netting",
+     "**Handling injury**"
+    ],
+    [
+     "Grey-white patch spreading",
+     "**Columnaris**"
+    ],
+    [
+     "Bare patches, sores, thin guppy",
+     "**Fish TB**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies lose scales"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Male harassment.** Males chase females constantly.",
+    "**Netting.**",
+    "**Rough decor.**",
+    "**Columnaris.**",
+    "**Fish TB** in mass-bred stock."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Harassed females"
+  },
+  {
+   "type": "p",
+   "text": "Male guppies chase females all day. With too few females, each one is chased constantly, pushed into decor and nipped. Keep two or three females per male, add dense plants, and consider a separate tank for heavily pregnant females."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Balance the sexes.**",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Watch the patch.** If it spreads or turns grey, treat for columnaris. See [guppy fuzzy growth](/fish-health/guppy-fuzzy-growth).",
+    "**Add aquarium salt** at about **1 g per litre** if tank mates tolerate it.",
+    "**Catch guppies with a cup** instead of a net when you can."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep two or three females per male.",
+    "Use dense plants.",
+    "Avoid rough decor.",
+    "Quarantine new guppies."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** bare patches spread, turn fuzzy, or several guppies are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Small patches: two to three weeks.",
+    "Columnaris: one to two weeks of treatment.",
+    "Fish TB: no recovery."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Signs of fish TB"
+  },
+  {
+   "type": "p",
+   "text": "Fish TB is common in mass-bred guppies. Look for slow wasting, a curved spine, sores and bulging eyes together. There is no reliable cure. Remove affected guppies and wear gloves if your hands have cuts."
+  },
+  {
+   "type": "h2",
+   "text": "Guppy missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do guppy scales grow back?",
+     "a": "Yes, usually within a few weeks."
+    },
+    {
+     "q": "Why is my female guppy missing scales?",
+     "a": "Usually harassment by males."
+    },
+    {
+     "q": "Can columnaris cause missing scales?",
+     "a": "Yes, it causes grey-white patches that can look like missing scales."
+    },
+    {
+     "q": "How many females per male guppy?",
+     "a": "Two or three."
+    },
+    {
+     "q": "Is it fish TB?",
+     "a": "Only if it comes with wasting, sores or a bent spine."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

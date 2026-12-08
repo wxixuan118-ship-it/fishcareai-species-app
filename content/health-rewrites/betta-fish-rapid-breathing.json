@@ -1,0 +1,167 @@
+{
+ "slug": "betta-fish-rapid-breathing",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Breathing Fast: Velvet, Ammonia or Heat",
+ "meta_description": "A betta with fast gill movement is usually reacting to ammonia, heat or velvet in the gills. How to tell normal breathing from trouble and what to check first.",
+ "intro": "Bettas breathe in two ways: through their gills like other fish, and by gulping air at the surface with their labyrinth organ. A betta whose gill covers are moving fast and wide, even while resting, is struggling. In bettas the most common causes are ammonia in a small tank, water that is too warm, and velvet, which often attacks the gills before it is visible on the body.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or fast?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Calm gill movement, occasional trip to the surface",
+     "**Normal**"
+    ],
+    [
+     "Gills moving fast for a few minutes after flaring or a chase",
+     "**Normal recovery**"
+    ],
+    [
+     "Fast gill movement while resting, gills held wide",
+     "**Stress or illness**"
+    ],
+    [
+     "Fast breathing, clamped fins, gold dust under a flashlight",
+     "**Velvet**"
+    ],
+    [
+     "Fast breathing in a small, unfiltered tank",
+     "**Ammonia or nitrite**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas breathe fast"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia and nitrite.** Burn the gills, so the betta breathes harder for less oxygen.",
+    "**Heat.** Above about **30 °C** bettas breathe faster; heaters can stick on.",
+    "**Velvet.** The parasite often settles on the gills first.",
+    "**Flaring.** A betta that flares for long periods tires itself out.",
+    "**Gill damage** after a past ammonia spike."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Velvet in the gills"
+  },
+  {
+   "type": "p",
+   "text": "Velvet is common in bettas, and the gills are often its first target. Before you see any gold dust on the body, the betta may breathe fast, clamp its fins and lose interest in food. Shine a flashlight across the betta in a dark room and look closely at the gill covers and the head. If you see a dull golden sheen, treat for velvet quickly. See [betta rubbing](/fish-health/betta-fish-rubbing)."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0. If not, change 50%.",
+    "**Check the temperature:** **26–28 °C**; turn down a heater that is too high.",
+    "**Look for velvet** with a flashlight.",
+    "**Cover the glass** if the betta flares constantly at its reflection.",
+    "**Lower the water level a little** so the betta can reach the surface easily."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep a betta in at least **20 L**, heated and filtered.",
+    "Test the water weekly.",
+    "Use a reliable heater with a thermostat.",
+    "Quarantine new fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the betta breathes fast for more than a day, stops eating, or you see gold dust."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: a day or two.",
+    "Heat: hours.",
+    "Velvet: one to two weeks of treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta breathing fast FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my betta breathing so fast?",
+     "a": "Usually ammonia, heat or velvet."
+    },
+    {
+     "q": "Is it normal for a betta to breathe fast after flaring?",
+     "a": "Yes, for a few minutes."
+    },
+    {
+     "q": "Can a betta breathe fast because of temperature?",
+     "a": "Yes, water above about 30 °C makes bettas breathe faster."
+    },
+    {
+     "q": "Is fast breathing the same as gasping?",
+     "a": "No. Gasping is at the surface. See [betta gasping](/fish-health/betta-fish-gasping)."
+    },
+    {
+     "q": "Can velvet affect the gills?",
+     "a": "Yes, often first."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Betta water temperature",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

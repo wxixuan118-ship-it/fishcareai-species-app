@@ -1,0 +1,166 @@
+{
+ "slug": "molly-sunken-belly",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Sunken Belly: Worms, Diet or After Giving Birth",
+ "meta_description": "A molly with a hollow belly may have just given birth, lack plant food, or carry worms. How to tell which, what to feed, and when wasting is serious.",
+ "intro": "Female mollies look suddenly thin after giving birth, and that is normal. A molly that thins slowly over weeks is a different matter. In mollies, wasting usually comes from worms, a diet without enough plant matter, or chronic infection. Harassed females can also lose weight, because they spend their days avoiding males rather than eating.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Female thin after giving birth",
+     "**Normal after birth**"
+    ],
+    [
+     "Thin, red threads from the vent",
+     "**Camallanus worms**"
+    ],
+    [
+     "Thin, chased constantly by males",
+     "**Harassment**"
+    ],
+    [
+     "Thin, curved spine, slow decline",
+     "**Chronic infection**"
+    ],
+    [
+     "Thin, eating only protein flakes",
+     "**Poor diet**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mollies need plant food"
+  },
+  {
+   "type": "p",
+   "text": "Mollies graze on algae and plant matter all day in the wild. A diet of protein flakes alone leaves them thin and in poor condition. Add spirulina flakes, algae wafers and blanched spinach or zucchini. Mollies also pick at algae on the glass and decor, so a little algae in the tank is good for them."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether the female has just given birth.**",
+    "**Look at the vent** for red threads.",
+    "**Test the water:** ammonia and nitrite at 0, pH **7.5–8.5**.",
+    "**Add plant foods** to the diet.",
+    "**Keep two or three females per male** to reduce harassment.",
+    "**Deworm the tank** if you see worms."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Feed a varied diet with plant matter.",
+    "Quarantine new mollies.",
+    "Balance the sexes.",
+    "Keep the water hard and clean."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several mollies are wasting, or mollies are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Harassed females"
+  },
+  {
+   "type": "p",
+   "text": "A female molly chased all day by males spends her energy escaping, not eating. She becomes thin, hides, and may lose scales. Balance the sexes, add dense plants, and give a harassed female a few days alone to feed and recover."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "After birth: a few days.",
+    "Diet: two to four weeks.",
+    "Worms: one to two weeks of treatment, then weeks to regain weight."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my molly thin?",
+     "a": "After giving birth, from worms, or from a diet lacking plant food."
+    },
+    {
+     "q": "What should I feed mollies?",
+     "a": "Flakes plus spirulina, algae wafers and blanched vegetables."
+    },
+    {
+     "q": "Is a thin molly after birth normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can male mollies make females thin?",
+     "a": "Constant chasing can stop females eating properly."
+    },
+    {
+     "q": "How do I treat worms in mollies?",
+     "a": "Levamisole or flubendazole, repeated after two to three weeks."
+    },
+    {
+     "q": "How long does a thin molly take to gain weight?",
+     "a": "Usually a few weeks once the cause is fixed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "slug": "neon-tetra-missing-scales",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Missing Scales: Netting, Injury or Infection",
+ "meta_description": "Missing scales on a neon tetra usually come from netting or a scrape. A spreading white patch may be columnaris. What to check and how to help it heal.",
+ "intro": "Neon tetras are small and delicate, and their scales come off easily, especially during netting. A clean bare patch on an otherwise active neon usually heals on its own. A patch that spreads, turns white, or comes with frayed fins may be columnaris, which needs treatment quickly.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Clean patch after netting or a move",
+     "**Handling injury**"
+    ],
+    [
+     "White patch spreading, frayed fins",
+     "**Columnaris**"
+    ],
+    [
+     "Pale patch under the skin, not missing scales",
+     "**Neon tetra disease**"
+    ],
+    [
+     "Bare patches with rubbing",
+     "**Parasites**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Netting neons"
+  },
+  {
+   "type": "p",
+   "text": "Neons are easily injured by nets. The net scrapes scales and slime coat, and stressed neons thrash. Catch them with a cup or a fine, soft net, guiding them gently. When buying, ask the shop to bag them carefully, and acclimate slowly."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Keep the water clean and stable** while the patch heals.",
+    "**Watch for spreading white patches** and treat for columnaris if they appear. See [neon tetra fuzzy growth](/fish-health/neon-tetra-fuzzy-growth).",
+    "**Look for rubbing** and white spots."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Use a cup or soft net.",
+    "Avoid rough decor.",
+    "Quarantine new neons.",
+    "Keep calm tank mates."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Small patches: two to three weeks.",
+    "Columnaris: one to two weeks of treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** white patches spread quickly, or several neons are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Shipping and acclimation"
+  },
+  {
+   "type": "p",
+   "text": "Many neons arrive with small scrapes from shipping and netting. Acclimate them slowly: float the bag to match temperature, add small amounts of tank water over half an hour, then net the neons gently into the tank, leaving the shop water behind. Keep the lights off for the rest of the day. Watch new neons for a week; clean scrapes heal, but a patch that turns white needs treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do neon scales grow back?",
+     "a": "Yes, within a few weeks."
+    },
+    {
+     "q": "Why is my neon missing scales?",
+     "a": "Usually from netting or a scrape."
+    },
+    {
+     "q": "Can columnaris cause missing scales?",
+     "a": "Yes. It causes spreading white patches."
+    },
+    {
+     "q": "Is it neon tetra disease?",
+     "a": "Neon tetra disease causes pale patches under the skin, not missing scales."
+    },
+    {
+     "q": "How do I catch neons safely?",
+     "a": "Use a cup or a soft, fine net."
+    },
+    {
+     "q": "Are missing scales on new neons normal?",
+     "a": "Small scrapes from shipping are common and usually heal within a couple of weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

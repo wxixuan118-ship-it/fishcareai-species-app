@@ -1,0 +1,169 @@
+{
+ "slug": "neon-tetra-rapid-breathing",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Breathing Fast: New Tank, Ich or Heat",
+ "meta_description": "Neon tetras breathe fast when the water is new, warm or polluted, or when ich or flukes reach the gills. How to judge breathing in a tiny fish and what to do.",
+ "intro": "Small fish breathe faster than large ones, so a neon tetra's gills always move quickly. What matters is change: a neon whose gill covers flare wide, that hangs near the surface or the filter outlet, or that breathes harder than the rest of the school, is struggling. In neons, the usual causes are ammonia or nitrite in a new tank, water that is too warm, and gill parasites.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Whole school breathing hard, new tank",
+     "**Ammonia or nitrite**"
+    ],
+    [
+     "Breathing hard, white spots",
+     "**Ich**"
+    ],
+    [
+     "Breathing hard, water above 27 °C",
+     "**Heat**"
+    ],
+    [
+     "One neon breathing hard, pale, alone",
+     "**Illness**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Judging breathing in a small fish"
+  },
+  {
+   "type": "p",
+   "text": "Compare the neon with its school. If most neons breathe calmly and one breathes hard, that fish has a problem. If the whole school breathes hard, look at the water. Neons hanging near the filter outlet or the surface, where oxygen is highest, are telling you that oxygen or the gills are the problem."
+  },
+  {
+   "type": "h2",
+   "text": "Why neons breathe fast"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New tanks.** Ammonia and nitrite.",
+    "**Heat.** Neons do best at **22–24 °C**; warm water holds less oxygen.",
+    "**Ich** in the gills, often before spots appear on the body.",
+    "**pH swings.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Add surface movement** or an air stone.",
+    "**Check the temperature.**",
+    "**Look for white spots.** See [neon tetra rubbing](/fish-health/neon-tetra-rubbing).",
+    "**Change small amounts of water** to avoid pH swings."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Add neons only to a cycled tank.",
+    "Keep the temperature steady.",
+    "Quarantine new neons.",
+    "Avoid overstocking."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the whole school breathes hard, or neons are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ich in the gills"
+  },
+  {
+   "type": "p",
+   "text": "Ich can settle on the gills before spots appear on the body. Neons with gill ich breathe fast, rub and hang near the filter. Raise the temperature gradually to **27–28 °C** and treat for ich, following the label for tetras."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: a day or two.",
+    "Ich: one to two weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra breathing fast FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my neon tetras breathing fast?",
+     "a": "Usually ammonia, nitrite, heat or ich."
+    },
+    {
+     "q": "Is fast breathing normal for neons?",
+     "a": "Small fish breathe fast, but not with flared gills."
+    },
+    {
+     "q": "What temperature do neons need?",
+     "a": "22–24 °C."
+    },
+    {
+     "q": "Can ich affect the gills?",
+     "a": "Yes, sometimes before spots appear."
+    },
+    {
+     "q": "Is fast breathing the same as gasping?",
+     "a": "No. See [neon tetra gasping](/fish-health/neon-tetra-gasping)."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

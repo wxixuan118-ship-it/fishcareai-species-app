@@ -1,0 +1,165 @@
+{
+ "slug": "guppy-aggressive",
+ "updated": "2026-12-08",
+ "meta_title": "Aggressive Guppies: Males Chasing Females and Nipping",
+ "meta_description": "Guppies are peaceful, but males chase females constantly and sometimes nip each other. How to balance the sexes, protect females and fry, and calm the tank.",
+ "intro": "Guppies are peaceful community fish, so aggression in a guppy tank usually has one source: males. Male guppies spend most of their day chasing females to mate, and they display and nip at each other. A tank with too many males and too few females becomes a constant chase, and the females suffer.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Males following females everywhere",
+     "**Mating behaviour**"
+    ],
+    [
+     "Males nipping each other's tails",
+     "**Rivalry**"
+    ],
+    [
+     "Females hiding, thin, torn fins",
+     "**Harassment**"
+    ],
+    [
+     "Adults eating fry",
+     "**Normal predation**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The male to female ratio"
+  },
+  {
+   "type": "p",
+   "text": "Keep at least two or three females per male. That spreads the attention so no female is chased all day. If you want only colorful fish without breeding, keep males only: all-male groups are usually peaceful, though males still display at each other. Avoid tanks with one female and several males."
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies chase"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Mating.** Males are almost always trying to mate.",
+    "**Rivalry.** Males display and nip each other.",
+    "**Crowding.** Guppies breed fast and fill a tank.",
+    "**Fry.** Adults eat their fry."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Balance the sexes:** two or three females per male, or males only.",
+    "**Add dense plants** so females and fry can escape.",
+    "**Separate a harassed female** for a few days.",
+    "**Rehome extra males.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Plan the ratio before buying.",
+    "Use floating plants for fry.",
+    "Avoid overcrowding.",
+    "Rehome young fish regularly."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** females are thin, hiding constantly, or have torn fins."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppies with other fish"
+  },
+  {
+   "type": "p",
+   "text": "Guppies rarely bully other species, but they are often bullied. Bettas attack male guppies because their long, colorful tails look like a rival. Tiger barbs and serpae tetras nip their tails. Male guppies also chase females of related livebearers, and they cross readily with Endler's livebearers, so keep the two apart if you want pure strains."
+  },
+  {
+   "type": "h2",
+   "text": "Protecting fry"
+  },
+  {
+   "type": "p",
+   "text": "Adult guppies eat their fry, so in a community tank only a few survive. Dense floating plants such as hornwort, water sprite or guppy grass give fry places to hide. Breeding boxes save fry but stress many females. A separate grow-out tank, even a small one with a sponge filter, is the kindest option if you want to raise every brood."
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive guppy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my male guppies chasing the females?",
+     "a": "They are trying to mate. It is normal, but needs enough females."
+    },
+    {
+     "q": "How many females per male guppy?",
+     "a": "Two or three."
+    },
+    {
+     "q": "Can I keep only male guppies?",
+     "a": "Yes. All-male groups are usually peaceful."
+    },
+    {
+     "q": "Why do guppies eat their fry?",
+     "a": "Adults eat anything small. Provide plants for fry."
+    },
+    {
+     "q": "Do male guppies fight?",
+     "a": "They display and sometimes nip."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Guppy tank size calculator",
+     "url": "/calculators/guppy-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "slug": "goldfish-aggressive",
+ "updated": "2026-12-08",
+ "meta_title": "Aggressive Goldfish: Spawning Chases, Bullying or Hunger",
+ "meta_description": "Goldfish are usually peaceful. Chasing is often spawning, and bullying happens when fast and fancy goldfish share a tank. When to worry and what to do.",
+ "intro": "Goldfish are among the most peaceful pet fish, so a goldfish that seems aggressive is usually doing something else. The most common reason is spawning: males chase females relentlessly in spring. Food competition, crowding and mixing fast single-tail goldfish with slow fancy ones also cause bullying. And goldfish eat anything that fits in their mouth, including small fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Males chasing a female, nudging her belly, in spring",
+     "**Spawning**"
+    ],
+    [
+     "Fast goldfish chasing slow fancy goldfish",
+     "**Bullying**"
+    ],
+    [
+     "Nipping at feeding time",
+     "**Food competition**"
+    ],
+    [
+     "Small fish disappearing",
+     "**Predation**"
+    ],
+    [
+     "Pecking at a sick goldfish",
+     "**Picking on a weak fish**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spawning chases"
+  },
+  {
+   "type": "p",
+   "text": "Male goldfish chase females for hours, pushing against their sides and belly to make them release eggs. Males have white breeding tubercles on the gill covers and pectoral fins. Females can be battered, losing scales and fin tissue. If a female is exhausted, separate her for a few days. Spawning often follows a large water change or warming water in spring."
+  },
+  {
+   "type": "h2",
+   "text": "Mixing goldfish types"
+  },
+  {
+   "type": "p",
+   "text": "Common, comet and shubunkin goldfish grow large and fast. Fancy goldfish are slow and often have poor eyesight. Mixed together, the fancy goldfish lose out at feeding and get bumped around. Keep fancy goldfish with other fancy goldfish."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Identify the cause:** spawning, bullying or food.",
+    "**Separate a battered female.**",
+    "**Feed in several places** so all goldfish get food.",
+    "**Give goldfish more space:** at least **75 L** for one fancy goldfish, more for each additional fish.",
+    "**Remove a sick goldfish** being picked on."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep fancy and single-tail goldfish apart.",
+    "Do not keep small fish with goldfish.",
+    "Avoid overcrowding.",
+    "Feed enough, twice a day."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** a goldfish is badly injured, or one fish keeps being singled out."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish and other species"
+  },
+  {
+   "type": "p",
+   "text": "Goldfish should not share a tank with tropical fish. Besides the temperature difference, goldfish eat small fish, and some fish harm goldfish: plecos and Chinese algae eaters may latch onto a goldfish's side at night and feed on its slime coat, leaving sores. If you see round marks on a goldfish, check its tank mates."
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive goldfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my goldfish chasing the others?",
+     "a": "Usually spawning."
+    },
+    {
+     "q": "Are goldfish aggressive?",
+     "a": "Not usually. Chasing is mostly spawning or competition."
+    },
+    {
+     "q": "Can goldfish eat other fish?",
+     "a": "Yes, anything small enough to fit in their mouth."
+    },
+    {
+     "q": "Why is my goldfish pecking at another one?",
+     "a": "Goldfish pick at weak or sick fish. Check the target fish."
+    },
+    {
+     "q": "Can fancy goldfish live with comets?",
+     "a": "It is better not to."
+    },
+    {
+     "q": "Why is my goldfish nipping at the others?",
+     "a": "Usually competition for food, or picking at a weak fish. Feed enough and check the fish being picked on."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish behaviour",
+     "url": "/guides/goldfish-care/behaviour/"
+    },
+    {
+     "label": "Goldfish breeding",
+     "url": "/guides/goldfish-care/breeding/"
+    },
+    {
+     "label": "Goldfish types",
+     "url": "/guides/goldfish-care/types/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

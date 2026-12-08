@@ -1,0 +1,174 @@
+{
+ "slug": "angelfish-rapid-breathing",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Breathing Fast: Gill Flukes, Water or Heat",
+ "meta_description": "An angelfish breathing fast, sometimes with one gill held open, usually has gill flukes. Poor water and heat cause it too. What to check and how to treat.",
+ "intro": "Fast breathing is one of the most common angelfish complaints, and one cause stands out: gill flukes. These tiny worms attach to the gills and irritate them, so the angel breathes fast and often holds one gill cover partly closed or open. Poor water and heat cause fast breathing too, and usually affect every fish in the tank rather than one angel.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One angel breathing fast, one gill held open, rubbing",
+     "**Gill flukes**"
+    ],
+    [
+     "All fish breathing fast",
+     "**Water or oxygen**"
+    ],
+    [
+     "Breathing fast, water above 30 °C",
+     "**Heat**"
+    ],
+    [
+     "Breathing fast after a move",
+     "**Stress**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes in angelfish"
+  },
+  {
+   "type": "p",
+   "text": "Gill flukes are among the most common parasites in angelfish. They spread easily between angels and arrive with new fish. Signs include fast breathing, one gill held open or closed, rubbing, and a pale, flared gill. Praziquantel treats them, usually in two doses about a week apart. See [angelfish rubbing](/fish-health/angelfish-rubbing)."
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish breathe fast"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Gill flukes.**",
+    "**Poor water,** especially ammonia and nitrite.",
+    "**Heat.** Angels do best at **26–28 °C**.",
+    "**Low oxygen** in tanks without surface movement."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Add gentle surface movement.**",
+    "**Check the temperature.**",
+    "**Treat flukes with praziquantel** if one angel breathes fast and rubs.",
+    "**Quarantine new angels.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new angels with praziquantel.",
+    "Keep the water clean.",
+    "Avoid overheating.",
+    "Add surface movement."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the angel stops eating, or several angels breathe fast."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oxygen in angelfish tanks"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish prefer calm water, so many keepers turn the flow down. That can leave the surface still and the water low in oxygen, especially at **28 °C**, where water holds less. Plants use oxygen at night too. A spray bar aimed along the surface or a gentle air stone keeps oxygen up without strong current."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: a day or two.",
+    "Gill flukes: one to two weeks.",
+    "Heat: hours after the temperature drops."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish breathing fast FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish breathing fast?",
+     "a": "Usually gill flukes, poor water or heat."
+    },
+    {
+     "q": "Why does my angelfish keep one gill closed?",
+     "a": "Often gill flukes."
+    },
+    {
+     "q": "What treats gill flukes?",
+     "a": "Praziquantel, usually two doses a week apart."
+    },
+    {
+     "q": "What temperature do angelfish need?",
+     "a": "26–28 °C."
+    },
+    {
+     "q": "Is fast breathing the same as gasping?",
+     "a": "No. See [angelfish gasping](/fish-health/angelfish-gasping)."
+    },
+    {
+     "q": "Do angelfish breathe faster at night?",
+     "a": "If oxygen drops at night, they may. Add surface movement."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

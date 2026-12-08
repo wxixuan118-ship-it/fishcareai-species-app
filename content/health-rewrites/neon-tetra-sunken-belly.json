@@ -1,0 +1,164 @@
+{
+ "slug": "neon-tetra-sunken-belly",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Sunken Belly: Wasting, Neon Disease or Hunger",
+ "meta_description": "A neon tetra with a hollow belly may be hungry, outcompeted, or wasting from neon tetra disease or fish TB. How to tell which and protect the rest of the group.",
+ "intro": "Neon tetras are small and slim anyway, so a sunken belly can be hard to judge. Compare the thin neon with the rest of the school. If it is clearly thinner, with a hollow belly and a pinched look behind the head, it is losing condition. In neons, that usually means it is not getting food, or it has a wasting disease such as neon tetra disease or fish TB.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One neon thin, the rest round, larger fish in the tank",
+     "**Outcompeted at feeding**"
+    ],
+    [
+     "Thin, pale patch, curved spine",
+     "**Neon tetra disease**"
+    ],
+    [
+     "Thin, curved spine, sores, slow decline",
+     "**Fish TB**"
+    ],
+    [
+     "Whole school thin",
+     "**Underfeeding or food too large**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Food for neons"
+  },
+  {
+   "type": "p",
+   "text": "Neons have tiny mouths. Large flakes and pellets are hard for them to eat, and larger tank mates take the food first. Crush flakes, use micro pellets, and add frozen or live baby brine shrimp, daphnia or cyclops. Feed small amounts twice a day and watch that the neons get their share."
+  },
+  {
+   "type": "h2",
+   "text": "Wasting diseases"
+  },
+  {
+   "type": "p",
+   "text": "Neon tetra disease and fish TB both cause slow wasting. Neon tetra disease starts with a pale patch under the skin, usually near the dorsal fin; fish TB causes a bent spine and sores. Neither has a reliable cure. Remove affected neons quickly, because others catch both by eating dead fish."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch a meal.** Do the neons get food?",
+    "**Feed smaller food,** twice a day.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Look for pale patches and bent spines.**",
+    "**Remove wasting neons** to protect the school."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Feed small, varied food.",
+    "Avoid large, fast tank mates.",
+    "Quarantine new neons for two weeks.",
+    "Remove dead fish quickly."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several neons are wasting, or neons are dying one after another."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a thin neon"
+  },
+  {
+   "type": "p",
+   "text": "A thin neon may need a few days in a small hospital tank where it does not compete with others. Offer baby brine shrimp or crushed flakes several times a day in tiny amounts. If it eats well but stays thin, consider a wasting disease."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Food: two to four weeks.",
+    "Wasting disease: does not recover."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my neon tetra thin?",
+     "a": "Usually it is not getting food, or it has a wasting disease."
+    },
+    {
+     "q": "What should I feed neon tetras?",
+     "a": "Crushed flakes, micro pellets and baby brine shrimp or daphnia."
+    },
+    {
+     "q": "Is neon tetra disease curable?",
+     "a": "No. Remove affected fish."
+    },
+    {
+     "q": "Can a thin neon recover?",
+     "a": "If the cause is food, yes."
+    },
+    {
+     "q": "How often should I feed neons?",
+     "a": "Small amounts twice a day."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Neon tetra tank size calculator",
+     "url": "/calculators/neon-tetra-tank-size/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}
