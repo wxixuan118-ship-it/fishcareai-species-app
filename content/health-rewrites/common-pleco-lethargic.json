@@ -1,0 +1,125 @@
+{
+ "slug": "common-pleco-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Common Pleco: Resting by Day or Truly Unwell?",
+ "meta_description": "Common plecos rest all day and feed at night, so stillness is normal. A pleco that stops coming out to feed after dark is the real warning. What to check.",
+ "intro": "Plecos are nocturnal. A healthy common pleco can sit in the same spot on the glass or under a piece of wood for the whole day, barely moving. That is not lethargy. The time to worry is when it stays still at night too, stops coming out at feeding time, or rests somewhere unusual, such as the open floor or high on the glass.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or not?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Normal?"
+   ],
+   "rows": [
+    [
+     "Still in a cave or on wood all day, active at night",
+     "Yes"
+    ],
+    [
+     "Rests on the glass with fins folded",
+     "Yes"
+    ],
+    [
+     "Does not come out to eat after dark",
+     "No"
+    ],
+    [
+     "Lies on the open floor, upside down or on its side",
+     "No"
+    ],
+    [
+     "Rests high on the glass, gills working fast",
+     "No; see [gasping pleco](/fish-health/common-pleco-gasping)"
+    ],
+    [
+     "Pale, sunken belly, staying still",
+     "No; see [sunken belly](/fish-health/common-pleco-sunken-belly)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Check it at night"
+  },
+  {
+   "type": "p",
+   "text": "Turn the tank light off, wait half an hour, then look with a torch or a dim room light. A healthy pleco will be moving along the glass, wood and floor, grazing. Drop a wafer and see whether it finds it. A pleco that stays put through the night, or ignores food, is unwell."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate, pH and temperature.** The pleco's range is **72–82 °F (22–28 °C)** and **pH 6.5–7.5**.",
+    "**Change 30% of the water** if anything is off.",
+    "**Check the belly** when it clings to the glass.",
+    "**Look at the gills, fins and skin** for red streaks, white patches or fuzz.",
+    "**Offer a favourite food** after dark, such as courgette or a spirulina wafer."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Older plecos"
+  },
+  {
+   "type": "p",
+   "text": "Common plecos live **15 years or more**. Older fish slow down, but they still come out to feed at night. A sudden change in an older pleco usually has a cause, often the water, rather than age alone."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my pleco not move during the day?",
+     "a": "It is nocturnal. Resting all day is normal."
+    },
+    {
+     "q": "How do I know if my pleco is sick?",
+     "a": "It stops coming out to feed at night, rests in unusual places or has a sunken belly."
+    },
+    {
+     "q": "Is my pleco dead or sleeping?",
+     "a": "Sleeping plecos still cling to surfaces and breathe steadily. A pleco on its back or side is in trouble."
+    },
+    {
+     "q": "Do plecos sleep?",
+     "a": "They rest in a sleep-like state during the day, usually under wood or in caves."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

@@ -39,6 +39,7 @@ SPECIES_NAMES = {
     'molly': ['mollies', 'molly'],
     'oscar': ['oscars', 'oscar'],
     'platy': ['platies', 'platy', 'platys'],
+    'common-pleco': ['common plecos', 'common pleco', 'plecos', 'pleco'],
 }
 
 

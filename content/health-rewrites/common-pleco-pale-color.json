@@ -1,0 +1,133 @@
+{
+ "slug": "common-pleco-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Turning Pale or White: Stress, Light or Water?",
+ "meta_description": "Plecos fade when stressed, after a move, on pale sand or in bad water. White blotches on the skin are different and point to infection. How to tell.",
+ "intro": "Plecos are colour-changers. A common pleco can go from dark chocolate to pale tan within minutes, depending on its mood, the light and what it is sitting on. So a pale pleco is not automatically a sick one. Paleness that lasts for days, or white blotches rather than an even fade, is a different story.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why a pleco goes pale"
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Just after being moved or netted",
+     "Handling stress; colour returns in a day or two"
+    ],
+    [
+     "Sitting on pale sand or a white background",
+     "Camouflage"
+    ],
+    [
+     "Lights just switched on",
+     "Night colour; it darkens within half an hour"
+    ],
+    [
+     "Pale and breathing fast",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "Pale with a sunken belly",
+     "Hunger; see [sunken belly](/fish-health/common-pleco-sunken-belly)"
+    ],
+    [
+     "Patchy white areas, not an even fade",
+     "Infection or slime coat damage"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to check"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for a day.** Many pale plecos are back to normal colour by the next evening.",
+    "**Test ammonia, nitrite and nitrate,** and check that the temperature is in the **72–82 °F** range.",
+    "**Add aeration** if it is breathing fast.",
+    "**Check the belly** for signs of hunger.",
+    "**Look closely at the pale areas.** An even fade is a colour change; raised, fuzzy or sharp-edged white patches are not."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White patches"
+  },
+  {
+   "type": "p",
+   "text": "White, rough or fuzzy patches on a pleco's skin can be fungus, columnaris or slime coat damage. See [fuzzy growth on a pleco](/fish-health/common-pleco-fuzzy-growth) and [mucus coating](/fish-health/common-pleco-mucus-coating). Treat in a hospital tank, and remember that plecos are sensitive to many medicines: half doses, strong aeration and salt no stronger than **0.5 g/L**."
+  },
+  {
+   "type": "h2",
+   "text": "Matching the substrate"
+  },
+  {
+   "type": "p",
+   "text": "A pleco on white sand or a light-coloured tank floor often stays pale for as long as it sits there, then darkens again on wood or dark gravel. If your pleco is pale on light sand but otherwise eats, grazes and breathes normally, it is matching its background."
+  },
+  {
+   "type": "h2",
+   "text": "New plecos"
+  },
+  {
+   "type": "p",
+   "text": "A pleco usually arrives pale from the shop and stays that way until it has settled and found a cave. Give it a hiding place and keep the lights off for the first evening. Most colour up within a week."
+  },
+  {
+   "type": "h2",
+   "text": "Pale pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pleco turning white?",
+     "a": "Usually stress, light or a pale substrate. White patches, rather than an even fade, may be infection."
+    },
+    {
+     "q": "Do plecos change colour at night?",
+     "a": "Yes. They are often paler when the lights first come on."
+    },
+    {
+     "q": "Is a pale pleco sick?",
+     "a": "Not necessarily. Check the water and watch whether colour returns within a day or two."
+    },
+    {
+     "q": "Why did my new pleco lose its colour?",
+     "a": "Stress from the move. It should darken again once settled."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

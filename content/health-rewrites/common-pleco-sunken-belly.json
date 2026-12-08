@@ -1,0 +1,123 @@
+{
+ "slug": "common-pleco-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco With a Sunken Belly: Starving on Algae?",
+ "meta_description": "A hollow belly is the clearest sign a pleco is underfed. Algae alone rarely feeds a common pleco. How to check, what to feed and when parasites are to blame.",
+ "intro": "Check a pleco's belly when it clings to the front glass. A healthy one is flat or slightly rounded. A sunken pleco has a belly that curves inwards behind the head, with the outline of the body cavity showing. It is the most reliable early warning that the fish is not getting enough food, and in common plecos the reason is usually simple: it was bought to eat algae and nobody fed it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why plecos starve"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Fed nothing but the algae in the tank",
+     "A growing common pleco eats far more than a tank produces"
+    ],
+    [
+     "Food goes in during the day",
+     "Faster fish take it before the pleco comes out at night"
+    ],
+    [
+     "Only flakes",
+     "They rarely reach the bottom"
+    ],
+    [
+     "Eats, but still thin; stringy droppings",
+     "Internal parasites"
+    ],
+    [
+     "Thin and the tank is far too small",
+     "Stress and high nitrate"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to feed"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Algae or spirulina wafers** every night, dropped after the lights go out.",
+    "**Blanched vegetables** three or four times a week: courgette, cucumber, shelled peas, sweet potato. Weigh them down and remove leftovers next morning.",
+    "**Some protein** two or three times a week: sinking pellets, shrimp or bloodworm.",
+    "**Driftwood** to rasp, which many plecos graze on constantly."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A large pleco eats a lot. Start with one wafer per few inches of fish and adjust until the belly fills out but no food is left by morning."
+  },
+  {
+   "type": "h2",
+   "text": "When it is not just hunger"
+  },
+  {
+   "type": "p",
+   "text": "If the pleco eats well for two or three weeks and stays hollow, internal parasites are likely. Signs include white, stringy droppings and weight loss despite feeding. Metronidazole mixed into food treats flagellates; dewormers such as praziquantel treat flatworms. Plecos are sensitive to some medicines, so use a product labelled safe for catfish and dose carefully."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A starving pleco may start sucking the slime off other fish at night. If tank mates show pale, raw patches, the pleco is hungry."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pleco's stomach sunken?",
+     "a": "Almost always underfeeding. Algae alone is not enough for a common pleco."
+    },
+    {
+     "q": "How often should I feed a common pleco?",
+     "a": "Every night, after the lights go out, with vegetables several times a week."
+    },
+    {
+     "q": "Can a pleco recover from starvation?",
+     "a": "Yes, if it still eats. The belly should fill out in a few weeks."
+    },
+    {
+     "q": "What do plecos eat besides algae?",
+     "a": "Algae wafers, vegetables such as courgette and peas, and some protein."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

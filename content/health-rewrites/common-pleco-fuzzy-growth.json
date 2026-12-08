@@ -1,0 +1,128 @@
+{
+ "slug": "common-pleco-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Growth on a Common Pleco: Fungus or Columnaris?",
+ "meta_description": "White fuzz on a pleco is usually fungus on a scrape or columnaris. Fuzz on driftwood is harmless biofilm. How to tell them apart and treat a sensitive catfish.",
+ "intro": "Before treating a pleco for fuzzy growth, check where the fuzz actually is. New driftwood often grows a white, cotton-like biofilm in its first weeks, and plecos happily graze it. That is not on the fish and is harmless. Fuzz on the pleco itself usually means fungus on a wound, or columnaris.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Telling them apart"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Fungus",
+    "Columnaris"
+   ],
+   "rows": [
+    [
+     "Look",
+     "Fluffy, cotton-like tufts",
+     "Flat white or grey patches, sometimes with a yellowish edge"
+    ],
+    [
+     "Speed",
+     "Grows over days",
+     "Spreads in hours to a day"
+    ],
+    [
+     "Where",
+     "On scrapes, burns or damaged fins",
+     "Mouth, fins and back; often several fish at once"
+    ],
+    [
+     "Cause",
+     "Water moulds on damaged tissue",
+     "*Flavobacterium columnare* bacteria"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating fungus"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the pleco** to a hospital tank with a cave and an air stone.",
+    "**Add salt lightly,** at most **0.5 g/L**.",
+    "**Use an antifungal** labelled safe for catfish, or half the label dose.",
+    "**Find the cause:** a tight cave, a heater burn, sharp rock or another fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating columnaris"
+  },
+  {
+   "type": "p",
+   "text": "Columnaris is a bacterial infection that can kill within days. Do not raise the temperature; keep it at about **76–78 °F (24–26 °C)**, in the lower half of the pleco's range. Use an antibacterial such as kanamycin or nitrofurazone, following the label, in a hospital tank with strong aeration. Light salt helps. Change **25–30%** of the display tank water and watch the other fish closely."
+  },
+  {
+   "type": "h2",
+   "text": "Why plecos get wounds"
+  },
+  {
+   "type": "p",
+   "text": "Most fungus on a common pleco starts on an injury. Adults wedge themselves into caves they have outgrown, rest against unguarded heaters, and get chased by other bottom dwellers. Each scrape is a door for water moulds. Bigger caves, smooth wood, a heater guard and one common pleco per tank prevent most cases."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Plecos are sensitive to many medicines. Keep a large water change ready, and stop treatment if the pleco's breathing speeds up sharply."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pleco fuzzy?",
+     "a": "Usually fungus on a scrape, or columnaris if it spreads fast and looks flat."
+    },
+    {
+     "q": "Is the white fuzz on my driftwood dangerous?",
+     "a": "No. It is a harmless biofilm that new wood grows, and plecos eat it."
+    },
+    {
+     "q": "Can I raise the temperature for columnaris?",
+     "a": "No. Warm water speeds it up; keep the tank at the lower end of the range."
+    },
+    {
+     "q": "Is antifungal medicine safe for plecos?",
+     "a": "Use products labelled safe for catfish, or half doses."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

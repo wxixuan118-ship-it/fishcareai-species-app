@@ -1,0 +1,134 @@
+{
+ "slug": "common-pleco-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Fin Rot: Ragged Fins and High Nitrate",
+ "meta_description": "Fin rot in common plecos usually follows high nitrate in a tank that is too small, or damaged fins. Stages, safe treatment for a sensitive catfish and regrowth.",
+ "intro": "Frayed fins are listed among the earliest warning signs of a common pleco in trouble, and in most cases the trouble is the tank. A large pleco produces a great deal of waste, and when nitrate climbs and the fins are constantly scraped on decor, bacteria get a hold at the edges.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Stages"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Stage",
+    "What you see",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Early",
+     "White or milky fin edges, slight fraying",
+     "Water changes, cleaner tank"
+    ],
+    [
+     "Moderate",
+     "Fins visibly shorter, red or dark edges",
+     "Hospital tank, antibacterial"
+    ],
+    [
+     "Severe",
+     "Rot reaching the base of the fin or the body",
+     "Antibiotic; outlook is guarded"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why plecos get it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**High nitrate** from a large fish in a small tank.",
+    "**Waste trapped** under wood, rock and caves.",
+    "**Fin damage** from tight caves, sharp decor and rough gravel.",
+    "**Nippy tank mates** that pick at the tall dorsal fin.",
+    "**Water that is too warm** and low in oxygen."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change **30%** every day or two until nitrate is under **20 ppm** and ammonia and nitrite read 0.",
+    "**Vacuum under decor** where waste collects.",
+    "**Move the pleco to a hospital tank** for moderate or severe rot, with a cave and an air stone.",
+    "**Use an antibacterial labelled safe for catfish,** or half the dose if the label warns about sensitive species, with carbon removed.",
+    "**Add salt lightly** if you wish, at most **0.5 g/L**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Once the rot stops, new fin tissue grows back from the base. It is often clear or pale at first, and the spotted pattern fills in over weeks. Regrown edges may be slightly uneven. The tall dorsal fin takes longest."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "If fin rot keeps coming back, the tank is probably too small or the filter cannot keep up with the pleco's waste. The website's guide recommends at least 100 gallons for an adult common pleco."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I know if my pleco has fin rot?",
+     "a": "Look for milky, ragged edges that get shorter over days."
+    },
+    {
+     "q": "Is fin rot medicine safe for plecos?",
+     "a": "Choose one labelled safe for catfish, or use half doses."
+    },
+    {
+     "q": "Will my pleco's fins grow back?",
+     "a": "Yes, once the rot stops and the water is clean."
+    },
+    {
+     "q": "What causes fin rot in plecos?",
+     "a": "Mostly high nitrate, trapped waste and damaged fins."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "slug": "common-pleco-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on a Common Pleco: Pattern, Mood or Disease?",
+ "meta_description": "Common plecos are covered in dark spots by nature, and they darken or fade with mood and light. When black spots mean healing damage or flukes instead.",
+ "intro": "A common pleco is supposed to be spotty. Most fish sold under that name are *Hypostomus* or *Pterygoplichthys* species with a brown body covered in darker spots or a net-like pattern. Those markings change in contrast from day to day, which can make it look as though new black spots have appeared overnight.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal pattern and colour changes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Dark spots or a reticulated pattern** over the head, body and fins, present since the fish was young.",
+    "**Darker overall** when resting, at night, on a dark substrate or under wood.",
+    "**Lighter and more contrasting** when active, or on pale sand.",
+    "**Pattern grows with the fish.** Spots get larger and more spread out as the pleco grows."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When black spots mean something"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Black or dark patches where the skin was scraped or red",
+     "Healing tissue after an injury or ammonia burn"
+    ],
+    [
+     "Whole fish turns very dark and stays that way, rests a lot",
+     "Stress: water quality, low oxygen or a tank too small"
+    ],
+    [
+     "Tiny raised black dots, appearing suddenly, with snails in the tank",
+     "Black spot disease (fluke larvae), rare indoors"
+    ],
+    [
+     "Dark, spreading patch with ragged edges",
+     "Infection; see [fin rot](/fish-health/common-pleco-fin-rot)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Darkening from stress"
+  },
+  {
+   "type": "p",
+   "text": "Plecos darken when stressed, and they stay dark for as long as the stress continues. A pleco that has gone almost black and hides all the time is worth a water test: ammonia and nitrite should be 0, nitrate under **20 ppm**, temperature **72–82 °F (22–28 °C)** and **pH 6.5–7.5**. In a tank that is too small for an adult, nitrate climbs quickly and the pleco stays dark."
+  },
+  {
+   "type": "h2",
+   "text": "Black spot disease"
+  },
+  {
+   "type": "p",
+   "text": "True black spot disease is caused by fluke larvae that need snails and fish-eating birds to complete their life cycle, so it rarely appears in indoor aquariums. The spots are pinhead-sized, raised and appear in a cluster. If you suspect it, praziquantel by the label is the treatment; it is among the gentler options for catfish."
+  },
+  {
+   "type": "h2",
+   "text": "Black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my pleco have black spots?",
+     "a": "Spots are the normal pattern of common plecos. They change in contrast with mood and lighting."
+    },
+    {
+     "q": "Why did my pleco turn black?",
+     "a": "Usually stress or a dark substrate. Check the water if it stays dark and hides."
+    },
+    {
+     "q": "Can plecos change colour?",
+     "a": "Yes. They lighten and darken with mood, light and background."
+    },
+    {
+     "q": "Do plecos get black spot disease?",
+     "a": "Rarely in home tanks, because the parasite needs snails and birds."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

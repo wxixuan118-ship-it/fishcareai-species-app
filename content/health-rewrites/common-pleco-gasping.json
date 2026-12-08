@@ -1,0 +1,131 @@
+{
+ "slug": "common-pleco-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Gasping: Low Oxygen, Heat or Dirty Water",
+ "meta_description": "A common pleco gulping at the surface or breathing hard on the glass is short of oxygen. Warm water, waste, nitrite and a tank too small are the usual causes.",
+ "intro": "Gasping in a pleco looks different from gasping in mid-water fish. A common pleco may cling high on the glass with gills working fast, or make repeated trips to the surface to swallow air. Either way it is telling you the water does not hold enough usable oxygen.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why plecos run short of oxygen"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause",
+    "First step"
+   ],
+   "rows": [
+    [
+     "Worse at night or early morning",
+     "Plants and bacteria use oxygen in the dark",
+     "Run an air stone overnight"
+    ],
+    [
+     "Summer, tank above 82 °F (28 °C)",
+     "Warm water holds less oxygen",
+     "Cool the room, add aeration"
+    ],
+    [
+     "Large pleco, small tank, cloudy water",
+     "Waste load beyond the filter",
+     "Water change and a bigger filter"
+    ],
+    [
+     "Red or dark gills",
+     "Ammonia or nitrite",
+     "Test and change 30–50%"
+    ],
+    [
+     "Started after medicating",
+     "Medicine reaction",
+     "Large water change, carbon in the filter"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emergency steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add an air stone** or point the filter outlet at the surface.",
+    "**Test ammonia and nitrite.** Change **30–50%** of the water if either is above 0.",
+    "**Bring the temperature down** into the **72–82 °F** range if it has crept up.",
+    "**Skip a feed** so less waste goes in.",
+    "**Clean the filter in old tank water** if flow has dropped."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Plecos and medication"
+  },
+  {
+   "type": "p",
+   "text": "Plecos are sensitive to copper and full doses of malachite green, formalin and some dewormers, and fast breathing is often the first sign of trouble. The website's guidance is to use half doses at most, keep strong aeration while medicating and have a large water change ready if breathing speeds up."
+  },
+  {
+   "type": "h2",
+   "text": "The long-term fix"
+  },
+  {
+   "type": "p",
+   "text": "A full-grown common pleco needs at least **100 gallons**, and **150** suits an adult better, with filtration sized for its heavy waste. Many gasping plecos live in tanks that suited them as juveniles but not now. A larger tank, or rehoming to a keeper or public aquarium with one, is often the only lasting answer."
+  },
+  {
+   "type": "h2",
+   "text": "Gasping pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pleco breathing so fast?",
+     "a": "Usually low oxygen or poor water. Add air and test ammonia and nitrite."
+    },
+    {
+     "q": "Is it normal for plecos to go to the surface?",
+     "a": "An occasional gulp is normal. Frequent trips are not."
+    },
+    {
+     "q": "Can warm water make a pleco gasp?",
+     "a": "Yes. Keep it at 72–82 °F and add aeration in summer."
+    },
+    {
+     "q": "Does medication make plecos gasp?",
+     "a": "It can. Use half doses and keep strong aeration."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

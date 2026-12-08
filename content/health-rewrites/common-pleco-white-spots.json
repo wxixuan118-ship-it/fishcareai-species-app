@@ -1,0 +1,128 @@
+{
+ "slug": "common-pleco-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Common Pleco: Ich Treatment That Is Safe",
+ "meta_description": "Ich is hard to see on a spotted pleco and plecos are sensitive to most ich medicines. How to spot it on fins and treat with heat, light salt and half doses.",
+ "intro": "Ich is easy to see on a plain fish and hard to see on a pleco. The salt-grain spots blend into the mottled pattern on the body. Look instead at the fins, especially the large dorsal fin and the clear membrane between the rays, and at the eyes. To make things harder, plecos are among the fish most sensitive to standard ich treatments.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Salt-grain white dots on fins and eyes, flashing",
+     "Ich"
+    ],
+    [
+     "Fine gold or rust dust",
+     "Velvet"
+    ],
+    [
+     "White patches or fuzz on a wound",
+     "Fungus or columnaris"
+    ],
+    [
+     "Pale spots that are part of the pattern",
+     "Normal colour; see [black spots](/fish-health/common-pleco-black-spots)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich on a common pleco"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Raise the temperature by about 1 °F a day** to roughly **85 °F (29 °C)**, just above the pleco's normal range, with strong aeration. Warm water holds less oxygen, and plecos need plenty.",
+    "**Add salt only lightly:** at most **0.5 g/L** for up to 10 days, dissolved first and added over 24 hours.",
+    "**If you use an ich medication,** pick one labelled safe for catfish or use half the dose. Malachite green and formalin at full strength can kill plecos.",
+    "**Vacuum the gravel** every two or three days to remove the parasite's resting stage.",
+    "**Continue for three days** after the last spot disappears."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Other fish in the tank"
+  },
+  {
+   "type": "p",
+   "text": "Ich affects the whole tank, so treat everything. If the other fish need a stronger treatment than the pleco can take, move the pleco to a separate tank at the same temperature with a cave and an air stone, and treat both tanks."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping ich out"
+  },
+  {
+   "type": "p",
+   "text": "Ich arrives with new fish and plants. Quarantine every new fish for four weeks before it joins the pleco's tank, and keep the heater steady, because a cold night often sets off an outbreak. A pleco that has had ich once is not immune for life, so keep quarantining."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Watch the pleco's breathing while treating. If gills pump fast or it stays at the surface, do a large water change, add carbon and turn up aeration."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can plecos get ich?",
+     "a": "Yes, but the spots are hard to see on their skin. Check the fins and eyes."
+    },
+    {
+     "q": "Is ich medicine safe for plecos?",
+     "a": "Many are not at full dose. Use half doses or products labelled safe for catfish."
+    },
+    {
+     "q": "How hot should the tank be to treat ich with a pleco?",
+     "a": "About 85 °F (29 °C), raised slowly, with strong aeration."
+    },
+    {
+     "q": "Can I use salt for ich with a pleco?",
+     "a": "Only lightly, up to 0.5 g/L."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

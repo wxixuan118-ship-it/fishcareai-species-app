@@ -1,0 +1,132 @@
+{
+ "slug": "common-pleco-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco With a Bent or Curled Body: Stunting or Illness",
+ "meta_description": "Plecos bend to fit curved surfaces, which is normal. A pleco that stays bent, or grows with a twisted spine, may be stunted, injured or ill. What to look for.",
+ "intro": "A pleco resting on a curved piece of wood or the corner of the tank often bends its body to fit, and straightens when it moves. That is normal. A body that stays curved when the fish swims, or a spine that develops a kink as it grows, is not.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What could cause it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Bent only while resting on a curved surface",
+     "Normal posture"
+    ],
+    [
+     "Large head, small body, spine kinked, tank under 100 gallons",
+     "Stunting from a tank that is too small"
+    ],
+    [
+     "Sudden bend after a jump or being stuck in decor",
+     "Injury"
+    ],
+    [
+     "Slow bend with weight loss and sores",
+     "Fish TB (mycobacteria)"
+    ],
+    [
+     "Bent with twitching after a medicine dose",
+     "Medicine toxicity"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Stunting"
+  },
+  {
+   "type": "p",
+   "text": "A common pleco kept in a small tank does not simply stay small. Its growth slows unevenly: the head and fins keep growing while the body lags, and the spine can kink or twist. High nitrate in a cramped tank makes it worse. The damage cannot be undone, but a stunted pleco moved to a tank of **100 gallons or more**, with nitrate under **20 ppm**, can still live comfortably for years."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it move.** A pleco that straightens when it swims is probably fine.",
+    "**Check the tank size** against the adult size of about **18 inches**.",
+    "**Test nitrate,** which builds up quickly with a large pleco.",
+    "**Change water and add carbon** if the bend appeared after a medicine dose with twitching.",
+    "**Isolate a fish that is also wasting,** in case of fish TB."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fish TB has no reliable cure and can infect cuts on human hands. Wear gloves if a bent, thin pleco also has sores."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "A diet that is almost all protein, or all algae with nothing else, may also affect growth. Feed a mix of algae wafers, blanched vegetables and some protein two or three times a week, and give driftwood to rasp."
+  },
+  {
+   "type": "h2",
+   "text": "Bent body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pleco curved?",
+     "a": "If it is resting on a curved surface, that is normal. If it stays bent while swimming, look at tank size, injury and illness."
+    },
+    {
+     "q": "Can a small tank bend a pleco's spine?",
+     "a": "Yes. Stunting can kink the spine as the body grows unevenly."
+    },
+    {
+     "q": "Can a stunted pleco recover?",
+     "a": "The shape will not change, but it can live well in a bigger tank."
+    },
+    {
+     "q": "Is a bent pleco contagious?",
+     "a": "Only if fish TB is the cause."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

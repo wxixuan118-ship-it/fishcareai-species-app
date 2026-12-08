@@ -1,0 +1,133 @@
+{
+ "slug": "common-pleco-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Jumping Out of the Tank: Why and How to Stop",
+ "meta_description": "Plecos jump at night, usually from low oxygen, bad water or a new tank, and an adult can push a loose lid aside. How to prevent it and what to do next.",
+ "intro": "Plecos are surprisingly good at getting out of tanks. They are active at night, when nobody is watching, and a common pleco can push past a light, loose lid. Finding one on the floor in the morning is more common than most keepers expect.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why plecos jump"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Reason",
+    "Clue"
+   ],
+   "rows": [
+    [
+     "Low oxygen",
+     "Frequent air gulping, resting high on the glass"
+    ],
+    [
+     "Poor water",
+     "Ammonia or nitrite above 0, cloudy water"
+    ],
+    [
+     "New to the tank",
+     "Jumps in the first few nights"
+    ],
+    [
+     "Chased by another bottom fish",
+     "A second pleco or large catfish in the tank"
+    ],
+    [
+     "Open gaps",
+     "Cut-outs around the filter, heater or cables"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If you find a pleco on the floor"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Put it back straight away,** even if it looks dead. Plecos have armoured skin and can survive longer out of water than many fish.",
+    "**Watch the gills** for the next hour.",
+    "**Expect scrapes and fungus** on dried patches. Keep the water very clean; if fuzz appears, use a light salt dose of no more than **0.5 g/L** in a hospital tank.",
+    "**Check the water** to find out why it jumped."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Stop it happening"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A tight-fitting, heavy lid, with gaps around equipment covered by mesh or foam.",
+    "Strong aeration at night, when oxygen is lowest.",
+    "Water at **72–82 °F** with ammonia and nitrite at 0.",
+    "One common pleco per tank, and caves for every bottom dweller.",
+    "A tank of **100 gallons or more** for an adult."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "New plecos"
+  },
+  {
+   "type": "p",
+   "text": "The first few nights in a new tank are the riskiest. The pleco explores every corner looking for a hiding place, and if it cannot find one it may try the surface. Have a cave or a large piece of driftwood in place before it arrives, keep the lights off for the first evening, and check the lid twice. Shop tanks are often crowded and poorly oxygenated, so a new pleco may also be short of breath for a day or two."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A pleco that keeps trying to leave the tank is often short of oxygen or living in poor water. Fix that and the jumping usually stops."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Jumping pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do plecos jump out of tanks?",
+     "a": "Yes, especially at night and in tanks with low oxygen or gaps in the lid."
+    },
+    {
+     "q": "How long can a pleco survive out of water?",
+     "a": "Longer than many fish, sometimes an hour or more, but put it back at once."
+    },
+    {
+     "q": "Why did my pleco jump out?",
+     "a": "Usually low oxygen, poor water or a new environment."
+    },
+    {
+     "q": "Do plecos need a lid?",
+     "a": "Yes, a heavy, tight-fitting one."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

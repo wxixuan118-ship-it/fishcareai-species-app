@@ -1,0 +1,124 @@
+{
+ "slug": "common-pleco-mucus-coating",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco With a White Film: Slime Coat and Irritation",
+ "meta_description": "A grey or white film on a pleco is extra slime, made in response to poor water, a pH swing, medicine or skin parasites. What to check and how to treat it.",
+ "intro": "A healthy pleco looks slightly glossy. When the skin gets a cloudy, grey or white film, sometimes peeling in strands, the fish is producing extra slime to protect itself from something. Plecos are sensitive to water chemistry and medicines, so the cause is often something in the water rather than a disease.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Possible causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Started after a medicine dose",
+     "Medicine irritation"
+    ],
+    [
+     "Several fish affected, ammonia or nitrite above 0",
+     "Water quality"
+    ],
+    [
+     "After a big water change or new water source",
+     "pH or hardness swing"
+    ],
+    [
+     "Patchy film with flashing and fast breathing",
+     "Skin parasites such as *Costia* or *Chilodonella*"
+    ],
+    [
+     "Film with fuzzy white patches",
+     "Fungus or columnaris"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fix the water first"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate, pH and temperature.** Common plecos do well at **pH 6.5–7.5** and **72–82 °F**.",
+    "**Change 30% of the water,** matched for temperature and dechlorinated.",
+    "**Stop medicating** if the film appeared after a dose, and add carbon to the filter.",
+    "**Keep water changes steady,** around 30% weekly rather than occasional huge ones."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating parasites safely"
+  },
+  {
+   "type": "p",
+   "text": "If the water is fine and the film stays, with flashing or fast breathing, skin parasites are likely. Plecos tolerate salt only in light doses: the website's guidance is **at most 0.5 g/L** (about 1 level teaspoon per 3 US gallons) for up to 10 days, dissolved first and added over 24 hours. Formalin and malachite green products should be used at half dose with strong aeration, or in a hospital tank. Watch breathing closely while treating."
+  },
+  {
+   "type": "h2",
+   "text": "Hospital tank for a pleco"
+  },
+  {
+   "type": "p",
+   "text": "A common pleco needs a bigger hospital tank than most fish: the website suggests about **40 gallons** with a cycled sponge filter, a heater at **77 °F (25 °C)**, a cave and a piece of driftwood. Feed after lights out so you can confirm it is eating. Treating in a separate tank lets you dose the pleco gently without exposing it to medicines meant for its tank mates, and the other way round."
+  },
+  {
+   "type": "h2",
+   "text": "Mucus coating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my pleco look cloudy?",
+     "a": "It is making extra slime, usually because of water quality, a chemistry change or parasites."
+    },
+    {
+     "q": "Is salt safe for plecos?",
+     "a": "Only in light doses, up to 0.5 g/L for no more than about 10 days."
+    },
+    {
+     "q": "Can medicine cause a slime coat on a pleco?",
+     "a": "Yes. Plecos are sensitive to many treatments. Use half doses."
+    },
+    {
+     "q": "How long does the slime coat take to clear?",
+     "a": "Usually about a week once the cause is fixed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters guide",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

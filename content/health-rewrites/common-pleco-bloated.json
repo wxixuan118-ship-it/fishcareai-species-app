@@ -1,0 +1,126 @@
+{
+ "slug": "common-pleco-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Common Pleco: Overfeeding, Eggs or Dropsy?",
+ "meta_description": "A round-bellied common pleco is often just well fed. Hard, swollen bellies, raised plates or a fish that stops eating point to blockage, dropsy or infection.",
+ "intro": "Plecos should have a slightly rounded belly, so the first question is whether yours is actually bloated or simply fed well. The easiest way to look is from below, when it clings to the front glass. A belly that bulges well past the line of the body, feels tight or comes with other signs is the one to worry about.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Read the belly"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Rounded after the night's feed, flat by evening",
+     "Normal feeding",
+     "Nothing"
+    ],
+    [
+     "Very round, few droppings, mostly protein food",
+     "Overfeeding or constipation",
+     "Two-day fast, then vegetables"
+    ],
+    [
+     "Swollen, fish has stopped eating, no droppings",
+     "Blockage, possibly gravel or a food item",
+     "Fast, Epsom salt, vet if it persists"
+    ],
+    [
+     "Swollen with eyes bulging and scales or skin raised",
+     "Dropsy (body-wide infection or organ failure)",
+     "Hospital tank, Epsom salt, antibacterial"
+    ],
+    [
+     "Mature female, rounded towards the vent",
+     "Eggs",
+     "Nothing; plecos rarely spawn in home tanks"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Diet matters more for plecos"
+  },
+  {
+   "type": "p",
+   "text": "Common plecos are grazers with a long gut built for algae and plant matter. Fed mostly on protein pellets, bloodworm or fish food from the other tank residents, they put on fat and get constipated. The bulk of the diet should be **algae wafers, blanched vegetables** such as courgette, cucumber and peas, plus some protein two or three times a week. Driftwood gives them something to rasp and helps digestion."
+  },
+  {
+   "type": "h2",
+   "text": "Treating a swollen pleco"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two days.**",
+    "**Offer blanched vegetables only** for the next few days and watch for long, brown droppings.",
+    "**For a stubborn blockage or dropsy,** add Epsom salt at about **1 tablespoon per 10 gallons** in a hospital tank with a cave and good aeration.",
+    "**For dropsy,** add a broad-spectrum antibacterial labelled safe for catfish. Plecos react badly to some medicines, so use half the dose if the label says catfish are sensitive.",
+    "**Keep nitrate under 20 ppm.** Swelling problems are more common in tanks with high nitrate."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Common plecos swallow sand and fine gravel as they graze, and usually pass it. A pleco that strains without passing anything for several days, with a belly that looks lumpy, may need an aquatic vet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pleco's belly so round?",
+     "a": "Most often it ate well overnight. If it stays swollen, look at diet, droppings and the scales."
+    },
+    {
+     "q": "Can a pleco be constipated?",
+     "a": "Yes, especially on too much protein and too few vegetables."
+    },
+    {
+     "q": "How do I know if my pleco has dropsy?",
+     "a": "The body swells, the eyes may bulge, the skin and plates look raised and the fish stops eating."
+    },
+    {
+     "q": "Do plecos need driftwood?",
+     "a": "It helps. They rasp it, and many keepers find it keeps digestion moving."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

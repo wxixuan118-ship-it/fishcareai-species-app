@@ -1,0 +1,127 @@
+{
+ "slug": "common-pleco-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Rubbing or Flashing: Itch, Parasites or Water",
+ "meta_description": "Plecos press against surfaces all the time, but scraping, darting and flashing mean irritation. Ich, flukes and water problems are the usual causes.",
+ "intro": "Plecos spend their lives in contact with surfaces: glass, wood, rock and gravel. So it can be hard to tell when a pleco is rubbing. The difference is movement. A grazing pleco glides; an itchy one darts, flips onto its side and scrapes, or rubs its head and gill covers against the gravel.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What makes plecos itch"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White grains on fins and eyes within days",
+     "Ich"
+    ],
+    [
+     "No spots, fast breathing, one gill held open",
+     "Gill flukes"
+    ],
+    [
+     "Cloudy film on the skin",
+     "*Costia*, *Chilodonella* or other skin parasites"
+    ],
+    [
+     "Started after a water change or new decor",
+     "Chemistry change or chlorine"
+    ],
+    [
+     "Several fish rubbing, red gills",
+     "Ammonia or nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Start with the water"
+  },
+  {
+   "type": "p",
+   "text": "Test ammonia, nitrite, nitrate, pH and temperature before treating. Plecos are sensitive to medicines, so ruling out water problems first saves them from unnecessary treatment. The range to aim for is **72–82 °F**, **pH 6.5–7.5**, ammonia and nitrite 0 and nitrate under **20 ppm**."
+  },
+  {
+   "type": "h2",
+   "text": "Treating by cause"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ich:** slow heat to about **85 °F** with strong aeration, light salt up to **0.5 g/L**, half-dose medicine if needed. See [white spots on a pleco](/fish-health/common-pleco-white-spots).",
+    "**Flukes:** praziquantel by the label, repeated after a week. It is among the gentler options for catfish.",
+    "**Skin parasites:** light salt for up to 10 days, or a half-dose formalin product with plenty of aeration.",
+    "**Chemistry:** match new water to the tank, use dechlorinator and avoid big swings in pH."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Watch at night"
+  },
+  {
+   "type": "p",
+   "text": "Because plecos rest all day, flashing is easiest to see after dark. Turn the tank light off, wait half an hour, and watch with a dim room light. A pleco that keeps darting and scraping in the evening while its tank mates are calm is the one to treat."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Imported and farm-raised plecos often carry flukes. Quarantining new plecos for four weeks in a separate tank, with a cave and driftwood, catches most problems before they reach the display."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rubbing pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pleco rubbing against the gravel?",
+     "a": "Its skin or gills are irritated, usually by parasites or water problems."
+    },
+    {
+     "q": "How do I know if my pleco is flashing or just grazing?",
+     "a": "Grazing is slow and steady. Flashing is a quick dart and scrape, often onto its side."
+    },
+    {
+     "q": "Are flukes common in plecos?",
+     "a": "Yes, especially in imported fish. Praziquantel is the usual treatment."
+    },
+    {
+     "q": "Can I treat a pleco with full-dose medicine?",
+     "a": "It is safer to use half doses or products labelled safe for catfish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

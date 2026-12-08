@@ -1,0 +1,122 @@
+{
+ "slug": "common-pleco-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Is My Common Pleco Aggressive? Territory, Size and Slime",
+ "meta_description": "Common plecos turn territorial as they grow, guard caves and may rasp the slime off slow fish at night. Why it happens and how to stop it.",
+ "intro": "A common pleco is a gentle algae grazer when it is three inches long. At twelve to eighteen inches it is a heavily armoured fish that wants the best cave in the tank and will shove other bottom dwellers out of it. Most \"aggressive pleco\" problems are really a fish that has outgrown its tank and its tank mates.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What pleco aggression looks like"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "What it means",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "Chasing or tail-slapping another pleco or catfish",
+     "Defending its cave or feeding spot",
+     "One common pleco per tank; separate caves for other bottom fish"
+    ],
+    [
+     "Clinging to the side of a discus, angelfish or goldfish at night",
+     "Rasping the slime coat as food",
+     "Feed more at night; rehome the pleco if it continues"
+    ],
+    [
+     "Barging fish away from sinking food",
+     "Competition at feeding time",
+     "Feed in several spots after lights out"
+    ],
+    [
+     "Knocking over plants and decor",
+     "Size and strength, not aggression",
+     "Heavier decor, a bigger tank"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why it gets worse with age"
+  },
+  {
+   "type": "p",
+   "text": "Common plecos (usually *Hypostomus* or *Pterygoplichthys* species) grow to around **18 inches** and live **15 years or more**. The website's pleco guide puts the practical minimum at **100 gallons**, and a full-grown adult does better in **150 gallons or more**. In a smaller tank there is no room to establish separate territories, so a growing pleco claims the whole floor. Two common plecos together almost always end up fighting."
+  },
+  {
+   "type": "h2",
+   "text": "Slime-coat sucking"
+  },
+  {
+   "type": "p",
+   "text": "A pleco that latches onto a slow, flat-bodied fish at night is not attacking for the sake of it. It is feeding on the mucus layer. It happens most with discus, angelfish, goldfish and other slow fish, and most often when the pleco is hungry. The victim gets pale, raw patches that can become infected. Offer sinking wafers, blanched courgette and some protein after lights out. If it still happens, separate them."
+  },
+  {
+   "type": "h2",
+   "text": "Calming things down"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Keep one common pleco per tank.**",
+    "**Give it its own cave or a large piece of driftwood** away from other bottom dwellers' hides.",
+    "**Feed after the lights go off,** in two or three places.",
+    "**Check the sunken belly test:** when it clings to the glass, the belly should be flat or slightly rounded, not hollow.",
+    "**Plan for its adult size.** If the tank is under 100 gallons, the long-term fix is a bigger tank or rehoming."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are common plecos aggressive?",
+     "a": "Not to most fish, but adults are territorial with other bottom dwellers and may suck on slow fish at night."
+    },
+    {
+     "q": "Can two common plecos live together?",
+     "a": "Rarely. Even in big tanks they usually fight over territory."
+    },
+    {
+     "q": "Why is my pleco sucking on my other fish?",
+     "a": "It is eating the slime coat, usually because it is hungry. Feed more at night."
+    },
+    {
+     "q": "Do plecos get more aggressive as they grow?",
+     "a": "Yes, especially in tanks that are too small for their adult size."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

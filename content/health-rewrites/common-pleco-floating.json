@@ -1,0 +1,125 @@
+{
+ "slug": "common-pleco-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Floating or Gulping Air: Oxygen or Illness?",
+ "meta_description": "Plecos can gulp air and may float briefly after. Frequent gulping or floating means low oxygen, a too-small tank or illness. What to check first.",
+ "intro": "Plecos are not built to float. They sink, cling and rest on surfaces. But common plecos have an unusual ability: they can swallow air at the surface and absorb oxygen through the gut. A pleco that dashes up, takes a gulp and drifts back down is using that ability. When it happens often, or the fish floats and cannot get down, something is wrong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is happening?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Quick dash up for a gulp, then back down, now and then",
+     "Normal air breathing"
+    ],
+    [
+     "Frequent gulping, resting high on the glass at night",
+     "Low oxygen"
+    ],
+    [
+     "Floating after a gulp, struggling to get back down",
+     "Air trapped in the gut, or a weak fish"
+    ],
+    [
+     "Floating with a swollen body",
+     "Bloat or dropsy; see [bloated pleco](/fish-health/common-pleco-bloated)"
+    ],
+    [
+     "Floating on its back, barely moving",
+     "Very ill or dying"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fix the oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Plecos come from moving, well-oxygenated rivers. Warm water holds less oxygen, and a large pleco uses a lot of it. Keep the temperature at **72–82 °F (22–28 °C)**, not higher, and make sure the surface is moving: point the filter outlet up or add an air stone. A filter rated only by gallons may not keep up with a big pleco's waste. The website's pleco guide recommends filtration sized for the real load, not the label."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration** immediately.",
+    "**Test ammonia, nitrite and nitrate,** and change **30–50%** of the water if they are high.",
+    "**Check the temperature,** especially in summer.",
+    "**Watch the fish for a day.** Most plecos that were short of oxygen stop gulping once the water is right.",
+    "**If it still floats,** move it to a hospital tank with shallow water, a cave and gentle aeration."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Is the tank big enough?"
+  },
+  {
+   "type": "p",
+   "text": "An adult common pleco reaches about **18 inches**. In a tank under 100 gallons it produces more waste than the filter can handle, and nitrate builds up fast. Frequent air gulping in a pleco that has grown large is often the tank telling you it is too small."
+  },
+  {
+   "type": "h2",
+   "text": "Floating pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pleco swimming to the top?",
+     "a": "It is probably gulping air. Occasional gulps are normal; frequent ones mean low oxygen."
+    },
+    {
+     "q": "Can plecos breathe air?",
+     "a": "Yes. Common plecos can swallow air and absorb oxygen through the gut."
+    },
+    {
+     "q": "Why is my pleco floating upside down?",
+     "a": "It may have trapped air or be very ill. Check the water and watch it closely."
+    },
+    {
+     "q": "Do plecos need an air pump?",
+     "a": "They need well-oxygenated water. An air stone or strong surface movement provides it."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "Canister filter guide",
+     "url": "/guides/canister-filter/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "slug": "common-pleco-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Cloudy Eyes on a Common Pleco: Scratches or Water Quality",
+ "meta_description": "A cloudy film over a pleco's eye usually comes from a scrape in a tight cave or from high nitrate. How to tell which, and how to clear it.",
+ "intro": "A cloudy eye on a pleco is a whitish or grey film over the surface of the eye. Because plecos press into caves, under wood and against the glass, a scraped eye is common. When both eyes cloud over, the water is the more likely cause. Either way, most cloudy eyes clear on their own once the cause is dealt with.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is behind it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One eye cloudy after a night in a tight cave",
+     "Scrape"
+    ],
+    [
+     "Both eyes cloudy, pleco resting more than usual",
+     "Water: high nitrate, ammonia or a pH swing"
+    ],
+    [
+     "Cloudy eye with white fuzz around it",
+     "Fungal or bacterial infection"
+    ],
+    [
+     "Cloudy and bulging",
+     "See [pleco pop-eye](/fish-health/common-pleco-bulging-eyes)"
+    ],
+    [
+     "Old fish with deep, unchanging cloudiness",
+     "Cataract, which does not clear"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.** Nitrate builds up fast with a large pleco, so aim for under **20 ppm**.",
+    "**Change 30% of the water** two or three times over the next week.",
+    "**Check the pH.** Common plecos are comfortable at **6.5–7.5**; a sudden swing irritates eyes and skin.",
+    "**Look at the caves.** If the pleco has to squeeze in, replace them with bigger ones.",
+    "**Treat only if it gets worse** after a week of clean water, or if fuzz appears. Use a medicine labelled safe for catfish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why nitrate builds up with plecos"
+  },
+  {
+   "type": "p",
+   "text": "A common pleco grows to about **18 inches** and produces a great deal of solid waste, much of it trapped under wood and in caves. In a tank that is too small, nitrate rises between water changes, and the eyes are often the first place you see the effect. Vacuum under the decor, size the filter for the real load, and see the nitrate guide for ways to bring it down."
+  },
+  {
+   "type": "h2",
+   "text": "Cloudy eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my pleco's cloudy eye clear up?",
+     "a": "Usually, within one to two weeks of clean water."
+    },
+    {
+     "q": "Why are both of my pleco's eyes cloudy?",
+     "a": "The water is the most likely cause. Test nitrate, ammonia and pH."
+    },
+    {
+     "q": "Can a pleco go blind from a cloudy eye?",
+     "a": "Rarely. Most cloudy eyes clear. Plecos also rely heavily on touch and smell."
+    },
+    {
+     "q": "Should I use salt for cloudy eyes?",
+     "a": "Only lightly, up to 0.5 g/L, and clean water matters more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

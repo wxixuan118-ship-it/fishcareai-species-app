@@ -1,0 +1,125 @@
+{
+ "slug": "common-pleco-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Pop-Eye: Injury, Gas Bubbles or Infection",
+ "meta_description": "A pleco with one bulging eye has usually hit something. Both eyes bulging points to water, infection or gas bubble disease. How to tell and treat.",
+ "intro": "A common pleco's eyes sit high on the sides of its head, where they catch the edges of caves, wood and the glass as the fish moves around at night. Pop-eye, swelling behind the eye that pushes it outwards, is fairly common in plecos. Whether one eye or both is affected tells you most of what you need to know.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye or both?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "One eye",
+    "Both eyes"
+   ],
+   "rows": [
+    [
+     "Usual cause",
+     "A knock on decor, a cave or the glass",
+     "Water quality, body-wide infection or gas bubble disease"
+    ],
+    [
+     "Other signs",
+     "Often a cloudy or bloodshot eye",
+     "Lethargy, swelling, sometimes tiny bubbles in the eye or fins"
+    ],
+    [
+     "Outlook",
+     "Usually heals in two to four weeks",
+     "Depends on finding the cause"
+    ],
+    [
+     "First step",
+     "Clean water and Epsom salt",
+     "Test water, check for bubbles, hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The omega iris"
+  },
+  {
+   "type": "p",
+   "text": "Plecos have a lobed iris that drops down over the pupil in bright light, forming a shape like the Greek letter omega. It can make the eye look odd or partly covered. That is normal and changes with the light. Pop-eye is different: the whole eye sits further out of the socket than the other one, often with a ring of swelling around it."
+  },
+  {
+   "type": "h2",
+   "text": "Gas bubble disease"
+  },
+  {
+   "type": "p",
+   "text": "When water is supersaturated with gas, for example after a big change with very cold tap water that then warms, or from a leaking pump intake drawing in air, tiny bubbles form in the tissues, especially behind the eyes and in the fins. Look for pinhead bubbles under the skin. Fix the cause, let new water stand or aerate it before use, and the bubbles usually reabsorb."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate** and correct any problem.",
+    "**For one eye,** keep the water very clean and add Epsom salt at about **1 tablespoon per 10 gallons** in a hospital tank.",
+    "**For both eyes with no bubbles,** use a broad-spectrum antibacterial labelled safe for catfish, at half dose if the label warns about sensitive species.",
+    "**Smooth out the tank:** bigger caves and no sharp edges near favourite resting spots."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pop-eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is one of my pleco's eyes bulging?",
+     "a": "Usually it hit something. Clean water and time heal most cases."
+    },
+    {
+     "q": "What is the flap over my pleco's eye?",
+     "a": "The omega iris, which covers the pupil in bright light. It is normal."
+    },
+    {
+     "q": "Can plecos get gas bubble disease?",
+     "a": "Yes, from supersaturated water. Look for tiny bubbles behind the eyes and in the fins."
+    },
+    {
+     "q": "Is Epsom salt safe for plecos?",
+     "a": "Yes, at a light dose for a short time in a hospital tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "slug": "common-pleco-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks or Red Belly on a Common Pleco: What It Means",
+ "meta_description": "Red streaks in a pleco's fins or a reddened belly usually mean ammonia, nitrite or a bacterial infection. Heater burns cause red patches too. What to do.",
+ "intro": "Red streaks, red fins or a pink-red belly on a common pleco are signs of irritated or inflamed blood vessels. Because a pleco spends so much time pressed against the glass, you often see the belly first. The most common cause is the water, then infection, then burns from resting on a heater.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where is the red?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fine red lines in the fins",
+     "Ammonia, nitrite or high nitrate"
+    ],
+    [
+     "Pink or red belly seen through the glass",
+     "Water quality or early bacterial infection"
+    ],
+    [
+     "Red sores or ulcers on the body",
+     "Bacterial infection, such as *Aeromonas*"
+    ],
+    [
+     "A red or raw stripe on one side",
+     "Heater burn"
+    ],
+    [
+     "Red gills with fast breathing",
+     "Ammonia or nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate** straight away.",
+    "**Change 30–50% of the water** if ammonia or nitrite is above 0, and repeat daily until both read 0.",
+    "**Check the filter.** A large pleco can overwhelm one sized by gallons alone.",
+    "**Fit a heater guard** if the red is a stripe along one side.",
+    "**Move a pleco with ulcers** to a hospital tank and use an antibacterial labelled safe for catfish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A red belly"
+  },
+  {
+   "type": "p",
+   "text": "A slight pinkish tinge on the belly of a well-fed pleco can be normal, especially on a pale individual. A belly that is clearly red, blotchy or has small bleeding spots is not, and in a tank with a large pleco it usually means the waste load has run ahead of the filter. Bring nitrate under **20 ppm** and keep it there with weekly changes of about 30%."
+  },
+  {
+   "type": "p",
+   "text": "Remember that plecos are active at night and hide by day, so look at the belly when it clings to the front glass in the evening, rather than waiting for it to come out into the open."
+  },
+  {
+   "type": "h2",
+   "text": "Septicaemia"
+  },
+  {
+   "type": "p",
+   "text": "When red streaks spread across the body, with a swollen belly or bulging eyes, the infection may have entered the bloodstream. This needs prompt treatment with an antibiotic, ideally after advice from an aquatic vet, and the outlook depends on how early it is caught."
+  },
+  {
+   "type": "h2",
+   "text": "Red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pleco's belly red?",
+     "a": "Usually water quality or early infection. Test ammonia, nitrite and nitrate."
+    },
+    {
+     "q": "Can a heater burn a pleco?",
+     "a": "Yes. Plecos rest against heaters at night. Fit a guard."
+    },
+    {
+     "q": "Do red streaks go away?",
+     "a": "Often within a week once the water is clean."
+    },
+    {
+     "q": "When do red streaks need antibiotics?",
+     "a": "When there are sores, spreading redness or other signs of infection."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

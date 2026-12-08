@@ -1,0 +1,129 @@
+{
+ "slug": "common-pleco-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Missing Scales or Plates: Scrapes and Healing",
+ "meta_description": "Plecos have bony plates, not ordinary scales. Bare or white patches come from scrapes in tight caves, rough decor, or other fish. How to help them heal.",
+ "intro": "Plecos do not really have scales. Their bodies are covered in rows of bony plates, with softer skin on the belly. What looks like \"missing scales\" on a common pleco is usually an area where the skin over the plates has been scraped, leaving a pale or white patch, or where the softer belly skin has been damaged.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Pale patches on the back or sides after a night",
+     "Scraped in a cave or under wood that is too tight"
+    ],
+    [
+     "Damage along the belly",
+     "Rough gravel or rock"
+    ],
+    [
+     "Patches on the head and snout",
+     "Rubbing against the glass or a heater"
+    ],
+    [
+     "Bite marks or chewed edges",
+     "Large cichlids or other plecos"
+    ],
+    [
+     "Patches with white, spreading edges",
+     "Columnaris or fungus"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Helping it heal"
+  },
+  {
+   "type": "p",
+   "text": "Pleco skin heals within a couple of weeks in clean water. Keep ammonia and nitrite at 0 and nitrate under **20 ppm**, with **30% weekly water changes**. If the patch looks raw or red, move the fish to a hospital tank with a cave and good aeration, and add salt at no more than **0.5 g/L**. Watch for white fuzz, which means infection has started."
+  },
+  {
+   "type": "h2",
+   "text": "Check the hides"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Caves should be big enough for the pleco to turn around in. A common pleco that has outgrown its cave wedges itself in and scrapes its back.",
+    "Smooth driftwood is better than sharp lava rock.",
+    "Sand or smooth gravel protects the belly.",
+    "Heater guards stop plecos resting on, and burning themselves on, heaters.",
+    "Replace caves as the pleco grows; it may reach **18 inches**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank size and injuries"
+  },
+  {
+   "type": "p",
+   "text": "Scrapes are far more common in tanks that are too small for an adult common pleco. In a crowded footprint it bumps into decor, glass and other fish every time it moves at night. The website's pleco guide puts the practical minimum at **100 gallons**, with **150** better for a full-grown fish."
+  },
+  {
+   "type": "h2",
+   "text": "Heater burns"
+  },
+  {
+   "type": "p",
+   "text": "Plecos often rest against heaters at night. An unguarded heater can leave a pale, raw stripe that later turns dark. Fit a heater guard and treat the burn like any other scrape."
+  },
+  {
+   "type": "h2",
+   "text": "Missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do plecos have scales?",
+     "a": "No. They have bony plates covered by skin, with softer skin on the belly."
+    },
+    {
+     "q": "Why does my pleco have white patches?",
+     "a": "Usually scrapes from caves, wood or rough decor. Spreading patches may be infection."
+    },
+    {
+     "q": "Will my pleco's skin heal?",
+     "a": "Yes, in a couple of weeks in clean water."
+    },
+    {
+     "q": "Can a heater burn a pleco?",
+     "a": "Yes. Plecos rest against heaters; fit a guard."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

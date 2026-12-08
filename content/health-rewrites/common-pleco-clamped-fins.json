@@ -1,0 +1,131 @@
+{
+ "slug": "common-pleco-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Clamped Fins: Resting Normally or Stressed?",
+ "meta_description": "Plecos fold their fins flat when they rest, so folded fins by day are normal. Fins kept clamped at night, with other signs, point to water or parasites.",
+ "intro": "Many keepers worry the first time they see a pleco with its tall dorsal fin folded flat and its tail tight. For a pleco, that is how resting looks. It raises the dorsal fin and spreads the pectorals when it is alert or moving, and folds them away when it settles. Clamping only matters when the fins stay folded while the fish is active, or come with other signs.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or not?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Normal?"
+   ],
+   "rows": [
+    [
+     "Fins folded while resting on the glass or wood",
+     "Yes"
+    ],
+    [
+     "Dorsal raised when another fish comes close",
+     "Yes; it is a display"
+    ],
+    [
+     "Fins folded tight while moving at night",
+     "No"
+    ],
+    [
+     "Clamped fins with a sunken belly",
+     "No; see [sunken belly](/fish-health/common-pleco-sunken-belly)"
+    ],
+    [
+     "Clamped fins and fast gill movement",
+     "No; check the water"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes of real clamping"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Water quality:** ammonia, nitrite or high nitrate, common with a large pleco in a small tank.",
+    "**Temperature:** below **72 °F (22 °C)** or above **82 °F (28 °C)**.",
+    "**Low oxygen:** often at night, and worse in warm water.",
+    "**Parasites:** ich, flukes or skin parasites, usually with flashing.",
+    "**Medicine:** plecos are sensitive to many treatments and may clamp after a dose."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the fins at night,** when the pleco should be active.",
+    "**Test ammonia, nitrite, nitrate, pH and temperature.**",
+    "**Change 30% of the water** if anything is off.",
+    "**Add aeration** if the pleco gulps air or breathes fast.",
+    "**Look at the fin membranes** with a torch for white spots or dust."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fins as an early warning"
+  },
+  {
+   "type": "p",
+   "text": "Because plecos hide so much, a change in how they hold their fins at night is one of the few early signs you get. Make a habit of looking at the pleco for a minute after the lights go out once or twice a week: dorsal fin up, pectoral fins spread, grazing steadily. When that picture changes, test the water before anything else. Most clamping in common plecos clears within a few days of clean, well-aerated water."
+  },
+  {
+   "type": "h2",
+   "text": "Clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my pleco's fins folded down?",
+     "a": "Usually it is resting. Plecos fold their fins when still."
+    },
+    {
+     "q": "When should I worry about clamped fins on a pleco?",
+     "a": "When the fins stay clamped at night while it moves, or with other signs."
+    },
+    {
+     "q": "Why does my pleco raise its dorsal fin?",
+     "a": "It is alert, displaying to another fish, or moving."
+    },
+    {
+     "q": "Can low oxygen cause clamped fins?",
+     "a": "Yes, along with fast breathing and air gulping."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters guide",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

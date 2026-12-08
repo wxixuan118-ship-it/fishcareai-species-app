@@ -1,0 +1,133 @@
+{
+ "slug": "common-pleco-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on a Common Pleco's Fins: Pattern or Problem?",
+ "meta_description": "Dark spots on a common pleco's fins are its normal pattern. White dots, fuzzy patches, red spots or a milky edge are not. How to tell them apart.",
+ "intro": "A common pleco's fins are part of its pattern. The tall dorsal fin, the tail and the large pectoral fins are usually covered in dark spots or bars on a lighter background. New dark spots often appear as the fish grows. Spots of a different colour or texture are what to look for.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal fin pattern"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Dark brown or black spots or bars on the dorsal, tail and pectoral fins.",
+    "A pattern that looks bolder when the pleco is active and fades when it rests.",
+    "Spots that grow in size and number as the fish grows.",
+    "Fins held flat while resting and raised when the pleco moves."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fin spots that are a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White salt grains on the fin membrane",
+     "[Ich](/fish-health/common-pleco-white-spots)"
+    ],
+    [
+     "White, fluffy tufts",
+     "Fungus, usually on a damaged area"
+    ],
+    [
+     "Red spots or red streaks along the rays",
+     "Ammonia, nitrite or bacterial infection"
+    ],
+    [
+     "Milky or white edge with fraying",
+     "[Fin rot](/fish-health/common-pleco-fin-rot)"
+    ],
+    [
+     "Torn or split fins",
+     "Damage from caves, decor or other fish"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Look closely"
+  },
+  {
+   "type": "p",
+   "text": "Plecos usually rest with their fins folded, which hides problems. The best time to check is when it clings to the front glass and raises its dorsal fin, or when it moves at night. Shine a torch from the side: ich and velvet show up better with light across the fin."
+  },
+  {
+   "type": "h2",
+   "text": "Fins and tank size"
+  },
+  {
+   "type": "p",
+   "text": "A common pleco's dorsal fin is tall and easily damaged. In a tank that is too small, it catches on decor and the edges of caves, and the damage can look like spots or rot. Plenty of open floor space and smooth hides keep the fins intact."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Red spots and milky edges usually start with high nitrate or ammonia.",
+    "**Change 30% of the water** and keep nitrate under **20 ppm**.",
+    "**Treat only what you can name.** Plecos are sensitive to medicines; use half doses and strong aeration.",
+    "**Check the decor** for sharp edges if fins are torn."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my pleco have spots on its fins?",
+     "a": "Dark spots are its normal pattern. White, red or fuzzy spots are not."
+    },
+    {
+     "q": "How can I tell ich from a pleco's pattern?",
+     "a": "Ich spots are raised, white and grain-sized, and show best on the clear fin membrane."
+    },
+    {
+     "q": "Do plecos' fin spots change?",
+     "a": "Yes. They grow and spread as the fish grows."
+    },
+    {
+     "q": "Why are my pleco's fins red?",
+     "a": "Usually water quality. Test ammonia, nitrite and nitrate."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

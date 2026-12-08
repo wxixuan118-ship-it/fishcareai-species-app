@@ -1,0 +1,131 @@
+{
+ "slug": "common-pleco-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Swimming Sideways or Upside Down: Normal or Not",
+ "meta_description": "Plecos cling at every angle, so a sideways pleco on the glass is normal. Tumbling, rolling or lying on its side on the floor is not. What to check.",
+ "intro": "A pleco clinging to the glass upside down, or at an angle under a piece of wood, is behaving normally. Plecos stick to surfaces with their sucker mouths in whatever direction suits them. What is not normal is a pleco that cannot hold onto anything, tumbles when it swims, or lies on its side on the open floor.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or not?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Normal?"
+   ],
+   "rows": [
+    [
+     "Clinging upside down under wood or a ledge",
+     "Yes"
+    ],
+    [
+     "Clinging sideways to the glass",
+     "Yes"
+    ],
+    [
+     "Floating up after an air gulp, then swimming down",
+     "Mostly; see [floating pleco](/fish-health/common-pleco-floating)"
+    ],
+    [
+     "Rolling or spinning when it swims",
+     "No"
+    ],
+    [
+     "Lying on its side on the floor, gills moving",
+     "No"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Causes of real balance problems"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia or nitrite:** often with fast breathing and red gills.",
+    "**Low oxygen:** frequent air gulping, resting high on the glass.",
+    "**Medicine:** plecos are sensitive to copper, malachite green and formalin; loss of balance can follow a dose.",
+    "**Trapped air** after gulping, especially in a weak fish.",
+    "**Serious illness** late in an infection or wasting disease."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change **30–50%** if anything is off.",
+    "**Stop any medication,** change water and add carbon if the problem started after a dose.",
+    "**Add aeration.**",
+    "**Move it to a shallow hospital tank** with a cave, so it can reach the surface easily.",
+    "**Check the belly** for swelling or a sunken outline."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "If the tank holds other fish that are fine, the problem is more likely to be the pleco itself: trapped air, an infection or a reaction to something it ate. If several fish are struggling, it is the water."
+  },
+  {
+   "type": "h2",
+   "text": "When it will not recover"
+  },
+  {
+   "type": "p",
+   "text": "A pleco lying on its side, not clinging to anything, with slow breathing, after weeks of illness, may not recover. If it stops responding to clean water and gentle care, humane euthanasia is the kindest option."
+  },
+  {
+   "type": "h2",
+   "text": "Swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it normal for a pleco to be upside down?",
+     "a": "Yes, when it is clinging to a surface. Lying on its back on the floor is not."
+    },
+    {
+     "q": "Why is my pleco rolling over?",
+     "a": "Often water quality, low oxygen or a reaction to medicine."
+    },
+    {
+     "q": "Can medication make a pleco lose balance?",
+     "a": "Yes. Plecos are sensitive to many treatments; use half doses."
+    },
+    {
+     "q": "How do I help a pleco that cannot stay upright?",
+     "a": "Shallow, clean, well-aerated water in a hospital tank, with a cave to rest against."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}

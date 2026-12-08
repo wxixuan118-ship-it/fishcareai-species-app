@@ -1,0 +1,125 @@
+{
+ "slug": "common-pleco-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Common Pleco Breathing Fast: Gills, Water or Medicine",
+ "meta_description": "Fast gill movement in a common pleco means it is struggling for oxygen. Nitrite, low oxygen, gill flukes and medicines are the usual causes. How to check.",
+ "intro": "Watch the gill openings just behind a pleco's head as it rests on the glass. At rest they pulse slowly. When they pump fast, especially in daylight when the fish should be resting, it is working hard to get oxygen. Plecos hide many problems well, so fast breathing is often the first thing you can see.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several fish breathing fast",
+     "Water: ammonia, nitrite, low oxygen"
+    ],
+    [
+     "Only the pleco, after a medicine dose",
+     "Sensitivity to the medicine"
+    ],
+    [
+     "Only the pleco, flashing or rubbing",
+     "Gill flukes"
+    ],
+    [
+     "Fast breathing in a warm tank",
+     "Heat and low oxygen"
+    ],
+    [
+     "Fast breathing in a newly set-up tank",
+     "New tank syndrome: ammonia or nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do now"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration.**",
+    "**Test ammonia, nitrite, nitrate and temperature.**",
+    "**Change 30–50% of the water** if anything is off, matched for temperature and dechlorinated.",
+    "**Stop any medication** and add fresh carbon to the filter if breathing got faster after dosing.",
+    "**Watch for flashing.** If the water is fine and only the pleco breathes fast, flukes are likely."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes"
+  },
+  {
+   "type": "p",
+   "text": "Flukes are tiny flatworms on the gills. They are common on imported and farm-raised plecos. Infected fish breathe fast, may hold one gill open and rub against surfaces. Praziquantel is the usual treatment and is among the gentler options for catfish. Dose by the label and repeat after about a week to catch hatching eggs."
+  },
+  {
+   "type": "h2",
+   "text": "New tank syndrome"
+  },
+  {
+   "type": "p",
+   "text": "Plecos produce a lot of waste, and a large one added to a tank that is not fully cycled can push ammonia and nitrite up within days. If the tank is under a couple of months old, test daily and change water as needed until both read 0. See the [new tank syndrome guide](/guides/new-tank-syndrome/) for the full process."
+  },
+  {
+   "type": "h2",
+   "text": "Fast breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I know if my pleco is breathing too fast?",
+     "a": "Compare its gill movement when resting with a few days ago, or with other plecos. Rapid pumping in daylight is a warning."
+    },
+    {
+     "q": "Can gill flukes kill a pleco?",
+     "a": "Heavy infections can, by damaging the gills. Treat early."
+    },
+    {
+     "q": "Is praziquantel safe for plecos?",
+     "a": "Yes, at the label dose. It is one of the safer treatments for catfish."
+    },
+    {
+     "q": "Why did my pleco breathe fast after I added medicine?",
+     "a": "Plecos are sensitive to many medicines. Change water, add carbon and add air."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide: tank size, food and oxygen",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/common-pleco"
+    }
+   ]
+  }
+ ]
+}
