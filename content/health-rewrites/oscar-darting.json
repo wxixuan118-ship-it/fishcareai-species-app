@@ -1,0 +1,138 @@
+{
+ "slug": "oscar-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Darting and Thrashing: Light Startle, Itch or Water?",
+ "meta_description": "An oscar that bolts or thrashes is usually startled, often by a light snapping on. Repeated darting with rubbing points to parasites or bad water. Fixes.",
+ "intro": "An oscar that suddenly bolts across the tank, crashes into the glass or thrashes when you walk into the room is usually reacting to a fright. Oscars are big, alert fish in a confined space, and the most common trigger is a bright light switched on in a dark room. Darting that keeps happening with no trigger, or that comes with rubbing and flicking against rocks, points to an itch from parasites or a problem in the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is setting it off?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Bolts and thrashes when the tank light comes on",
+     "Startle response",
+     "Turn the room light on first, or use a timer"
+    ],
+    [
+     "Panics when people walk past or doors bang",
+     "Tank in a busy spot",
+     "Cover the back and sides"
+    ],
+    [
+     "Darts, then rubs and flicks against rocks",
+     "Ich, flukes or other skin parasites",
+     "Inspect skin and gills, then treat"
+    ],
+    [
+     "Frantic dashing, fast breathing, restless tank",
+     "Ammonia, nitrite or a pH crash",
+     "Test now and change water"
+    ],
+    [
+     "Darting started after a new fish went in",
+     "Territorial conflict",
+     "See aggression below"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why thrashing matters in oscars"
+  },
+  {
+   "type": "p",
+   "text": "An adult oscar is 12–14 inches long and heavy. One panicked dash can split fins, knock off scales, bruise an eye or carry the fish over the rim of an open tank. A lot of the torn fins, missing scales and one-sided pop-eye seen in oscars start with a single fright. After an episode, look the fish over during the next day or two, and read [oscar missing scales](/fish-health/oscar-missing-scales) or [oscar bulging eyes](/fish-health/oscar-bulging-eyes) if you find damage."
+  },
+  {
+   "type": "h2",
+   "text": "Stopping the startle"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Light the room first.** Put the tank light on a timer that comes on after daylight, or switch on a lamp before the tank light.",
+    "**Fit a heavy, tight lid.** Startled oscars jump. See [oscar jumping](/fish-health/oscar-jumping).",
+    "**Give the tank a background** on the back and both ends so movement around it is less visible.",
+    "**Keep the decor smooth.** Rounded stones and driftwood without sharp points mean a thrash does less harm.",
+    "**Do not tap the glass** or let children rap on it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is the water"
+  },
+  {
+   "type": "p",
+   "text": "Oscar tanks are heavily fed, and the waste slowly uses up carbonate hardness (KH). When KH runs out, pH can drop sharply in a day, and the fish turn restless and dash about. Keep KH around **6–10 dKH** and pH **6.5–7.5**, and test both if the darting began without an obvious trigger. Any ammonia or nitrite reading calls for a large water change the same day."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "If darting comes with salt-like white spots, follow [oscar white spots](/fish-health/oscar-white-spots). If it comes with flicking and one gill cover held shut, think of gill flukes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oscar darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my oscar freak out when the light comes on?",
+     "a": "A sudden switch from dark to bright light startles it. Lighting the room first or using a timer stops most episodes."
+    },
+    {
+     "q": "Why is my oscar swimming erratically?",
+     "a": "Fright, skin parasites, a pH crash or ammonia are the common causes. Test the water and look closely at the skin and gills."
+    },
+    {
+     "q": "Can an oscar hurt itself thrashing?",
+     "a": "Yes. Torn fins, lost scales and one-sided pop-eye often follow a panic."
+    },
+    {
+     "q": "Is darting a sign of ich?",
+     "a": "It can be, together with rubbing and white grains on the body."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar behaviour guide",
+     "url": "/guides/oscar-fish-care/behavior/"
+    },
+    {
+     "label": "Oscar water parameters",
+     "url": "/guides/oscar-fish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

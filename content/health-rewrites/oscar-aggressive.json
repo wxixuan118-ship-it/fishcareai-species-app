@@ -1,0 +1,148 @@
+{
+ "slug": "oscar-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Are Oscars Aggressive? Sudden Fighting, Causes and Fixes",
+ "meta_description": "Oscars are territorial, but sudden fighting usually means a pair is forming, the tank is too small or something changed. How to read it and calm it down.",
+ "intro": "Oscars are territorial cichlids, so some aggression comes with the fish. An oscar that flares at its reflection, moves gravel around and chases a tank mate out of its corner is behaving like an oscar. The trouble starts when the chasing never stops, one fish hides all day, or two oscars that got along for months suddenly turn on each other. Most sudden fighting comes down to three things: a pair forming, a tank that the fish have outgrown, or a change to the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Display or a real fight?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Normal?",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Darkening, flared gill covers, side-by-side posturing",
+     "Yes",
+     "Watch only"
+    ],
+    [
+     "Tail slapping and short chases",
+     "Yes",
+     "Make sure every fish has somewhere to retreat"
+    ],
+    [
+     "Lip-locking for a few seconds",
+     "Usually: a strength contest or pair bonding",
+     "Watch closely for the next day"
+    ],
+    [
+     "One fish pinned in a corner, torn fins, not eating",
+     "No",
+     "Separate with a divider or rehome one fish"
+    ],
+    [
+     "Biting your hand during maintenance",
+     "Common in big oscars",
+     "Feed first, then work; wear gloves"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why oscars start fighting all of a sudden"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**A pair is forming.** Oscars that tolerated each other as juveniles often pair off as they mature. The pair then wants the whole tank and drives everyone else away, other oscars included. Cleaning a flat stone and digging pits in the gravel are the giveaways.",
+    "**They outgrew the tank.** Young oscars grow fast, and territories that fitted at four inches overlap at ten. One adult needs about **75 gallons** as a working minimum and a pair about **125**.",
+    "**Something changed.** A new fish, a rearranged tank or a new piece of decor resets who owns what.",
+    "**Feeding at one spot.** The dominant fish guards the feeding place and attacks anything that comes near.",
+    "**The wrong tank mates.** Fish small enough to swallow are food, and another assertive cichlid can turn a tense tank into a war."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to calm things down"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the space.** Put your tank dimensions into the [oscar tank size calculator](/calculators/oscar-fish-tank-size/). Most chronic fighting is a space problem.",
+    "**Break the lines of sight.** Large driftwood and rock piles let a chased fish get out of view, which usually ends the chase.",
+    "**Rearrange everything at once.** A full rearrangement wipes out old territories and makes every fish start again.",
+    "**Feed at two ends of the tank** so the weaker fish can eat.",
+    "**Separate a bonded pair** with a divider, or rehome the extra fish. A pair that has started spawning will not share again."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hand biting and attacks on equipment"
+  },
+  {
+   "type": "p",
+   "text": "Big oscars often treat the keeper's hand as an intruder. A bite feels like a hard pinch and rarely breaks the skin, but it can make you knock equipment over. Feed the fish before you start maintenance and keep movements slow. Oscars also attack heaters and thermometers; a heater guard stops a glass heater from being cracked against the decor."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Separate now if** a fish has open wounds, cannot reach food or is hiding at the surface in a corner. Injured oscars pick up infections fast: see [oscar torn fins](/fish-health/oscar-torn-fins) and [oscar fin rot](/fish-health/oscar-fin-rot)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive oscar FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are oscars aggressive fish?",
+     "a": "Moderately. They are territorial and will eat anything that fits in their mouth, but they are calmer than many large Central American cichlids. Most trouble comes from cramped tanks and from pairs."
+    },
+    {
+     "q": "Why are my oscars fighting all of a sudden?",
+     "a": "Usually two of them have paired up and want the tank to themselves, or they have outgrown it. A new fish or a rearranged tank can also start it."
+    },
+    {
+     "q": "Is lip-locking dangerous?",
+     "a": "Short bouts are a normal contest. Repeated bouts that end with torn lips or one fish hiding mean the fish need separating."
+    },
+    {
+     "q": "What can live with an oscar?",
+     "a": "Large, robust fish such as silver dollars or a bristlenose pleco, in a big enough tank. See the [oscar tank mates guide](/guides/oscar-fish-care/tank-mates/)."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar behaviour guide",
+     "url": "/guides/oscar-fish-care/behavior/"
+    },
+    {
+     "label": "Oscar tank mates",
+     "url": "/guides/oscar-fish-care/tank-mates/"
+    },
+    {
+     "label": "Oscar tank size calculator",
+     "url": "/calculators/oscar-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "slug": "oscar-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy White Growth on an Oscar: Fungus or Columnaris?",
+ "meta_description": "Cotton-like tufts on an oscar are usually fungus on a wound; grey-white patches that spread fast are columnaris. How to tell them apart and treat each.",
+ "intro": "Fuzzy white growth on an oscar is usually one of two infections, and telling them apart decides the treatment. Fungus grows as soft, cotton-like tufts on a wound, a scrape or dead tissue. Columnaris is a bacterial infection that looks similar but spreads much faster, often as greyish patches on the back or around the mouth. Columnaris can kill within a few days, so if you are unsure, treat it as columnaris.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fungus or columnaris?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Fungus",
+    "Columnaris"
+   ],
+   "rows": [
+    [
+     "Look",
+     "Fluffy, cotton-wool tufts",
+     "Flat grey-white patches; sometimes slightly fuzzy"
+    ],
+    [
+     "Location",
+     "On wounds, scrapes, torn fins",
+     "Back (saddle), mouth, gills, fins"
+    ],
+    [
+     "Speed",
+     "Slow, days to weeks",
+     "Fast, hours to days"
+    ],
+    [
+     "Background",
+     "Injury, dead tissue, cold water",
+     "Stress, poor water, warm water"
+    ],
+    [
+     "Treatment",
+     "Antifungal, salt",
+     "Antibacterial"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating fungus"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Clean the water.** Fungus grows on injured or dying tissue in dirty water.",
+    "**Add aquarium salt** at **1 tablespoon per 5 gallons.**",
+    "**Use an antifungal** following the label. Methylene blue works well in a hospital tank but stains silicone and harms filter bacteria, so do not use it in the display tank.",
+    "**Treat the cause of the wound,** such as fights or sharp decor."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating columnaris"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the oscar to a hospital tank** if possible.",
+    "**Use an antibacterial** such as kanamycin or a nitrofuran, following the label.",
+    "**Do not raise the temperature.** Columnaris thrives in warm water. Keep it at the low end of the oscar's range, about **76–77 °F (24–25 °C)**.",
+    "**Change water daily** in the hospital tank.",
+    "**Watch the tank mates** for grey patches."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Other white growths"
+  },
+  {
+   "type": "p",
+   "text": "Cauliflower-like lumps on the fins are lymphocystis, a virus that clears on its own; see [oscar spots on fins](/fish-health/oscar-spots-on-fins). Pale pits on the head are hole in the head. Salt-like grains are ich; see [oscar white spots](/fish-health/oscar-white-spots)."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Grey patches that spread across the back within a day, or white fuzz around the mouth, are columnaris until proven otherwise. Start treatment today."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white fuzz on my oscar?",
+     "a": "Usually fungus on a wound, or columnaris if it spreads fast and appears as grey patches."
+    },
+    {
+     "q": "Is fungus contagious?",
+     "a": "Fungus spores are everywhere and only grow on injured or weak fish. Columnaris spreads between fish."
+    },
+    {
+     "q": "Can I treat an oscar fungal infection in the main tank?",
+     "a": "Salt and some antifungals can be used there, but methylene blue should go in a hospital tank."
+    },
+    {
+     "q": "Should I raise the temperature?",
+     "a": "Not for columnaris. Warm water makes it worse."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar diseases overview",
+     "url": "/guides/oscar-fish-care/diseases/"
+    },
+    {
+     "label": "Oscar white spots (ich)",
+     "url": "/guides/oscar-fish-care/white-spots/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

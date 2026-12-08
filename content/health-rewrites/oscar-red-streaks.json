@@ -1,0 +1,132 @@
+{
+ "slug": "oscar-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on an Oscar: Burns, Septicaemia or Injury?",
+ "meta_description": "Red streaks in an oscar's fins or body mean inflamed or bleeding blood vessels, usually from ammonia, high nitrate, infection or injury. What to do first.",
+ "intro": "Red streaks in an oscar's fins or red patches on the body are blood vessels that are inflamed or leaking. They are a sign of damage, not a disease name. In oscar tanks the common triggers are toxic water, especially ammonia and nitrite, and bacterial infection getting into the bloodstream. Injuries from digging and hitting the glass cause red marks too, but those stay in one place.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where are the streaks?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Red lines through several fins, several fish affected",
+     "**Ammonia or nitrite burns**"
+    ],
+    [
+     "Red streaks plus rotting fin edges",
+     "**Fin rot** spreading"
+    ],
+    [
+     "Red blotches on the body, lethargy, poor appetite",
+     "**Bacterial septicaemia**"
+    ],
+    [
+     "Red, scraped lips or nose",
+     "**Injury** from digging or rubbing on glass"
+    ],
+    [
+     "Red sore under raised or missing scales",
+     "**Ulcer** from infection or injury"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why water is the first suspect"
+  },
+  {
+   "type": "p",
+   "text": "Oscars are heavy feeders and heavy polluters. A filter cleaned too hard in tap water, a dead fish hidden behind rocks or a few days of overfeeding can produce an ammonia spike that burns the fins. Long-term nitrate above **40 ppm** keeps fish stressed and more prone to infections that show as red streaks. Test before doing anything else."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Change 40–50% of the water** with dechlorinated, temperature-matched water. Repeat daily while ammonia or nitrite reads above zero.",
+    "**Stop feeding for a day or two,** then feed lightly.",
+    "**Check the filter** is running and was not cleaned with tap water.",
+    "**If the streaks keep spreading after the water is clean,** move the oscar to a hospital tank and use a broad-spectrum antibacterial following the label."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red lips and noses"
+  },
+  {
+   "type": "p",
+   "text": "Oscars dig and push gravel around, and some patrol the front glass with their mouths. A red, scraped lip or nose is usually just abrasion. It should start to fade within a week. Sand and smooth decor help. Watch it for white fuzz, which would mean infection."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Red patches with raised scales, swelling or a fish that stops eating point to a body-wide infection. Treat promptly and read [oscar bloated](/fish-health/oscar-bloated) if the belly swells."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my oscar have red streaks in its fins?",
+     "a": "Usually ammonia or nitrite burns, or bacterial infection. Test the water first."
+    },
+    {
+     "q": "Are red streaks contagious?",
+     "a": "The streaks are not, but the bacteria or the poor water behind them can affect other fish."
+    },
+    {
+     "q": "How quickly do red streaks fade?",
+     "a": "Within days to a week once the water is fixed, if they were from ammonia."
+    },
+    {
+     "q": "Why is my oscar's mouth red?",
+     "a": "Usually abrasion from digging or rubbing against glass."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Oscar diseases overview",
+     "url": "/guides/oscar-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

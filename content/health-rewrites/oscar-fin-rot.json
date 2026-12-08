@@ -1,0 +1,137 @@
+{
+ "slug": "oscar-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Fish Fin Rot: Treatment and Nitrate Fixes",
+ "meta_description": "Fin rot in oscars starts as ragged, white or red fin edges and nearly always follows dirty water or an injury. How to stop it spreading and grow fins back.",
+ "intro": "Fin rot is a bacterial infection of the fin edges. In oscars it nearly always follows two things: water that has been allowed to get dirty, or fins already damaged by a fight or a thrash into decor. The bacteria involved are everywhere in aquariums and take hold when the fish is stressed. Caught early, it clears with clean water alone; left alone, it eats down to the body.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "How bad is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Stage",
+    "What you see",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Early",
+     "Ragged edges, thin white or red margin",
+     "Water changes, aquarium salt"
+    ],
+    [
+     "Spreading",
+     "Fins shortening, white edge growing, red streaks",
+     "Hospital tank, antibacterial"
+    ],
+    [
+     "Severe",
+     "Rot reaching the fin base or body, ulcers",
+     "Antibacterial now, vet advice"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why oscars get fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**High nitrate.** Oscars produce a lot of waste. Nitrate above **40 ppm** for weeks is the most common background to fin rot in oscar tanks.",
+    "**Injuries.** Torn fins from fights, sharp decor or a fright give bacteria a way in.",
+    "**Overfeeding.** Uneaten food rotting in the gravel feeds bacteria and drives nitrate up.",
+    "**An undersized filter.** Oscar tanks need filtration of about **6–8 times** the tank volume per hour."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Change 40–50% of the water** and vacuum the substrate where the oscar feeds. Repeat every two or three days until nitrate is under **20 ppm**.",
+    "**Add aquarium salt** at **1 tablespoon per 5 gallons** for early cases. It reduces stress on the fish while the fins heal.",
+    "**Move to a hospital tank** if the rot keeps advancing after a week of clean water.",
+    "**Use an antibacterial** such as a nitrofuran or kanamycin in the hospital tank, following the label, if the rot reaches the fin base.",
+    "**Remove the cause:** sharp decor, a bullying tank mate, overfeeding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Once the rot stops, a clear, thin edge of new fin appears within a week or two. Full regrowth takes one to three months depending on how much was lost. New growth can look pale or slightly wavy and may darken over time. If the white margin comes back, the water has slipped again."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Rot that has reached the body, or fins with fuzzy white tufts, needs treatment the same day. Fuzz on damaged fins can be fungus or columnaris; see [oscar fuzzy growth](/fish-health/oscar-fuzzy-growth)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oscar fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What causes fin rot in oscars?",
+     "a": "Bacteria that take hold when water quality is poor or the fins are injured. High nitrate is the most common background."
+    },
+    {
+     "q": "Will fin rot heal on its own?",
+     "a": "Early fin rot often clears once the water is clean. Advanced rot needs medication."
+    },
+    {
+     "q": "Can I use aquarium salt?",
+     "a": "Yes, at about 1 tablespoon per 5 gallons for early cases. Medication is needed if it keeps spreading."
+    },
+    {
+     "q": "How long do oscar fins take to grow back?",
+     "a": "A clear edge appears in one to two weeks; full regrowth takes one to three months."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Oscar water parameters",
+     "url": "/guides/oscar-fish-care/water-parameters/"
+    },
+    {
+     "label": "Oscar diseases overview",
+     "url": "/guides/oscar-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

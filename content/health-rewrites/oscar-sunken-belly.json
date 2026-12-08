@@ -1,0 +1,141 @@
+{
+ "slug": "oscar-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar With a Sunken Belly: Hexamita, Worms or Hunger?",
+ "meta_description": "A hollow belly in an oscar means it is losing condition. Hexamita, worms, competition for food and fish TB are the causes. How to tell and what to treat.",
+ "intro": "A healthy adult oscar has a full, gently curved belly line. When that line flattens and then curves inwards, the fish is using up its reserves. In a tank with plenty of food, the usual reason is something that stops the fish absorbing it: an internal parasite, worms or a chronic infection. In a shared tank, check first that the oscar is actually getting its share.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why is it losing weight?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clues",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Eats well, white stringy droppings, pits starting above the eyes",
+     "**Hexamita** (intestinal flagellates)"
+    ],
+    [
+     "Eats, but thin; red threads from the vent, or worms in droppings",
+     "**Intestinal worms**"
+    ],
+    [
+     "Gets chased off food by a tank mate",
+     "**Not enough food**"
+    ],
+    [
+     "Slow wasting over months, faded colour, sores",
+     "**Fish TB** (mycobacteria)"
+    ],
+    [
+     "Refuses food altogether",
+     "Water quality, stress or illness: see [lethargic oscar](/fish-health/oscar-lethargic)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hexamita and hole in the head"
+  },
+  {
+   "type": "p",
+   "text": "*Hexamita* and its relatives are flagellate parasites that live in the gut of many cichlids at low levels. In stressed oscars, especially those kept in water with high nitrate, they multiply. The fish loses weight, passes pale, stringy droppings and may develop small pits on the head and along the lateral line, the condition called hole in the head. Fixing the water is the first step every time: bring nitrate under **20 ppm** with repeated water changes."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**If it still eats,** feed metronidazole-medicated food. Getting the drug into the gut works better than dosing the water.",
+    "**If it will not eat,** dose metronidazole in a hospital tank, typically around **250 mg per 10 gallons** every 24 hours for three days, with a **25–50%** water change before each dose. Follow the product label where it differs.",
+    "**For worms,** use a dewormer suited to the type: praziquantel for flatworms and tapeworms, levamisole or flubendazole for roundworms.",
+    "**Feed a varied, quality diet** while it recovers: cichlid pellets with a vitamin premix, plus earthworms or shrimp.",
+    "**Weigh progress by eye** once a week from the side; the belly line should fill out within two to four weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new fish for four weeks before adding them.",
+    "Avoid feeder fish, which are the most common route for parasites into an oscar tank.",
+    "Keep nitrate below **20–40 ppm** with **40–50%** weekly water changes.",
+    "Feed at more than one spot if the oscar shares its tank."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fish TB has no reliable cure. If wasting continues after parasite treatment, wear gloves when working in the tank, because fish mycobacteria can infect cuts on human skin, and ask an aquatic vet for advice."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oscar getting thin?",
+     "a": "Usually internal parasites or worms, or it is losing out to tank mates at feeding time."
+    },
+    {
+     "q": "What does Hexamita look like?",
+     "a": "You cannot see the parasite, but you can see its signs: white, stringy droppings, weight loss and sometimes pits on the head."
+    },
+    {
+     "q": "Can I treat the whole tank?",
+     "a": "You can, but medicated food or a hospital tank uses less drug and is easier on the filter."
+    },
+    {
+     "q": "How fast will it gain weight back?",
+     "a": "Once the cause is treated, most oscars fill out over two to four weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar hole in the head",
+     "url": "/guides/oscar-fish-care/hole-in-the-head/"
+    },
+    {
+     "label": "Oscar not eating",
+     "url": "/guides/oscar-fish-care/not-eating/"
+    },
+    {
+     "label": "Oscar food and feeding chart",
+     "url": "/guides/oscar-fish-care/food/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

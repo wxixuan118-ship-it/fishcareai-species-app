@@ -1,0 +1,142 @@
+{
+ "slug": "oscar-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar With a Bent or Curved Spine: Causes and Care",
+ "meta_description": "A bent spine in an oscar can be inherited, follow an injury or poor diet, or come with fish TB. What each looks like, what helps and when it is serious.",
+ "intro": "A healthy oscar is a thick, straight-backed fish. A spine that kinks, curves sideways or bends the tail up or down is a deformity, and the important question is whether it is fixed and stable or still getting worse. A curve that has been there since the fish was small rarely causes problems. A bend that appears in an adult, or one that comes with wasting, needs a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of bend?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Most likely reason"
+   ],
+   "rows": [
+    [
+     "Kink or S-curve since you bought it, swims and eats well",
+     "**Inherited deformity** from mass breeding"
+    ],
+    [
+     "Large head on a short, thick body",
+     "**Stunting** from a cramped tank"
+    ],
+    [
+     "Curve appeared after a thrash, jump or fall",
+     "**Spinal injury**"
+    ],
+    [
+     "Slow bending in a young, fast-growing fish",
+     "**Diet** low in vitamins"
+    ],
+    [
+     "Bend plus weight loss, sores and faded colour",
+     "**Fish TB**"
+    ],
+    [
+     "Sudden bend with twitching or spasms",
+     "**Poisoning** or a severe water problem"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why oscar spines bend"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Breeding.** Oscars are bred in huge numbers, and some batches carry spinal faults that show as the fish grows.",
+    "**Stunting.** Oscars raised in tanks far too small for them grow unevenly. The head keeps growing while the body stays compact. See the [oscar tank size guide](/guides/oscar-fish-care/tank-size/).",
+    "**Injury.** A panicked thrash into rock, or a jump onto the floor, can fracture or bend the spine.",
+    "**Diet.** Fast-growing juveniles need vitamin C for bone. Pellets lose it once opened, so buy small tubs and replace them within a few months.",
+    "**Fish TB.** Mycobacterial infections cause slow wasting and sometimes spinal curvature over months."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What helps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the water** first: ammonia and nitrite at zero, nitrate under **20–40 ppm**, temperature **77–80 °F (25–27 °C)**.",
+    "**Watch it eat and swim.** A fish that reaches food and holds its position is coping.",
+    "**Feed fresh, varied food** with added vitamins.",
+    "**Smooth the decor** so a fish with limited control does not keep hitting sharp edges.",
+    "**Watch the weight.** If the belly is hollowing out as well, read [oscar sunken belly](/fish-health/oscar-sunken-belly)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Living with a curved oscar"
+  },
+  {
+   "type": "p",
+   "text": "An oscar with a stable inherited or old injury curve can live a normal life span. It may swim a little awkwardly and should not share a tank with fast, competitive fish that beat it to food. A curve that is getting worse month by month, especially with weight loss, needs an aquatic vet's opinion, because TB is a possibility."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A sudden bend with spasms or twitching points to poisoning, for example from a cleaning product, insecticide or an electrical fault. Do a large water change at once and check the heater for damage."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bent oscar FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can a bent oscar spine straighten?",
+     "a": "Inherited and injury-related curves do not straighten. Curves from poor diet can stop getting worse once the diet improves."
+    },
+    {
+     "q": "Is my oscar in pain?",
+     "a": "A stable old curve usually is not painful. A fresh injury may be, so keep the tank quiet and dim for a few days."
+    },
+    {
+     "q": "Is a curved spine contagious?",
+     "a": "No, unless TB is behind it. Watch tank mates for weight loss."
+    },
+    {
+     "q": "Why does my oscar have a big head and a small body?",
+     "a": "That is typical of stunting from a cramped tank during growth."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar tank size guide",
+     "url": "/guides/oscar-fish-care/tank-size/"
+    },
+    {
+     "label": "Oscar size and growth",
+     "url": "/guides/oscar-fish-care/size-growth/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

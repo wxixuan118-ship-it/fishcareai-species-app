@@ -1,0 +1,141 @@
+{
+ "slug": "oscar-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Sitting on the Bottom: Resting, Sulking or Sinking?",
+ "meta_description": "Oscars rest and sulk on the bottom, which is normal. An oscar that cannot rise, breathes hard or has a swollen belly is sinking for a reason. How to tell.",
+ "intro": "Oscars spend a lot of time near the bottom. They rest on the substrate after a meal, wedge themselves under driftwood at night and sulk on the tank floor after any change. That is not sinking. A sinking oscar cannot lift off the bottom when it tries, lies there with laboured breathing, or slides straight back down as soon as it stops swimming.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting or in trouble?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Rests on the bottom, rises readily for food",
+     "Normal resting",
+     "None"
+    ],
+    [
+     "On its side after a water change, recovers in hours or days",
+     "Sulking or playing dead",
+     "Leave it, keep lights low"
+    ],
+    [
+     "Struggles to rise, swims with effort, sinks back",
+     "Too heavy: swim bladder problem",
+     "Fast, Epsom salt, check water"
+    ],
+    [
+     "On the bottom, breathing fast, fins clamped",
+     "Poisoned water or serious illness",
+     "Test and change water today"
+    ],
+    [
+     "On the bottom, belly swollen, scales raised",
+     "Dropsy",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why an oscar cannot get off the bottom"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Swim bladder injury** from a thrash into decor or a jump out of the tank.",
+    "**Bacterial infection** of the swim bladder or the organs around it.",
+    "**A swollen abdomen** from bloat or dropsy pressing on the bladder.",
+    "**Weakness** from long exposure to poor water or a long illness.",
+    "**Cold water,** which slows every body system."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Helping a sinking oscar"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change **40–50%** if anything is off.",
+    "**Bring the temperature to 78–80 °F (26–27 °C)** if it has drifted lower.",
+    "**Fast for two to three days,** then offer small, soaked meals.",
+    "**Use Epsom salt** at **1 tablespoon per 5 gallons** if the belly is swollen.",
+    "**Keep the water well oxygenated** with an air stone, because a weak fish lying low has no reserve.",
+    "**Move it to a hospital tank** and use an antibacterial if there is no improvement within a week, or if red patches, swelling or ulcers appear."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Give a bottom-bound oscar a smooth place to lie. Fish resting for days on coarse gravel get scraped bellies, and scrapes invite fungus. A patch of sand or a flat, smooth stone helps."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Same-day action:** an oscar on the bottom that is breathing fast, has lost colour and ignores food is in danger. Test for ammonia and nitrite first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sinking oscar FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oscar lying at the bottom of the tank?",
+     "a": "Most often it is resting or sulking. If it struggles to rise or breathes hard, look for a water problem or a swim bladder problem."
+    },
+    {
+     "q": "Is my oscar dead or playing dead?",
+     "a": "A fish playing dead still breathes steadily and reacts when you approach closely. A fish that does neither needs checking at once."
+    },
+    {
+     "q": "Can swim bladder problems in oscars be cured?",
+     "a": "Those caused by diet and swelling usually clear. Injury and infection take longer and do not always fully recover."
+    },
+    {
+     "q": "Do oscars sleep on the bottom?",
+     "a": "Yes. Many rest on or near the bottom at night with their colours paler than by day."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar swimming problems",
+     "url": "/guides/oscar-fish-care/swimming-problems/"
+    },
+    {
+     "label": "Oscar water parameters",
+     "url": "/guides/oscar-fish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

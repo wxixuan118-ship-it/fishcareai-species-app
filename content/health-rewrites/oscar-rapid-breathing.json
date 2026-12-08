@@ -1,0 +1,132 @@
+{
+ "slug": "oscar-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Breathing Fast: What Heavy Gill Movement Means",
+ "meta_description": "Fast, heavy breathing in an oscar is an early stress sign, before gasping. It points to ammonia, chlorine, warm water or gill flukes. How to check each.",
+ "intro": "You can watch an oscar breathe: the mouth opens and closes and the gill covers pulse. At rest an adult does this steadily and fairly slowly. Fast, deep or jerky breathing while it hangs in mid-water is a stress sign. It is often the stage before gasping at the surface, which makes it worth acting on early.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "When does it happen?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Usually means"
+   ],
+   "rows": [
+    [
+     "Just after feeding or a chase",
+     "Normal; settles within minutes to an hour"
+    ],
+    [
+     "Right after a water change",
+     "Chlorine or chloramine, or a temperature or pH jump"
+    ],
+    [
+     "Steady fast breathing, other fish too",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "One gill cover moving less than the other",
+     "Gill flukes or a gill injury"
+    ],
+    [
+     "Fast breathing, faded colour, resting on the bottom",
+     "Illness; look for other signs"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Know your oscar's normal"
+  },
+  {
+   "type": "p",
+   "text": "There is no single normal breathing rate for oscars, because it rises with temperature, size and activity. Count gill movements for 30 seconds while your oscar rests on a good day and write the number down. Breathing that is clearly faster than that, at the same temperature and time of day, means something has changed."
+  },
+  {
+   "type": "h2",
+   "text": "What to check"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Ammonia and nitrite.** Both should read zero. Any reading means a large water change.",
+    "**Water change routine.** Dose dechlorinator for the full tank volume, not just the new water, if your supply uses chloramine, and match the temperature within a degree or two.",
+    "**Temperature.** Above **82 °F (28 °C)** oxygen falls while the oscar's demand rises. **77–80 °F** is the target.",
+    "**KH and pH.** A pH crash in a heavily fed tank causes heavy breathing and restlessness. Keep KH around **6–10 dKH**.",
+    "**Aeration.** Make sure the surface is rippling and the filter is running at full flow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes in oscars"
+  },
+  {
+   "type": "p",
+   "text": "Gill flukes are tiny flatworms that live on the gills. New fish and feeder fish bring them in. Signs are faster breathing, flicking the head against decor, one gill cover held partly shut and extra mucus at the gill edges. Praziquantel treats them and is gentle on the filter bacteria. Because fluke eggs hatch later, many product labels repeat the dose after about a week."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "If the breathing turns into gasping at the surface, follow the first-hour steps in [oscar gasping](/fish-health/oscar-gasping)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oscar fast breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oscar breathing so fast?",
+     "a": "Most often ammonia, chlorine, warm water or low oxygen. If the water is fine, check the gills for flukes."
+    },
+    {
+     "q": "Is fast breathing after eating normal?",
+     "a": "Yes, briefly. Digestion uses oxygen. It should settle within an hour."
+    },
+    {
+     "q": "Can a water change make an oscar breathe heavily?",
+     "a": "Yes, if the new water was a different temperature or not fully dechlorinated."
+    },
+    {
+     "q": "How do I know if my oscar has gill flukes?",
+     "a": "Flicking, a half-closed gill cover and faster breathing in clean water are the usual clues. A vet can confirm with a gill sample."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar water parameters",
+     "url": "/guides/oscar-fish-care/water-parameters/"
+    },
+    {
+     "label": "Oscar diseases overview",
+     "url": "/guides/oscar-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

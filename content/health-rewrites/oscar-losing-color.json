@@ -1,0 +1,141 @@
+{
+ "slug": "oscar-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Losing Color or Turning Grey: Causes and Fixes",
+ "meta_description": "An oscar fading or a tiger oscar turning grey is usually reacting to nitrate, diet, stress, lighting or age. What to change to bring the colour back.",
+ "intro": "A tiger oscar that slowly turns grey, or a red oscar fading to a dull orange, has lost colour over weeks rather than hours. That kind of fading is the fish reacting to its conditions: long-term nitrate, a diet short of colour pigments, constant stress, or a pale tank. It is fixable in most cases, but colour returns slowly, so start with the cause rather than with colour-enhancing food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why oscars fade"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Nitrate above 40 ppm, water changes irregular",
+     "**Chronic poor water**"
+    ],
+    [
+     "Fed one kind of pellet or feeder fish only",
+     "**Diet** low in carotenoids"
+    ],
+    [
+     "Bullied by a tank mate, always hiding",
+     "**Social stress**"
+    ],
+    [
+     "Bright light, white sand, no cover",
+     "**Pale surroundings**"
+    ],
+    [
+     "Juvenile growing into adult markings",
+     "**Normal pattern change**"
+    ],
+    [
+     "Fish over about eight years old",
+     "**Age**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What fading looks like in oscars"
+  },
+  {
+   "type": "p",
+   "text": "The orange on tiger oscars turns pale or yellowish and the black turns charcoal grey. Red oscars lose saturation. The fish may look slightly washed out at all times rather than just at night. If there is also a grey film or cloudy patches on the skin, the problem is mucus rather than colour: see [oscar mucus coating](/fish-health/oscar-mucus-coating)."
+  },
+  {
+   "type": "h2",
+   "text": "Bringing the colour back"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Get nitrate under 20 ppm** with **40–50%** weekly water changes, and vacuum where the oscar feeds.",
+    "**Feed a quality cichlid pellet** that contains astaxanthin or other carotenoids, plus krill or shrimp once or twice a week. Oscars cannot make these pigments themselves.",
+    "**Drop feeder fish** and mammal meat. They add fat and pollution, not colour.",
+    "**Give it a darker setting:** darker substrate, a background and some cover. Oscars often show deeper colour in darker tanks.",
+    "**Remove bullies** or add more cover so the oscar is not constantly stressed.",
+    "**Wait four to eight weeks.** Colour builds slowly as new pigment cells fill."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Normal changes"
+  },
+  {
+   "type": "p",
+   "text": "Young oscars change pattern repeatedly in their first year. Old oscars, at eight to ten years or more, often fade gradually and the change does not fully reverse. Night colour is paler than day colour in many oscars, so judge colour in the daytime under the usual lights. See the [oscar colour change guide](/guides/oscar-fish-care/color-change/) for normal patterns at each age."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Fading together with pits on the head and lethargy is linked to chronic high nitrate and diet. Read the [hole in the head guide](/guides/oscar-fish-care/hole-in-the-head/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my tiger oscar turning grey?",
+     "a": "Usually long-term nitrate, a narrow diet, stress or a pale tank. Clean water and a carotenoid-rich pellet bring colour back over weeks."
+    },
+    {
+     "q": "Do oscars lose colour as they age?",
+     "a": "Yes, very old oscars often fade a little and may not fully recover."
+    },
+    {
+     "q": "Can food improve oscar colour?",
+     "a": "Yes. Pellets with astaxanthin, krill and shrimp help, but only once water quality is right."
+    },
+    {
+     "q": "How long until the colour comes back?",
+     "a": "Typically four to eight weeks after the cause is fixed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar colour change",
+     "url": "/guides/oscar-fish-care/color-change/"
+    },
+    {
+     "label": "Oscar food and feeding chart",
+     "url": "/guides/oscar-fish-care/food/"
+    },
+    {
+     "label": "Oscar water parameters",
+     "url": "/guides/oscar-fish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

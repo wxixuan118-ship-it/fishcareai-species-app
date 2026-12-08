@@ -1,0 +1,148 @@
+{
+ "slug": "oscar-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Oscar Lying on Its Side: Sulking or Sick?",
+ "meta_description": "Oscars sulk and even play dead after a change, but lethargy with fast breathing, clamped fins or a week without food means illness. How to tell the two apart.",
+ "intro": "Oscars are famous for doing nothing dramatically. A healthy oscar may lie on the bottom, lean against a rock or tip onto its side after a water change, a move or a rearranged tank, and sulk there for a day or several. Some play dead convincingly enough to fool experienced keepers. Lethargy becomes a worry when it comes with fast breathing, refusal of food for more than a week, clamped fins, or colour that stays washed out or very dark.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sulking or sick?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Probably sulking",
+    "Probably sick"
+   ],
+   "rows": [
+    [
+     "Timing",
+     "Started right after something you changed",
+     "No change, or getting worse"
+    ],
+    [
+     "Breathing",
+     "Slow and even",
+     "Fast, laboured or at the surface"
+    ],
+    [
+     "Response to you",
+     "Watches you and follows food",
+     "Ignores you"
+    ],
+    [
+     "Food",
+     "Skips meals for a few days",
+     "Refuses food for over a week"
+    ],
+    [
+     "Fins and colour",
+     "Fins open; colour returns once it moves",
+     "Fins clamped; colour faded or very dark"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes of a listless oscar"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Cold water.** Below about **74 °F (23 °C)** oscars slow down and eat less. Aim for **77–80 °F (25–27 °C)** and check it with a separate thermometer, not the heater dial.",
+    "**Chronic nitrate.** Nitrate above **40 ppm** for weeks dulls appetite and colour and is linked with hole-in-the-head disease.",
+    "**Ammonia or nitrite,** typically in a new tank or after filter media was rinsed in tap water.",
+    "**Low oxygen** in a warm, heavily stocked tank.",
+    "**Internal parasites.** White, stringy droppings, weight loss and small pits on the head point to *Hexamita*.",
+    "**Age.** Oscars live **10–15 years**, and old fish slow down."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate** and correct anything out of range with water changes.",
+    "**Check the temperature** at both ends of the tank.",
+    "**If a change set it off, leave it alone.** Keep the lights low, do not rearrange anything else, and offer food once a day. Most sulks end within a week.",
+    "**If it refuses food for more than a week in clean water,** treat for internal parasites. See [why an oscar stops eating](/guides/oscar-fish-care/not-eating/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Signs an oscar is seriously ill"
+  },
+  {
+   "type": "p",
+   "text": "Act the same day if lethargy comes with any of these: lying on its side **and** breathing fast; no reaction when you approach; gasping at the surface; scales lifting like a pinecone; a rapidly hollowing belly; or white, stringy droppings with weight loss. These point to poisoned water, organ failure or advanced infection rather than a sulk."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Lying still on the bottom with normal breathing is common. If it is near the surface and tilted, read [oscar floating](/fish-health/oscar-floating); if it cannot lift off the bottom, read [oscar sinking](/fish-health/oscar-sinking)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic oscar FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oscar lying on its side?",
+     "a": "Often it is sulking after a change or playing dead. Check its breathing: slow and even is reassuring, fast and laboured is not."
+    },
+    {
+     "q": "Do oscars really play dead?",
+     "a": "Yes. They can lie motionless on one side with faded colour and then swim off normally. Test the water before assuming that is what is happening."
+    },
+    {
+     "q": "How long can an oscar sulk?",
+     "a": "Usually a few days, occasionally a week or more after a move to a new tank."
+    },
+    {
+     "q": "Why is my oscar not active after a water change?",
+     "a": "A temperature or pH difference between old and new water can stress it. Match the temperature and change no more than half the water at once."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar not eating",
+     "url": "/guides/oscar-fish-care/not-eating/"
+    },
+    {
+     "label": "Oscar behaviour guide",
+     "url": "/guides/oscar-fish-care/behavior/"
+    },
+    {
+     "label": "Oscar lifespan",
+     "url": "/guides/oscar-fish-care/lifespan/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

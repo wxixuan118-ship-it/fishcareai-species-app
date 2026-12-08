@@ -1,0 +1,137 @@
+{
+ "slug": "oscar-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar With a Cloudy Eye: Injury, Water or Infection?",
+ "meta_description": "A cloudy eye on an oscar is usually a scratch or an injury; both eyes cloudy points to water quality or infection. How to treat cloudy eye in an oscar.",
+ "intro": "A cloudy eye is a milky or greyish film over the surface of the eye. In oscars, the most common cause is a scratch from decor or glass, often during a panic. When both eyes turn cloudy, the water is usually to blame. Cloudiness that comes with bulging, red patches or a fish that stops eating points to infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is causing it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One eye cloudy after a fright or a fight",
+     "**Scratch or injury**"
+    ],
+    [
+     "Both eyes cloudy, nitrate high",
+     "**Poor water quality**"
+    ],
+    [
+     "Cloudy and bulging",
+     "**Bacterial infection**"
+    ],
+    [
+     "Cloudy with white fuzz on the eye",
+     "**Fungus or columnaris**"
+    ],
+    [
+     "Slowly whitening eye in an old oscar",
+     "**Cataract** or age change"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating a cloudy eye"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change **40–50%.** Get nitrate under **20 ppm** and keep it there.",
+    "**Add aquarium salt** at **1 tablespoon per 5 gallons.** It helps the eye surface heal.",
+    "**Remove sharp decor** and stop sudden lighting changes.",
+    "**Feed a varied, quality diet** while it heals.",
+    "**Use an antibacterial** in a hospital tank if the cloudiness spreads, the eye bulges, or there is no improvement within a week."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How long it takes"
+  },
+  {
+   "type": "p",
+   "text": "A scratch often clears in one to two weeks in clean water. Cloudiness from poor water clears gradually as the water improves. A cloudy eye that does not change after several weeks in good water may be permanent scarring. Oscars cope with a scarred eye; they find food by sight on the other side and by their lateral line."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Weekly **40–50%** water changes and a filter turning over **6–8 times** the tank volume per hour.",
+    "Smooth decor without sharp points or edges.",
+    "Lights on a timer, after the room is already lit.",
+    "Careful netting with a large, soft net."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "If the eye is also bulging, read [oscar bulging eyes](/fish-health/oscar-bulging-eyes)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cloudy eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I treat my oscar's cloudy eye?",
+     "a": "Clean water, aquarium salt and time clear most cases. Use an antibacterial if it spreads or bulges."
+    },
+    {
+     "q": "Will the cloudy eye go away?",
+     "a": "Usually, in one to two weeks for a scratch. Severe damage can leave a permanent mark."
+    },
+    {
+     "q": "Is a cloudy eye contagious?",
+     "a": "Not if caused by injury. If bacteria cause it, other fish may be at risk."
+    },
+    {
+     "q": "Why are both my oscar's eyes cloudy?",
+     "a": "Usually poor water quality, especially high nitrate."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar water parameters",
+     "url": "/guides/oscar-fish-care/water-parameters/"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

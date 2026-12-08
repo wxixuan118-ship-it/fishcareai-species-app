@@ -1,0 +1,132 @@
+{
+ "slug": "oscar-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Floating at the Top: Swim Bladder, Air or Bloat?",
+ "meta_description": "An oscar stuck at the surface usually swallowed air with floating food, overate or is constipated. Fasting, Epsom salt and sinking food fix most cases.",
+ "intro": "A floating oscar is stuck at or near the surface and struggles to swim down, often tilted head-down or rolled to one side. That is a buoyancy problem. It is not the same as an oscar that rises to beg for food, or one hanging at the surface working its gills hard for air. In oscars, floating usually follows overeating, gulping floating food or constipation; less often it comes from a deeper infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of floating?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Floats after a big meal of floating sticks, belly round",
+     "**Swallowed air and overfeeding**"
+    ],
+    [
+     "Floats, no droppings for several days",
+     "**Constipation**"
+    ],
+    [
+     "Floats, belly swollen, scales lifted like a pinecone",
+     "**Dropsy**: fluid build-up from organ failure"
+    ],
+    [
+     "At the surface but swims normally, gills working hard",
+     "**Low oxygen or ammonia**: see [oscar gasping](/fish-health/oscar-gasping)"
+    ],
+    [
+     "Tail-up for weeks, otherwise eats and behaves",
+     "**Long-term swim bladder damage**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why oscars end up floating"
+  },
+  {
+   "type": "p",
+   "text": "Oscars feed greedily from the surface. Large floating sticks taken in a rush bring air down with them, and dry pellets keep swelling once they are swallowed. An adult fed a big meal every day has little time to empty its gut, and a full gut presses on the swim bladder, which sits just above it. The swim bladder itself is usually fine."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fast for three days.** Adult oscars handle this easily.",
+    "**Add Epsom salt** at **1 tablespoon per 5 gallons**, dissolved first, to ease constipation and swelling. A hospital tank saves salting a large display tank.",
+    "**Keep the temperature at the warm end, about 80 °F (27 °C),** to keep digestion moving.",
+    "**Restart with a small meal** of pellets soaked in tank water for a minute, or a blanched, shelled pea if it will take one.",
+    "**Change how you feed** from then on: soaked or sinking food, adults over 8 inches fed once a day or every other day, plus one fasting day a week."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "ok",
+   "text": [
+    "Most oscars floating from overeating are back to normal within a week. If the scales lift like a pinecone or the belly keeps swelling, read [oscar bloated](/fish-health/oscar-bloated): dropsy needs a hospital tank and antibacterial treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it does not improve"
+  },
+  {
+   "type": "p",
+   "text": "Floating that lasts beyond two weeks with clean water and a corrected diet can mean the swim bladder was damaged, for example by a thrash into the decor, or infected. Some oscars live for years with a slight tilt. A fish that cannot reach food or keeps rolling over needs an aquatic vet."
+  },
+  {
+   "type": "h2",
+   "text": "Floating oscar FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oscar floating at the top?",
+     "a": "Most often swallowed air, overeating or constipation pressing on the swim bladder. Fasting and Epsom salt fix most cases."
+    },
+    {
+     "q": "Can a floating oscar recover?",
+     "a": "Yes, usually within days to a week if the cause is diet. Dropsy and long-term damage have a poorer outlook."
+    },
+    {
+     "q": "Should I feed my oscar peas?",
+     "a": "Only as a short-term laxative; oscars are carnivores and many refuse them. The fast and the Epsom salt do most of the work."
+    },
+    {
+     "q": "Is it swim bladder disease?",
+     "a": "Usually not. The bladder is being squeezed by a full gut rather than being diseased."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar swimming problems",
+     "url": "/guides/oscar-fish-care/swimming-problems/"
+    },
+    {
+     "label": "Oscar food and feeding chart",
+     "url": "/guides/oscar-fish-care/food/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

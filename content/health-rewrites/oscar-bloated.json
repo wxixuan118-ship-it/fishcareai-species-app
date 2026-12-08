@@ -1,0 +1,138 @@
+{
+ "slug": "oscar-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Oscar Fish: Overfeeding, Constipation or Dropsy?",
+ "meta_description": "A bloated oscar is most often overfed or constipated. Raised pinecone scales mean dropsy, and stringy white droppings mean parasites. How to tell and treat.",
+ "intro": "A swollen belly in an oscar is usually food. Oscars beg constantly, keepers give in, and a fish fed a large meal every day can carry a gut that never empties. Constipation follows, especially on dry pellets alone. The swelling to worry about is the kind that comes with scales standing out like a pinecone, with stringy white droppings, or with a fish that has stopped eating.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of swelling?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Round belly, no droppings, still active and hungry",
+     "Constipation",
+     "Fast 3 days, then fibre and Epsom salt"
+    ],
+    [
+     "Round after every meal, flattens overnight",
+     "Overfeeding",
+     "Smaller meals, fewer days"
+    ],
+    [
+     "Swollen, scales raised like a pinecone",
+     "Dropsy (organ failure)",
+     "Hospital tank, Epsom salt, antibacterial"
+    ],
+    [
+     "Swollen with white, stringy droppings and weight loss elsewhere",
+     "Internal parasites such as Hexamita",
+     "Metronidazole"
+    ],
+    [
+     "Female fuller around the vent, pair cleaning a flat stone",
+     "Carrying eggs",
+     "None"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding is usually the fix"
+  },
+  {
+   "type": "p",
+   "text": "An adult oscar over about 8 inches needs one meal a day or one every other day, sized to what it eats in about three minutes, with one fasting day a week. Feeder fish and beef heart are fatty and messy, and feeder fish can carry parasites and bacteria. A good cichlid pellet as the staple, with occasional earthworms, shrimp or krill, keeps the gut moving and the water cleaner."
+  },
+  {
+   "type": "h2",
+   "text": "Treating constipation"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for three days.**",
+    "**Add Epsom salt** at **1 tablespoon per 5 gallons**, dissolved in tank water first. It works as a gentle laxative and draws fluid out of swollen tissue.",
+    "**Keep the water at about 80 °F (27 °C)** so digestion keeps moving.",
+    "**Offer a blanched, shelled pea** or pellets soaked for a minute. Many oscars refuse peas; the fast does most of the work.",
+    "**Watch for droppings.** Normal, brown droppings within a few days mean it has cleared."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is dropsy"
+  },
+  {
+   "type": "p",
+   "text": "Dropsy is not a disease of its own but a sign of failing kidneys or a body-wide infection: fluid collects under the skin and pushes the scales outwards. Move the oscar to a hospital tank, add Epsom salt at the same rate, and use a broad-spectrum antibacterial following the label. Be realistic: once pineconing is clear, many fish do not recover. Healthy tank mates should not catch it, but test the water, because chronic high nitrate and poor water often lie behind it."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Swelling plus white, stringy droppings and pits on the head point to *Hexamita*. Metronidazole in food is the most effective route if the oscar still eats; see [oscar sunken belly](/fish-health/oscar-sunken-belly) for dosing."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated oscar FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oscar's belly swollen?",
+     "a": "Most often overfeeding or constipation. Raised scales mean dropsy; stringy white droppings mean internal parasites."
+    },
+    {
+     "q": "How long can an oscar go without food?",
+     "a": "A healthy adult can easily fast for a week. Three days is plenty to clear constipation."
+    },
+    {
+     "q": "Is Epsom salt safe for oscars?",
+     "a": "Yes, at 1 tablespoon per 5 gallons for a short course, dissolved first. It is not the same as aquarium salt."
+    },
+    {
+     "q": "Can dropsy spread to other fish?",
+     "a": "Dropsy itself does not spread, but the poor water or infection behind it can affect other fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar food and feeding chart",
+     "url": "/guides/oscar-fish-care/food/"
+    },
+    {
+     "label": "Oscar swimming problems",
+     "url": "/guides/oscar-fish-care/swimming-problems/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

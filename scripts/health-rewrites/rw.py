@@ -37,6 +37,7 @@ SPECIES_NAMES = {
     'neon-tetra': ['neon tetras', 'neon tetra', 'neons', 'neon'],
     'angelfish': ['angelfish', 'angels'],
     'molly': ['mollies', 'molly'],
+    'oscar': ['oscars', 'oscar'],
 }
 
 

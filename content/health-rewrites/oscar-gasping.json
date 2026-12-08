@@ -1,0 +1,140 @@
+{
+ "slug": "oscar-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Gasping at the Surface: Oxygen, Ammonia or Gills?",
+ "meta_description": "An oscar gasping at the surface is short of oxygen. Warm water, a stalled filter, ammonia or gill flukes are the usual causes. What to do in the first hour.",
+ "intro": "An oscar gasping at the surface is short of oxygen, either because the water holds too little or because its gills cannot take it up. This is one of the few oscar symptoms that needs action within the hour. An adult oscar uses a lot of oxygen, warm water holds less of it, and a heavily fed tank can run short overnight or as soon as a filter stops.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Find the cause"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Every fish at the surface, often early in the morning",
+     "**Low dissolved oxygen**"
+    ],
+    [
+     "Started after the filter stopped or was cleaned",
+     "**Oxygen and ammonia** both"
+    ],
+    [
+     "Water above 82 °F (28 °C)",
+     "**Warm water**: less oxygen, more demand"
+    ],
+    [
+     "Ammonia or nitrite above zero",
+     "**Gill damage** from toxins"
+    ],
+    [
+     "Only the oscar gasps, one gill cover clamped",
+     "**Gill flukes**"
+    ],
+    [
+     "Gasping plus salt-like white grains",
+     "**Ich** in the gills"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The first hour"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Break the surface.** Point the filter outlet at the surface and add an air stone. Rippling water takes up oxygen much faster than still water.",
+    "**Test ammonia and nitrite.**",
+    "**Change 40–50% of the water** with dechlorinated, temperature-matched water.",
+    "**Cool a hot tank slowly.** A fan blowing across the surface and the lights off bring it down gradually; do not tip ice in.",
+    "**Do not feed today.** Digestion raises oxygen use."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why oscar tanks run short of oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Oscars are big, active and heavily fed, so a single adult places more demand on a tank than a whole school of small fish. Filters on oscar tanks should turn over **6–8 times the tank volume per hour**, and that flow falls as the media clogs with waste. Add a tight lid, summer heat and a power cut, and oxygen can drop to dangerous levels in hours. Hang-on filters and canisters that return water below the surface move less air into the water than you might think."
+  },
+  {
+   "type": "h2",
+   "text": "If the water tests fine"
+  },
+  {
+   "type": "p",
+   "text": "If only the oscar is gasping and the water is clean, look at the gills. Gill flukes, tiny flatworms often brought in with new fish or feeder fish, make an oscar flick its head and hold one gill cover shut; treat with praziquantel following the label. Ich in the gills can cause gasping before any white spots show on the body. Gills scarred by an earlier ammonia spike may never work at full capacity again, so keep that fish in very well aerated water."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "An oscar gasping **and** lying on its side, or gasping with dark or bleeding gills, is an emergency. Change water immediately and keep aeration running."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oscar gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oscar gasping at the top of the tank?",
+     "a": "It cannot get enough oxygen. Check aeration, temperature, ammonia and the filter first."
+    },
+    {
+     "q": "Do oscars need an air pump?",
+     "a": "Not if the filter outlet ripples the surface strongly, but an air stone is cheap insurance in a big oscar tank, especially in summer and during power cuts."
+    },
+    {
+     "q": "How can I raise oxygen fast?",
+     "a": "Agitate the surface, add an air stone, do a large water change and lower the temperature gradually if it is high."
+    },
+    {
+     "q": "Can ammonia make an oscar gasp?",
+     "a": "Yes. Ammonia burns the gills, so the fish struggles for oxygen even in well-aerated water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar water parameters",
+     "url": "/guides/oscar-fish-care/water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Canister filters for big tanks",
+     "url": "/guides/canister-filter/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

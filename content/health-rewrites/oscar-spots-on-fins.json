@@ -1,0 +1,141 @@
+{
+ "slug": "oscar-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on Oscar Fins: Ich, Lymphocystis or Pigment?",
+ "meta_description": "White grains on oscar fins are usually ich; cauliflower lumps are lymphocystis; black or orange spots are often colour. How to tell them apart and treat.",
+ "intro": "Spots on an oscar's fins come in a few distinct types, and each points somewhere different. White grains like salt are the parasite ich. Bumpy, cauliflower-like lumps are a virus called lymphocystis. Black or orange spots on the fins are often just colour, especially in tiger and red oscars. Look at shape, size and whether the spots move or multiply.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which spots?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot",
+    "Feel and pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White grains like salt",
+     "Small, raised, scattered over fins and body",
+     "**Ich**"
+    ],
+    [
+     "White or pink cauliflower lumps",
+     "Grouped, wart-like, slow to change",
+     "**Lymphocystis**"
+    ],
+    [
+     "White edge with fraying",
+     "Along the fin margin",
+     "**Fin rot**"
+    ],
+    [
+     "Black specks or patches",
+     "Flat, in the pattern, or on healing areas",
+     "**Pigment** or healing"
+    ],
+    [
+     "Orange or red spots",
+     "Flat, in tiger or red markings",
+     "**Normal colour**"
+    ],
+    [
+     "Red spots or blood specks",
+     "In fin tissue",
+     "**Burns or infection**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ich on oscar fins"
+  },
+  {
+   "type": "p",
+   "text": "Ich is the most common oscar disease. Grains appear on the fins and body, usually after a day or two of rubbing against decor. Treat by raising the temperature slowly to **82–86 °F (28–30 °C)** with extra aeration, and use an ich medication or aquarium salt at **1–2 tablespoons per 5 gallons**. Continue for a week after the last spot disappears. Full steps are on [oscar white spots](/fish-health/oscar-white-spots)."
+  },
+  {
+   "type": "h2",
+   "text": "Lymphocystis"
+  },
+  {
+   "type": "p",
+   "text": "Lymphocystis is a virus common in cichlids. It makes infected cells swell into rough white or pinkish lumps, mainly on fins. It is not usually dangerous and there is no cure; most lumps shrink and fall off within weeks to a few months if water is very clean and the fish is not stressed. Do not try to cut them off. Keep nitrate low and give good food."
+  },
+  {
+   "type": "h2",
+   "text": "Spots that are just colour"
+  },
+  {
+   "type": "p",
+   "text": "Juvenile oscars change pattern as they grow, and tiger and red oscars often have dark speckling or orange patches on the fins. Black areas can also appear where fin tissue is regrowing. If the spots are flat, have not spread, and the fish behaves normally, they are almost certainly pigment. Read [oscar black spots](/fish-health/oscar-black-spots) for more."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Red specks inside the fin tissue are small bleeds, usually from ammonia or infection. See [oscar red streaks](/fish-health/oscar-red-streaks)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What are the white spots on my oscar's fins?",
+     "a": "Small salt-like grains are ich. Larger cauliflower lumps are lymphocystis."
+    },
+    {
+     "q": "Is lymphocystis contagious?",
+     "a": "It can spread slowly, mostly to stressed fish. Clean water and less stress are the best protection."
+    },
+    {
+     "q": "Do black spots on fins mean disease?",
+     "a": "Usually not. They are often pigment or healing tissue."
+    },
+    {
+     "q": "How long does ich take to treat in an oscar?",
+     "a": "About two weeks at raised temperature, continued a week past the last spot."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar white spots (ich)",
+     "url": "/guides/oscar-fish-care/white-spots/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Oscar colour change",
+     "url": "/guides/oscar-fish-care/color-change/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

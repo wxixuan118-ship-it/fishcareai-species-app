@@ -1,0 +1,139 @@
+{
+ "slug": "oscar-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on an Oscar: Normal Markings or a Problem?",
+ "meta_description": "Most black spots on oscars are normal: the tail eye-spot, tiger markings, juvenile pattern or mood darkening. When black patches mean healing or parasites.",
+ "intro": "Black on an oscar is mostly normal. The species is named for the eye-spot at the base of its tail, tiger and red oscars carry dark markings, juveniles have a marbled black pattern that keeps shifting as they grow, and every oscar darkens when it is excited or defensive. Black spots only point to a problem when they are new, raised, spreading, or appear where the skin was injured or burned.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or not?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it usually is"
+   ],
+   "rows": [
+    [
+     "Black spot ringed with orange at the base of the tail",
+     "**The ocellus (eye-spot)**: normal"
+    ],
+    [
+     "Black base colour with orange or red stripes",
+     "**Tiger or red oscar pattern**: normal"
+    ],
+    [
+     "Wavy black-and-white marbling on a young fish",
+     "**Juvenile pattern**: changes with growth"
+    ],
+    [
+     "Whole fish darkens during a fight or when guarding",
+     "**Mood colour**: fades when it calms"
+    ],
+    [
+     "Black patches where the skin was red or injured",
+     "**Healing** after a burn or wound"
+    ],
+    [
+     "Raised black specks like ground pepper",
+     "**Black spot parasites** (rare in aquariums)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oscars change their markings"
+  },
+  {
+   "type": "p",
+   "text": "Oscar colour is not fixed. A juvenile's marbled pattern slowly gives way to the adult pattern over the first year. Many oscars darken almost to black when they are defending territory, spawning or being chased, then lighten again within hours. A fish with dark blotches that come and go with its mood is healthy. Read the [oscar colour change guide](/guides/oscar-fish-care/color-change/) for the full range of patterns."
+  },
+  {
+   "type": "h2",
+   "text": "When black spots mean something"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Healing burns or injuries.** After an ammonia burn or a scrape, the skin can darken in patches as it heals. Check the water and look for the cause.",
+    "**Black spot disease.** Raised black specks come from a worm larva that needs snails and fish-eating birds to complete its life cycle. It is seen in pond fish and wild-caught fish, rarely in tanks, and usually causes no harm.",
+    "**Chronic stress.** An oscar that stays very dark for days, hides and refuses food may be stressed by water quality or bullying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with old photos.** If the spots are in the pattern you have seen before, they are colour.",
+    "**Test the water** if the black appeared after the skin was red, or if other fish are affected.",
+    "**Watch for a week.** Mood colour changes within hours; healing marks fade over weeks.",
+    "**Check behaviour.** A dark fish that eats and swims normally is healthy."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pale pits on the head or along the side, rather than black spots, are hole in the head. See the [hole in the head guide](/guides/oscar-fish-care/hole-in-the-head/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my oscar have a black spot on its tail?",
+     "a": "That is the ocellus, a natural eye-spot ringed with orange. It gives the species its scientific name, *Astronotus ocellatus*."
+    },
+    {
+     "q": "Why is my oscar turning black?",
+     "a": "Usually mood: oscars darken when defensive, aggressive or spawning. If it stays dark and stops eating, check the water."
+    },
+    {
+     "q": "Do black spots spread to other fish?",
+     "a": "Pigment does not. Black spot parasites cannot complete their life cycle in a normal aquarium."
+    },
+    {
+     "q": "Are black patches a sign of ammonia?",
+     "a": "They can be, as burned skin heals. Test the water to rule it out."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar colour change",
+     "url": "/guides/oscar-fish-care/color-change/"
+    },
+    {
+     "label": "Types of oscar",
+     "url": "/guides/oscar-fish-care/types/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

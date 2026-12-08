@@ -1,0 +1,136 @@
+{
+ "slug": "oscar-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Holding Its Fins Clamped: Stress, Water or Ich?",
+ "meta_description": "A healthy oscar spreads its fins. Fins held tight against the body point to poor water, cold, bullying or early ich. What to check and how fast to act.",
+ "intro": "A relaxed oscar carries its dorsal and anal fins partly spread and the tail open. When the fins fold tight against the body and stay that way while the fish hangs still or rests, it is clamping. In oscars it is one of the earliest and most reliable signs that something is wrong, often a day or two before any visible disease appears.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also notice",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Other fish also clamped or dull",
+     "**Water quality**: ammonia, nitrite or high nitrate"
+    ],
+    [
+     "Water below 74 °F (23 °C)",
+     "**Cold**"
+    ],
+    [
+     "A dominant tank mate chasing it",
+     "**Bullying**"
+    ],
+    [
+     "Scratching against decor, then white grains",
+     "**Ich** starting"
+    ],
+    [
+     "New to the tank in the last week",
+     "**Moving stress**"
+    ],
+    [
+     "Rubbing, faster breathing, a grey film",
+     "**Skin parasites or flukes**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Any ammonia or nitrite, or nitrate over **40 ppm**, means water changes now. Aim for **40–50%** weekly as routine.",
+    "**Check the heater.** A failed heater can let the water fall several degrees overnight. Keep **77–80 °F (25–27 °C)**.",
+    "**Watch the tank for ten minutes.** If one fish keeps pushing the oscar around, separate them.",
+    "**Look closely at the skin and fins** for white grains, a bluish film or fuzz over the next two days.",
+    "**Keep the lights lower** and the room quiet while it settles."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why oscars clamp in a new tank"
+  },
+  {
+   "type": "p",
+   "text": "Oscars are sensitive to moves. A newly bought oscar may hide, darken or pale, clamp its fins and refuse food for a few days. That is normal if the water is right. It should open up and start begging within about a week. If it is still clamped after that, or other signs appear, treat it as illness rather than nerves."
+  },
+  {
+   "type": "h2",
+   "text": "Clamping and ich"
+  },
+  {
+   "type": "p",
+   "text": "Ich often makes oscars clamp before the white spots show, because the parasites first settle on the gills and fins. If clamping is joined by flashing against rocks, start watching for salt-like grains, and follow [oscar white spots](/fish-health/oscar-white-spots) as soon as you see them. Treating in the first days is far easier than in the second week."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Clamped fins plus ragged or white-edged fins points to fin rot. See [oscar fin rot](/fish-health/oscar-fin-rot)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my oscar's fins clamped?",
+     "a": "Usually stress from poor water, cold, bullying or the start of a parasite infection."
+    },
+    {
+     "q": "How long can clamping last?",
+     "a": "In a newly moved oscar, a few days. Clamping that lasts more than a week in good water needs investigating."
+    },
+    {
+     "q": "Is clamping a sign of ich?",
+     "a": "It can be an early sign, before white spots appear."
+    },
+    {
+     "q": "Should I add salt?",
+     "a": "Not as a first step. Fix the water and find the cause; salt suits some problems and not others."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar water parameters",
+     "url": "/guides/oscar-fish-care/water-parameters/"
+    },
+    {
+     "label": "Oscar white spots (ich)",
+     "url": "/guides/oscar-fish-care/white-spots/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

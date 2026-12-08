@@ -1,0 +1,132 @@
+{
+ "slug": "oscar-coughing",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Fish Coughing: Gill Flushing, Gravel or Gill Trouble?",
+ "meta_description": "An oscar coughs to flush its gills. Once in a while is normal; constant coughing points to gravel in the mouth, ammonia, gill flukes or ich. What to check.",
+ "intro": "A fish cough is a quick reverse flush of water over the gills: the mouth opens wide, the gill covers flare and the head jerks. Oscars do it now and then to clear grit after digging or eating, and an occasional cough is nothing to worry about. Coughing several times a minute, or on and off all day, means something is irritating the gills or is stuck in the mouth.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "How much coughing is too much?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "A cough or two after feeding or digging",
+     "**Normal gill flushing**"
+    ],
+    [
+     "Coughing, jaw held open, trying to spit something out",
+     "**Gravel or food stuck** in the mouth"
+    ],
+    [
+     "Frequent coughing, fast breathing, other fish uneasy too",
+     "**Ammonia or nitrite** in the water"
+    ],
+    [
+     "Coughing, one gill cover held shut, flicking against decor",
+     "**Gill flukes**"
+    ],
+    [
+     "Coughing with salt-like white grains on body and fins",
+     "**Ich**, which often starts in the gills"
+    ],
+    [
+     "Coughing after a water change or new decoration",
+     "**Chlorine, chloramine** or fine dust"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oscars and gravel"
+  },
+  {
+   "type": "p",
+   "text": "Oscars dig by mouth, picking up gravel and spitting it out somewhere else. Pebbles a little smaller than the mouth are the danger: one can wedge behind the lips or in the throat. The fish coughs, gapes and stops eating. Most oscars work the stone free within a day. If it is still stuck after 24 hours, or the fish cannot close its mouth, an aquatic vet can remove it under sedation; doing it yourself risks tearing the jaw. Sand, or stones clearly too big to fit in the mouth, prevents it."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Any ammonia or nitrite means a **40–50%** change with dechlorinated, temperature-matched water. Dose the conditioner for the whole tank volume if your supply uses chloramine.",
+    "**Look in the mouth.** Watch the oscar eat and close its jaw. A fish that cannot close its mouth fully probably has something stuck.",
+    "**Watch both gill covers.** If one side moves less, or the fish flicks its head against rocks, suspect gill flukes and treat with praziquantel, following the label.",
+    "**Check for white grains.** If you see them, follow the [oscar white spots](/fish-health/oscar-white-spots) treatment.",
+    "**Add aeration.** Irritated gills take up oxygen less well, so an air stone helps while you fix the cause."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Coughing that continues after the water tests clean and the mouth is clear needs a closer look at the gills. An aquatic vet can take a small gill sample and see flukes or bacteria under a microscope."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oscar coughing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my oscar keep coughing?",
+     "a": "Frequent coughing usually means the gills are irritated by ammonia, chlorine, fine particles or parasites, or that something is stuck in the mouth."
+    },
+    {
+     "q": "Do fish really cough?",
+     "a": "Not like people, but they reverse the flow of water over their gills to clear them. It looks like a cough or a yawn."
+    },
+    {
+     "q": "Can an oscar choke on gravel?",
+     "a": "A pebble can lodge in the mouth or throat. Most oscars spit it out within a day; if not, a vet can remove it."
+    },
+    {
+     "q": "Is coughing contagious?",
+     "a": "The cough is not, but gill flukes and ich are, so check every fish in the tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar water parameters",
+     "url": "/guides/oscar-fish-care/water-parameters/"
+    },
+    {
+     "label": "Oscar white spots (ich)",
+     "url": "/guides/oscar-fish-care/white-spots/"
+    },
+    {
+     "label": "Oscar diseases overview",
+     "url": "/guides/oscar-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

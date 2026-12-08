@@ -1,0 +1,139 @@
+{
+ "slug": "oscar-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar With Torn or Split Fins: Fights, Decor and Healing",
+ "meta_description": "Torn oscar fins usually come from fights, sharp decor or a panic. Clean, split fins heal well in good water. When to worry about infection or fin rot.",
+ "intro": "A clean tear or split in an oscar's fin is an injury, not a disease. Oscars are big fish in tanks that are small for them, and fins get caught on rocks, nipped in fights or torn in a single frightened thrash. In clean water, fin tissue heals quickly. The risk is infection settling into the damaged edge.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Torn or rotting?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Tear",
+    "Fin rot"
+   ],
+   "rows": [
+    [
+     "Edge",
+     "Clean split or notch, colour normal",
+     "Ragged, white or red margin"
+    ],
+    [
+     "Change over days",
+     "Stays the same, then starts healing",
+     "Gets shorter"
+    ],
+    [
+     "Number of fins",
+     "Usually one or two",
+     "Often several"
+    ],
+    [
+     "Water",
+     "Can be fine",
+     "Usually poor"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Where the damage comes from"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fights.** Tank mates, a rival oscar or a newly paired partner bite fins. Look for fresh notches after feeding or overnight.",
+    "**Sharp decor.** Lava rock, slate edges and broken ornaments catch fins during fast turns.",
+    "**Panics.** A light snapping on in the dark can send an oscar crashing round the tank. See [oscar darting](/fish-health/oscar-darting).",
+    "**Equipment.** Unguarded intakes and heater clips can trap fins.",
+    "**Netting.** Fins catch in a coarse net; use a large, soft one or a container."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Helping it heal"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Keep the water very clean.** Nitrate under **20 ppm**, ammonia and nitrite at zero.",
+    "**Add aquarium salt** at **1 tablespoon per 5 gallons** for a week or two if the tear is large. It supports healing.",
+    "**Find and remove the cause,** whether a rough rock or an aggressive tank mate.",
+    "**Watch the edge daily.** A clean edge followed by a clear film of new tissue is healing. White, red or fuzzy edges mean infection.",
+    "**Treat infection early:** see [oscar fin rot](/fish-health/oscar-fin-rot)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How long fins take"
+  },
+  {
+   "type": "p",
+   "text": "Small splits often close in one to two weeks. Larger losses take one to three months to regrow. A split that reaches the fin base can grow back with a permanent kink or notch. Fin rays that were torn out of the body may not regrow at all, but the fish manages without them."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Repeated tearing in the same tank usually means the tank is too small or crowded for the oscar. Check the [oscar tank size guide](/guides/oscar-fish-care/tank-size/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my oscar's torn fin grow back?",
+     "a": "Yes, in clean water. Small tears heal in weeks, larger ones in a few months."
+    },
+    {
+     "q": "Why are my oscar's fins split?",
+     "a": "Usually fights, sharp decor or a panic. Splits that get ragged and white are fin rot."
+    },
+    {
+     "q": "Do I need medication for a torn fin?",
+     "a": "Not for a clean tear in good water. Use medication only if infection appears."
+    },
+    {
+     "q": "Can a torn fin cause fin rot?",
+     "a": "Yes, if the water is poor. Keep nitrate low while it heals."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar tank size guide",
+     "url": "/guides/oscar-fish-care/tank-size/"
+    },
+    {
+     "label": "Oscar tank mates",
+     "url": "/guides/oscar-fish-care/tank-mates/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

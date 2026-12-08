@@ -1,0 +1,136 @@
+{
+ "slug": "oscar-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Missing Scales: Thrashing, Fights or Ulcers?",
+ "meta_description": "Missing scales on an oscar usually come from thrashing, fights, netting or rough decor. Clean water lets them regrow; red or white edges mean infection.",
+ "intro": "A patch of missing scales on an oscar is usually an injury. Oscars are large fish that panic in a confined space, fight over territory and dig among rocks, so scales get knocked off. In clean water the skin underneath heals and new scales grow over a few weeks. Missing scales become a problem when the patch turns red, white or fuzzy, or when it keeps growing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where did they go?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "A clean patch on the side after a night-time panic",
+     "**Thrashing** into glass or decor"
+    ],
+    [
+     "Patches on the flank and face after a fight",
+     "**Fight damage**"
+    ],
+    [
+     "Scrapes on the flanks of a flat-sided oscar living with a big pleco",
+     "**Pleco rasping** at night"
+    ],
+    [
+     "Patch after being caught or moved",
+     "**Netting injury**"
+    ],
+    [
+     "Red sore, scales lifting around it",
+     "**Bacterial ulcer**"
+    ],
+    [
+     "Small pits on the head and along the side",
+     "**Hole in the head**, not missing scales"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Plecos and oscars"
+  },
+  {
+   "type": "p",
+   "text": "Large common and sailfin plecos sometimes rasp the slime coat and scales of slow, flat-sided fish at night, and oscars are an easy target. If scrapes appear overnight and there is a big pleco in the tank, it is the prime suspect. A bristlenose pleco is a safer choice. See [oscar tank mates](/guides/oscar-fish-care/tank-mates/)."
+  },
+  {
+   "type": "h2",
+   "text": "Helping it heal"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Keep the water clean:** ammonia and nitrite at zero, nitrate under **20 ppm**.",
+    "**Add aquarium salt** at **1 tablespoon per 5 gallons** for a week or two. It supports healing and reduces the risk of infection.",
+    "**Remove the cause:** a pleco, a bully, sharp rocks or a light that startles the fish.",
+    "**Check the patch every day.** Clean, pink skin is healing. White fuzz means fungus; see [oscar fuzzy growth](/fish-health/oscar-fuzzy-growth). Red, swollen edges mean bacteria.",
+    "**Use an antibacterial** in a hospital tank if the area grows or turns into an ulcer."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "New scales usually grow within two to four weeks. They can look slightly different from the originals, often paler or with a different pattern, because they form without the original pigment pattern. That is normal. The colour may even out over months."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Repeated injuries from panics are preventable: light the room before the tank light, and fit a tight lid. See [oscar darting](/fish-health/oscar-darting)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my oscar's scales grow back?",
+     "a": "Yes, usually within a few weeks in clean water."
+    },
+    {
+     "q": "Why are my oscar's scales coming off?",
+     "a": "Usually thrashing, fights, netting or rough decor. Overnight scrapes with a large pleco in the tank point to the pleco."
+    },
+    {
+     "q": "Do I need to treat missing scales?",
+     "a": "Not with medicine if the area is clean. Keep the water very clean and watch for infection."
+    },
+    {
+     "q": "Why do new scales look a different colour?",
+     "a": "Regrown scales often lack the original pigment pattern at first."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar tank mates",
+     "url": "/guides/oscar-fish-care/tank-mates/"
+    },
+    {
+     "label": "Oscar diseases overview",
+     "url": "/guides/oscar-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

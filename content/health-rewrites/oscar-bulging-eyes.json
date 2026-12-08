@@ -1,0 +1,133 @@
+{
+ "slug": "oscar-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Oscar Fish Eyes Bulging: Popeye Causes and Treatment",
+ "meta_description": "One bulging eye in an oscar is usually injury; both eyes point to water quality or infection. How to treat popeye with clean water, Epsom salt and antibiotics.",
+ "intro": "Popeye is swelling behind the eye that pushes it outwards. In oscars, the first thing to look at is whether one eye is affected or both. One bulging eye is usually an injury: oscars collide with decor and glass, especially when startled in the dark. Both eyes bulging together points to the water or an infection inside the body.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye or two?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Most likely cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "One eye swollen after a panic or a fight",
+     "**Injury**",
+     "Clean water, Epsom salt"
+    ],
+    [
+     "Both eyes bulging, other fish fine",
+     "**Water quality**",
+     "Test and change water"
+    ],
+    [
+     "Bulging plus cloudiness",
+     "**Bacterial infection**",
+     "Antibacterial"
+    ],
+    [
+     "Bulging plus raised scales, swollen belly",
+     "**Dropsy**",
+     "Hospital tank, poor outlook"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating popeye"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate** and change **40–50%** of the water.",
+    "**Add Epsom salt** at **1 tablespoon per 5 gallons**, dissolved first. It draws fluid out of the swollen tissue.",
+    "**Remove anything sharp** the oscar could hit, and stop sudden lighting changes.",
+    "**Give it time.** Swelling from injury often goes down in one to three weeks.",
+    "**Use an antibacterial** in a hospital tank if the eye turns cloudy, the swelling gets worse after a week, or both eyes are involved."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why oscars injure their eyes"
+  },
+  {
+   "type": "p",
+   "text": "Oscars have large, protruding eyes and they bolt when frightened. A light snapping on in a dark room, a sudden noise or a net can send an adult crashing into glass or rock. Most one-sided popeye in oscars follows such an event. Lighting the room before the tank light and keeping decor smooth reduces it. See [oscar darting](/fish-health/oscar-darting)."
+  },
+  {
+   "type": "h2",
+   "text": "Outlook"
+  },
+  {
+   "type": "p",
+   "text": "Most cases of injury popeye heal completely. In severe cases the eye can be permanently damaged or lost, but oscars manage well with one eye. They learn to feed and to judge distance on the remaining side. Popeye with dropsy has a much poorer outlook."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Cloudy eyes without bulging have their own causes: see [oscar cloudy eyes](/fish-health/oscar-cloudy-eyes)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oscar's eye bulging?",
+     "a": "One eye is usually an injury. Both eyes point to poor water or infection."
+    },
+    {
+     "q": "How long does popeye take to heal in an oscar?",
+     "a": "One to three weeks for injury-related popeye in clean water."
+    },
+    {
+     "q": "Is Epsom salt good for popeye?",
+     "a": "Yes, at 1 tablespoon per 5 gallons. It helps reduce swelling."
+    },
+    {
+     "q": "Can an oscar live with one eye?",
+     "a": "Yes. Oscars adapt well to the loss of an eye."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Oscar diseases overview",
+     "url": "/guides/oscar-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}

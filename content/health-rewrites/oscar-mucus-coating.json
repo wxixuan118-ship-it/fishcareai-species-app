@@ -1,0 +1,136 @@
+{
+ "slug": "oscar-mucus-coating",
+ "updated": "2026-12-09",
+ "meta_title": "Slimy Oscar With Excess Mucus: Causes and Treatment",
+ "meta_description": "A grey, cloudy film or stringy slime on an oscar means the skin is irritated by poor water, a pH crash, chlorine or skin parasites. How to find the cause.",
+ "intro": "Every fish carries a thin slime coat, but you should not normally see it. An oscar with a grey, cloudy film over its body, stringy slime trailing from the skin or a dull bluish sheen is producing extra mucus to protect irritated skin. The cause is in the water or on the skin: toxins, a sudden pH change, chlorine, or tiny skin parasites. It needs attention within a day or two.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Finding the cause"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Ammonia or nitrite above zero",
+     "**Toxic water**"
+    ],
+    [
+     "pH well below normal, KH near zero",
+     "**pH crash**"
+    ],
+    [
+     "Started right after a water change",
+     "**Chlorine or chloramine**"
+    ],
+    [
+     "Water fine, oscar rubbing and flicking",
+     "**Skin parasites** (needs a microscope)"
+    ],
+    [
+     "Fine gold or rust-coloured dust on the skin",
+     "**Velvet**"
+    ],
+    [
+     "Recently medicated or salt added",
+     "**Reaction** to treatment"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why oscar tanks are prone to pH crashes"
+  },
+  {
+   "type": "p",
+   "text": "Heavy feeding produces acids, and carbonate hardness (KH) is used up neutralising them. In a tank that is not changed often enough, KH can fall to nearly zero and the pH drops suddenly. The result is irritated skin, excess mucus, clamped fins and fast breathing. Keep KH around **6–10 dKH** and pH **6.5–7.5**, and test both when you see slime."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, pH and KH.**",
+    "**Change 30–50% of the water,** matching temperature. If the pH has crashed, change smaller amounts on several days rather than all at once, so the pH rises gradually.",
+    "**Dose dechlorinator** for the whole tank volume.",
+    "**If the water is fine,** suspect parasites. Aquarium salt at **1 tablespoon per 5 gallons** for a week helps against several skin parasites; persistent cases need a parasite medication or a vet's skin scrape.",
+    "**For velvet,** dim the lights, raise the temperature slowly to about **82 °F (28 °C)** and use a velvet medication following the label."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Skin parasites"
+  },
+  {
+   "type": "p",
+   "text": "Several single-celled skin parasites cause excess mucus and rubbing, and they are too small to see without a microscope. They usually arrive with new fish or feeder fish, and they multiply in stressed fish. An aquatic vet can identify them from a gentle skin scrape. That is worth doing if the slime keeps coming back."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Slime peeling off in sheets, open sores or a fish lying on its side point to a serious problem. Change water and get help quickly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mucus coating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oscar slimy?",
+     "a": "It is producing extra mucus to protect irritated skin. Check for ammonia, a pH crash, chlorine and parasites."
+    },
+    {
+     "q": "Is a cloudy film on an oscar contagious?",
+     "a": "If parasites cause it, yes. Watch the other fish."
+    },
+    {
+     "q": "Can a pH crash kill an oscar?",
+     "a": "A severe, sudden crash can. Test KH regularly and keep up water changes."
+    },
+    {
+     "q": "Will salt help a slimy oscar?",
+     "a": "Salt at 1 tablespoon per 5 gallons helps against some skin parasites, but fix the water first."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Oscar water parameters",
+     "url": "/guides/oscar-fish-care/water-parameters/"
+    },
+    {
+     "label": "Oscar diseases overview",
+     "url": "/guides/oscar-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/oscar"
+    }
+   ]
+  }
+ ]
+}
