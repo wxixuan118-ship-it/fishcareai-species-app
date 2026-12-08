@@ -1,0 +1,135 @@
+{
+ "slug": "platy-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Pop-Eye: Why One or Both Eyes Bulge",
+ "meta_description": "One bulging eye on a platy usually means an injury. Both eyes bulging points to the water or an infection. How to tell them apart and treat pop-eye.",
+ "intro": "Pop-eye is swelling behind the eye that pushes it outwards. It is a symptom, not a disease, and the most useful question is whether one eye or both are affected. In platies, one eye usually means a knock; two eyes mean something is wrong with the water or inside the fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye or both?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "One eye",
+    "Both eyes"
+   ],
+   "rows": [
+    [
+     "Usual cause",
+     "Injury: a bump on decor, a net, a jump",
+     "Poor water or a body-wide bacterial infection"
+    ],
+    [
+     "Other signs",
+     "Fish otherwise normal; sometimes a cloudy or bloody eye",
+     "Lethargy, clamped fins, sometimes swelling or raised scales"
+    ],
+    [
+     "Outlook",
+     "Good; usually heals in two to four weeks",
+     "Depends on catching the cause early"
+    ],
+    [
+     "First step",
+     "Clean water and Epsom salt",
+     "Test water, hospital tank, antibacterial"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating one swollen eye"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the water** to rule out a wider problem.",
+    "**Move the fish to a hospital tank** if others pick at it.",
+    "**Add Epsom salt** at about **1 tablespoon per 5 gallons**, dissolved first. It helps draw fluid out of the swelling.",
+    "**Keep the water clean and warm,** at about **76 °F (24 °C)**.",
+    "**Be patient.** The swelling goes down slowly; the eye may stay a little cloudy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating both eyes"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes bulge, test ammonia, nitrite and nitrate first and fix any problem with daily water changes. Then treat the fish in a hospital tank with Epsom salt and a broad-spectrum antibacterial, following the label. If the body is also swelling or the scales stand out, the fish may have dropsy; see [bloated platy](/fish-health/platy-bloated). An aquatic vet can help with fish that do not respond."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing pop-eye"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Avoid sharp decor and tight gaps where a startled platy can hit its face.",
+    "Keep a lid on so fish do not jump and hit the rim or floor.",
+    "Catch fish gently, guiding them into the net rather than chasing.",
+    "Keep nitrate under **20 ppm** and change water weekly."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "If several fish develop pop-eye within a few days, treat it as a water or infection problem for the whole tank, not as a run of bad luck."
+  },
+  {
+   "type": "h2",
+   "text": "Pop-eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What causes pop-eye in platies?",
+     "a": "One eye: usually injury. Both eyes: usually water quality or bacterial infection."
+    },
+    {
+     "q": "Can a platy lose an eye from pop-eye?",
+     "a": "Sometimes, in severe cases. Platies cope well with one eye."
+    },
+    {
+     "q": "How long does pop-eye take to heal?",
+     "a": "Usually two to four weeks, sometimes longer."
+    },
+    {
+     "q": "Is pop-eye contagious?",
+     "a": "Not on its own. But the poor water or infection behind it can affect other fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

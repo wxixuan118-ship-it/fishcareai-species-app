@@ -1,0 +1,133 @@
+{
+ "slug": "platy-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Losing Color: Age, Diet, Lighting or Illness?",
+ "meta_description": "A platy that fades over weeks is usually ageing, short of colour foods or stressed by its water. Causes, and how to bring the colour back.",
+ "intro": "Platies are bred for colour: sunset, red, blue, gold, Mickey Mouse and many more. When that colour slowly fades over weeks, the fish is telling you something about its age, food or living conditions. Sudden paleness over minutes or hours is a different matter, covered on the [pale platy](/fish-health/platy-pale-color) page.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why colour fades"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Over two or three years old, slowing down",
+     "Age"
+    ],
+    [
+     "Fed only basic flake for months",
+     "Diet low in carotenoids"
+    ],
+    [
+     "Stays faded, clamped fins, hides",
+     "Chronic stress: water, chasing, crowding"
+    ],
+    [
+     "Fading with weight loss",
+     "Worms, wasting disease or fish TB"
+    ],
+    [
+     "Looks washed out under new lights",
+     "Lighting; the colour is still there"
+    ],
+    [
+     "Young fish of a strain that changes as it grows",
+     "Normal development"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feed for colour"
+  },
+  {
+   "type": "p",
+   "text": "Red, orange and yellow pigments come from food, mostly carotenoids. Platies that eat only a cheap flake lose those colours over a few months. Offer a colour-enhancing flake or pellet with astaxanthin or spirulina, plus frozen brine shrimp and daphnia two or three times a week. Spirulina also suits the platy's grazing habits. Colour usually starts to return within three or four weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Fix the conditions"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the water at **72–78 °F (22–26 °C)**, **pH 7.0–8.3** and hard.",
+    "Keep nitrate under **20 ppm** with weekly changes.",
+    "Keep two or three females per male so females are not run ragged.",
+    "Add plants and a darker background; platies colour up when they feel safe.",
+    "Check stocking with the calculator before adding more fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lighting and background"
+  },
+  {
+   "type": "p",
+   "text": "A bright, cold-white light over a pale gravel bed makes most platies look washed out, and the fish also tend to pale down to blend in. A darker substrate, a dark background and floating plants that diffuse the light often bring out more colour within days, without anything else changing."
+  },
+  {
+   "type": "h2",
+   "text": "Is it illness?"
+  },
+  {
+   "type": "p",
+   "text": "Fading together with a sinking belly, a curved spine or sores is not about colour at all. Check the vent for red threads and see [sunken belly in platies](/fish-health/platy-sunken-belly) for worms and wasting disease."
+  },
+  {
+   "type": "h2",
+   "text": "Losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my sunset platy losing its colour?",
+     "a": "Usually diet, age or stress. Colour-enhancing food and clean water help."
+    },
+    {
+     "q": "Can platies get their colour back?",
+     "a": "Yes, if the cause is food or stress. Age-related fading usually stays."
+    },
+    {
+     "q": "Do platies change colour as they grow?",
+     "a": "Some strains do, especially in their first months."
+    },
+    {
+     "q": "Does lighting affect platy colour?",
+     "a": "It changes how the colour looks, but not the fish itself."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Platy tank size calculator",
+     "url": "/calculators/platy-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

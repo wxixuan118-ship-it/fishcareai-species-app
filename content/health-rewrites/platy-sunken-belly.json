@@ -1,0 +1,127 @@
+{
+ "slug": "platy-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Platy With a Sunken Belly: After Birth, Worms or Wasting?",
+ "meta_description": "A thin platy right after giving birth is normal. A hollow belly that lasts points to Camallanus worms, wasting disease, fish TB or being out-competed for food.",
+ "intro": "Female platies change shape all the time. A day after giving birth, a female that was boxy and swollen can look shockingly thin, with a concave belly line. That is normal and recovers within a week or two. A belly that stays hollow, or a male that thins out, means the fish is not getting or not absorbing enough food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Has she just dropped fry?"
+  },
+  {
+   "type": "p",
+   "text": "Look for fry in the plants or count heads. A female that has just given birth needs two or three small meals a day for a week or so: spirulina flakes, frozen daphnia and some baby brine shrimp. If she fills out again, nothing else is needed."
+  },
+  {
+   "type": "h2",
+   "text": "When it lasts"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Red threads poking from the vent, often after a meal",
+     "**Camallanus** roundworms"
+    ],
+    [
+     "Eats well but stays thin; pale, stringy droppings",
+     "Intestinal flagellates, often called **wasting disease**"
+    ],
+    [
+     "Older fish, slow decline over months, bent spine or sores",
+     "**Fish TB** (mycobacteria)"
+    ],
+    [
+     "Pushed off food by faster tank mates",
+     "Underfeeding"
+    ],
+    [
+     "Several fish thinning after new arrivals",
+     "Parasites that came in with the new fish"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Camallanus in livebearers"
+  },
+  {
+   "type": "p",
+   "text": "These small red roundworms are very common in mass-bred livebearers. They live in the gut, poke their red tails out of the vent, and pass larvae to the rest of the tank. Infected fish slowly lose weight and the belly sinks behind the ribs. Treat the **whole tank**, not just the thin fish, with levamisole or a flubendazole or fenbendazole product, dosed by the label. Repeat after about three weeks to catch worms that hatched after the first dose, and vacuum the gravel after each dose."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a thin platy back up"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Small meals two or three times a day rather than one big one.",
+    "Variety: spirulina flakes, frozen daphnia, brine shrimp and blanched courgette.",
+    "Food in two or three spots so the thin fish gets a share.",
+    "Water at **76–78 °F** and nitrate under **20 ppm** while it recovers."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fish TB has no reliable cure and can infect cuts on human hands. If a platy keeps wasting after deworming, wear gloves in the tank and ask an aquatic vet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my platy skinny even though it eats?",
+     "a": "Worms or gut parasites are the usual reason. Check the vent for red threads and look at the droppings."
+    },
+    {
+     "q": "How long until a platy regains weight after giving birth?",
+     "a": "About one to two weeks with good, frequent feeding."
+    },
+    {
+     "q": "Can Camallanus worms spread to other fish?",
+     "a": "Yes. Larvae pass through the water and droppings, which is why the whole tank is treated."
+    },
+    {
+     "q": "Is levamisole safe for platies?",
+     "a": "Yes, at the label dose. It is one of the standard treatments for Camallanus in livebearers."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Platy tank size calculator",
+     "url": "/calculators/platy-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

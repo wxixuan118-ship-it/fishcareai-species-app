@@ -1,0 +1,130 @@
+{
+ "slug": "platy-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on Platy Fins: Pattern, Ich, Velvet or Lymphocystis",
+ "meta_description": "Many platy strains have spotted or black fins by design. Which fin spots are colour pattern, and which are ich, velvet, lymphocystis or early fin rot.",
+ "intro": "Before treating spots on a platy's fins, check whether they belong to the fish. Platies have been bred into dozens of patterns, and many of them put dark spots, speckles or black fins exactly where a worried keeper looks for disease.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spots that are pattern"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Wagtail:** black fins on a coloured body.",
+    "**Salt and pepper:** fine black speckles over the body and fins.",
+    "**Mickey Mouse:** a dark spot with two smaller spots at the base of the tail, like a cartoon face.",
+    "**Tuxedo:** a dark rear half of the body.",
+    "Pattern spots are symmetrical, have been there since the fish was young, and the fish acts normally."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spots that are disease"
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it looks",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White salt grains",
+     "[Ich](/fish-health/platy-white-spots)"
+    ],
+    [
+     "Fine gold or rust dust, easiest to see with a torch from the side",
+     "**Velvet**"
+    ],
+    [
+     "A white, lumpy, cauliflower-like growth",
+     "**Lymphocystis**"
+    ],
+    [
+     "A milky or white edge with fraying",
+     "Early [fin rot](/fish-health/platy-fin-rot)"
+    ],
+    [
+     "Red spots or streaks",
+     "Ammonia or bacterial infection"
+    ],
+    [
+     "Tiny raised black dots that appear suddenly",
+     "Black spot flukes (rare in indoor tanks)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Velvet"
+  },
+  {
+   "type": "p",
+   "text": "Velvet is caused by a parasite (*Piscinoodinium*) that coats the skin and fins with a dust finer than ich, gold to rust in colour. Affected platies clamp their fins, flash and breathe fast. Treat in a hospital tank with copper dosed by the label and tested daily; the website's platy guidance is to use copper only in a hospital tank and never with shrimp or snails. Dim the lights during treatment, because the parasite uses light to make food."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare both sides** of the fish and look at others of the same strain.",
+    "**Shine a torch** across the fins to check for dust.",
+    "**Test the water.** Red spots and milky edges usually start with ammonia or high nitrate.",
+    "**Treat only what you can name.** Mixing medicines stresses platies more than the spots do."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my platy have black spots on its fins?",
+     "a": "Most often it is the strain's pattern, such as wagtail or salt and pepper."
+    },
+    {
+     "q": "What does velvet look like on a platy?",
+     "a": "A fine gold or rust dust, best seen with a torch from the side."
+    },
+    {
+     "q": "Is lymphocystis contagious?",
+     "a": "Only weakly. It is a virus that mostly affects stressed fish and usually goes away on its own."
+    },
+    {
+     "q": "Can I treat spots on fins with salt?",
+     "a": "Salt helps with ich and some parasites, but not with velvet on its own or with lymphocystis."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

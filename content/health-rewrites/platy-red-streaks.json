@@ -1,0 +1,130 @@
+{
+ "slug": "platy-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on a Platy: Ammonia, Infection or Worms?",
+ "meta_description": "Red lines in a platy's fins usually mean ammonia or nitrite. Red blotches and ulcers mean infection, and red threads at the vent are Camallanus worms.",
+ "intro": "Red streaks are small blood vessels that have burst or swollen. In platies they usually show in the fins first, where the tissue is thinnest. The most common cause is the water, and the most common reason the water goes wrong in a platy tank is a population that grew faster than the filter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where is the red?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Thin red lines in the fins",
+     "Ammonia, nitrite or high nitrate"
+    ],
+    [
+     "Red blotches or open sores on the body",
+     "Bacterial infection, often *Aeromonas*"
+    ],
+    [
+     "Red threads hanging from the vent",
+     "**Camallanus** worms, not a streak at all"
+    ],
+    [
+     "Bright red gills with fast breathing",
+     "Ammonia or nitrite"
+    ],
+    [
+     "Even red colour on a red or sunset strain",
+     "Normal colour"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate** straight away.",
+    "**Change 30–50% of the water** if ammonia or nitrite reads above 0; repeat daily until both stay at 0.",
+    "**Find the source:** an overfed tank, a dead fish, a filter that was cleaned too hard, or too many fish.",
+    "**Move fish with sores** to a hospital tank and use a broad-spectrum antibacterial, following the label.",
+    "**For red threads from the vent,** deworm the whole tank; see [platy sunken belly](/fish-health/platy-sunken-belly)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Overcrowding is the usual root"
+  },
+  {
+   "type": "p",
+   "text": "Platies breed every 28 to 30 days with 20 to 80 fry, and a trio can become a crowd within a few months. Each new generation adds waste, and fins start to show red streaks when the filter can no longer keep up. Keep to about 5 gallons per platy beyond the first four, rehome young fish as they grow, or keep a single sex."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping it from coming back"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Feed only what the fish clear in about two minutes, once or twice a day.",
+    "Rinse filter media in old tank water, never under the tap, and never clean the filter and the gravel on the same day.",
+    "Test weekly while fry are growing up in the tank, because the load climbs quickly.",
+    "Remove dead fish and uneaten food the same day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What causes red streaks in platy fins?",
+     "a": "Usually ammonia, nitrite or very high nitrate. Fix the water first."
+    },
+    {
+     "q": "Are red streaks a sign of infection?",
+     "a": "They can be, especially with sores or blotches on the body."
+    },
+    {
+     "q": "What are the red worms coming out of my platy?",
+     "a": "Camallanus roundworms. Treat the whole tank with a dewormer."
+    },
+    {
+     "q": "How quickly do red streaks go away?",
+     "a": "Often within a week once the water is clean."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Platy tank size calculator",
+     "url": "/calculators/platy-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

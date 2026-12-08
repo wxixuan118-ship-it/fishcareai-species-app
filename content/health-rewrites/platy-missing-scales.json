@@ -1,0 +1,128 @@
+{
+ "slug": "platy-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Missing Scales: Scrapes, Columnaris or Chasing?",
+ "meta_description": "A bare patch on a platy usually means a scrape while escaping a male or giving birth. Spreading patches with white edges point to columnaris.",
+ "intro": "Platy scales are small and come off fairly easily. A single bare patch on an otherwise healthy fish usually means a scrape. Several fish losing scales, or a bare patch that grows, means something is wrong in the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One patch on the side, fish otherwise fine",
+     "Scrape on decor while escaping a male or during birth"
+    ],
+    [
+     "Patches on several fish, plus flashing",
+     "Skin parasites making the fish rub"
+    ],
+    [
+     "Bare patch with white edges that spreads",
+     "**Columnaris**"
+    ],
+    [
+     "Scales lifting up rather than falling off",
+     "Dropsy; see [bloated platy](/fish-health/platy-bloated)"
+    ],
+    [
+     "Males with scale loss after fights",
+     "Sparring"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Helping scales grow back"
+  },
+  {
+   "type": "p",
+   "text": "Scales regrow within a few weeks, sometimes a slightly different colour. Until then, the bare skin is open to infection. Keep the water very clean, with nitrate under **20 ppm**, and move the fish to a hospital tank with salt at about **1 g/L** if the patch looks raw or red. Watch for white fuzz, which means fungus or columnaris has moved in."
+  },
+  {
+   "type": "h2",
+   "text": "Check the decor and the ratio"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Run a pair of tights over ornaments and rocks; if they snag, they can scrape a fish.",
+    "Keep two or three females to every male so females are not driven into decor.",
+    "Give pregnant females soft cover such as live plants.",
+    "Treat flashing fish for parasites so they stop scraping themselves."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "After giving birth"
+  },
+  {
+   "type": "p",
+   "text": "Females often lose a few scales around the belly and vent while giving birth, because they press against plants and decor during labour. These patches are small and heal within two or three weeks. Feed her well with small, frequent meals and keep males away for a few days if they start chasing her straight after the birth."
+  },
+  {
+   "type": "h2",
+   "text": "When it is columnaris"
+  },
+  {
+   "type": "p",
+   "text": "If a bare patch has a white or grey rim and grows within a day, treat it as columnaris: hospital tank, salt, temperature at the low end of the range and an antibacterial. See [fuzzy growth on a platy](/fish-health/platy-fuzzy-growth) for the full steps."
+  },
+  {
+   "type": "h2",
+   "text": "Missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do platy scales grow back?",
+     "a": "Yes, usually within a few weeks, though the colour may not match exactly."
+    },
+    {
+     "q": "Why is my platy losing scales?",
+     "a": "Most often scrapes from decor or chasing. Spreading patches mean infection."
+    },
+    {
+     "q": "Is a platy with missing scales contagious?",
+     "a": "A scrape is not. Columnaris or parasites are, so watch the others."
+    },
+    {
+     "q": "Should I add salt for missing scales?",
+     "a": "Only if the patch looks raw. About 1 g/L in a hospital tank helps it heal."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

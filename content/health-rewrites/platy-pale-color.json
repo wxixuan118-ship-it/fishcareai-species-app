@@ -1,0 +1,132 @@
+{
+ "slug": "platy-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Turning Pale Suddenly: Stress, Birth or Water",
+ "meta_description": "A platy that turns pale in minutes or hours is stressed by a scare, a move, bad water or giving birth. Colour usually returns within a day.",
+ "intro": "Sudden paleness, where a platy's colour washes out over minutes or hours, is a stress reaction. The fish tightens the pigment cells in its skin, and the colour fades. It is different from slow fading over weeks, which is covered on the [losing colour](/fish-health/platy-losing-color) page, and it usually reverses quickly once the cause goes away.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What makes platies pale"
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Just after being bagged, netted or moved",
+     "Handling stress"
+    ],
+    [
+     "At night or first thing in the morning",
+     "Night colours; normal"
+    ],
+    [
+     "Right after a big water change",
+     "Temperature or chemistry shock"
+    ],
+    [
+     "Female, just after giving birth",
+     "Exhaustion; she colours up in a day or two"
+    ],
+    [
+     "Several fish pale and breathing fast",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "One fish pale and hiding, others chasing it",
+     "Bullying"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Turn the lights down** and give the fish an hour.",
+    "**Test ammonia, nitrite and temperature.**",
+    "**Check the last water change:** was it matched for temperature and dechlorinated?",
+    "**Watch for chasing** and move a bullied fish if needed.",
+    "**Look again in 24 hours.** Most stressed platies have their colour back by then."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Night colours"
+  },
+  {
+   "type": "p",
+   "text": "Many platies look washed out when you switch the light on first thing in the morning. That is normal: fish relax their pigment at night. Give them 20 to 30 minutes after the lights come on before you judge their colour."
+  },
+  {
+   "type": "h2",
+   "text": "New fish"
+  },
+  {
+   "type": "p",
+   "text": "Platies often look washed out in the shop and on the first day home. Float the bag to match temperature, add tank water to it over 20 to 30 minutes, then net the fish in rather than pouring shop water into your tank. Keep the lights off for the rest of the day. Colour usually returns within two or three days."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Paleness that lasts more than a few days is no longer a stress reaction. Check for slow causes such as diet, worms or chronic water problems."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale platy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my platy suddenly turn pale?",
+     "a": "Stress: a scare, handling, a water change shock or poor water."
+    },
+    {
+     "q": "Do platies lose colour at night?",
+     "a": "Yes. Many fish look paler at night and colour up when the lights come on."
+    },
+    {
+     "q": "Do platies turn pale after giving birth?",
+     "a": "Often, for a day or two."
+    },
+    {
+     "q": "How long until a stressed platy gets its colour back?",
+     "a": "Usually within a day, or a few days for new fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters guide",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "slug": "platy-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Platy? Why Males Chase and How to Stop It",
+ "meta_description": "Platies are peaceful, so a \"mean\" platy is nearly always a male chasing females or a crowded tank. Fix the sex ratio, space and cover and the chasing stops.",
+ "intro": "Platies have earned their reputation as one of the gentlest community fish, so a platy that seems to bully others is usually doing something else: breeding. A male platy spends most of the day following females, nudging at their vent and cutting them off. With one female and two or three males, that pursuit never lets up and looks like aggression. Real fin damage, on the other hand, usually comes from another species in the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the \"aggression\" usually is"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to change"
+   ],
+   "rows": [
+    [
+     "A male trails one female all day, darting at her underside",
+     "Mating pursuit",
+     "Two or three females for every male"
+    ],
+    [
+     "Two males face each other with fins spread and circle",
+     "Rank display between males",
+     "Usually harmless; add cover and more females"
+    ],
+    [
+     "A heavily pregnant female snaps at fish near one plant",
+     "She has picked a spot to give birth",
+     "Dense plants; she calms down after the birth"
+    ],
+    [
+     "Adults chase and swallow tiny fish",
+     "Fry eating, normal for platies",
+     "Floating plants or a separate fry tank"
+    ],
+    [
+     "The whole group picks on one fish",
+     "That fish is weak or sick",
+     "Look it over and isolate it if needed"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Get the ratio and space right"
+  },
+  {
+   "type": "p",
+   "text": "Keep at least two, and ideally three, females for each male, or keep an all-male group with no females in sight. The [platy tank size calculator](/calculators/platy-fish-tank-size/) uses 10 gallons for a group of four, recommends 20, and adds about 5 gallons for every platy after the fourth. Crowding makes the chasing worse, and because platies breed every month, a tank that was right in spring can be crowded by summer."
+  },
+  {
+   "type": "h2",
+   "text": "Why the females suffer most"
+  },
+  {
+   "type": "p",
+   "text": "Constant pursuit wears a female down. She feeds less, clamps her fins, and may drop her fry early or hide in a corner for days. Splitting the sexes does not stop births straight away: a female stores sperm and can produce several more broods without a male. Watch the females' fins and body condition rather than the males' behaviour to judge whether the tank is working."
+  },
+  {
+   "type": "h2",
+   "text": "Calming a tank in a week"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count males and females.** Males have a rod-shaped anal fin (the gonopodium); females have a fan-shaped one.",
+    "**Rehome extra males, or add females** until the ratio is at least 1:2.",
+    "**Break up sight lines** with tall plants, wood or rock so a female can get out of view.",
+    "**Rearrange the decor** when you add new fish, so nobody arrives into another fish's spot.",
+    "**Feed in two places** so slow fish are not chased off the food.",
+    "**Check for torn fins** after a few days; if they keep appearing, look at the other species, not the platies."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Platies seldom do real damage to each other. Crescent-shaped bites out of tails point to fin nippers such as tiger barbs or serpae tetras; see [torn fins on a platy](/fish-health/platy-torn-fins)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive platy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are platies aggressive?",
+     "a": "No. They are among the most peaceful community fish. Most \"aggression\" is males chasing females to mate."
+    },
+    {
+     "q": "Why is my male platy chasing my female?",
+     "a": "He is trying to mate. It is normal, but with too few females it becomes harassment."
+    },
+    {
+     "q": "Can two male platies live together?",
+     "a": "Yes, with enough space, cover and females. Males may display at each other but rarely injure one another."
+    },
+    {
+     "q": "Do platies eat their own babies?",
+     "a": "Yes. Adults eat fry, so give fry dense floating plants or a separate tank if you want to raise them."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Platy tank size calculator",
+     "url": "/calculators/platy-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "slug": "platy-mucus-coating",
+ "updated": "2026-12-09",
+ "meta_title": "Platy With a Slimy White Coat: Soft Water or Parasites?",
+ "meta_description": "A grey or white film on a platy is extra slime. In livebearers it usually means soft, acidic water or skin parasites such as Costia. What to fix first.",
+ "intro": "A platy covered in a thin grey or white film has produced extra slime coat to protect its skin. Something is irritating it. In livebearers the usual suspects are water that is too soft and acidic, a sudden change in chemistry, ammonia, or tiny skin parasites that you cannot see without a microscope.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why platies slime up"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several fish hazy, rocking in place, pH below 7",
+     "Soft, acidic water"
+    ],
+    [
+     "Starts just after a big water change or new water source",
+     "Chemistry shock"
+    ],
+    [
+     "Patchy grey film, flashing, clamped fins",
+     "Skin parasites such as *Costia* or *Chilodonella*"
+    ],
+    [
+     "Slime with red gills and fast breathing",
+     "Ammonia or nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fix the water chemistry"
+  },
+  {
+   "type": "p",
+   "text": "Platies need hard, alkaline water: **pH 7.0–8.3** and general hardness of **10–25 dGH**. Pure reverse osmosis water, rainwater, or a tank full of driftwood and peat can drive pH down until livebearers start producing slime and shimmying. Add crushed coral to the filter or a mineral supplement, and raise hardness slowly over a week rather than in one go."
+  },
+  {
+   "type": "h2",
+   "text": "Treating skin parasites"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move affected fish** to a hospital tank at about **76 °F (24 °C)**.",
+    "**Add salt** at **1–2 g/L**, raised over two days and held for 10 to 14 days. Salt works well against *Costia* and *Chilodonella* in livebearers.",
+    "**For stubborn cases,** use a formalin-based parasite treatment by the label.",
+    "**Treat the display tank** if most fish are affected, after removing shrimp and snails."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Before you medicate"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Test pH, general hardness, ammonia and nitrite, and write the readings down.",
+    "Ask whether anything changed in the last week: new water source, new decor, a big water change, new fish.",
+    "Look at the gills: pale or red gills with fast breathing point to the water rather than parasites.",
+    "Check whether every fish is affected or only one or two; a whole-tank problem is usually chemistry."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Slime that peels away in strands, or a fish that looks like it is shedding a skin, needs treatment within a day or two. The skin underneath is easily infected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mucus coating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my platy look cloudy?",
+     "a": "It is producing extra slime, usually because of soft water, chemistry changes or skin parasites."
+    },
+    {
+     "q": "Can soft water hurt platies?",
+     "a": "Yes. Platies need hard, alkaline water and get stressed in soft, acidic water."
+    },
+    {
+     "q": "What kills Costia on platies?",
+     "a": "Salt at 1–2 g/L for 10 to 14 days, or a formalin-based treatment."
+    },
+    {
+     "q": "Does the slime coat go away on its own?",
+     "a": "Yes, once the cause is fixed. It usually clears within a week."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters guide",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

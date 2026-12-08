@@ -1,0 +1,133 @@
+{
+ "slug": "platy-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Not Eating: Labor, New Tank, Cold Water or Worms",
+ "meta_description": "A platy that stops eating may be about to give birth, still settling in, too cold or carrying worms. Quick checks and how to get it feeding again.",
+ "intro": "Platies are greedy grazers, so a platy that ignores food is worth a closer look. The good news is that the most common reason, at least in females, is harmless: a female about to give birth often stops eating for a few hours to a day. Beyond that, water temperature, soft water and internal worms explain most cases.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Quick checks"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Why",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Heavily pregnant female, square belly, hiding",
+     "Birth is close",
+     "Leave her alone and add cover"
+    ],
+    [
+     "Added in the last week",
+     "Stress of the move",
+     "Dim light, small meals, give it three to five days"
+    ],
+    [
+     "Heater set below 72 °F (22 °C)",
+     "Too cold; digestion slows",
+     "Bring it to 72–78 °F"
+    ],
+    [
+     "Takes food, spits it out",
+     "Food too big, or water quality is off",
+     "Crush flakes; test the water"
+    ],
+    [
+     "Eats a little, getting thin, red threads at the vent",
+     "Camallanus worms",
+     "Deworm the whole tank"
+    ],
+    [
+     "Whole tank off its food",
+     "Ammonia or nitrite",
+     "Test and change 30–50% of the water"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Check the water first"
+  },
+  {
+   "type": "p",
+   "text": "Platies come from hard, alkaline water and do best at **pH 7.0–8.3** with general hardness of about **10–25 dGH**. In soft or acidic water they often lose their appetite and start to shimmy, rocking from side to side in one spot. Ammonia and nitrite should read 0 ppm and nitrate under 20 ppm. A fry boom can push a tank past what its filter handles in a few weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Getting a platy to eat again"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fix any water problem** before trying different foods.",
+    "**Set the heater to about 76 °F (24 °C).**",
+    "**Offer something with a strong smell,** such as frozen daphnia, brine shrimp or bloodworm.",
+    "**Add a vegetable option:** spirulina flakes or blanched courgette. Platies graze algae and plants by nature.",
+    "**Feed tiny amounts** and remove leftovers after two minutes.",
+    "**Check the vent** for red worm tips over the next few days."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How long can a platy go without food?"
+  },
+  {
+   "type": "p",
+   "text": "A healthy adult can manage about a week, so there is time to find the cause. Fry are different: they need small feeds several times a day, and a few days without food can be fatal."
+  },
+  {
+   "type": "h2",
+   "text": "Platy not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do platies stop eating before giving birth?",
+     "a": "Often, yes. Many females refuse food for a few hours to a day before the fry arrive."
+    },
+    {
+     "q": "Why does my platy spit out its food?",
+     "a": "The pieces may be too big, or the water may be irritating its gills. Crush the food and test the water."
+    },
+    {
+     "q": "What is the best food to tempt a platy?",
+     "a": "Frozen daphnia or brine shrimp, plus spirulina flakes for the vegetable side of its diet."
+    },
+    {
+     "q": "Can soft water make a platy stop eating?",
+     "a": "Yes. Platies need hard, alkaline water and often go off their food in soft, acidic water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Platy tank size calculator",
+     "url": "/calculators/platy-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

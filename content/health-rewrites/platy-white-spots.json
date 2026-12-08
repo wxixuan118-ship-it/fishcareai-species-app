@@ -1,0 +1,128 @@
+{
+ "slug": "platy-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Platy: Ich, Lymphocystis or Epistylis?",
+ "meta_description": "Salt-grain spots all over a platy are ich. One cauliflower lump is lymphocystis, and white tufts on a wound are fungus or Epistylis. How to tell and treat each.",
+ "intro": "White spots are the most common thing platy keepers notice, and most of the time they are ich. But not every white mark on a platy is the same disease, and the treatments differ. Look at the size, number and shape of the spots before you add any medication.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which white spot is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it looks",
+    "Likely cause",
+    "How serious"
+   ],
+   "rows": [
+    [
+     "Many salt-grain dots on body and fins; fish flashes",
+     "**Ich** (*Ichthyophthirius*)",
+     "Treat now; spreads fast"
+    ],
+    [
+     "One or two lumpy, cauliflower-like growths on a fin or lip",
+     "**Lymphocystis** (virus)",
+     "Mild; usually clears in weeks to months"
+    ],
+    [
+     "White tufts on a wound or raised scale",
+     "**Fungus** or *Epistylis*",
+     "Treat and fix the water"
+    ],
+    [
+     "Flat white or grey patches that spread within a day",
+     "**Columnaris**",
+     "Urgent; see [fuzzy growth](/fish-health/platy-fuzzy-growth)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich on platies"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Raise the temperature by about 1 °F a day** to roughly **81 °F (27 °C)**, just above the platy's normal 72–78 °F, and add an air stone. Do not go higher to hurry the parasite along.",
+    "**Add salt in a hospital tank** at **1–2 g/L** (roughly 6 to 12 level teaspoons per 10 US gallons), raised over two days and held for 10 to 14 days. Or use an ich medication by the label, with carbon removed from the filter.",
+    "**Vacuum the gravel** every few days; the parasite multiplies on the bottom.",
+    "**Keep going for three days after the last spot falls off.** The spots you see are only one stage; the free-swimming stage keeps infecting fish."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Salt at those levels harms many plants and some tank mates such as corydoras and loaches, which is why a hospital tank is the safer choice if your platies share a planted community tank."
+  },
+  {
+   "type": "h2",
+   "text": "Where ich came from"
+  },
+  {
+   "type": "p",
+   "text": "Ich almost always arrives on new fish, plants or water from a shop bag, and breaks out when a temperature drop stresses the fish. Quarantine new platies for four weeks in a separate tank, and keep the heater steady."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Lymphocystis growths look alarming but rarely harm the fish. Clean water and good food are all that is needed, and the lumps usually shrink on their own."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I know if my platy has ich?",
+     "a": "Many small white dots, like salt grains, on the body and fins, often with flashing and clamped fins."
+    },
+    {
+     "q": "Can platies survive ich?",
+     "a": "Yes, if it is treated early. Heat and salt or medication clear it within two to three weeks."
+    },
+    {
+     "q": "Is salt safe for platies?",
+     "a": "Yes. Livebearers tolerate salt well, at 1–2 g/L for up to two weeks."
+    },
+    {
+     "q": "Why does ich keep coming back?",
+     "a": "Treatment stopped too early, or new fish brought it in. Keep treating for three days after the last spot."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "slug": "platy-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Darting Around the Tank: Chasing, Water or Parasites",
+ "meta_description": "Sudden dashes in a platy are usually a female escaping a male. Darting with scraping, gasping or after a water change points to parasites or water shock.",
+ "intro": "Platies move in short, quick bursts, so the odd dash is normal. Darting is different: a fish bolts across the tank, crashes into the glass or decor, then sits still before doing it again. In a platy group the first thing to rule out is a female running from a male. After that, look at the water and at the skin.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What sets off darting"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "A female bolts, with a male always close behind",
+     "Mating pursuit"
+    ],
+    [
+     "Dashes, then scrapes its side on gravel or rocks",
+     "Skin parasites such as ich or flukes"
+    ],
+    [
+     "Starts during or just after a water change",
+     "Temperature, pH or chlorine shock"
+    ],
+    [
+     "The whole group bolts when the room light comes on",
+     "Fright"
+    ],
+    [
+     "Frantic swimming with gasping at the surface",
+     "Ammonia, nitrite or low oxygen"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water change shock"
+  },
+  {
+   "type": "p",
+   "text": "Platies live in hard, alkaline water. Topping up with soft water such as rainwater or reverse osmosis water, or doing a big change with water that is a different temperature, makes them dart. Match new water to within about **2 °F (1 °C)**, always use a dechlorinator, and keep changes to about **25–30% a week** rather than occasional huge ones. If your tap water is soft, add crushed coral or a mineral supplement to keep pH within **7.0–8.3**."
+  },
+  {
+   "type": "h2",
+   "text": "Checking for parasites"
+  },
+  {
+   "type": "p",
+   "text": "Darting that comes with flashing, where the fish rubs or scrapes itself on surfaces, points to the skin or gills. White salt-grain spots mean [ich](/fish-health/platy-white-spots). If you see no spots but the fish keeps scraping and its gills move fast, gill or skin flukes are likely; they are too small to see and are treated with praziquantel following the label."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for five minutes** and note whether a male is involved.",
+    "**Test ammonia, nitrite, nitrate and pH.**",
+    "**Check the heater** and the thermometer against each other.",
+    "**Look at the skin and fins** under a torch for spots or dust.",
+    "**Fix the cause:** sex ratio, water, or parasite treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Darting platy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my platy swimming fast and erratically?",
+     "a": "Usually it is a female escaping a male. Otherwise check the water and look for skin parasites."
+    },
+    {
+     "q": "Can a water change make platies dart?",
+     "a": "Yes, if the new water differs in temperature, pH or hardness, or is not dechlorinated."
+    },
+    {
+     "q": "Is darting a sign of ich?",
+     "a": "It can be. Ich usually also causes flashing and, within days, visible white spots."
+    },
+    {
+     "q": "Do platies get scared easily?",
+     "a": "They can be jumpy in bare tanks. Plants and steady lighting help."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters guide",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

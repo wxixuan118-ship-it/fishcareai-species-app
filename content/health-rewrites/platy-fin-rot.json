@@ -1,0 +1,131 @@
+{
+ "slug": "platy-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Fin Rot: Signs, Causes and a Treatment Plan",
+ "meta_description": "Fin rot in platies starts as milky, fraying edges. Overcrowding, nippy tank mates and dirty filters are the usual causes. Stages, treatment and regrowth.",
+ "intro": "Fin rot is a bacterial infection that eats into fins from the edge. Platies, with their short, rounded fins, often show it as a milky rim and slowly shrinking tail before anything else. It is almost always a sign that something in the tank lets bacteria get a hold: crowding, waste or damaged fins.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Stages"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Stage",
+    "What you see",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Early",
+     "Milky or white edges, slight fraying",
+     "Water changes and clean filter"
+    ],
+    [
+     "Moderate",
+     "Fins shortening, red or dark edges",
+     "Hospital tank and antibacterial"
+    ],
+    [
+     "Severe",
+     "Rot reaching the fin base or body",
+     "Antibiotic; the outlook is poor"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why platies get fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Crowding after a fry boom**, which raises waste faster than the filter can handle.",
+    "**Fin nippers** in the tank, such as tiger barbs or serpae tetras.",
+    "**Chasing males** that split the females' fins.",
+    "**Soft, acidic water**, which stresses livebearers.",
+    "**A filter clogged with mulm**, or one that was cleaned all at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change **30%** daily until ammonia and nitrite read 0 and nitrate is under **20 ppm**.",
+    "**Move badly affected fish** to a hospital tank.",
+    "**Add salt** at **1–2 g/L** for mild cases.",
+    "**Use an antibacterial** for moderate cases, following the label, with carbon removed.",
+    "**Watch for regrowth.** New fin tissue is clear or white and grows from the base outwards."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Regrown fins are sometimes slightly misshapen or curled at the edge, especially if the rot reached close to the base. That is cosmetic and does not affect the fish."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot or something else?"
+  },
+  {
+   "type": "p",
+   "text": "Wagtail platies have black fins, which can look like dark rot at first glance but are smooth-edged. Splits along the rays of the tail from chasing heal on their own. Rot is ragged, uneven and gets shorter over days. See [torn fins on a platy](/fish-health/platy-torn-fins) if you are unsure."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I know if my platy has fin rot?",
+     "a": "Look for milky or ragged edges that get shorter over days, sometimes with red or dark rims."
+    },
+    {
+     "q": "Can fin rot cure itself?",
+     "a": "Mild fin rot often clears with clean water alone. Worse cases need an antibacterial."
+    },
+    {
+     "q": "How long does it take platy fins to grow back?",
+     "a": "A few weeks for small damage, longer if the rot reached the base."
+    },
+    {
+     "q": "Is fin rot contagious?",
+     "a": "The bacteria are in every tank. Poor water and stress let them take hold in several fish at once."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

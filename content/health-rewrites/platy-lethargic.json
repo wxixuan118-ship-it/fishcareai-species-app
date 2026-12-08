@@ -1,0 +1,125 @@
+{
+ "slug": "platy-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Platy: Shimmies, Cold Water, Labor or Old Age",
+ "meta_description": "A sluggish platy may have the shimmies from soft or cold water, be close to giving birth, or simply be old. How to tell and what to fix first.",
+ "intro": "Platies are busy fish, always grazing on plants and glass. One that hangs in place, sits on the gravel or rocks gently from side to side is not well, but the cause is often simple. Livebearers have one problem that other community fish rarely show: the shimmies.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The shimmies"
+  },
+  {
+   "type": "p",
+   "text": "A platy with the shimmies stays in one spot and wiggles its body from side to side, as if swimming hard and going nowhere. Its fins are usually clamped. It is a sign of stress, not a disease, and the usual causes are **soft or acidic water**, **water that is too cold** and **poor water quality**. Check that the tank is at **72–78 °F (22–26 °C)**, that pH is **7.0–8.3** and that general hardness is at least **10 dGH**. Raising hardness slowly with crushed coral or a mineral supplement, and keeping the temperature at about 76 °F, usually fixes it within days."
+  },
+  {
+   "type": "h2",
+   "text": "Other reasons a platy slows down"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Heavily pregnant, otherwise healthy",
+     "Late pregnancy"
+    ],
+    [
+     "Has just given birth",
+     "Recovery; she should be active again in a day or two"
+    ],
+    [
+     "Over three years old, slowing gradually",
+     "Age"
+    ],
+    [
+     "Lying on the bottom and breathing fast",
+     "Ammonia or nitrite"
+    ],
+    [
+     "Thin with a hollow belly",
+     "Worms or wasting disease"
+    ],
+    [
+     "Heater off or set too low",
+     "Cold"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do today"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate, pH and hardness.** Write the numbers down.",
+    "**Check the thermometer** and set the heater to about 76 °F.",
+    "**Change 25–30% of the water,** matched for temperature and dechlorinated.",
+    "**Look closely at the fish:** fins, skin, belly and vent.",
+    "**Feed lightly** and see whether it eats."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "Most platies live about three years, with some reaching four or five. An older platy may swim less and lose colour without anything being wrong. Keep the water clean and the food easy to reach."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic platy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What are the shimmies in platies?",
+     "a": "A side-to-side wiggling in one spot, usually caused by soft water, cold water or poor water quality."
+    },
+    {
+     "q": "Is my platy dying or just resting?",
+     "a": "Resting platies sit low at night and wake up when the light comes on. A fish that stays still in daylight, with clamped fins, is unwell."
+    },
+    {
+     "q": "Do platies slow down before giving birth?",
+     "a": "Yes. Heavily pregnant females often move less and stay near plants or the heater."
+    },
+    {
+     "q": "How long do platies live?",
+     "a": "About three years, sometimes up to five."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heater guide",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

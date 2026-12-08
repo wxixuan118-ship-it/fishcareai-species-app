@@ -1,0 +1,139 @@
+{
+ "slug": "platy-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Platy: Pregnant, Constipated or Dropsy?",
+ "meta_description": "Most round platies are pregnant females. How to read the gravid spot and boxy belly, and how to tell pregnancy from constipation, overfeeding and dropsy.",
+ "intro": "In any tank that has, or recently had, a male, a round female platy is pregnant until shown otherwise. Platies are livebearers, broods arrive every 28 to 30 days, and a female near the end can look alarmingly swollen. Swelling becomes a worry when the fish is a male, when the scales lift away from the body, or when a female stays huge for weeks with no fry.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "First, is it a female?"
+  },
+  {
+   "type": "p",
+   "text": "Look at the fin just behind the belly. In a male it is rolled into a narrow, pointed rod called the gonopodium; in a female it is a normal fan shape. A male cannot be pregnant, so a swollen male is full of food, constipated or ill."
+  },
+  {
+   "type": "h2",
+   "text": "Signs of pregnancy"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A dark **gravid spot** just in front of the vent that grows larger and darker. It is hard to see on red, sunset and other deeply coloured strains.",
+    "A belly that turns **boxy or squared off** behind the gills in the last few days.",
+    "Hiding in plants, hanging near the heater and **eating less** as the birth gets close.",
+    "A brood of **20 to 80 fry**, born one by one over a few hours.",
+    "Another brood a month later even without a male, because females store sperm."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is not pregnancy"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "A male, or a female with no droppings after lots of dry flake",
+     "Constipation",
+     "Fast two days, then daphnia or a crushed, shelled pea"
+    ],
+    [
+     "Scales stick out like a pinecone when seen from above",
+     "Dropsy",
+     "Hospital tank, Epsom salt, antibacterial"
+    ],
+    [
+     "Swelling on one side only, growing over weeks",
+     "Tumour or cyst",
+     "No home treatment; watch quality of life"
+    ],
+    [
+     "Swollen belly and red threads from the vent",
+     "Camallanus worms",
+     "Deworm the whole tank"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating constipation and dropsy"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the fish to a hospital tank** of 5 to 10 gallons at the same temperature and pH.",
+    "**Stop feeding for two days.** Platies graze constantly, so this alone clears most blockages.",
+    "**Offer fibre:** frozen daphnia, or a pea that has been cooked, peeled and crushed.",
+    "**For dropsy, add Epsom salt** at about **1 tablespoon per 5 gallons**, dissolved first, and use a broad-spectrum antibacterial following the label.",
+    "**Return the fish** once it passes normal droppings and the swelling goes down."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "If a female has looked ready to burst for more than five or six weeks with no fry, she is not simply pregnant. Look at her from above for raised scales and check her droppings."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated platy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I know if my platy is pregnant or just fat?",
+     "a": "A pregnant female has a darkening gravid spot and a belly that turns square at the front near the end. A fat fish is round but evenly so, and has no spot."
+    },
+    {
+     "q": "How long are platies pregnant?",
+     "a": "About 28 to 30 days, depending on temperature."
+    },
+    {
+     "q": "Why is my male platy bloated?",
+     "a": "Usually overfeeding or constipation. Raised scales would mean dropsy."
+    },
+    {
+     "q": "Can a platy recover from dropsy?",
+     "a": "Some do if it is caught early, but once the scales clearly stand out, most do not."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly care guide (livebearer pregnancy and fry)",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Platy tank size calculator",
+     "url": "/calculators/platy-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

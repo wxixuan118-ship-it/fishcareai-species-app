@@ -1,0 +1,116 @@
+{
+ "slug": "platy-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on a Platy: Genetics, Melanoma or Healing?",
+ "meta_description": "Most black spots on platies are bred-in pigment. Raised lumps that grow can be melanoma, a known problem in platy hybrids. Healing burns and flukes are rarer.",
+ "intro": "Platies are famous in science for their black spots. Crosses between platies and swordtails have been used since the 1920s to study how pigment cells turn into melanoma. Most black spots on an aquarium platy are harmless pigment bred into the strain, but that history means a growing, raised black lump deserves attention.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Harmless black"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Spotted strains such as salt and pepper and spotted wagtails.",
+    "Spots that slowly spread or darken as the fish ages, while it stays flat-skinned and healthy.",
+    "Black fins on wagtail platies.",
+    "Darker colour at night or when the fish is resting."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When black spots are a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Flat spots spreading over months, fish healthy",
+     "Pigment spreading, usually harmless"
+    ],
+    [
+     "A raised black lump that grows and distorts the body or a fin",
+     "**Melanoma**"
+    ],
+    [
+     "Black patches on fins or skin after an ammonia spike",
+     "Healing **ammonia burns**"
+    ],
+    [
+     "Tiny raised black dots, appearing suddenly, with snails present",
+     "Black spot disease (fluke larvae)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Melanoma in platies"
+  },
+  {
+   "type": "p",
+   "text": "Heavily spotted platies, especially platy and swordtail hybrids, can develop melanoma: a raised, lumpy black growth that slowly gets bigger, sometimes pushing scales out or bending a fin. There is no home treatment and it does not spread to other fish. Many affected platies live for months. If the fish stops eating, cannot swim properly or loses weight, humane euthanasia is the kind choice. Do not breed from it."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia burns and flukes"
+  },
+  {
+   "type": "p",
+   "text": "Black patches can be the healing stage of skin damaged by ammonia. They appear a week or two after a water quality problem and fade over weeks. Check that ammonia is 0 and nitrate under 20 ppm. Black spot disease is caused by fluke larvae whose life cycle needs snails and birds, so it is rare in indoor aquariums; the spots are pinhead-sized and raised. Praziquantel by the label treats it."
+  },
+  {
+   "type": "h2",
+   "text": "Black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my platy getting black spots?",
+     "a": "Usually its pigment pattern is spreading as it ages. Raised, growing lumps are the exception."
+    },
+    {
+     "q": "Do platies get cancer?",
+     "a": "Yes. Melanoma is well known in platy and swordtail hybrids with heavy black spotting."
+    },
+    {
+     "q": "Is melanoma contagious to other fish?",
+     "a": "No. It comes from the fish's own pigment cells."
+    },
+    {
+     "q": "Do black spots from ammonia go away?",
+     "a": "Yes, they usually fade over a few weeks once the water is clean."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

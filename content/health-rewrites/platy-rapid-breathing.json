@@ -1,0 +1,129 @@
+{
+ "slug": "platy-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Breathing Fast: Labor, Ammonia or Gill Flukes?",
+ "meta_description": "Fast breathing in a female platy can mean she is in labour. Otherwise it points to ammonia, low oxygen, warm water or gill parasites. How to tell which.",
+ "intro": "You can see a platy breathing by watching its gill covers. At rest they move steadily and gently. When they pump quickly, the fish is working harder to get oxygen. In platies there is one harmless reason worth checking first: a female who is about to give birth often breathes hard for an hour or two before and during labour.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is she in labour?"
+  },
+  {
+   "type": "p",
+   "text": "A female close to giving birth has a square-looking belly, a dark gravid spot and often hides near plants or the heater. She breathes faster, may shudder, and the fry arrive one at a time over a few hours. Once she has finished, her breathing settles. If she is not pregnant, or her breathing stays fast for more than a day, look elsewhere."
+  },
+  {
+   "type": "h2",
+   "text": "Compare with the others"
+  },
+  {
+   "type": "p",
+   "text": "Breathing rate is easiest to judge against tank mates. Watch two or three platies of the same size for 15 seconds each and compare. If one fish pumps its gills noticeably faster, the problem is likely that fish: labour, flukes or an infection. If they all breathe fast, the problem is the water."
+  },
+  {
+   "type": "h2",
+   "text": "Other causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several fish breathing fast, red gills",
+     "Ammonia or nitrite"
+    ],
+    [
+     "All fish breathing fast, warm tank, still surface",
+     "Low oxygen"
+    ],
+    [
+     "One fish, flashing, sometimes one gill held open",
+     "Gill flukes"
+    ],
+    [
+     "Fast breathing, gold dust on the skin",
+     "Velvet"
+    ],
+    [
+     "Fast breathing after a medication dose",
+     "Reaction to the treatment; change water and add air"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Rule out labour** if it is a pregnant female.",
+    "**Add an air stone** or raise the filter outlet to break the surface.",
+    "**Test ammonia and nitrite** and change **30–50%** of the water if either is above 0.",
+    "**Bring the temperature** to about **76 °F (24 °C)**.",
+    "**Look at the skin** under a torch for velvet dust.",
+    "**Treat for flukes** with praziquantel if the water is fine and one or two fish keep breathing fast."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If you have been medicating and breathing gets faster, stop, change half the water and add carbon to the filter. Some treatments use up oxygen or irritate the gills."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fast breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my female platy breathing fast?",
+     "a": "She may be giving birth. If she is not pregnant, test the water."
+    },
+    {
+     "q": "Do platies breathe faster when giving birth?",
+     "a": "Yes, often for an hour or two before and during labour."
+    },
+    {
+     "q": "How do I know if my platy has gill flukes?",
+     "a": "Fast breathing in one or two fish, flashing, and sometimes a gill cover held open."
+    },
+    {
+     "q": "Can warm water make platies breathe fast?",
+     "a": "Yes. Warm water holds less oxygen; keep them at 72–78 °F."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

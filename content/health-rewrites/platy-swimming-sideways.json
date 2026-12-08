@@ -1,0 +1,130 @@
+{
+ "slug": "platy-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Swimming Sideways: Swim Bladder, Shimmies or Worse",
+ "meta_description": "A platy tilting or swimming on its side may have a swim bladder problem from overeating, the shimmies, or a serious illness. What to check and how to help.",
+ "intro": "A platy that tilts, swims at an angle or drifts on its side cannot control its balance. Sometimes the cause is simple, such as a gut full of dry food pressing on the swim bladder. Sometimes it is a sign that the fish is very ill. The clues around it tell you which.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is behind it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "After a big meal, belly round, otherwise alert",
+     "Swim bladder pressure from overeating or constipation"
+    ],
+    [
+     "Wobbling from side to side in one spot",
+     "The shimmies; see [lethargic platy](/fish-health/platy-lethargic)"
+    ],
+    [
+     "Very thin, slowly getting worse",
+     "Worms, wasting disease or TB"
+    ],
+    [
+     "Swollen with raised scales",
+     "Dropsy"
+    ],
+    [
+     "Sudden, with gasping or red gills",
+     "Ammonia or nitrite"
+    ],
+    [
+     "Newborn fry tilting",
+     "Premature or weak fry"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder from food"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two days.**",
+    "**Keep the water at about 77–78 °F (25–26 °C)** to help digestion.",
+    "**Offer frozen daphnia** or a crushed, shelled pea on day three.",
+    "**Soak dry food** for a minute before feeding from now on, and feed smaller meals.",
+    "**Lower the water level** in a hospital tank so the fish can reach the surface easily."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is more serious"
+  },
+  {
+   "type": "p",
+   "text": "If the fish is thin, has sores, raised scales or a bent spine, the balance problem comes from a disease affecting the whole body. Test the water, isolate the fish and look at the [bloated](/fish-health/platy-bloated) and [sunken belly](/fish-health/platy-sunken-belly) pages for the likely cause. A platy lying on its side and breathing slowly near the end of a long illness may be beyond help, and humane euthanasia can be the kinder choice."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Feed small meals that are eaten in about two minutes.",
+    "Mix vegetable foods such as spirulina flakes and blanched courgette into the diet.",
+    "Keep the water at 72–78 °F and hard, so the shimmies never start.",
+    "Quarantine new fish to keep worms and wasting disease out."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my platy swimming on its side?",
+     "a": "Often swim bladder pressure from food. It can also be a sign of serious illness."
+    },
+    {
+     "q": "Can a platy recover from swim bladder problems?",
+     "a": "Yes, when the cause is food. Fasting and fibre usually help within days."
+    },
+    {
+     "q": "Are the shimmies the same as swim bladder disease?",
+     "a": "No. The shimmies is a stress response to soft or cold water; the fish stays upright but rocks in place."
+    },
+    {
+     "q": "Should I fast my platy?",
+     "a": "For two days, yes, if it is round-bellied and tilting after eating."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly care guide (livebearer health)",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "slug": "platy-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Hiding: Giving Birth Soon, Stress or Sickness?",
+ "meta_description": "Platies are open-water fish, so hiding means something: a female about to give birth, a new arrival, constant chasing, or illness. How to tell which.",
+ "intro": "A healthy platy spends the day in open water, picking at plants and glass. When one tucks itself behind the filter or into the plants and stays there, it is reacting to something. In a mixed group the most common reason is a female close to giving birth, which is good news. A male that hides, or a female that hides for more than a couple of days, deserves a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common reasons a platy hides"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Birth is near.** Females look for dense plants or a quiet corner, often near the heater, in the last day before the fry arrive.",
+    "**New to the tank.** Most platies settle in within a few days.",
+    "**Being chased.** A female with too many males after her hides to get a break.",
+    "**Bullied by another species.** Larger or nippy fish push platies into corners.",
+    "**Ill.** Hiding often comes before visible signs of disease.",
+    "**No cover.** In a bare, brightly lit tank, platies are jumpier and hide more."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Signs of labour"
+  },
+  {
+   "type": "p",
+   "text": "A female about to give birth has a belly that looks square from the front and a dark, stretched gravid spot. She breathes faster, may shudder, and stays in one spot. Fry are born one at a time over a few hours and drop straight into the plants. Once she has finished, she comes back out, thinner and hungry."
+  },
+  {
+   "type": "h2",
+   "text": "Should she go in a breeding box?"
+  },
+  {
+   "type": "p",
+   "text": "Moving a female who is already in labour often does more harm than good: the stress can bring on an early birth and stillborn fry. If you want to use a breeder, move her about a week ahead and choose a roomy mesh breeder over a small plastic box. In a well-planted tank, with floating plants such as hornwort or water sprite, many fry survive without one."
+  },
+  {
+   "type": "h2",
+   "text": "When hiding means illness"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Think about"
+   ],
+   "rows": [
+    [
+     "Clamped fins, sitting low",
+     "Water quality or temperature"
+    ],
+    [
+     "White salt-grain spots",
+     "[Ich](/fish-health/platy-white-spots)"
+    ],
+    [
+     "Fast gill movement",
+     "Ammonia, nitrite or gill flukes"
+    ],
+    [
+     "Ragged fins",
+     "Chasing or fin nippers"
+    ],
+    [
+     "Thin belly",
+     "Worms or wasting disease"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Platy hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my female platy hiding?",
+     "a": "Most often she is about to give birth. If she is not pregnant, check for chasing males and water problems."
+    },
+    {
+     "q": "How long do platies hide after being added to a tank?",
+     "a": "Usually one to three days. Dim lights and plenty of plants help."
+    },
+    {
+     "q": "Do platies hide when they are sick?",
+     "a": "Often, yes. Hiding is one of the first signs, before spots or clamped fins."
+    },
+    {
+     "q": "Is it normal for platies to hide at night?",
+     "a": "Yes. They rest low in the plants after lights out."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly care guide (livebearer births and fry)",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

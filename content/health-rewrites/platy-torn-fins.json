@@ -1,0 +1,128 @@
+{
+ "slug": "platy-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Torn Fins on a Platy: Nipping, Chasing or Fin Rot?",
+ "meta_description": "Torn platy fins usually come from fin-nipping tank mates, persistent males or sharp decor. How to tell who did it, how fins heal and when it is fin rot instead.",
+ "intro": "Torn fins on a platy are an injury rather than an illness, and the pattern of damage usually tells you what caused it. The important thing is to stop the cause and keep the water clean so that the tear heals rather than becoming infected.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Who did it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Clean, crescent-shaped bites from the tail",
+     "Fin nippers: tiger barbs, serpae tetras, some danios"
+    ],
+    [
+     "Splits along the rays of a female's tail",
+     "Constant chasing by males"
+    ],
+    [
+     "A single tear after netting or a scare",
+     "Net or sharp decor"
+    ],
+    [
+     "Ragged, milky edges that keep shrinking",
+     "[Fin rot](/fish-health/platy-fin-rot)"
+    ],
+    [
+     "Torn fins on newly bought fish",
+     "Shipping or shop tank damage"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "In clean water, torn platy fins grow back in about two to four weeks. The new tissue is clear at first and fills in with colour later. Keep nitrate under **20 ppm**, ammonia and nitrite at 0, and the temperature at about **76 °F (24 °C)**. Salt is not needed unless the edges turn white and fuzzy, which means infection has started."
+  },
+  {
+   "type": "h2",
+   "text": "Stopping it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Rehome fin-nipping species, or keep them in larger groups so they nip each other less.",
+    "Keep two or three females to each male.",
+    "Replace sharp plastic plants and rough ornaments with live plants or silk plants.",
+    "Use a soft, fine net and guide fish into it instead of chasing them.",
+    "Watch for a pattern: if one fish always has torn fins, it is the target."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Platies themselves are seldom fin nippers. If new tears appear every day, sit and watch the tank at feeding time; the culprit usually shows itself."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates that suit platies"
+  },
+  {
+   "type": "p",
+   "text": "Good companions share the platy's liking for hard, alkaline water and leave fins alone: other livebearers such as mollies and swordtails, corydoras, peaceful rasboras, bristlenose plecos and cherry barbs. Long-finned fish such as fancy guppies are more likely to be the victims than the culprits. If the tank already has nippers, a bigger group of them and more plants spreads the nipping out, but rehoming is the only sure fix."
+  },
+  {
+   "type": "h2",
+   "text": "Torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my platy's fins grow back?",
+     "a": "Yes, in about two to four weeks in clean water, unless the damage reached the fin base."
+    },
+    {
+     "q": "Do platies nip fins?",
+     "a": "Rarely. Torn fins usually come from other species or from males chasing females."
+    },
+    {
+     "q": "Should I use salt for torn fins?",
+     "a": "Not usually. Clean water is enough unless signs of infection appear."
+    },
+    {
+     "q": "Which fish should not be kept with platies?",
+     "a": "Fin nippers such as tiger barbs and serpae tetras, and larger aggressive cichlids."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Platy tank size calculator",
+     "url": "/calculators/platy-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

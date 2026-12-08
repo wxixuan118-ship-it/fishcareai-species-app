@@ -38,6 +38,7 @@ SPECIES_NAMES = {
     'angelfish': ['angelfish', 'angels'],
     'molly': ['mollies', 'molly'],
     'oscar': ['oscars', 'oscar'],
+    'platy': ['platies', 'platy', 'platys'],
 }
 
 

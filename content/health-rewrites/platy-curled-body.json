@@ -1,0 +1,127 @@
+{
+ "slug": "platy-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Platy With a Curved or Bent Spine: Fry, TB or Deformity",
+ "meta_description": "Newborn platy fry are born curled and straighten in minutes. In adults, a bent spine points to inherited deformity, fish TB, injury or poor nutrition.",
+ "intro": "A curved body means different things at different ages. Platy fry are born tightly curled and usually straighten within seconds or minutes. An adult with a bent spine has either had it since it was young, or has developed it, and those two cases have very different causes.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Newborn fry"
+  },
+  {
+   "type": "p",
+   "text": "Fry often drop out curled into a ball and straighten almost at once. Fry that stay curled, or are born with a yolk sac still visible, were born too early, usually because the mother was stressed, chased or moved late in pregnancy. Most of them do not survive. Keeping females calm in the last week of pregnancy, with plenty of plant cover, reduces premature births."
+  },
+  {
+   "type": "h2",
+   "text": "Adult platy with a bent spine"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Bent since it was young, otherwise healthy and eating",
+     "Inherited deformity, common in mass-bred strains"
+    ],
+    [
+     "Bend appears slowly in an older fish, with weight loss or sores",
+     "**Fish TB** (mycobacteria)"
+    ],
+    [
+     "Sudden bend after a jump or being caught in decor",
+     "Injury"
+    ],
+    [
+     "Bend with twitching or spasms",
+     "Poisoning: ammonia, an overdose of medication, or chemicals"
+    ],
+    [
+     "Several young fish from the same tank bending as they grow",
+     "Poor diet or inbreeding"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What can be done"
+  },
+  {
+   "type": "p",
+   "text": "A platy born with a bent spine can live a normal life if it swims and eats well; just do not breed from it. A bend that appears after an injury may stay but rarely gets worse. A slow bend with wasting is the worrying one: fish TB has no reliable cure, and the best course is to isolate the fish so others do not eat it if it dies. Spasms call for an immediate **50% water change**, and carbon in the filter if you have been medicating."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Buy from breeders who do not breed closely related fish year after year.",
+    "Feed a varied diet with vitamins: good flake, spirulina, frozen daphnia and brine shrimp.",
+    "Keep pregnant females calm, with plants and the right sex ratio.",
+    "Quarantine new fish for four weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Wear gloves if you suspect fish TB. The bacteria can infect cuts on human skin."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Curved body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my baby platies curled?",
+     "a": "Fry are born curled and normally straighten within minutes. Fry that stay curled were usually born too early."
+    },
+    {
+     "q": "Can a bent spine in a platy be fixed?",
+     "a": "Not usually. If it was caused by injury, it may not get worse; if by TB, it will."
+    },
+    {
+     "q": "Is a bent platy contagious?",
+     "a": "Inherited deformity is not. Fish TB is, so isolate a fish that is also wasting."
+    },
+    {
+     "q": "Can poor water bend a fish's spine?",
+     "a": "Severe ammonia or toxins can cause spasms and a bent posture. Change the water at once."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly care guide (livebearer fry)",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

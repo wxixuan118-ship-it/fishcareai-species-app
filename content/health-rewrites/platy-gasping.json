@@ -1,0 +1,131 @@
+{
+ "slug": "platy-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Gasping at the Surface: Oxygen, Ammonia or Gills?",
+ "meta_description": "Platies gasping at the top are short of oxygen or have irritated gills. Crowding after a fry boom, ammonia, warm water and gill flukes are the usual causes.",
+ "intro": "Platies feed near the surface, so seeing them at the top is not unusual. Gasping is different: mouths working at the surface, gills moving fast, fish hanging just below the waterline. That means they cannot get enough oxygen from the water, either because there is too little of it or because their gills cannot use it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why platies gasp"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause",
+    "First step"
+   ],
+   "rows": [
+    [
+     "Whole tank at the top, especially in the morning",
+     "Low oxygen",
+     "Air stone, lower water level, more surface movement"
+    ],
+    [
+     "Tank full of growing fry",
+     "Crowding and waste",
+     "Test ammonia; rehome fish"
+    ],
+    [
+     "Red or inflamed gills",
+     "Ammonia or nitrite",
+     "Water change 30–50%"
+    ],
+    [
+     "Water above 80 °F (27 °C)",
+     "Warm water holds less oxygen",
+     "Cool to 76 °F"
+    ],
+    [
+     "One or two fish, flashing, fast gills",
+     "Gill flukes",
+     "Praziquantel by the label"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emergency steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add air.** An air stone or turning the filter outlet up to break the surface works within minutes.",
+    "**Test ammonia and nitrite.** Change **30–50%** of the water if either is above 0.",
+    "**Check the temperature.** Bring it to about **76 °F (24 °C)** if it has climbed.",
+    "**Stop feeding for a day** so less waste goes into the water.",
+    "**Count the fish.** If fry have filled the tank, plan to rehome some."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A tank that outgrew itself"
+  },
+  {
+   "type": "p",
+   "text": "Platies breed monthly, and a tank that started with three or four adults can hold dozens of fish within a few months. The filter and the surface area stay the same while the oxygen demand rises. The [platy tank size calculator](/calculators/platy-fish-tank-size/) gives about 5 gallons for each platy after the first four, which is a good check on whether the tank has quietly become overstocked."
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes"
+  },
+  {
+   "type": "p",
+   "text": "If the water tests fine and only some fish gasp, flukes may be the cause. They are too small to see, and infected fish breathe fast, flash and sometimes hold one gill cover open. Praziquantel, dosed by the label, is the usual treatment and is safe for platies."
+  },
+  {
+   "type": "h2",
+   "text": "Gasping platy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my platies at the top of the tank?",
+     "a": "Most often low oxygen or poor water. Add aeration and test ammonia and nitrite."
+    },
+    {
+     "q": "Do platies need an air pump?",
+     "a": "Not always, but in a crowded or warm tank an air stone helps a lot."
+    },
+    {
+     "q": "Can overcrowding make platies gasp?",
+     "a": "Yes. Extra fish use more oxygen and produce more waste."
+    },
+    {
+     "q": "Is gasping an emergency?",
+     "a": "Yes. Add air and test the water straight away."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Platy tank size calculator",
+     "url": "/calculators/platy-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "slug": "platy-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Growth on a Platy: Columnaris or Fungus?",
+ "meta_description": "White fuzz on a platy is either columnaris, which spreads in hours and is common in mass-bred livebearers, or fungus on a wound. How to tell and what to use.",
+ "intro": "Fuzzy white growth on a platy is one of two things, and confusing them costs fish. Columnaris is a bacterial infection that mass-bred livebearers often carry and that can kill within a day or two. Fungus grows slowly on dead or damaged tissue. They need different treatment, and one common ich trick, raising the temperature, makes columnaris worse.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Telling them apart"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Columnaris",
+    "Fungus"
+   ],
+   "rows": [
+    [
+     "Look",
+     "Flat white or grey patch; may look like a saddle across the back or cotton on the mouth",
+     "Fluffy cotton tufts with fine threads"
+    ],
+    [
+     "Speed",
+     "Hours to a day",
+     "Days"
+    ],
+    [
+     "Where",
+     "Mouth, back, gills and fin edges",
+     "Wounds, damaged fins, dead tissue"
+    ],
+    [
+     "Cause",
+     "*Flavobacterium columnare* bacteria",
+     "Water moulds such as *Saprolegnia*"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating columnaris"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the fish to a hospital tank** at once; columnaris spreads quickly.",
+    "**Keep the temperature at the low end,** about **72–74 °F (22–23 °C)**. Warm water makes columnaris faster.",
+    "**Add salt** at **1–2 g/L**, raised over two days.",
+    "**Use an antibacterial** such as kanamycin or nitrofurazone, following the label, with carbon removed.",
+    "**Change 25–30% of the display tank water** and check the others daily for the next week."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating fungus"
+  },
+  {
+   "type": "p",
+   "text": "Fungus is a sign that something damaged the skin first: a jump, a fight, a scrape or an untreated injury. Clean water and salt at **1–2 g/L** in a hospital tank are often enough. For larger patches, use an antifungal medication by the label. Then fix the cause, whether that is chasing males, sharp decor or poor water."
+  },
+  {
+   "type": "h2",
+   "text": "Why livebearers get columnaris"
+  },
+  {
+   "type": "p",
+   "text": "Platies, mollies and guppies are bred in huge numbers in outdoor ponds and shipped long distances. Many carry columnaris bacteria with no signs at all until the stress of shipping, a cold bag or a crowded shop tank lets the infection take off. That is why outbreaks so often start within the first two weeks after buying new fish."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Columnaris can wipe out a group of new livebearers within days. Quarantine new platies for four weeks and watch their mouths and backs for grey patches."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white fuzz on my platy?",
+     "a": "Either columnaris, if it spreads fast and looks flat, or fungus, if it is fluffy and on a wound."
+    },
+    {
+     "q": "Should I raise the temperature for columnaris?",
+     "a": "No. Keep it at the low end of the platy's range; heat speeds up the bacteria."
+    },
+    {
+     "q": "Is columnaris contagious?",
+     "a": "Yes, very. Isolate the fish and watch the rest of the tank closely."
+    },
+    {
+     "q": "Can salt cure fungus on a platy?",
+     "a": "Salt and clean water often clear mild fungus. Bigger patches need an antifungal."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

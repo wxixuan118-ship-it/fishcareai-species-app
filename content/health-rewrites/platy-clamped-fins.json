@@ -1,0 +1,133 @@
+{
+ "slug": "platy-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Clamped Fins on a Platy: Shimmies, Cold or Parasites",
+ "meta_description": "A platy holding its fins tight against its body is stressed. Soft or cold water, ammonia, chasing and skin parasites are the usual causes. What to check first.",
+ "intro": "A healthy platy carries its dorsal fin up and its tail spread. When fins fold tight against the body, the fish is uncomfortable. Clamped fins are one of the earliest signs that something is off, often days before spots or other visible disease, which makes them worth acting on.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Most likely causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rocking from side to side in one spot",
+     "The shimmies: soft, acidic or cold water"
+    ],
+    [
+     "Several fish clamped, breathing fast",
+     "Ammonia or nitrite"
+    ],
+    [
+     "Flashing, white dots or a gold dust",
+     "Ich or velvet"
+    ],
+    [
+     "Only females, always with males nearby",
+     "Constant chasing"
+    ],
+    [
+     "Clamped after moving tanks",
+     "Stress; usually passes in a few days"
+    ],
+    [
+     "Thin, clamped, hiding",
+     "Worms or wasting disease"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Check the basics"
+  },
+  {
+   "type": "p",
+   "text": "Platies need water at **72–78 °F (22–26 °C)**, **pH 7.0–8.3**, general hardness of **10–25 dGH**, ammonia and nitrite at 0 and nitrate under **20 ppm**. Most clamped fins in platies come from one of those numbers being out. Soft tap water is a common, hidden cause, because it does not show up on a basic ammonia test kit. A GH test strip settles it."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water,** including pH and GH.",
+    "**Check the heater and thermometer.**",
+    "**Change 25–30%** with temperature-matched, dechlorinated water.",
+    "**Raise hardness slowly** with crushed coral or a mineral supplement if GH is low.",
+    "**Look closely at skin and fins** for spots or dust.",
+    "**Count males and females** if only females are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When only females clamp"
+  },
+  {
+   "type": "p",
+   "text": "A tank where the females hold their fins tight while the males look fine nearly always has too many males. Each female is being chased for most of the day and has no energy left. Add females or rehome males until there are two or three females for every male, and add plants tall enough to hide behind. Fins usually open again within a week."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "If fins stay clamped for more than three days after the water is right, look for parasites. Gill flukes and Costia are invisible to the eye but cause clamping, flashing and fast breathing."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my platy's fins clamped?",
+     "a": "Usually stress from water: too soft, too cold or polluted. Parasites and chasing are next."
+    },
+    {
+     "q": "Do clamped fins mean my platy is dying?",
+     "a": "Not necessarily. It is an early warning sign that usually clears once the cause is fixed."
+    },
+    {
+     "q": "Can a new platy have clamped fins?",
+     "a": "Yes, for a day or two after the move. Longer than that, check the water."
+    },
+    {
+     "q": "Does salt help clamped fins?",
+     "a": "Sometimes, if parasites are behind it. Fix the water first."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters guide",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

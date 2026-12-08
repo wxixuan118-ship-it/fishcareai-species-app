@@ -1,0 +1,136 @@
+{
+ "slug": "platy-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Why Is My Platy Rubbing Against Rocks? Flashing Explained",
+ "meta_description": "Platies that rub or flash on gravel and decor are itchy. Ich, flukes, velvet and water problems are the usual reasons. What to look for and how to treat.",
+ "intro": "Flashing is when a fish suddenly turns on its side and scrapes against the gravel, a rock or the glass. Once or twice a day is normal fish behaviour. When a platy does it again and again, or several platies start, something is irritating their skin or gills.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What makes platies itch"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White salt-grain spots within a few days",
+     "Ich"
+    ],
+    [
+     "Fine gold dust, best seen with a torch",
+     "Velvet"
+    ],
+    [
+     "No spots, fast breathing, clamped fins",
+     "Gill or skin flukes"
+    ],
+    [
+     "Grey film on the skin",
+     "*Costia* or *Chilodonella*"
+    ],
+    [
+     "All fish rubbing after a water change or new decor",
+     "Water chemistry or chlorine"
+    ],
+    [
+     "Red gills, gasping",
+     "Ammonia or nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Start with the water"
+  },
+  {
+   "type": "p",
+   "text": "Test ammonia, nitrite, nitrate, pH and hardness before medicating. Platies prefer **pH 7.0–8.3** and hard water, and a sudden drop in pH or hardness after a big change with soft water can make them rub. If the water is fine, watch the fish closely over the next two or three days. Ich usually shows itself as white spots within that time."
+  },
+  {
+   "type": "h2",
+   "text": "Treating by cause"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ich:** raise the temperature by about 1 °F a day to roughly 81 °F (27 °C), and use salt at 1–2 g/L in a hospital tank or an ich medication by the label. See [white spots on a platy](/fish-health/platy-white-spots).",
+    "**Velvet:** copper by the label, in a hospital tank, with the lights dimmed.",
+    "**Flukes:** praziquantel by the label; repeat after a week to catch hatching eggs.",
+    "**Costia and Chilodonella:** salt at 1–2 g/L for 10 to 14 days.",
+    "**Chemistry:** match new water to the tank and use a dechlorinator every time."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Keeping parasites out"
+  },
+  {
+   "type": "p",
+   "text": "Most skin parasites arrive with new fish, plants or shop water. Quarantine new platies for four weeks in a separate tank with a sponge filter at about 75 °F, and never tip the bag water into your display. A steady heater matters too: a cold night is often what turns a few dormant parasites into an outbreak."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Flashing platies can scrape off scales and open the skin to infection. Remove sharp decor while you work out the cause."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Platy rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my platy rubbing against things?",
+     "a": "Its skin or gills are irritated, usually by parasites or water problems."
+    },
+    {
+     "q": "Is it normal for platies to flash?",
+     "a": "An occasional flash is normal. Frequent flashing is not."
+    },
+    {
+     "q": "Can flashing happen before ich spots appear?",
+     "a": "Yes. Rubbing often starts a day or two before spots are visible."
+    },
+    {
+     "q": "Will salt stop my platy flashing?",
+     "a": "If ich, Costia or Chilodonella is the cause, yes. It will not help with chemistry problems."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

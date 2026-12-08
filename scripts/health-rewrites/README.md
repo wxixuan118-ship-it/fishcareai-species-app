@@ -40,6 +40,7 @@ database row (body, intro, title, description, updated date).
 | 6 | 22 | mucus coating, spots on fins, pale color, darting |
 | 7 | 17 | curled body, swimming sideways, coughing, hiding, sinking (guppy, molly), jumping (neon tetra) |
 | 8 | 24 | oscar: every live template symptom (aggressive, bulging eyes, bloated, cloudy eyes, fuzzy growth, fin rot and 18 more) |
+| 9 | 27 | platy: every live template symptom |
 
 Batch 7 finished the six core species (betta fish, goldfish, guppy, neon
 tetra, angelfish, molly): every remaining symptom slug for them is now

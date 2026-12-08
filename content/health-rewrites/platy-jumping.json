@@ -1,0 +1,129 @@
+{
+ "slug": "platy-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Why Is My Platy Jumping Out of the Tank?",
+ "meta_description": "Platies jump to escape chasing males, bad water or sudden fright. What each cause looks like, what to do with a platy found on the floor, and how to prevent it.",
+ "intro": "Platies are not known as jumpers, yet every year plenty of them end up on the floor. They jump when something makes staying in the water worse than leaving it: a male that will not stop chasing, water that burns their gills, or a sudden fright in a tank with no cover. An open tank turns a single bad moment into a dead fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common reasons"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Reason",
+    "Clue",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Chasing males",
+     "Females jump with a male right behind them",
+     "Two or three females per male"
+    ],
+    [
+     "Poor water",
+     "Several fish near the surface, breathing fast",
+     "Test ammonia, nitrite and oxygen"
+    ],
+    [
+     "New arrivals",
+     "Jumps in the first few days",
+     "Keep the lid on and the lights dim"
+    ],
+    [
+     "Startle at night",
+     "Jumps when the room light snaps on",
+     "Turn a room light on before the tank light"
+    ],
+    [
+     "Skin parasites",
+     "Also flashing against decor",
+     "Treat the parasites"
+    ],
+    [
+     "No cover",
+     "Open water and a full tank",
+     "Floating plants and a lid"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If you find a platy on the floor"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Pick it up with wet hands** and put it back, even if it looks dead. Platies sometimes recover after several minutes out of water.",
+    "**Watch it in a quiet spot** for the next hour. Gill movement is the first good sign.",
+    "**Expect fungus on dried skin.** If white fluff appears, move it to a hospital tank with aquarium salt at about **1 g/L**.",
+    "**Check the water** to make sure the jump was not caused by a problem that will affect the rest of the group."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to stop it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Use a lid and close the gaps around the filter, heater and cables.",
+    "Keep the water level an inch or two below the rim.",
+    "Add floating plants, which give females cover close to the surface.",
+    "Keep the ratio of two or three females to each male.",
+    "Test the water weekly while the tank is new or crowded with fry."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Platy jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do platies jump out of tanks?",
+     "a": "They can, especially when chased by males, frightened, or in bad water."
+    },
+    {
+     "q": "How long can a platy survive out of water?",
+     "a": "Usually only a few minutes, but put it back even if it seems lifeless."
+    },
+    {
+     "q": "Why did my pregnant platy jump?",
+     "a": "Most often a male was chasing her, or she was looking for cover and found none."
+    },
+    {
+     "q": "Do platies need a lid?",
+     "a": "Yes. A lid is the simplest way to stop losses from jumping."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Platy tank size calculator",
+     "url": "/calculators/platy-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}

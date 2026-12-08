@@ -1,0 +1,130 @@
+{
+ "slug": "platy-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Platy Cloudy Eye: Water, Injury or Infection?",
+ "meta_description": "A milky film over a platy's eye usually comes from poor water or a scrape. When it is both eyes, check the tank; when it is one, think injury. How to clear it.",
+ "intro": "A cloudy eye is a whitish or greyish film over the surface of the eye. It usually means the outer layer has been irritated, either by the water or by a scrape. It is common, rarely serious on its own, and usually clears within a week or two once the cause is fixed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is behind it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Both eyes cloudy, other fish too",
+     "Water quality: ammonia, nitrite, high nitrate or a pH swing"
+    ],
+    [
+     "One eye cloudy after a scare or jump",
+     "Scrape or knock"
+    ],
+    [
+     "Cloudy eye with a fuzzy edge or a white patch",
+     "Bacterial or fungal infection"
+    ],
+    [
+     "Cloudy and bulging",
+     "See [platy pop-eye](/fish-health/platy-bulging-eyes)"
+    ],
+    [
+     "Old fish with a hazy, deep cloudiness that never changes",
+     "Cataract, which does not respond to treatment"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate and pH.**",
+    "**Change 25–30% of the water** every other day until nitrate is under **20 ppm**.",
+    "**Check the pH and hardness.** Platies need **pH 7.0–8.3** and hard water; a slide into soft, acidic water irritates eyes and skin.",
+    "**Move the fish** to a hospital tank if it is being picked on or the eye looks infected.",
+    "**Add an antibacterial** only if the eye gets worse after a week of clean water, or if there is fuzz."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Is it a cataract?"
+  },
+  {
+   "type": "p",
+   "text": "A cataract sits inside the eye, behind the lens, and looks deep and milky rather than like a surface film. It comes with age, or from poor diet, and does not clear. A platy with a cataract can still find food. The cloudy-eye treatment guide explains how to tell the two apart."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping eyes clear"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Weekly water changes of 25–30%, with dechlorinator every time.",
+    "Hard, stable water; avoid topping up with rainwater or pure RO water.",
+    "No sharp ornaments near the places platies graze.",
+    "Watch for fish that pick at others' eyes, which some barbs and larger tetras do."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Platy cloudy eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my platy's cloudy eye go away?",
+     "a": "Usually, yes, within one or two weeks of clean water."
+    },
+    {
+     "q": "Can poor water cause cloudy eyes?",
+     "a": "Yes. It is the most common cause, especially when both eyes and several fish are affected."
+    },
+    {
+     "q": "Should I add salt for cloudy eye?",
+     "a": "Salt at about 1 g/L in a hospital tank can help with irritation, but clean water matters more."
+    },
+    {
+     "q": "Can a cloudy eye make a platy blind?",
+     "a": "Rarely. Most cloudy eyes clear. Cataracts and severe infections can affect sight."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/platy"
+    }
+   ]
+  }
+ ]
+}
