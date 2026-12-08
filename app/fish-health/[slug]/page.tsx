@@ -24,6 +24,7 @@ import SpeciesFacts      from '@/components/SpeciesFacts'
 import MedicationSafetyBox from '@/components/MedicationSafetyBox'
 import FormattedText     from '@/components/FormattedText'
 import { playbookFor }   from '@/lib/health-playbooks'
+import { speciesRiskSection } from '@/lib/species-risk'
 import FaqAccordion      from '@/components/FaqAccordion'
 import TableOfContents   from '@/components/TableOfContents'
 import { fishHealthHref, consolidatedHealthUrl, careGuideHref } from '@/lib/consolidated'
@@ -47,6 +48,7 @@ export function generateStaticParams(): { slug: string }[] {
 // from the same conditions — a link to a section that never rendered is a dead
 // anchor for both readers and crawlers.
 const TOC_LABELS: Record<string, string> = {
+  'species-risk':      'In This Species',
   causes:              'Common Causes',
   diagnose:            'How to Diagnose',
   fix:                 'How to Fix',
@@ -194,11 +196,21 @@ export default async function FishHealthDiagnosisPage(
   // lists, which are the part reviewers read as filler.
   const playbook = hasSections ? null : playbookFor(problem.slug, species, fishName)
 
+  // 2026-12-08: species-specific risk factors and numbers, built from the species
+  // row. The playbook above is shared by ~250 species per symptom; this is the
+  // part of the page that is true of this fish only.
+  const speciesRisk = hasSections ? null : speciesRiskSection(problem.slug, probName, species, fishName)
+  const faqItems = [
+    ...(content.faq ?? []),
+    ...(speciesRisk?.faq && !hasSections ? [speciesRisk.faq] : []),
+  ]
+
   // Rewritten pages take their contents list from the block body; the ids match
   // the s<index> anchors HealthSections puts on each heading.
   const tocItems = hasSections && sections
     ? sections.flatMap((block, i) => (block.type === 'h2' ? [{ id: 's' + i, label: block.text }] : []))
     : buildTocItems({
+        'species-risk':      Boolean(speciesRisk),
         causes:              (content.common_causes?.length ?? 0) > 0,
         diagnose:            (content.diagnosis_steps?.length ?? 0) > 0,
         fix:                 (content.treatment_steps?.length ?? 0) > 0,
@@ -206,7 +218,7 @@ export default async function FishHealthDiagnosisPage(
         prevention:          Boolean(content.prevention),
         'seek-help':         Boolean(content.when_to_seek_help),
         related:             relatedLinks.length > 0,
-        faq:                 (content.faq?.length ?? 0) > 0,
+        faq:                 faqItems.length > 0,
       })
 
   // ── JSON-LD ─────────────────────────────────────────────────────────────────
@@ -238,10 +250,10 @@ export default async function FishHealthDiagnosisPage(
     })),
   } : null
 
-  const faqSchema = content.faq?.length > 0 ? {
+  const faqSchema = !hasSections && faqItems.length > 0 ? {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: content.faq.map((item) => ({
+    mainEntity: faqItems.map((item) => ({
       '@type': 'Question',
       name: item.q,
       acceptedAnswer: { '@type': 'Answer', text: item.a },
@@ -342,6 +354,13 @@ export default async function FishHealthDiagnosisPage(
             {/* Per-species numbers: size, lifespan, water range. Rendered for the
                 legacy template only — rewritten pages carry their own baseline table. */}
             {!hasSections && <SpeciesFacts species={species} fishName={fishName} />}
+
+            {/* What this species' traits change about the symptom */}
+            {speciesRisk && (
+              <div id="species-risk">
+                <HealthSections blocks={speciesRisk.blocks} idPrefix="r" />
+              </div>
+            )}
 
             {/* Long-form body for rewritten pages */}
             {hasSections && sections && <HealthSections blocks={sections} />}
@@ -447,10 +466,10 @@ export default async function FishHealthDiagnosisPage(
             )}
 
             {/* FAQ */}
-            {!hasSections && content.faq?.length > 0 && (
+            {!hasSections && faqItems.length > 0 && (
               <>
                 <h2 id="faq">Frequently Asked Questions</h2>
-                <FaqAccordion items={content.faq} />
+                <FaqAccordion items={faqItems} />
               </>
             )}
 

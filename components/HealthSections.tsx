@@ -40,14 +40,14 @@ const NOTE_STYLE: Record<string, { border: string; bg: string }> = {
   ok:   { border: '1px solid #b8dcc8', bg: '#f4fbf7' },
 }
 
-export default function HealthSections({ blocks }: { blocks: SectionBlock[] }) {
+export default function HealthSections({ blocks, idPrefix = 's' }: { blocks: SectionBlock[]; idPrefix?: string }) {
   return (
     <>
       {blocks.map((block, i) => {
         const key = block.type + i
         switch (block.type) {
           case 'h2':
-            return <h2 key={key} id={`s${i}`}>{block.text}</h2>
+            return <h2 key={key} id={`${idPrefix}${i}`}>{block.text}</h2>
 
           case 'p':
             return <p key={key}>{inline(block.text)}</p>
