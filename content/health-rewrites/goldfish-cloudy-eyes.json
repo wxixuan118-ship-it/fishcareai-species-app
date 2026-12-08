@@ -14,28 +14,28 @@
    "head": [
     "What you see",
     "Likely cause",
-    "Outlook"
+    "What to do"
    ],
    "rows": [
     [
-     "Grey-white film over the surface of one or both eyes, fish otherwise normal",
-     "**Poor water** irritating the eye surface",
-     "Clears in days to weeks with clean water"
+     "Both eyes hazy, tank crowded or under-filtered",
+     "**High ammonia or nitrate**",
+     "Large water changes and more filtration"
     ],
     [
-     "One eye cloudy, sometimes with a scratch or swelling",
-     "**Injury**",
-     "Usually heals in 1–3 weeks"
+     "One eye cloudy on a telescope, black moor or bubble eye",
+     "**Injury**: protruding eyes get knocked",
+     "Smooth decor; heals in 1–3 weeks"
     ],
     [
-     "Cloudy eye plus bulging, or white fuzz around it",
-     "**Bacterial infection**",
-     "Needs clean water and often treatment"
+     "Cloudy eye with flashing or rubbing against decor",
+     "**Eye flukes or other parasites**",
+     "Treat for flukes"
     ],
     [
-     "White, hard-looking lens deep inside the eye, older fish",
+     "Opaque lens in a goldfish several years old",
      "**Cataract**",
-     "Does not clear; fish usually copes"
+     "Permanent; goldfish find food by smell"
     ]
    ]
   },

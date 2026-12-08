@@ -14,28 +14,28 @@
    "head": [
     "What you see",
     "Likely cause",
-    "Outlook"
+    "What to do"
    ],
    "rows": [
     [
-     "Grey-white film over the surface of one or both eyes, fish otherwise normal",
-     "**Poor water** irritating the eye surface",
-     "Clears in days to weeks with clean water"
-    ],
-    [
-     "One eye cloudy, sometimes with a scratch or swelling",
-     "**Injury**",
+     "One eye cloudy the morning after the light came on suddenly",
+     "**Startle injury**",
      "Usually heals in 1–3 weeks"
     ],
     [
-     "Cloudy eye plus bulging, or white fuzz around it",
-     "**Bacterial infection**",
-     "Needs clean water and often treatment"
+     "Cloudy eye after a fight with another angel",
+     "**Fight damage**",
+     "Separate the pair or add cover"
     ],
     [
-     "White, hard-looking lens deep inside the eye, older fish",
-     "**Cataract**",
-     "Does not clear; fish usually copes"
+     "Both eyes hazy, nitrate high",
+     "**Water quality**",
+     "Water changes"
+    ],
+    [
+     "Cloudy eye that swells or bulges",
+     "**Infection or pop-eye**",
+     "Antibacterial treatment"
     ]
    ]
   },

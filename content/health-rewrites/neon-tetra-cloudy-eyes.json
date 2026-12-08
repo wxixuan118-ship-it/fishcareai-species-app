@@ -14,28 +14,28 @@
    "head": [
     "What you see",
     "Likely cause",
-    "Outlook"
+    "What to do"
    ],
    "rows": [
     [
-     "Grey-white film over the surface of one or both eyes, fish otherwise normal",
-     "**Poor water** irritating the eye surface",
-     "Clears in days to weeks with clean water"
+     "Hazy eyes across the school after setup or a big water change",
+     "**Ammonia, nitrite or a pH swing**",
+     "Test and stabilise the water"
     ],
     [
-     "One eye cloudy, sometimes with a scratch or swelling",
-     "**Injury**",
+     "One neon with one cloudy eye",
+     "**Knock or scrape**",
      "Usually heals in 1–3 weeks"
     ],
     [
-     "Cloudy eye plus bulging, or white fuzz around it",
+     "Cloudy eyes with pale patches or frayed fins",
      "**Bacterial infection**",
-     "Needs clean water and often treatment"
+     "Treat quickly; it spreads through a school"
     ],
     [
-     "White, hard-looking lens deep inside the eye, older fish",
+     "Large, milky eye in an old neon",
      "**Cataract**",
-     "Does not clear; fish usually copes"
+     "Permanent"
     ]
    ]
   },
