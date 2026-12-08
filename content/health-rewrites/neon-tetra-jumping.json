@@ -1,0 +1,150 @@
+{
+ "slug": "neon-tetra-jumping",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetras Jumping Out of the Tank: Why and How to Stop It",
+ "meta_description": "Neon tetras jump when startled, chased, stressed by poor water or panicked by sudden lights. Why it happens, how to stop it, and what to do if one jumps out.",
+ "intro": "Finding a dried neon tetra on the floor is a common and upsetting experience. Neons are small, fast and easily startled, and they can leap through surprisingly small gaps. Jumping usually means the fish was frightened, chased, or trying to escape poor water, and almost all of it can be prevented with a lid and a calmer tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why neons jump"
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "When the lights switch on or off suddenly",
+     "**Panic** in a dark room"
+    ],
+    [
+     "When you approach the tank or tap the glass",
+     "**Startle**"
+    ],
+    [
+     "When a larger fish chases them",
+     "**Escaping a predator**"
+    ],
+    [
+     "At the surface, gasping before jumping",
+     "**Low oxygen** or **ammonia**"
+    ],
+    [
+     "In a new tank in the first days",
+     "**New tank stress**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**No lid.** Neons can jump through small gaps around filters and heaters.",
+    "**Small schools.** Neons feel safer in groups of **10 or more**.",
+    "**Poor water.** Neons need **22–24 °C**, pH **5.5–7.5** and zero ammonia.",
+    "**Tank mates.** Angelfish, large barbs and other big fish chase or eat neons.",
+    "**Bright, bare tanks.** Neons like shade and plants."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to stop it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fit a lid** and cover gaps with mesh or foam.",
+    "**Lower the water level** a few centimetres.",
+    "**Add floating plants** to give cover at the surface.",
+    "**Use a light timer** or switch on the room light first.",
+    "**Test the water** and add aeration if neons gasp."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If a neon jumps out"
+  },
+  {
+   "type": "p",
+   "text": "If you find a neon on the floor and it is still moist, put it back in the tank immediately. Fish can survive a few minutes out of water if their gills stay wet. Watch it for infection over the next days. A dried neon has usually died."
+  },
+  {
+   "type": "h2",
+   "text": "Night jumping"
+  },
+  {
+   "type": "p",
+   "text": "A lot of jumping happens at night or at lights-out, when nobody sees it. If you keep finding neons on the floor in the morning, check how the light switches off: a tank light that goes from full brightness to black in a dark room panics the school. A timer that turns the tank light off while the room is still lit, or a light with a dusk setting, stops most of these night-time jumps. Floating plants also help by giving the school somewhere to dive."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** several neons are jumping or gasping at the surface. Test ammonia and nitrite and do a water change. Read [neon tetra gasping](/fish-health/neon-tetra-gasping)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Jumping neon tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do neon tetras jump?",
+     "a": "Usually fear, chasing or poor water."
+    },
+    {
+     "q": "Can neon tetras jump out of a tank?",
+     "a": "Yes, through small gaps."
+    },
+    {
+     "q": "How long can a neon tetra survive out of water?",
+     "a": "Only a few minutes, if its gills stay moist."
+    },
+    {
+     "q": "Do neon tetras need a lid?",
+     "a": "Yes. It is the simplest way to stop jumping."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Neon tetra tank size calculator",
+     "url": "/calculators/neon-tetra-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish symptom checker",
+     "url": "/tools/fish-symptom-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

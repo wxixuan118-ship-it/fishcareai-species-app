@@ -1,0 +1,146 @@
+{
+ "slug": "goldfish-curled-body",
+ "updated": "2026-12-08",
+ "meta_title": "Curved Goldfish: Fancy Body Shape, Swim Bladder or Spine?",
+ "meta_description": "A curved goldfish may be a fancy breed's normal shape, a swim bladder problem bending its posture, or a true spine deformity. How to tell and what to do.",
+ "intro": "Fancy goldfish are bred for short, round, curved bodies, so a goldfish that looks bent is not always unwell. Orandas, ryukins and ranchus naturally carry their bodies in a curve. The real warning signs are a curve that appears in an adult that used to be straight, a fish that tips or rolls, or bending that comes with weight loss.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of curve?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Most likely reason"
+   ],
+   "rows": [
+    [
+     "Short, round fancy with a humped back, swims normally",
+     "**Normal breed shape**"
+    ],
+    [
+     "Body tilts head-down or tail-up, struggles to stay level",
+     "**Swim bladder** trouble"
+    ],
+    [
+     "Kink or S-curve in a young fish, present since small",
+     "**Inherited deformity**"
+    ],
+    [
+     "Curve after a jump, a fall or rough netting",
+     "**Spinal injury**"
+    ],
+    [
+     "Slow bending plus thinning and dull colour",
+     "**Chronic infection** such as fish TB"
+    ],
+    [
+     "Sudden bend with twitching, fish distressed",
+     "**Poisoning** or severe water problem"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fancy goldfish and swim bladder"
+  },
+  {
+   "type": "p",
+   "text": "Round-bodied fancies have a compressed swim bladder, which makes them prone to buoyancy problems after big meals or in cold water. A fancy that floats tail-up or sinks head-down can look as if its body is curled. Fix the feeding and temperature first, then look again. See [goldfish floating](/fish-health/goldfish-floating)."
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish spines bend"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Breeding.** Mass-produced fancies often carry spine kinks from inbreeding.",
+    "**Crowding as fry.** Goldfish raised in crowded tanks sometimes develop curved spines.",
+    "**Injury.** Goldfish jump, especially from ponds, and can damage their spine.",
+    "**Diet.** Stale food low in vitamin C can affect bone health over months.",
+    "**Water quality.** High ammonia or toxins can cause spasms that look like bending."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the water.** Ammonia and nitrite at zero, nitrate low, temperature steady.",
+    "**Watch the swimming.** If the fish tilts rather than bends, treat it as a swim bladder problem: fast for a day, then feed small, sinking, soaked foods.",
+    "**Give space.** Goldfish need about **75 L** for one fancy and **40 L** more for each extra.",
+    "**Use fresh food.** Replace flakes and pellets that have been open for months.",
+    "**Watch for wasting.** A bending fish that keeps losing weight despite eating may have a chronic infection."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** the curve appeared overnight with twitching, the goldfish is gasping, or it cannot stay upright. Do a large water change and test the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Curved goldfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my fancy goldfish supposed to look curved?",
+     "a": "Many fancies have short, curved bodies by design. Compare with photos of the breed."
+    },
+    {
+     "q": "Why is my goldfish bent sideways?",
+     "a": "Usually a swim bladder problem or a spine deformity. Watch how it swims."
+    },
+    {
+     "q": "Can a bent goldfish live a normal life?",
+     "a": "Often yes, if it can swim, eat and stay upright."
+    },
+    {
+     "q": "Does swim bladder disease bend the spine?",
+     "a": "No, but it can make the fish tilt so it looks bent."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Goldfish swim bladder problems",
+     "url": "/guides/goldfish-care/swim-bladder/"
+    },
+    {
+     "label": "Goldfish types",
+     "url": "/guides/goldfish-care/types/"
+    },
+    {
+     "label": "Goldfish feeding guide",
+     "url": "/guides/goldfish-care/feeding/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "slug": "neon-tetra-swimming-sideways",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Swimming Sideways: Swim Bladder, Disease or Flow?",
+ "meta_description": "A neon tetra swimming tilted may have swim bladder trouble, neon tetra disease, poor water or too strong a current. How to tell the causes apart and help it.",
+ "intro": "Neon tetras usually swim level and in a tight school. One that swims tilted, rolls or struggles to hold its position is not well. The cause may be a swim bladder problem after feeding, a current that is too strong for a tiny fish, poor water, or, in a fish that also looks pale and restless, neon tetra disease.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Reading the tilt"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Most likely cause"
+   ],
+   "rows": [
+    [
+     "Tilting after a large meal, otherwise bright",
+     "**Swim bladder** pressure"
+    ],
+    [
+     "Struggling in the current, pushed around",
+     "**Flow too strong**"
+    ],
+    [
+     "Tilting, pale patch, restless swimming",
+     "**Neon tetra disease**"
+    ],
+    [
+     "Several neons tilting, gasping",
+     "**Poor water**"
+    ],
+    [
+     "Rolling and twitching after a water change",
+     "**Shock**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neons tilt"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Tiny bodies.** Neons are small and tire quickly in strong flow.",
+    "**Overfeeding.** Dry flakes swell in the gut and press on the swim bladder.",
+    "**Water quality.** Neons need **22–24 °C**, pH **5.5–7.5** and stable water.",
+    "**Neon tetra disease.** Damage to the muscles makes swimming erratic."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change **20–25%** if needed.",
+    "**Turn down the flow** or add plants to break up the current.",
+    "**Fast for a day,** then feed small portions of soaked or frozen food.",
+    "**Isolate a pale, restless neon** to protect the school.",
+    "**Keep the school large** so stressed fish can rest in the group."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Helping a weak neon"
+  },
+  {
+   "type": "p",
+   "text": "A tilting neon struggles to keep up with the school and to reach food. Move it to a small, well-planted hospital container with water from the main tank, a gentle sponge filter and a stable temperature of **22–24 °C**. Feed tiny amounts of crushed or frozen food that sinks slowly so it does not have to chase it. If it swims level again after two or three days, return it to the school; if it gets weaker, look again for disease."
+  },
+  {
+   "type": "h2",
+   "text": "When it is not the swim bladder"
+  },
+  {
+   "type": "p",
+   "text": "A neon that tilts and also has a pale patch under the skin, a broken stripe or a curving spine probably has neon tetra disease, which does not respond to fasting or treatment. Remove it from the school. Read [neon tetra sinking](/fish-health/neon-tetra-sinking) for fish that stay on the bottom."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** several neons tilt or roll, gasp at the surface, or die."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sideways neon FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my neon tetra swimming sideways?",
+     "a": "Often swim bladder pressure, strong flow or poor water. Pale patches suggest neon tetra disease."
+    },
+    {
+     "q": "Can neon tetras recover from swim bladder problems?",
+     "a": "Yes, if the cause is overfeeding. Fasting usually helps within a day or two."
+    },
+    {
+     "q": "Is strong flow bad for neons?",
+     "a": "Yes. They prefer gentle flow and plants."
+    },
+    {
+     "q": "Should I remove a sick neon?",
+     "a": "Yes, if it may have neon tetra disease."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Neon tetra tank size calculator",
+     "url": "/calculators/neon-tetra-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish symptom checker",
+     "url": "/tools/fish-symptom-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

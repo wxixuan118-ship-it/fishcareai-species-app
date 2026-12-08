@@ -1,0 +1,151 @@
+{
+ "slug": "goldfish-hiding",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Hiding All the Time? Cold, Bullying or Illness",
+ "meta_description": "Goldfish are social and rarely hide, so one that stays behind decor is often cold, bullied, sick or in poor water. How to find the cause and coax it out.",
+ "intro": "Goldfish are curious, social fish that spend most of the day foraging in the open. A goldfish that hides behind decor, under plants or in a corner is usually telling you something. Common reasons are cold or poor water, bullying by faster tank mates, illness, or the stress of a new tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why is your goldfish hiding?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "New goldfish hiding for a few days",
+     "**New tank stress**"
+    ],
+    [
+     "Fancy hiding from a faster common or comet",
+     "**Bullying** or competition"
+    ],
+    [
+     "Hiding and sitting on the bottom, fins clamped",
+     "**Illness** or **poor water**"
+    ],
+    [
+     "Hiding in winter in an unheated tank",
+     "**Cold**"
+    ],
+    [
+     "Hiding and gasping",
+     "**Low oxygen**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Poor water.** Goldfish produce lots of waste. Test ammonia and nitrite.",
+    "**Mixing body types.** Fast commons and comets outcompete slow fancies.",
+    "**Cold water.** Below about **10 °C** goldfish slow down and rest.",
+    "**Illness.** Swim bladder problems, parasites or infections make goldfish withdraw.",
+    "**Bright, bare tanks.** Goldfish are calmer with plants and shade.",
+    "**Moved decor or a new fish.** Goldfish notice changes and may hide for a day after a rearrangement."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Ammonia and nitrite at zero, nitrate low.",
+    "**Check the temperature.** Fancies do best at about **20–24 °C**.",
+    "**Separate fast and slow goldfish.** Keep fancies with fancies.",
+    "**Check for illness:** clamped fins, spots, red streaks or floating.",
+    "**Give space.** About **75 L** for one fancy and **40 L** more for each extra."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish that rest"
+  },
+  {
+   "type": "p",
+   "text": "Goldfish do rest, usually at night, near the bottom with fins slightly lowered. They wake when the lights come on. A goldfish that hides all day, even at feeding time, is not resting. See [goldfish lethargic](/fish-health/goldfish-lethargic)."
+  },
+  {
+   "type": "h2",
+   "text": "Coaxing a goldfish out"
+  },
+  {
+   "type": "p",
+   "text": "Once the water and tank mates are right, most hiding goldfish come out within a few days. Feed at the same time each day in the same spot, ideally in the open front of the tank. Add a few soft plants for cover instead of a single big cave: goldfish like to know shelter is nearby but rarely want to live inside it. Keep the lights on a timer so day and night are predictable."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** the goldfish is hiding and gasping, lying on its side, or not eating for days."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hiding goldfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it normal for goldfish to hide?",
+     "a": "Not for long. Goldfish are usually active and social."
+    },
+    {
+     "q": "Why is my new goldfish hiding?",
+     "a": "It is adjusting. Most come out within a few days."
+    },
+    {
+     "q": "Do goldfish hide when sick?",
+     "a": "Often, yes."
+    },
+    {
+     "q": "Can fancy goldfish live with commons?",
+     "a": "Not well. Commons are faster and outcompete them."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Goldfish behaviour",
+     "url": "/guides/goldfish-care/behaviour/"
+    },
+    {
+     "label": "Goldfish water parameters",
+     "url": "/guides/goldfish-care/water-parameters/"
+    },
+    {
+     "label": "Goldfish types",
+     "url": "/guides/goldfish-care/types/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

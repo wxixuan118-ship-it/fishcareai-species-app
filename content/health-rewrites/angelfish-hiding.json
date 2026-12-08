@@ -1,0 +1,157 @@
+{
+ "slug": "angelfish-hiding",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Hiding: Pecking Order, New Tank or Sickness?",
+ "meta_description": "Angelfish hide when they are new, at the bottom of the pecking order, bothered by bright light or unwell. How to read hiding and help a shy angelfish settle.",
+ "intro": "Angelfish are usually confident and visible, cruising mid-water and coming to the front at feeding time. An angelfish that hides behind plants or in a corner is usually new, being bullied by other angelfish, or unwell. Bright light, small tanks and fast tank mates can also push them into hiding.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Reading the hiding"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "New angelfish hiding for a few days",
+     "**New tank stress**"
+    ],
+    [
+     "One angelfish hiding, others chasing it",
+     "**Pecking order**"
+    ],
+    [
+     "Hiding with clamped fins, not eating",
+     "**Illness**"
+    ],
+    [
+     "Hiding in a bright, bare tank",
+     "**Exposure**"
+    ],
+    [
+     "Hiding near a pair guarding eggs",
+     "**Pushed away** by the pair"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish hide"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Pecking order.** Groups of angelfish sort out a hierarchy, and the lowest fish often hides.",
+    "**Breeding pairs.** A pair claims territory and chases others away.",
+    "**Tank size.** Angelfish need a tall tank of at least **110 L**.",
+    "**Water.** They need **26–28 °C**, pH **6.5–7.5** and low nitrate."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the group** for ten minutes to see who chases whom.",
+    "**Add tall plants and driftwood** to break up sight lines.",
+    "**Test the water** and change **30%** if needed.",
+    "**Move or rehome** a constantly bullied angelfish, or separate a breeding pair.",
+    "**Add calm dither fish,** such as a school of rummy-nose tetras."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Light, height and hiding"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish come from slow, shaded rivers full of roots and tall plants. Under bright lights in a tank with no tall cover, many angelfish spend the day in the back corner. Tall stem plants, *Vallisneria* or driftwood branches near the back give them somewhere to stand without feeling exposed, and floating plants soften the light. A tank at least **50 cm** tall lets them move up and down as they would in the wild. Once they feel safe, most angelfish spend more time in the open, not less."
+  },
+  {
+   "type": "h2",
+   "text": "Sick angelfish that hide"
+  },
+  {
+   "type": "p",
+   "text": "An angelfish that hides and also stops eating, clamps its fins or breathes fast is probably unwell. Check the gills for flukes, the body for white spots, and the droppings for white, stringy strands that point to internal parasites. See [angelfish lethargic](/fish-health/angelfish-lethargic) for what to look for next."
+  },
+  {
+   "type": "h2",
+   "text": "Shy new angelfish"
+  },
+  {
+   "type": "p",
+   "text": "Young angelfish from a shop often hide for a few days. Keep the lights low, feed small amounts, and avoid moving decor. Most settle within a week and start coming to the front at feeding time."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** a hiding angelfish is not eating for several days, has torn fins from bullying, or breathes fast."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hiding angelfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish hiding?",
+     "a": "Usually new tank stress, bullying or illness."
+    },
+    {
+     "q": "Do angelfish hide when sick?",
+     "a": "Often, yes."
+    },
+    {
+     "q": "How many angelfish should be kept together?",
+     "a": "A pair, or a group of five or more in a large tank to spread aggression."
+    },
+    {
+     "q": "Do angelfish like plants?",
+     "a": "Yes. Tall plants help them feel safe."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "How big angelfish get",
+     "url": "/guides/how-big-do-angelfish-get/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

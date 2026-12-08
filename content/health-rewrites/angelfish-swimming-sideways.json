@@ -1,0 +1,153 @@
+{
+ "slug": "angelfish-swimming-sideways",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Swimming Sideways or Leaning: What It Means",
+ "meta_description": "An angelfish that leans or swims on its side may have swim bladder trouble, internal infection, poor water or injuries. How to read it and help it recover.",
+ "intro": "Angelfish are tall, flat fish, and when they lose their balance it is obvious: they lean, swim at an angle, or drift on their side. A slight lean while resting or picking at food is normal. A persistent tilt usually means swim bladder trouble, an internal infection, poor water or an injury from a fall or a fight.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the tilt means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Brief lean while resting or feeding",
+     "**Normal**"
+    ],
+    [
+     "Leaning after a large meal, struggling to stay level",
+     "**Swim bladder** pressure"
+    ],
+    [
+     "Leaning, not eating, white stringy droppings",
+     "**Internal infection** or parasites"
+    ],
+    [
+     "Several angelfish leaning, gasping",
+     "**Poor water**"
+    ],
+    [
+     "Tilting after a fight or jump",
+     "**Injury**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish lean"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Body shape.** Their tall bodies make balance problems easy to see.",
+    "**Overfeeding.** Large meals of dry food can press on the swim bladder.",
+    "**Internal infections.** Bacterial and parasitic infections can affect buoyancy.",
+    "**Water.** Angelfish need **26–28 °C**, pH **6.5–7.5** and low nitrate."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change **30%** if nitrate is high.",
+    "**Fast for a day,** then feed small portions of soaked or frozen food.",
+    "**Watch the droppings.** White, stringy droppings point to internal infection.",
+    "**Reduce flow** and add plants so a weak fish can rest.",
+    "**Separate injured or bullied fish** and use a tall hospital tank if possible."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A hospital tank for a tall fish"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish need height even when they are sick. A short hospital tank forces a leaning angelfish to lie at an angle on the bottom, which stresses it further. Use a tank at least **40 cm** tall if you can, with a sponge filter, a heater set to **27 °C**, a few tall plants or a leaning piece of wood to rest against, and dim light. Fill it with water from the main tank so the chemistry is the same, and keep it calm while the fish recovers."
+  },
+  {
+   "type": "h2",
+   "text": "Leaning near the bottom"
+  },
+  {
+   "type": "p",
+   "text": "An angelfish that leans and stays near the bottom is more worrying than one that leans mid-water. Check for gasping, clamped fins and refusal to eat. See [angelfish sinking](/fish-health/angelfish-sinking) for fish that rest on the substrate."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** the angelfish is lying on its side, not eating for several days, or several fish are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Leaning angelfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish swimming sideways?",
+     "a": "Usually swim bladder pressure, internal infection or poor water."
+    },
+    {
+     "q": "Can angelfish recover from swim bladder problems?",
+     "a": "Yes, often with fasting and clean water."
+    },
+    {
+     "q": "Is a slight lean normal?",
+     "a": "Yes, while resting or feeding."
+    },
+    {
+     "q": "What temperature helps angelfish recover?",
+     "a": "Keep them at 26–28 °C."
+    },
+    {
+     "q": "How long does an angelfish take to recover from swim bladder trouble?",
+     "a": "A few days if overfeeding was the cause. A lean that lasts more than a week usually has another cause."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "What angelfish eat",
+     "url": "/guides/what-do-angelfish-eat/"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

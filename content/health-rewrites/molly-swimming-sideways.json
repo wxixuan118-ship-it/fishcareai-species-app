@@ -1,0 +1,149 @@
+{
+ "slug": "molly-swimming-sideways",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Swimming Sideways: Shimmies, Fry or Swim Bladder?",
+ "meta_description": "A molly swimming sideways may have the shimmies, be carrying fry, or have swim bladder trouble or soft water. How to tell and what to fix first.",
+ "intro": "Mollies have two different balance problems that look alike. The shimmies is a side-to-side rocking on the spot, usually caused by soft or cold water. Swimming sideways is a fish that lists or rolls as it moves. Both are common in mollies, and both point to water, diet or pregnancy before anything else.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Shimmies or swimming sideways?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Most likely cause"
+   ],
+   "rows": [
+    [
+     "Rocking on the spot, fins clamped",
+     "**Shimmies**: soft or cold water"
+    ],
+    [
+     "Pregnant female tilting, resting near plants",
+     "**Late pregnancy**"
+    ],
+    [
+     "Molly tilting after a large meal",
+     "**Swim bladder** or **constipation**"
+    ],
+    [
+     "Balloon molly swimming awkwardly",
+     "**Body shape**"
+    ],
+    [
+     "Several mollies tilting, gasping",
+     "**Poor water**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies swim sideways"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft water.** Mollies need **pH 7.5–8.5**, **GH 15–30**.",
+    "**Cold water.** Keep them at **25–27 °C**.",
+    "**Diet.** Mollies need plant matter; a diet of only flakes can cause constipation.",
+    "**Pregnancy.** Heavily pregnant females tilt and rest."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test pH and hardness** and raise them slowly if needed.",
+    "**Warm the tank** to **25–27 °C**.",
+    "**Fast for a day,** then feed vegetable foods such as blanched spinach or algae wafers.",
+    "**Add a little salt**, about **2–3 g per litre**, if tank mates allow it.",
+    "**Give pregnant females cover** and reduce chasing by males."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The shimmies explained"
+  },
+  {
+   "type": "p",
+   "text": "A shimmying molly stays in one place and wiggles from side to side, as if swimming hard without moving. It is a stress response rather than a disease of its own. In most tanks the cause is water that is too soft, too acidic or too cold for mollies, and once the hardness and temperature are right the shimmies stop within a few days. If they continue in correct water, check for parasites and for ammonia."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation and diet"
+  },
+  {
+   "type": "p",
+   "text": "Mollies are grazers and eat a lot of plant matter in the wild. On a diet of dry flakes alone they can become constipated, which presses on the swim bladder and tips them over. Feed a mix of flakes with spirulina or vegetables, blanched spinach or courgette, and algae wafers. A constipated molly usually rights itself after a day without food followed by a vegetable meal."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** a molly lies on its side, gasps, or several fish are affected. Read [molly floating](/fish-health/molly-floating)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sideways molly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my molly swimming sideways?",
+     "a": "Often soft water, constipation or pregnancy."
+    },
+    {
+     "q": "What are the shimmies?",
+     "a": "A rocking motion that signals stress, usually from soft or cold water."
+    },
+    {
+     "q": "Do mollies need vegetables?",
+     "a": "Yes. They graze algae and need plant matter."
+    },
+    {
+     "q": "Do balloon mollies swim normally?",
+     "a": "Not quite. Their short bodies make them swim awkwardly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

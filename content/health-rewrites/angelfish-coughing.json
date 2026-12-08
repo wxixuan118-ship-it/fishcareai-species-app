@@ -1,0 +1,149 @@
+{
+ "slug": "angelfish-coughing",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Coughing: Gill Flukes, Ammonia or Something Stuck?",
+ "meta_description": "Angelfish that cough, breathe through one gill or scrape their heads usually have gill flukes, though poor water or stuck food can cause it too. What to do.",
+ "intro": "Angelfish cough by flushing water backwards over their gills, a sudden jerk with the mouth open and the gill covers flared. In angelfish, frequent coughing is one of the classic signs of gill flukes, which are common in commercially bred fish. Ammonia, high nitrate and food or gravel stuck in the mouth can cause it too.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the coughing tells you"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Most likely cause"
+   ],
+   "rows": [
+    [
+     "Occasional cough, normal breathing",
+     "**Clearing debris**"
+    ],
+    [
+     "Frequent coughing, one gill held open, head scraping",
+     "**Gill flukes**"
+    ],
+    [
+     "Coughing and fast breathing in several fish",
+     "**Ammonia, nitrite** or **low oxygen**"
+    ],
+    [
+     "Coughing after eating, mouth open",
+     "**Food or gravel stuck**"
+    ],
+    [
+     "Coughing with white spots",
+     "**Ich on the gills**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes in angelfish"
+  },
+  {
+   "type": "p",
+   "text": "Gill flukes (*Dactylogyrus*) are tiny worms that hook onto the gills. Infected angelfish cough often, breathe faster, hold one gill cover wider than the other and scrape their heads on decor. Treat the whole tank with praziquantel, keep the aeration up, and repeat after about a week to catch the next generation."
+  },
+  {
+   "type": "h2",
+   "text": "Other reasons angelfish cough"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Poor water.** Angelfish need **26–28 °C**, pH **6.5–7.5** and low nitrate.",
+    "**Stuck food.** Large pellets or gravel picked up while feeding can lodge in the mouth.",
+    "**Ich.** The parasite can settle on the gills first.",
+    "**Crowding.** Large angelfish need a tall tank of at least **110 L**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change **30%** if nitrate is high.",
+    "**Watch the gills.** One gill held open points to flukes.",
+    "**Treat flukes** with praziquantel if signs match.",
+    "**Check the mouth** if the fish coughs after feeding.",
+    "**Treat ich** if white spots appear, at **28–29 °C** with aeration."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine prevents most cases"
+  },
+  {
+   "type": "p",
+   "text": "Most gill flukes reach a home tank on newly bought angelfish. Keep new angelfish in a separate tank for two to three weeks before adding them, and watch them closely for coughing, fast breathing and head scraping. Many keepers give new angelfish a precautionary praziquantel course during quarantine. It costs little, and it is far easier than treating a whole display tank later."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** the angelfish is gasping, breathing very fast or not eating. Read [angelfish rapid breathing](/fish-health/angelfish-rapid-breathing)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish coughing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish coughing?",
+     "a": "Often gill flukes. Poor water and stuck food can also cause it."
+    },
+    {
+     "q": "How do I treat gill flukes?",
+     "a": "Praziquantel, dosed for the whole tank and repeated after a week."
+    },
+    {
+     "q": "Is coughing contagious?",
+     "a": "The cause can be. Flukes and ich spread through the tank."
+    },
+    {
+     "q": "Can angelfish cough up gravel?",
+     "a": "Yes. They sometimes pick it up while feeding."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

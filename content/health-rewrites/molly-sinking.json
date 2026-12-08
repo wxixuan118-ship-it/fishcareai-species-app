@@ -1,0 +1,157 @@
+{
+ "slug": "molly-sinking",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Sinking to the Bottom: Soft Water, Birth or Bloat?",
+ "meta_description": "A molly sitting on the bottom may be about to give birth, constipated, chilled or stressed by soft water. How to tell the causes apart and get it swimming.",
+ "intro": "Mollies are active swimmers that graze plants and algae all day. A molly that sinks to the bottom and stays there is usually telling you about its water, its diet or its pregnancy. Soft or cold water, constipation from a flake-only diet, and the last days before birth are the common reasons.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Bottom-sitting mollies: what each sign means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "What is probably going on"
+   ],
+   "rows": [
+    [
+     "Female with a boxy belly and a dark spot near the vent",
+     "**Fry due within days**"
+    ],
+    [
+     "Rocking in place between rests, colour greying",
+     "**Water too soft or too cool**"
+    ],
+    [
+     "Swollen belly, no droppings for a day or more",
+     "**Blocked gut** from a flake-only diet"
+    ],
+    [
+     "Whole group low in the tank, gill covers working hard",
+     "**Ammonia, nitrite** or **low oxygen**"
+    ],
+    [
+     "Bony back, hollow belly, ignores food",
+     "**Chronic illness** such as fish TB"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What mollies need to stay off the bottom"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Hard, alkaline water:** **pH 7.5–8.5** and **GH 15–30**; softer water tires them.",
+    "**Steady warmth** of **25–27 °C**; a failed heater shows within hours.",
+    "**Greens every day:** algae, spirulina flakes or blanched vegetables keep the gut moving.",
+    "**Room to graze:** at least **110 L**, with surfaces that grow a little algae."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Getting a molly moving again"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Measure hardness as well as pH,** then raise both over a week with crushed coral or a livebearer mineral mix.",
+    "**Check the heater** with a separate thermometer and bring the tank back to **25–27 °C**.",
+    "**Skip a day of food,** then offer blanched spinach, peas without the skin or an algae wafer.",
+    "**Consider aquarium salt** at about **2–3 g per litre** if every tank mate tolerates it.",
+    "**Let a heavily pregnant female rest** among plants rather than moving her late."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Soft water and bottom-sitting"
+  },
+  {
+   "type": "p",
+   "text": "If several mollies sit on the bottom with their fins clamped, shimmying now and then, the water is the likely cause. Test the hardness as well as the pH: tap water can have a good pH and still be too soft for mollies. Raise hardness slowly over a week with crushed coral or a livebearer mineral supplement, rather than in one go."
+  },
+  {
+   "type": "h2",
+   "text": "Thin mollies on the bottom"
+  },
+  {
+   "type": "p",
+   "text": "A molly that sinks and also loses weight, even while eating, may have a chronic illness such as fish TB or internal parasites. Isolate it, keep the water clean and watch the others. Read [molly sunken belly](/fish-health/molly-sunken-belly)."
+  },
+  {
+   "type": "h2",
+   "text": "Balloon mollies"
+  },
+  {
+   "type": "p",
+   "text": "Balloon mollies, with their short, rounded bodies, often rest on the bottom more than other mollies because swimming takes more effort. If a balloon molly eats, rises to feed and swims when disturbed, frequent resting is normal for the variety. Keep the flow gentle and food easy to reach."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** a molly lies on its side, gasps, or several fish are affected. Read [molly floating](/fish-health/molly-floating)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sinking molly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my molly sitting on the bottom?",
+     "a": "Often soft water, constipation or pregnancy."
+    },
+    {
+     "q": "Do mollies need salt?",
+     "a": "Not always, but a little helps in soft water."
+    },
+    {
+     "q": "How do I treat a constipated molly?",
+     "a": "Fast for a day, then feed vegetables."
+    },
+    {
+     "q": "Do pregnant mollies stay at the bottom?",
+     "a": "Often, before birth."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

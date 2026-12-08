@@ -1,0 +1,157 @@
+{
+ "slug": "molly-hiding",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Hiding? Birth Is Close, Males Chasing or Illness",
+ "meta_description": "A hiding molly is often a female about to give birth or one escaping males, though soft water and illness cause it too. How to tell and help her settle.",
+ "intro": "Mollies are active, open-water fish, so a molly that hides is worth a closer look. In females, the most common reason is that she is about to give birth or is tired of being chased by males. In any molly, soft or cold water and illness also cause hiding.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why is your molly hiding?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Pregnant female with a square belly, hiding near plants",
+     "**Birth is close**"
+    ],
+    [
+     "Female hiding, males chasing her",
+     "**Harassment**"
+    ],
+    [
+     "Hiding with clamped fins, shimmying",
+     "**Soft or cold water**"
+    ],
+    [
+     "Hiding, not eating, white patches",
+     "**Illness**"
+    ],
+    [
+     "New molly hiding for a few days",
+     "**New tank stress**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pregnant mollies"
+  },
+  {
+   "type": "p",
+   "text": "A female molly near birth often hides in plants or near the heater and may stop eating. Her belly looks large and square, and the gravid spot near the vent darkens. Give her cover, or use a large breeding box with good flow. Mollies have **20–100** fry, and adults will eat them."
+  },
+  {
+   "type": "h2",
+   "text": "Other causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Too many males.** Keep two or three females per male.",
+    "**Water.** Mollies need **pH 7.5–8.5**, **GH 15–30** and **25–27 °C**.",
+    "**Illness.** Columnaris, ich and parasites make mollies withdraw.",
+    "**Space.** Mollies need at least **110 L**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether she is pregnant** and give her cover.",
+    "**Balance the sexes** and add plants.",
+    "**Test pH, hardness and temperature.**",
+    "**Look for illness signs** and treat if needed.",
+    "**Give new mollies time** to settle."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Females escaping males"
+  },
+  {
+   "type": "p",
+   "text": "Male mollies chase females almost all day. A female with too much attention hides in plants, behind the filter or near the surface, and may stop eating. Keep at least two or three females per male, add dense plants or floating cover, and consider moving extra males to another tank."
+  },
+  {
+   "type": "h2",
+   "text": "After the birth"
+  },
+  {
+   "type": "p",
+   "text": "Once the fry are born the female often comes out of hiding within a day and starts eating again. Move her back to the main tank or remove the fry to a separate tank, because adults, including the mother, eat them. If a heavily pregnant female hides for more than a week without giving birth, or seems to be struggling, check the water and keep her calm; stress can delay birth."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** a molly is hiding and gasping, has fuzzy patches, or stops eating for several days. Read [molly lethargic](/fish-health/molly-lethargic)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hiding molly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my female molly hiding?",
+     "a": "Often she is about to give birth or is being chased."
+    },
+    {
+     "q": "How can I tell a molly is about to give birth?",
+     "a": "Her belly turns square, the dark gravid spot near the vent grows, and she hides or rests near plants."
+    },
+    {
+     "q": "Do mollies hide when sick?",
+     "a": "Yes, often."
+    },
+    {
+     "q": "Should I move a pregnant molly?",
+     "a": "Only if the tank is busy. Moving her too late can stress her."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

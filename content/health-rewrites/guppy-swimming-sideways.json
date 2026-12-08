@@ -1,0 +1,149 @@
+{
+ "slug": "guppy-swimming-sideways",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Swimming Sideways: Pregnancy, Swim Bladder or Shock?",
+ "meta_description": "A guppy swimming on its side may be a heavily pregnant female, a fish with swim bladder trouble, or one in shock. How to tell and what to do for each case.",
+ "intro": "A guppy that swims tilted or on its side is struggling to keep its balance. In females near birth, the weight of the fry can tip them. In males with heavy tails, tiredness can make them list. More serious causes are swim bladder problems, poor water and exhaustion from disease.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Who is tilting, and when?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Heavily pregnant female tilting, resting near plants",
+     "**Late pregnancy**"
+    ],
+    [
+     "Male with a large tail tilting after chasing",
+     "**Tiredness**"
+    ],
+    [
+     "Fish tilting after a large meal",
+     "**Swim bladder** pressure"
+    ],
+    [
+     "Several guppies tilting after a water change",
+     "**Water shock**"
+    ],
+    [
+     "Tilting plus gasping and clamped fins",
+     "**Poor water** or **illness**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies swim sideways"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Pregnancy.** A female near birth is heavy and may tilt or rest on the bottom.",
+    "**Swim bladder.** Overfeeding or dry flakes can press on the swim bladder.",
+    "**Water quality.** Guppies need **24–26 °C**, **pH 7.0–8.0** and hard water.",
+    "**Exhaustion.** Flukes, ich or constant chasing tire guppies out."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and fix any problem.",
+    "**Fast for a day,** then feed small, soaked foods.",
+    "**Give pregnant females a rest:** add plants or a breeding box with good flow.",
+    "**Reduce chasing:** keep two or three females per male.",
+    "**Treat parasites** if guppies also scrape or have spots."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder or exhaustion?"
+  },
+  {
+   "type": "p",
+   "text": "A guppy with a swim bladder problem fights to stay level: it floats up tail-first or sinks head-down and has to keep swimming to stay in place. An exhausted guppy is different: it rests on the bottom or in plants, tilts when it stops, and swims normally for short bursts. Swim bladder trouble often follows a big meal of dry flakes; exhaustion follows chasing, flukes or a long move. Fasting helps the first; rest, cover and fewer males help the second."
+  },
+  {
+   "type": "h2",
+   "text": "After birth"
+  },
+  {
+   "type": "p",
+   "text": "Females who have just given birth may rest on the bottom or swim tilted for a day. They should recover quickly. If a female keeps tilting for several days, check for a retained fry or swim bladder trouble."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** a guppy lies on its side on the bottom, gasps, or several fish tilt at once. Read [guppy floating](/fish-health/guppy-floating)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sideways guppy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my female guppy swimming sideways?",
+     "a": "Often she is heavily pregnant or tired. Check for poor water too."
+    },
+    {
+     "q": "Can swim bladder disease kill a guppy?",
+     "a": "Not usually if it is from overfeeding. If it lasts, look for infection."
+    },
+    {
+     "q": "Do male guppies swim sideways when tired?",
+     "a": "Sometimes, especially males with big tails."
+    },
+    {
+     "q": "Should I move a tilting guppy?",
+     "a": "Only if it is being harassed or the water is fine but it keeps getting worse."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Guppy fish care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Guppy tank size calculator",
+     "url": "/calculators/guppy-tank-size/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

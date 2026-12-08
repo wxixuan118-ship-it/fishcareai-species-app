@@ -1,0 +1,146 @@
+{
+ "slug": "betta-fish-curled-body",
+ "updated": "2026-12-08",
+ "meta_title": "Betta With a Curled or Bent Body: Rest, Spine or Illness?",
+ "meta_description": "A betta curled on a leaf may just be resting, but a spine that stays bent points to injury, old age, TB or genetics. How to tell them apart and what helps.",
+ "intro": "Bettas rest in odd positions. Many curl into a C shape on a leaf, the substrate or the heater cable, and straighten out as soon as they swim. That is normal. A betta whose body stays bent while it swims is different: the curve can come from the spine itself, from swim bladder trouble pulling it off balance, or from a chronic illness such as fish TB.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Curled at rest or bent all the time?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it usually means"
+   ],
+   "rows": [
+    [
+     "Curled on a leaf or the bottom, straightens when it swims",
+     "**Normal resting posture**"
+    ],
+    [
+     "Bent near the tail since you bought it, swims fine",
+     "**Inherited spine shape**"
+    ],
+    [
+     "Curve appeared after a jump, fall or fight",
+     "**Spinal injury**"
+    ],
+    [
+     "Slowly bending over months in a betta over two years old",
+     "**Age-related curvature**"
+    ],
+    [
+     "Bending plus weight loss, ulcers or a hollow belly",
+     "**Fish TB** or another chronic infection"
+    ],
+    [
+     "Tilted, head or tail down, struggling to stay level",
+     "**Swim bladder** problem, not the spine"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why a betta's spine bends"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Breeding.** Show bettas are bred for huge fins and short bodies. Some lines carry spine deformities that show as a kink or an S shape.",
+    "**Injury.** Bettas jump, and a fall onto a hard floor or a lid can damage the spine.",
+    "**Age.** Bettas over about **two to three years** often develop a gentle curve as muscles weaken.",
+    "**Fish TB.** *Mycobacterium* infections cause slow wasting and a bent spine over weeks or months.",
+    "**Poor diet.** Old food loses vitamin C, which fish need for healthy bones; fresh, varied food matters."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What helps a bent betta"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it swim for a few minutes.** If it straightens and swims normally, it was resting.",
+    "**Check the water.** Ammonia and nitrite at zero, **26–27 °C**.",
+    "**Make life easier.** Lower the water level a little, add a leaf hammock near the surface, and keep the flow gentle so a weak betta can reach air.",
+    "**Feed small portions** of fresh, varied food, and replace pellets that have been open for more than a few months.",
+    "**Watch for TB signs:** weight loss, ulcers and a betta that eats but keeps thinning. Wear gloves when you handle the water, because some fish mycobacteria can infect cuts on human skin."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Living with a curved spine"
+  },
+  {
+   "type": "p",
+   "text": "A betta with an inherited or age-related curve can live comfortably for years if it can reach the surface and food easily. The curve itself is not painful in most cases. What matters is whether the betta eats, swims to the surface on its own and keeps its weight. If it cannot do those things, it needs a shallower tank and closer care."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the bend appeared suddenly with spasms, the betta is losing weight fast, or it can no longer reach the surface. Read [betta floating](/fish-health/betta-fish-floating) for swim bladder problems."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bent betta FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my betta curled up on the bottom?",
+     "a": "Often it is just resting. If it stays curled when it swims, look for illness or spine problems."
+    },
+    {
+     "q": "Can a betta's spine straighten out?",
+     "a": "Inherited and age-related curves do not straighten. A curve from swim bladder trouble can improve."
+    },
+    {
+     "q": "Is fish TB contagious to people?",
+     "a": "Some fish mycobacteria can infect cuts on human skin. Wear gloves when cleaning an affected tank."
+    },
+    {
+     "q": "Is a bent betta in pain?",
+     "a": "Usually not, as long as it can eat and swim to the surface."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Betta tank setup",
+     "url": "/guides/betta-fish-care/tank-setup/"
+    },
+    {
+     "label": "Betta feeding guide",
+     "url": "/guides/betta-fish-care/feeding/"
+    },
+    {
+     "label": "How long betta fish live",
+     "url": "/guides/how-long-do-betta-fish-live/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

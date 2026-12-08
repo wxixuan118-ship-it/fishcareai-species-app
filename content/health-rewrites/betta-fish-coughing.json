@@ -1,0 +1,146 @@
+{
+ "slug": "betta-fish-coughing",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Coughing or Spitting Food: Normal or Gill Trouble?",
+ "meta_description": "Bettas spit food and cough now and then, but frequent coughing points to gill irritation from ammonia, velvet or flukes. How to tell and what to change.",
+ "intro": "Fish cannot cough the way we do, but they can flush water back out over the gills to clear them, and in a betta it looks like a sudden jerk with the gill covers flared. Bettas also take food in, spit it out and take it again, which is normal chewing. A betta that coughs often, breathes fast or keeps its gills flared is dealing with something irritating its gills.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal behaviour or a problem?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it usually means"
+   ],
+   "rows": [
+    [
+     "Spits a pellet out and takes it back in",
+     "**Normal**: softening or sizing the food"
+    ],
+    [
+     "Occasional single cough, then normal breathing",
+     "**Clearing debris** from the gills"
+    ],
+    [
+     "Yawn-like stretch with gills flared, once or twice a day",
+     "**Normal yawning**"
+    ],
+    [
+     "Coughing many times an hour, fast breathing",
+     "**Gill irritation**: ammonia, nitrite, chlorine"
+    ],
+    [
+     "Coughing plus gold dust or scraping",
+     "**Velvet** or **gill flukes**"
+    ],
+    [
+     "Coughing after every meal, food coming back out",
+     "**Food too large** or too dry"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas cough"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia and nitrite.** In small tanks these build quickly and burn the gills.",
+    "**Velvet.** The parasite often attacks the gills first, before the gold dust shows on the body.",
+    "**Gill flukes.** Tiny worms on the gills make a betta cough and flare.",
+    "**Big or hard food.** Large pellets can lodge briefly in the mouth or gills.",
+    "**Dust and debris.** Vacuuming the substrate or adding new sand can cloud the water for a while."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite.** Both must be zero. Change **30–50%** of the water if not.",
+    "**Check the temperature.** Keep it at **26–27 °C**.",
+    "**Look at the gills** in good light. Pale, swollen or held-open gill covers point to flukes or velvet.",
+    "**Use a torch** to check for gold dust. If you see it, treat for velvet and darken the tank.",
+    "**Soak pellets** for a minute before feeding or choose smaller ones."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bettas that spit food"
+  },
+  {
+   "type": "p",
+   "text": "Many bettas spit pellets out once or twice before swallowing them, especially large pellets. If the betta eats eventually and keeps its weight, this is fine. If it spits food out and never eats it, it may be ill, the food may be stale, or the pellet may be too large. Try smaller food or frozen bloodworms."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** the betta is coughing constantly, gasping at the surface or its gills look pale or swollen. Read [betta rapid breathing](/fish-health/betta-fish-rapid-breathing)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta coughing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my betta spit out its food?",
+     "a": "Usually to soften or resize it. If it never eats it, check the food and the betta's health."
+    },
+    {
+     "q": "Do bettas yawn?",
+     "a": "Yes. Occasional yawns with flared gills are normal."
+    },
+    {
+     "q": "Can ammonia make a betta cough?",
+     "a": "Yes. It irritates the gills."
+    },
+    {
+     "q": "Is coughing a sign of velvet?",
+     "a": "It can be, especially with gold dust and scraping."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Betta feeding guide",
+     "url": "/guides/betta-fish-care/feeding/"
+    },
+    {
+     "label": "Betta tank setup",
+     "url": "/guides/betta-fish-care/tank-setup/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

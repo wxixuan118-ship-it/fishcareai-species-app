@@ -1,0 +1,149 @@
+{
+ "slug": "molly-curled-body",
+ "updated": "2026-12-08",
+ "meta_title": "Molly With a Curved Spine: Balloon Breed, TB or Bent Fry?",
+ "meta_description": "A curved molly may be a balloon molly bred that way, a fry born bent, or a sick fish with TB. How to tell the difference and when a bent molly needs action.",
+ "intro": "Mollies with curved bodies are common, and many are bred that way: balloon mollies have a short, rounded body with a curved spine. Other curved mollies are fry born with a kink, adults with fish TB, or pregnant females whose swollen bellies make them look bent. Knowing the variety and watching how the fish swims tells you which.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which kind of curve?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely reason"
+   ],
+   "rows": [
+    [
+     "Short, round body with a curved back, swims awkwardly but eats",
+     "**Balloon molly** variety"
+    ],
+    [
+     "Curve present since birth in some fry",
+     "**Inherited deformity**"
+    ],
+    [
+     "Curved look with a large, square belly",
+     "**Pregnancy**"
+    ],
+    [
+     "Curve developing in an adult with thinning and ulcers",
+     "**Fish TB**"
+    ],
+    [
+     "Bent and twitching after a water change",
+     "**Shock** or **toxin**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Balloon mollies"
+  },
+  {
+   "type": "p",
+   "text": "Balloon mollies are bred for a short, deep body. The spine is compressed and curved, and the swim bladder is squeezed too. Many swim slowly and sometimes tilt. They can live normal lives if the tank is calm and food is easy to reach. Do not expect them to straighten: the curve is part of the variety."
+  },
+  {
+   "type": "h2",
+   "text": "Why other mollies bend"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Inbreeding.** Mollies breed constantly, and closely related fish produce bent fry.",
+    "**Fish TB.** Livebearers are often affected. It causes wasting, ulcers and spinal curves.",
+    "**Water quality.** Mollies need **pH 7.5–8.5**, **GH 15–30** and **25–27 °C**. Poor water weakens them.",
+    "**Injury.** Mollies jump and can damage their spines."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Identify the variety.** Balloon mollies are curved by design.",
+    "**Check the water** and fix hardness and temperature.",
+    "**Watch for wasting.** A bending molly that thins despite eating may have TB; isolate it.",
+    "**Cull bent fry** humanely if they cannot swim or eat, and avoid breeding closely related fish.",
+    "**Wear gloves** when cleaning a tank with suspected TB."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fish TB in livebearers"
+  },
+  {
+   "type": "p",
+   "text": "Mollies, guppies and platies are among the fish most often affected by fish TB. It moves slowly: a molly may eat well for weeks while it thins, its belly hollows and its back starts to curve. Ulcers, raised scales and bulging eyes can follow. There is no dependable cure, so remove fish with these signs, avoid overcrowding, and do not add fish from a tank where TB has appeared. Clean nets and buckets between tanks."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** the curve appeared suddenly with spasms, the molly is gasping, or several fish are thinning. Read [molly sunken belly](/fish-health/molly-sunken-belly)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Curved molly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are balloon mollies deformed?",
+     "a": "Yes, they are bred for a compressed, curved spine."
+    },
+    {
+     "q": "Why are some molly fry bent?",
+     "a": "Usually inbreeding or poor conditions during development."
+    },
+    {
+     "q": "Can a molly with TB be cured?",
+     "a": "Rarely. Isolate it and keep the rest of the tank clean."
+    },
+    {
+     "q": "Is a pregnant molly curved?",
+     "a": "Her belly can make her look bent, especially near birth."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

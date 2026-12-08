@@ -1,0 +1,149 @@
+{
+ "slug": "guppy-coughing",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Coughing or Flaring Gills: Flukes, Ammonia or Ich?",
+ "meta_description": "Guppies that cough, flare their gills or breathe fast often have gill flukes, ich on the gills or poor water. How to check a small fish and what to treat.",
+ "intro": "On a fish as small as a guppy, coughing is easy to miss: a quick jerk, the gill covers flared, a puff of water out of the gills. One cough now and then is normal. A guppy that coughs repeatedly, breathes fast or swims with its gill covers held open has something irritating its gills, and in guppies that is most often flukes, ich or ammonia.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Signs to look for"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rare single cough, normal breathing",
+     "**Clearing debris**"
+    ],
+    [
+     "Frequent coughing, fast breathing, flicking",
+     "**Gill flukes**"
+    ],
+    [
+     "Coughing plus white spots",
+     "**Ich on the gills**"
+    ],
+    [
+     "Whole group coughing and gasping",
+     "**Ammonia, nitrite** or **low oxygen**"
+    ],
+    [
+     "Coughing after vacuuming or new substrate",
+     "**Dust** in the water"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies cough"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Gill flukes.** Common in guppies; they attach to the gills and cause irritation.",
+    "**Ich.** The parasite can settle on the gills before spots show on the body.",
+    "**Water.** Guppies need zero ammonia and nitrite, **24–26 °C** and **pH 7.0–8.0**.",
+    "**Crowding.** More guppies means more waste and less oxygen."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Change **30%** if ammonia or nitrite is above zero.",
+    "**Add aeration** with an air stone.",
+    "**Treat flukes** with praziquantel if guppies flick and cough; repeat after a week.",
+    "**Treat ich** if white spots appear: raise the temperature to **28 °C** and use an ich medicine.",
+    "**Reduce stocking:** keep about **2 gallons (8 L)** per adult guppy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to check gills on a small fish"
+  },
+  {
+   "type": "p",
+   "text": "Guppy gills are tiny, but you can still learn a lot. Turn off the room light, shine a torch from the side and watch one fish for a minute. Count the gill beats: a resting guppy breathes steadily, while one with irritated gills pumps fast and may hold one gill cover open. Look for white specks at the edge of the gill covers, which can be ich, and for fish that scrape their heads rather than their sides, which points to gill flukes."
+  },
+  {
+   "type": "h2",
+   "text": "Coughing in fry"
+  },
+  {
+   "type": "p",
+   "text": "Guppy fry breathe fast and may look as if they are coughing, especially in their first days. If they eat and grow, they are fine. Fry in a crowded tank or a breeding box with little flow can suffer from low oxygen, so keep the water moving gently and change it often."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** guppies are gasping at the surface, dying, or several are coughing at once. Read [guppy gasping](/fish-health/guppy-gasping)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy coughing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my guppy coughing?",
+     "a": "Usually gill irritation from flukes, ich or poor water."
+    },
+    {
+     "q": "Are gill flukes common in guppies?",
+     "a": "Yes, especially in new or crowded tanks."
+    },
+    {
+     "q": "Can guppies get ich on their gills?",
+     "a": "Yes. It can cause coughing before spots appear on the body."
+    },
+    {
+     "q": "Does salt help guppies with gill problems?",
+     "a": "Low doses can help with mild irritation, but not with flukes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Guppy fish care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

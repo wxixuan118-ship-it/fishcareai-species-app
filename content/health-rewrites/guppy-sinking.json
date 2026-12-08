@@ -1,0 +1,157 @@
+{
+ "slug": "guppy-sinking",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Sinking to the Bottom: Birth, Bladder or Bad Water?",
+ "meta_description": "A guppy sitting on the bottom may be a female about to give birth, a tired male, or a fish with swim bladder trouble or poor water. How to tell and what to do.",
+ "intro": "Guppies spend most of the day in mid-water and near the surface. One that sinks to the bottom and stays there is either resting for a good reason or unwell. Pregnant females often rest on the bottom just before birth. Other causes include swim bladder problems after overfeeding, cold or poor water, and exhaustion from chasing or illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why is your guppy on the bottom?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Pregnant female resting, belly square, gravid spot dark",
+     "**Birth is close**"
+    ],
+    [
+     "Male resting after chasing, swims when disturbed",
+     "**Tiredness**"
+    ],
+    [
+     "Sinking after a large meal, struggling to rise",
+     "**Swim bladder**"
+    ],
+    [
+     "Several guppies on the bottom, fins clamped",
+     "**Cold** or **poor water**"
+    ],
+    [
+     "On the bottom, breathing fast, not eating",
+     "**Illness**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Pregnancy.** Females near birth are heavy and rest.",
+    "**Overfeeding.** Dry flakes swell in the gut and press on the swim bladder.",
+    "**Water.** Guppies need **24–26 °C**, **pH 7.0–8.0** and hard water.",
+    "**Parasites.** Flukes and ich exhaust guppies."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and fix any problem.",
+    "**Fast for a day,** then feed small, soaked foods.",
+    "**Give pregnant females cover** and reduce chasing.",
+    "**Check for parasites** if guppies also flick or have spots.",
+    "**Keep the temperature steady** at **24–26 °C**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "After giving birth"
+  },
+  {
+   "type": "p",
+   "text": "A female who has just dropped her fry often rests on the bottom or in plants for several hours. She may look thin and tired. Give her a quiet spot and a small meal, and keep the males away for a day if you can. She should be swimming normally within a day or two."
+  },
+  {
+   "type": "h2",
+   "text": "Old guppies"
+  },
+  {
+   "type": "p",
+   "text": "Guppies live about two to three years. Older guppies slow down, rest on the bottom more often and may lose colour. If an old guppy eats and swims when disturbed, it is simply ageing."
+  },
+  {
+   "type": "h2",
+   "text": "Sinking or swimming sideways?"
+  },
+  {
+   "type": "p",
+   "text": "A guppy that sits upright on the bottom and swims off when disturbed is resting. One that lies tilted, struggles to rise, or rolls onto its side has a balance problem, and the causes overlap with [guppy swimming sideways](/fish-health/guppy-swimming-sideways). Watch it for a few minutes before deciding: resting guppies breathe slowly and steadily, while sick ones breathe fast and keep their fins clamped."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** a guppy lies on its side, gasps, or several fish are on the bottom. Read [guppy floating](/fish-health/guppy-floating) for the opposite problem."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sinking guppy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my guppy sitting on the bottom?",
+     "a": "Often pregnancy, tiredness or swim bladder pressure."
+    },
+    {
+     "q": "Do pregnant guppies stay at the bottom?",
+     "a": "Often, just before birth."
+    },
+    {
+     "q": "Can overfeeding make guppies sink?",
+     "a": "Yes. Fast for a day."
+    },
+    {
+     "q": "How long do guppies live?",
+     "a": "About two to three years."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Guppy fish care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Guppy tank size calculator",
+     "url": "/calculators/guppy-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}
