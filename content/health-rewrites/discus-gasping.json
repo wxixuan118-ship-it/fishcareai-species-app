@@ -1,0 +1,131 @@
+{
+ "slug": "discus-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Gasping at the Surface: Oxygen, Flukes or Ammonia",
+ "meta_description": "Discus gasping at the top are short of oxygen. Warm water, gill flukes and ammonia are the usual causes. Emergency steps and how to tell which it is.",
+ "intro": "Discus are kept warmer than almost any other aquarium fish, and warm water holds less oxygen. That makes gasping more likely in a discus tank than in most others. Add gill flukes, which the website's discus guide lists among the most common discus problems, and a group of discus at the surface is something to deal with straight away.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why discus gasp"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause",
+    "First step"
+   ],
+   "rows": [
+    [
+     "Whole group at the top, worse in the morning",
+     "Low oxygen",
+     "Air stone, surface movement"
+    ],
+    [
+     "One or two fish, fast gills, a gill held open",
+     "Gill flukes",
+     "Praziquantel"
+    ],
+    [
+     "Red gills, several fish",
+     "Ammonia or nitrite",
+     "Water change 50%"
+    ],
+    [
+     "Tank above 88 °F (31 °C)",
+     "Too warm",
+     "Lower to 82–86 °F"
+    ],
+    [
+     "After a medicine dose",
+     "Reaction to the medicine",
+     "Water change and carbon"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emergency steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add air:** an air stone, or turn the filter outlet up to ripple the surface.",
+    "**Test ammonia and nitrite;** change **50%** of the water if either reads above 0.",
+    "**Check the temperature.** Bring it back into the **82–86 °F** range if it has climbed.",
+    "**Stop feeding** for a day.",
+    "**Watch which fish are affected.** If it is one or two with fast gills, think flukes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes"
+  },
+  {
+   "type": "p",
+   "text": "Flukes attach to the gill filaments and damage them, so the fish struggles for oxygen even in good water. Signs include fast breathing, gasping, flared gill covers, dark colour and flashing. The website's guide recommends praziquantel, dosed by the product, usually two or three times three days apart, and advises against formalin."
+  },
+  {
+   "type": "h2",
+   "text": "Planted discus tanks"
+  },
+  {
+   "type": "p",
+   "text": "Heavily planted discus tanks look beautiful but use oxygen at night. If the fish gasp mainly in the early morning, run an air stone overnight or set the filter to ripple the surface. The website's requirements guide stresses visible surface movement in every discus tank."
+  },
+  {
+   "type": "h2",
+   "text": "Gasping discus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my discus gasping at the top?",
+     "a": "Usually low oxygen or gill flukes. Add air and test the water."
+    },
+    {
+     "q": "Do discus need an air pump?",
+     "a": "Good surface movement is essential; an air stone is an easy way to add it."
+    },
+    {
+     "q": "How do I know if my discus has flukes?",
+     "a": "Fast breathing, a gill held open, flashing and dark colour in one or a few fish."
+    },
+    {
+     "q": "Can warm water make discus gasp?",
+     "a": "Yes. Warm water holds less oxygen, so surface movement matters more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus water requirements",
+     "url": "/guides/discus-fish-care/requirements/"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "slug": "discus-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Growth on Discus: Fungus, Columnaris or Epistylis",
+ "meta_description": "White fuzz on a discus is fungus on a wound, fast-spreading columnaris, or Epistylis. Discus warmth helps bacteria, so act quickly. How to tell them apart.",
+ "intro": "Discus are kept warmer than most aquarium fish, and warm water suits bacteria as well as discus. White growth on a discus should be identified quickly, because columnaris can spread through a group in days, while fungus and *Epistylis* move more slowly and usually start on damaged skin.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Telling them apart"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Fungus",
+    "Columnaris",
+    "Epistylis"
+   ],
+   "rows": [
+    [
+     "Look",
+     "Fluffy cotton tufts",
+     "Flat white or grey patches, saddle on the back, mouth lesions",
+     "Small white tufts that look like fungus but grow from a spot"
+    ],
+    [
+     "Speed",
+     "Days",
+     "Hours to a day",
+     "Days to weeks"
+    ],
+    [
+     "Where",
+     "On injuries",
+     "Mouth, gills, back and fins",
+     "Fins and body, often on wounds"
+    ],
+    [
+     "Linked to",
+     "Damage, poor water",
+     "Stress, new fish",
+     "High organic load, nitrate"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating columnaris"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Isolate the fish** in a hospital tank.",
+    "**Keep the temperature at the lower end,** about **82 °F (28 °C)**, rather than raising it.",
+    "**Use an antibacterial** such as kanamycin or nitrofurazone, following the label. The website's guide recommends asking an aquatic vet for prescription antibiotics where available.",
+    "**Change water in the main tank** and watch the rest of the group daily."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fungus and Epistylis"
+  },
+  {
+   "type": "p",
+   "text": "Both usually follow an injury or poor water. Clean water with nitrate under **10 ppm**, the cause of the injury removed, and an antifungal or antiparasitic by the label are usually enough. *Epistylis* thrives on organic waste, so vacuum the substrate and remove leftover beef heart promptly."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new discus for four to six weeks at 82–84 °F.",
+    "Remove uneaten food within 10 minutes of feeding.",
+    "Keep nitrate under 10 ppm with frequent water changes.",
+    "Remove sharp decor that can scrape a panicking fish.",
+    "Never share nets or siphons between the quarantine and display tanks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Discus fed beef heart produce a lot of organic waste. Uneaten food left in a warm tank fuels both bacteria and Epistylis."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white fuzz on my discus?",
+     "a": "Fungus, columnaris or Epistylis. Speed and appearance tell them apart."
+    },
+    {
+     "q": "Should I raise the temperature for columnaris?",
+     "a": "No. Keep discus at the lower end of their range during treatment."
+    },
+    {
+     "q": "Is columnaris contagious?",
+     "a": "Yes, very. Isolate the fish and watch the group."
+    },
+    {
+     "q": "Can beef heart cause infections?",
+     "a": "Leftovers rot quickly and feed bacteria. Remove uneaten food within minutes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "What discus eat: feeding guide",
+     "url": "/guides/discus-fish-care/food/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

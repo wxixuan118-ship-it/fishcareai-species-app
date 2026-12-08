@@ -1,0 +1,131 @@
+{
+ "slug": "discus-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Discus With a Bent or Deformed Body: Stunting and Genetics",
+ "meta_description": "Discus with bent spines, short bodies or twisted fins are usually stunted juveniles or carry inbred deformities. Late bending in adults can mean illness.",
+ "intro": "A discus should be round and flat, almost as tall as it is long, with a straight back. Bent spines, a pinched or pointed shape, or a body that looks too small for the eyes usually have their roots in how the fish was raised. A body that starts to bend in an adult that was normal before is a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What could cause it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Big eyes, small, oval body, slow growth",
+     "Stunting from a poor grow-out"
+    ],
+    [
+     "Bent spine or twisted fins since young",
+     "Inbreeding or developmental deformity"
+    ],
+    [
+     "Sudden bend with twitching",
+     "Toxin, medicine overdose or ammonia spike"
+    ],
+    [
+     "Slow bend in an adult with wasting and sores",
+     "Fish TB (mycobacteria)"
+    ],
+    [
+     "Pinched forehead, thin body",
+     "Wasting from gut parasites"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Stunting"
+  },
+  {
+   "type": "p",
+   "text": "Young discus grow fast and need frequent meals, very clean water and plenty of space during their first year. Juveniles raised in crowded, dirty tanks, or fed too little, stop growing properly: the eyes keep growing while the body lags, giving a big-eyed, oval fish that never reaches the usual **5–7 inch** round shape. The damage cannot be undone, but a stunted discus can live normally with good care."
+  },
+  {
+   "type": "h2",
+   "text": "Inbred deformities"
+  },
+  {
+   "type": "p",
+   "text": "Many colour strains are bred from a small number of fish, and deformities such as bent spines, short gill covers and twisted fins turn up. Buy from breeders who cull deformed fry and can show you the parents. Do not breed from a deformed fish."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it swim.** A fish that eats and swims normally can live comfortably.",
+    "**Test the water** if the bend is new, especially with twitching.",
+    "**Change water and add carbon** if you have recently medicated.",
+    "**Isolate a fish that is bending and wasting,** in case of TB, and wear gloves."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fish TB has no reliable cure and can infect cuts on human skin. Use gloves if a thin, bent discus also has sores."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bent body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus not round?",
+     "a": "It was probably stunted as a juvenile, or carries a genetic deformity."
+    },
+    {
+     "q": "Can a stunted discus grow properly?",
+     "a": "Not to full size and shape, but it can still live a normal life."
+    },
+    {
+     "q": "Are deformed discus contagious?",
+     "a": "No, unless the cause is an infection such as fish TB."
+    },
+    {
+     "q": "How do I avoid buying stunted discus?",
+     "a": "Look for round fish with eyes that fit the body size, and buy from breeders who show the parents."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus beginners guide",
+     "url": "/guides/discus-fish-care/beginners/"
+    },
+    {
+     "label": "Discus tank size by group size",
+     "url": "/guides/discus-fish-care/tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

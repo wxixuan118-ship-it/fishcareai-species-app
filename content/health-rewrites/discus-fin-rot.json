@@ -1,0 +1,134 @@
+{
+ "slug": "discus-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Fin Rot: Clean Water First, Then Antibiotics",
+ "meta_description": "Fin rot in discus starts with fraying or melting fin edges and nearly always follows poor water. Mild cases clear with water changes alone.",
+ "intro": "Fin rot is a bacterial infection, usually from *Aeromonas* or *Pseudomonas*, that eats away the fin edges. In discus, the large dorsal and anal fins make it easy to see. The website's discus disease guide is clear that poor water quality is almost always behind it, and that mild fin rot often resolves with clean water alone.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Stages"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Stage",
+    "What you see",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Early",
+     "Edges white, frayed or slightly ragged",
+     "Large, frequent water changes"
+    ],
+    [
+     "Moderate",
+     "Fins shortening, edges red or dark, fish darker",
+     "Hospital tank and antibacterial"
+    ],
+    [
+     "Severe",
+     "Rot reaching the body, fish not eating",
+     "Antibiotic, ideally on a vet's advice"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Ammonia and nitrite must be 0, nitrate under **10 ppm**.",
+    "**Change 30–50% of the water** daily for several days, matched for temperature and pH.",
+    "**Keep the temperature** at about **84 °F (29 °C)**.",
+    "**Move moderate cases** to a hospital tank and use a broad-spectrum antibacterial such as kanamycin or nitrofurazone, following the label.",
+    "**Watch for clear regrowth** at the fin edges within one to two weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why discus get fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Nitrate building up** between water changes in a warm, heavily fed tank.",
+    "**Leftover beef heart** rotting in the substrate.",
+    "**Fin nipping** by unsuitable tank mates.",
+    "**Bullying** within the group, leaving torn fins open to infection.",
+    "**Low temperature,** which weakens the immune system."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Over-the-counter medicines are often not strong enough for serious bacterial infections in discus. Where it is possible, an aquatic vet can prescribe a suitable antibiotic."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Telling rot from injury"
+  },
+  {
+   "type": "p",
+   "text": "A torn fin from a fight or a crash has clean, split edges and starts to heal within days in good water. Fin rot has ragged, white or red edges and gets shorter day by day, often on several fins at once and sometimes on several fish. If you are unsure, take a photo each day for three days and compare. See [torn fins on discus](/fish-health/discus-torn-fins) for injuries."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I treat fin rot in discus?",
+     "a": "Clean water first. Add an antibacterial if it does not improve or is already moderate."
+    },
+    {
+     "q": "Can discus fin rot heal without medicine?",
+     "a": "Mild cases often do with frequent, large water changes."
+    },
+    {
+     "q": "How long do discus fins take to grow back?",
+     "a": "A few weeks for small damage, longer if the rot went deep."
+    },
+    {
+     "q": "What causes fin rot in discus?",
+     "a": "Almost always poor water quality, sometimes with injuries."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

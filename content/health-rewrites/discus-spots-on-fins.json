@@ -1,0 +1,133 @@
+{
+ "slug": "discus-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on Discus Fins: Peppering, Pattern or Disease?",
+ "meta_description": "Many discus strains carry dark speckles called peppering, especially pigeon bloods. How to tell pattern from ich, fungus, red spots and fin damage.",
+ "intro": "Discus have been line-bred into dozens of colour strains, and several of them put dark speckles on the fins and body. Pigeon blood discus are well known for black \"peppering\", which can come and go. Before treating spots on discus fins, check whether they belong to the fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spots that are pattern"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Peppering:** fine black specks on the fins and body, common in pigeon blood and related strains. It often increases with age or stress.",
+    "**Stripes and dots** of the strain's colour pattern running into the fins.",
+    "**A dark fin edge** in many strains, especially on the dorsal and anal fins.",
+    "Pattern spots are symmetrical and present on other fish of the same strain."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spots that are disease"
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it looks",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White salt grains on the fin membrane",
+     "[Ich](/fish-health/discus-white-spots)"
+    ],
+    [
+     "White, fluffy tufts",
+     "Fungus on a damaged area"
+    ],
+    [
+     "Red spots or streaks along the rays",
+     "Ammonia, nitrite or bacterial infection"
+    ],
+    [
+     "Milky edge, fin fraying",
+     "[Fin rot](/fish-health/discus-fin-rot)"
+    ],
+    [
+     "Fine gold dust under a torch",
+     "Velvet"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peppering and stress"
+  },
+  {
+   "type": "p",
+   "text": "Peppering in pigeon blood discus is genetic, but how heavy it looks varies. It can darken when the fish is stressed, when the water is poor or as the fish ages. Lighter peppering often follows clean, stable water at **82–86 °F** and good food. It does not need treatment."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare fish of the same strain.** If they all have the speckles, it is pattern.",
+    "**Shine a torch across the fin** to check for dust or raised grains.",
+    "**Test the water,** especially nitrate, which should stay under **10 ppm**.",
+    "**Treat only what you can name.** Discus are stressed by unnecessary medicine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fin damage that looks like spots"
+  },
+  {
+   "type": "p",
+   "text": "Discus are tall fish with large, soft dorsal and anal fins. Nips from a tank mate, scrapes from decor during a panic, or a pecking-order squabble can leave small dark or pale marks that look like spots. They heal in clean water within two or three weeks. If new marks keep appearing, watch the tank at feeding time to see who is responsible."
+  },
+  {
+   "type": "h2",
+   "text": "Spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my pigeon blood discus have black spots?",
+     "a": "Peppering is part of the strain. It can increase with age or stress."
+    },
+    {
+     "q": "Can peppering go away?",
+     "a": "It often lightens with good water and diet, but it is genetic and rarely disappears."
+    },
+    {
+     "q": "How do I tell ich from peppering?",
+     "a": "Ich spots are white and raised. Peppering is black and flat."
+    },
+    {
+     "q": "Why are my discus's fins red?",
+     "a": "Usually water quality. Test ammonia, nitrite and nitrate."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

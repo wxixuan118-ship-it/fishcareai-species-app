@@ -1,0 +1,136 @@
+{
+ "slug": "discus-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Turning Black or Getting Dark Spots: Stress Colours",
+ "meta_description": "Discus darken when stressed, when breeding and when bullied, and many strains carry black peppering. When dark colour or black spots mean a problem.",
+ "intro": "Discus use colour to communicate. A stressed, sick or bullied discus turns dark, sometimes almost black, and its vertical bars stand out. A breeding pair also darkens. Add the black peppering that many strains carry, and you have a fish whose dark marks need careful reading.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why discus go dark"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "One fish dark, hiding, chased by others",
+     "Low rank in the pecking order"
+    ],
+    [
+     "Whole group dark after a water change",
+     "Chemistry or temperature shock"
+    ],
+    [
+     "Whole group suddenly dark, slime coat, not eating",
+     "Possible discus plague"
+    ],
+    [
+     "A pair dark and cleaning a surface",
+     "Breeding colour"
+    ],
+    [
+     "New fish, dark for a few days",
+     "Settling in"
+    ],
+    [
+     "Black speckles on pigeon bloods",
+     "Peppering, genetic"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dark colour as a stress sign"
+  },
+  {
+   "type": "p",
+   "text": "The website's discus guide puts it simply: a discus that turns dark is almost always under stress, so test the water before anything else. Check that the temperature is **82–86 °F**, ammonia and nitrite are 0, nitrate is under **10 ppm**, and pH is stable within **6.0–7.0**. A stable pH matters more than an exact number."
+  },
+  {
+   "type": "h2",
+   "text": "Discus plague"
+  },
+  {
+   "type": "p",
+   "text": "If every discus in the tank darkens at once, stops eating and grows a clear slime coat, especially after new fish were added, discus plague is possible. It is thought to be viral and has no specific cure. Supportive care is very warm water (**86–88 °F**) with large daily water changes of **50–80%**. Survival varies widely."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding colour"
+  },
+  {
+   "type": "p",
+   "text": "A pair getting ready to spawn darkens, sometimes to near black, and starts cleaning a flat surface such as a cone, a leaf or the side of the filter. They may chase other fish away from that spot. This is normal behaviour, and the colour lightens again after the fry are raised. If you see dark fish without any cleaning or pairing, think stress first."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and check the thermometer.",
+    "**Watch the group** for chasing; feed in two spots if one fish is pushed out.",
+    "**Look for other signs:** fast breathing, white droppings, clamped fins.",
+    "**Give it time** if it is a new fish or a breeding pair."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dark discus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why has my discus turned black?",
+     "a": "Stress, low rank in the group, poor water or breeding colour."
+    },
+    {
+     "q": "Do discus change colour when breeding?",
+     "a": "Yes. Breeding pairs often darken."
+    },
+    {
+     "q": "Is a dark discus sick?",
+     "a": "Not always, but it is stressed. Test the water."
+    },
+    {
+     "q": "What are black spots on pigeon blood discus?",
+     "a": "Peppering, a genetic trait of the strain."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "Discus breeding guide",
+     "url": "/guides/discus-fish-care/breeding/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

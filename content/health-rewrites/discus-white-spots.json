@@ -1,0 +1,123 @@
+{
+ "slug": "discus-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Discus: Ich, Hole in the Head or Slime?",
+ "meta_description": "Salt-grain spots on a discus are ich, but white pits on the head are hole in the head disease. How to tell them apart and treat ich safely at 86 °F.",
+ "intro": "White marks on a discus can be three quite different things: ich, the white, mucus-filled pits of hole in the head disease, or a patchy slime coat. They are treated in different ways, so look closely before reaching for medicine.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which white is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it looks",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fine salt-grain spots on body and fins, flashing",
+     "**Ich** (*Ichthyophthirius*)"
+    ],
+    [
+     "Small pits or craters on the head and along the lateral line, sometimes with white mucus",
+     "**Hole in the head** (HITH)"
+    ],
+    [
+     "Patchy grey-white film, whole group dark",
+     "Excess slime; see [mucus coating](/fish-health/discus-mucus-coating)"
+    ],
+    [
+     "White fluffy tufts on a wound",
+     "Fungus; see [fuzzy growth](/fish-health/discus-fuzzy-growth)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich on discus"
+  },
+  {
+   "type": "p",
+   "text": "Ich usually follows a drop in temperature. The website's discus guide notes that discus kept at or below **80 °F** are far more likely to get it. Treatment from the same guide:"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Raise the temperature to 86 °F (30 °C)** gradually, with good aeration.",
+    "**Add salt** at about **1 tablespoon per 5 gallons**, dissolved first. Watch closely in very soft water.",
+    "**Use a formalin-free ich medication** by the label, with carbon removed from the filter.",
+    "**Vacuum the gravel** every few days and keep treating for 7 to 14 days, until three days after the last spot."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hole in the head"
+  },
+  {
+   "type": "p",
+   "text": "HITH pits are linked to chronic nitrate above **20 ppm**, low vitamin and mineral intake, heavy use of activated carbon and, in advanced cases, *Hexamita*. The fix is water and food: large water changes to bring nitrate under **10 ppm**, carbon removed, and a varied diet with vitamin-rich foods. If *Hexamita* is suspected, metronidazole in food at about **5 mg per gram** for 10 days is the standard treatment. Caught early, HITH reverses fully."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Ich is introduced on new fish, plants and equipment. Quarantine new discus for four to six weeks at 82–84 °F, and never share nets between tanks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I treat ich on discus?",
+     "a": "Raise the temperature to 86 °F, add salt at 1 tablespoon per 5 gallons and use a formalin-free medication."
+    },
+    {
+     "q": "What are the white holes on my discus's head?",
+     "a": "Hole in the head disease, linked to high nitrate, diet and sometimes Hexamita."
+    },
+    {
+     "q": "Why did my discus get ich?",
+     "a": "Most often the temperature dropped or new fish brought it in."
+    },
+    {
+     "q": "Is salt safe for discus?",
+     "a": "At the doses above, for a short course, yes. Monitor closely in very soft water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

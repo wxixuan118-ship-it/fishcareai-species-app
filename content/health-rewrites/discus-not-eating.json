@@ -1,0 +1,136 @@
+{
+ "slug": "discus-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Not Eating: New Fish, Cold Water, Flukes or Hexamita",
+ "meta_description": "New discus often refuse food for days. Longer hunger strikes point to cool water, gill flukes or Hexamita. What to check and how to get a discus feeding.",
+ "intro": "Discus have a reputation for going off their food, and it is partly deserved. A new discus can ignore everything for three or four days while it settles, and a dominant fish can keep a shy one away from the feeding spot. But a discus that stops eating for a week, especially one that used to eat well, nearly always has a reason you can find.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common reasons"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "New in the last week",
+     "Stress of the move",
+     "Dim lights, quiet room, small offers twice a day"
+    ],
+    [
+     "Tank at 80 °F (27 °C) or below",
+     "Too cold; digestion slows",
+     "Raise to 82–86 °F"
+    ],
+    [
+     "Takes food and spits it out",
+     "Hexamita, or food it does not recognise",
+     "Check droppings; try known foods"
+    ],
+    [
+     "Fast breathing, one gill held open",
+     "Gill flukes",
+     "Praziquantel"
+    ],
+    [
+     "One fish hangs back, others eat",
+     "Pecking order",
+     "Feed in two spots; check group size"
+    ],
+    [
+     "Whole group stops at once, turns dark",
+     "Water quality, or discus plague",
+     "Test and change water at once"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water first"
+  },
+  {
+   "type": "p",
+   "text": "The website's discus guide is blunt about it: test, fix the water, observe, and medicate only if the problem stays with clean water. Discus want **82–86 °F (28–30 °C)**, **pH 6.0–7.0**, ammonia and nitrite at 0 and nitrate ideally under **10 ppm**. Even 0.25 ppm of ammonia is enough to put them off food."
+  },
+  {
+   "type": "h2",
+   "text": "Getting a discus to eat"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fix the water** and set the temperature to about **84 °F (29 °C)**.",
+    "**Offer what the shop fed.** Ask; many discus are raised on beef heart mix or frozen bloodworm and ignore pellets at first.",
+    "**Feed small amounts two or three times a day** and remove leftovers after 10 minutes.",
+    "**Try frozen brine shrimp or bloodworm** from a feeding cone, which keeps food in one place.",
+    "**Wean onto a varied diet** once it eats, mixing in pellets a little at a time."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is Hexamita"
+  },
+  {
+   "type": "p",
+   "text": "A discus that keeps spitting food, passes white or clear stringy droppings and starts to look thin probably has *Hexamita* or another gut parasite. The standard treatment is metronidazole mixed into food at about **5 mg per gram** for **10 to 14 days**, which only works if the fish is still eating a little. See [discus sunken belly](/fish-health/discus-sunken-belly)."
+  },
+  {
+   "type": "h2",
+   "text": "Not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How long can a discus go without eating?",
+     "a": "A healthy adult can manage a week or more, but find the cause well before then."
+    },
+    {
+     "q": "Why won't my new discus eat?",
+     "a": "Stress from the move. Most start eating within three or four days in clean, warm water."
+    },
+    {
+     "q": "What is the best food to get a discus eating?",
+     "a": "Whatever it was raised on, often frozen bloodworm or beef heart mix, then wean it onto variety."
+    },
+    {
+     "q": "Why does my discus spit out its food?",
+     "a": "It may not recognise the food, or it may have a gut parasite such as Hexamita."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "What discus eat: feeding guide",
+     "url": "/guides/discus-fish-care/food/"
+    },
+    {
+     "label": "Discus water requirements",
+     "url": "/guides/discus-fish-care/requirements/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

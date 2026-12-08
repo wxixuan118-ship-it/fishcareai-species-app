@@ -1,0 +1,129 @@
+{
+ "slug": "discus-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Floating at the Top: Oxygen, Swim Bladder or Illness?",
+ "meta_description": "A discus hanging at the surface is usually short of oxygen in warm water. Floating with a tilt points to swim bladder trouble or constipation. What to check.",
+ "intro": "Discus normally hold themselves upright in mid-water. One that hangs at the surface, or drifts up and struggles to swim down, is either looking for oxygen or has lost control of its buoyancy. The two look different once you know what to watch for.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is happening?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Upright at the surface, mouth working, gills fast",
+     "Low oxygen or gill problems"
+    ],
+    [
+     "Several fish at the top in the morning",
+     "Oxygen used up overnight"
+    ],
+    [
+     "Tilted, floating up, struggling to swim down",
+     "Swim bladder problem, often constipation"
+    ],
+    [
+     "Floating with a swollen body",
+     "Bloating or dropsy"
+    ],
+    [
+     "Floating, very dark, barely moving",
+     "Seriously ill"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oxygen in a warm tank"
+  },
+  {
+   "type": "p",
+   "text": "Discus are kept at **82–86 °F**, and warm water holds less oxygen than cooler water. In a heavily planted tank with little surface movement, oxygen can run low by morning. Add an air stone or point the filter outlet at the surface. If one or two fish stay at the top with fast gills while others are fine, gill flukes are a likely cause; see [discus breathing fast](/fish-health/discus-rapid-breathing)."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two or three days.**",
+    "**Keep the temperature** at about **84–86 °F** to help digestion.",
+    "**Resume with small meals** of frozen brine shrimp or daphnia rather than bloodworm or beef heart.",
+    "**Use a shallow hospital tank** if the fish is struggling, so it can rest without effort.",
+    "**Treat for gut parasites** if droppings are white and stringy."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Juvenile discus fed several times a day are more prone to this than adults. Space the meals out and keep portions small enough to be eaten within a few minutes."
+  },
+  {
+   "type": "h2",
+   "text": "If it does not improve"
+  },
+  {
+   "type": "p",
+   "text": "Swim bladder problems that last for weeks, with no sign of constipation, may come from infection or damage. An aquatic vet can advise. A discus that floats on its side, very dark and not eating, after a long illness may not recover."
+  },
+  {
+   "type": "h2",
+   "text": "Floating discus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus at the top of the tank?",
+     "a": "Usually low oxygen or gill trouble. Add aeration and test the water."
+    },
+    {
+     "q": "Do discus need an air stone?",
+     "a": "Not always, but warm discus tanks benefit from good surface movement."
+    },
+    {
+     "q": "Can constipation make a discus float?",
+     "a": "Yes. A full gut can press on the swim bladder."
+    },
+    {
+     "q": "Is floating a sign of swim bladder disease?",
+     "a": "If the fish tilts and cannot swim down easily, yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus water requirements",
+     "url": "/guides/discus-fish-care/requirements/"
+    },
+    {
+     "label": "What discus eat: feeding guide",
+     "url": "/guides/discus-fish-care/food/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

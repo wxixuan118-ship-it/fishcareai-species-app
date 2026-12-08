@@ -1,0 +1,133 @@
+{
+ "slug": "discus-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Rubbing or Flashing: Gill Flukes Are the Usual Cause",
+ "meta_description": "A discus that flashes against decor is itchy. Gill flukes are the most common cause, then ich and water problems. How to check and treat with praziquantel.",
+ "intro": "When a discus turns on its side and scrapes against wood, rock or gravel, it is trying to relieve irritation on its skin or gills. In discus, the most common cause by far is gill flukes, small flatworms that arrive on new fish and spread through a group.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What makes discus itch"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fast breathing, one gill held open, dark colour",
+     "Gill flukes (*Dactylogyrus*)"
+    ],
+    [
+     "White salt grains within a few days",
+     "Ich"
+    ],
+    [
+     "Fine gold dust under a torch",
+     "Velvet"
+    ],
+    [
+     "After a water change or new decor",
+     "Chemistry or chlorine"
+    ],
+    [
+     "Several fish rubbing, red gills",
+     "Ammonia or nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating gill flukes"
+  },
+  {
+   "type": "p",
+   "text": "Praziquantel is the most effective and safest treatment for flukes in discus. Dose according to the product, usually two or three treatments three days apart. Fenbendazole is a less common alternative. The website's guide advises against formalin, which is hard to dose safely and stressful for discus. Keep good aeration during treatment, because damaged gills take up oxygen poorly."
+  },
+  {
+   "type": "h2",
+   "text": "Check the water first"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Check temperature** (**82–86 °F**) and **pH** (stable within **6.0–7.0**).",
+    "**Fix any problem** before medicating.",
+    "**Then treat** for the parasite you suspect."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Other causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ich:** usually after a temperature drop; see [white spots on discus](/fish-health/discus-white-spots).",
+    "**Velvet:** a fine gold dust, best seen with a torch; treat in a hospital tank, by the label.",
+    "**Chemistry:** discus water is often RO mixed with tap or remineralised; a change that shifts pH can make the whole group flash for a day.",
+    "**Chlorine or chloramine:** always use a dechlorinator, even when mixing with RO water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine"
+  },
+  {
+   "type": "p",
+   "text": "Most discus flukes arrive on new fish. The website's quarantine plan uses a separate 20–30 gallon tank at **82–84 °F** for at least four weeks, with two praziquantel treatments three days apart as a precaution, and no shared nets or hoses between tanks."
+  },
+  {
+   "type": "h2",
+   "text": "Rubbing discus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus rubbing against things?",
+     "a": "Usually gill flukes, especially with fast breathing. Ich and water problems are next."
+    },
+    {
+     "q": "What is the best treatment for gill flukes in discus?",
+     "a": "Praziquantel, usually two or three doses three days apart."
+    },
+    {
+     "q": "Can I use formalin on discus?",
+     "a": "It is best avoided; praziquantel is safer."
+    },
+    {
+     "q": "Should new discus be treated for flukes?",
+     "a": "Many keepers treat new fish with praziquantel during quarantine."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "slug": "discus-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Discus: Constipation, Hexamita or Dropsy?",
+ "meta_description": "A swollen discus is often constipated from too much bloodworm or beef heart. White droppings point to Hexamita, and raised scales to dropsy.",
+ "intro": "Discus are fed rich, high-protein food, and they eat it eagerly. A discus with a rounded belly after a meal is normal. A belly that stays swollen, bulges on one side, or comes with white droppings or raised scales is not. In discus, the gut is the place to start.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which kind of swelling?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Round belly, few droppings, fed mostly bloodworm or beef heart",
+     "Constipation",
+     "Fast 2–3 days, then varied food"
+    ],
+    [
+     "Swelling with white, stringy or clear droppings",
+     "Hexamita or other gut parasites",
+     "Metronidazole in food"
+    ],
+    [
+     "Swollen with scales lifting, eyes bulging",
+     "Dropsy (body-wide infection)",
+     "Hospital tank, antibacterial"
+    ],
+    [
+     "Female rounded near the vent, pair cleaning a surface",
+     "Eggs",
+     "None; they may spawn"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Diet and constipation"
+  },
+  {
+   "type": "p",
+   "text": "Bloodworm and beef heart are classic discus foods, but either one fed alone, day after day, is a common cause of constipation. The website's feeding guide recommends variety: frozen brine shrimp, bloodworm, good discus pellets or granules and beef heart mix, in small meals two or three times a day, with leftovers removed. Keep the tank at **84–86 °F** while a constipated discus recovers, so its gut keeps moving."
+  },
+  {
+   "type": "h2",
+   "text": "Treating it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two or three days.**",
+    "**Add Epsom salt** at about **1 tablespoon per 10 gallons** to a hospital tank if the swelling stays.",
+    "**For white, stringy droppings,** feed metronidazole-medicated food at about **5 mg per gram** for **10 to 14 days**.",
+    "**For dropsy,** use a broad-spectrum antibacterial in a hospital tank. Ask an aquatic vet if it does not improve.",
+    "**Return to a varied diet,** with less beef heart and bloodworm."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Dropsy in discus is often the late stage of a long-running problem: high nitrate, poor diet or untreated parasites. Even if the fish recovers, fix what caused it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated discus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus swollen?",
+     "a": "Usually constipation from a rich diet. White droppings mean parasites; raised scales mean dropsy."
+    },
+    {
+     "q": "Can bloodworms cause bloating in discus?",
+     "a": "Yes, if they are the main food. Mix in other foods."
+    },
+    {
+     "q": "How do I treat Hexamita in discus?",
+     "a": "Metronidazole mixed into food, about 5 mg per gram, for 10 to 14 days."
+    },
+    {
+     "q": "Is a bloated discus contagious?",
+     "a": "Constipation is not. Hexamita can spread, so watch the rest of the group."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "What discus eat: feeding guide",
+     "url": "/guides/discus-fish-care/food/"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

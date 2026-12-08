@@ -1,0 +1,138 @@
+{
+ "slug": "discus-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Swimming Sideways or Tilted: What It Means",
+ "meta_description": "A discus that tilts or swims on its side has lost its balance through swim bladder trouble, poor water, gut parasites or late-stage illness.",
+ "intro": "A discus is a tall, flat fish, and when it tilts it is obvious. A tilted discus is fighting to stay upright, or has given up trying. Sometimes the reason is in the gut and easily fixed. Sometimes it is a sign that the fish has been ill for longer than anyone noticed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is behind it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "After a big meal, belly round, alert",
+     "Swim bladder pressure from constipation"
+    ],
+    [
+     "Thin, white stringy droppings",
+     "Gut parasites such as Hexamita"
+    ],
+    [
+     "Several fish struggling, dark colour",
+     "Water quality or temperature"
+    ],
+    [
+     "Swollen, scales lifting",
+     "Dropsy"
+    ],
+    [
+     "Fry or young fish tilting",
+     "Swim bladder not developed, or poor nutrition"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do now"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and check the temperature is **82–86 °F**.",
+    "**Change 30–50%** if anything is off.",
+    "**Fast the fish** for two or three days if it is round-bellied.",
+    "**Move it to a hospital tank** with shallow water.",
+    "**Look at the droppings.** White, stringy ones mean treating for gut parasites with medicated food."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Young discus"
+  },
+  {
+   "type": "p",
+   "text": "Discus fry and young juveniles sometimes tilt because their swim bladder did not inflate properly, or because they are short of food in a crowded grow-out tank. Juveniles grow fast and need frequent, varied meals and very clean water, with daily water changes in many breeders' setups. Those that stay tilted after a few weeks rarely right themselves."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing balance problems"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Feed a varied diet in small meals rather than one large feed of bloodworm or beef heart.",
+    "Keep the temperature steady at 82–86 °F, with two heaters in larger tanks.",
+    "Keep nitrate under 10 ppm with frequent water changes.",
+    "Quarantine new fish for four to six weeks so gut parasites do not reach the group."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is late-stage illness"
+  },
+  {
+   "type": "p",
+   "text": "A discus lying on its side, dark and not eating, after a period of wasting or other signs, may be beyond help. If it does not respond to clean water and treatment, humane euthanasia is kinder than a slow decline."
+  },
+  {
+   "type": "h2",
+   "text": "Swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus swimming on its side?",
+     "a": "Often a swim bladder problem or gut parasites. Check the water and the droppings."
+    },
+    {
+     "q": "Can a tilted discus recover?",
+     "a": "Yes, if the cause is constipation or water quality. Late-stage illness is harder."
+    },
+    {
+     "q": "Do discus fry tilt?",
+     "a": "Sometimes, if the swim bladder did not inflate or they are underfed."
+    },
+    {
+     "q": "Should I fast a tilted discus?",
+     "a": "For two or three days if its belly is round."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "Discus breeding guide",
+     "url": "/guides/discus-fish-care/breeding/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

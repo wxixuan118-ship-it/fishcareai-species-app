@@ -42,6 +42,7 @@ database row (body, intro, title, description, updated date).
 | 8 | 24 | oscar: every live template symptom (aggressive, bulging eyes, bloated, cloudy eyes, fuzzy growth, fin rot and 18 more) |
 | 9 | 27 | platy: every live template symptom |
 | 10 | 23 | common pleco: every live template symptom (hiding, losing color, not eating and torn fins are nginx static) |
+| 11 | 28 | discus: every live template symptom |
 
 Batch 7 finished the six core species (betta fish, goldfish, guppy, neon
 tetra, angelfish, molly): every remaining symptom slug for them is now

@@ -1,0 +1,133 @@
+{
+ "slug": "discus-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Jumping Out of the Tank: Why It Happens",
+ "meta_description": "Discus are not natural jumpers, but a frightened discus can leap clear of the water. Fright, poor water and flukes are the usual triggers. How to prevent it.",
+ "intro": "Discus are not jumpers by nature. They live in slow, deep water and usually respond to danger by turning dark and pressing into cover. But a badly frightened discus can leap, especially at night or when the lights come on suddenly, and an open tank gives it somewhere to go.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why discus jump"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Trigger",
+    "Clue"
+   ],
+   "rows": [
+    [
+     "Sudden fright",
+     "Lights on in a dark room, a hand in the tank, a door slamming"
+    ],
+    [
+     "Chased by a dominant fish",
+     "One fish repeatedly harassed"
+    ],
+    [
+     "Poor water",
+     "Darkening, fast breathing, several fish at the surface"
+    ],
+    [
+     "Gill flukes or skin parasites",
+     "Flashing and darting"
+    ],
+    [
+     "New to the tank",
+     "Jumps in the first nights"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If you find a discus out of the tank"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Return it at once** in a soft net or with wet hands.",
+    "**Turn the lights off** and keep the room quiet.",
+    "**Watch for damage** to the eyes and skin over the next days; pop-eye and fungus can follow a fall.",
+    "**Keep the water very clean** while it heals, with nitrate under **10 ppm**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing jumps"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A lid or tight cover, with gaps around equipment covered.",
+    "Room lights on before tank lights, and a gradual sunset if your light allows it.",
+    "A group of six or more, so one fish is not singled out.",
+    "Quiet surroundings and a dark background.",
+    "Clean, warm water: **82–86 °F**, ammonia and nitrite 0."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Jumping and stress"
+  },
+  {
+   "type": "p",
+   "text": "A discus that has jumped has usually been stressed for a while. After you return it, look at the rest of the group: dark colour, clamped fins, hiding or refusing food in several fish means the cause is the tank, not one bad moment. Test the water and look for flukes, which are common in newly bought discus."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Quarantine new discus for four to six weeks in a separate tank at 82–84 °F, and treat them for gill flukes with praziquantel before they join the group."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Jumping discus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do discus jump out of tanks?",
+     "a": "Rarely, but a frightened discus can jump, especially at night."
+    },
+    {
+     "q": "Does a discus tank need a lid?",
+     "a": "A cover is a good idea, especially in a busy room."
+    },
+    {
+     "q": "Why did my discus jump?",
+     "a": "Usually a sudden fright, bullying or poor water."
+    },
+    {
+     "q": "Can a discus survive jumping out?",
+     "a": "If it is found quickly. Watch for eye injury and fungus afterwards."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

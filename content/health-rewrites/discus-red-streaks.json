@@ -1,0 +1,133 @@
+{
+ "slug": "discus-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on Discus: Ammonia, Nitrite or Infection?",
+ "meta_description": "Red streaks in a discus's fins or body usually mean ammonia, nitrite or a bacterial infection such as Aeromonas. Red strains are normal. What to do first.",
+ "intro": "Some discus strains are bred to be red, so red colour on its own means nothing. Red streaks are different: thin, irregular lines of blood in the fins, or blotches on the body, from irritated or burst blood vessels. In discus they usually trace back to the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What causes them"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fine red lines in the fins",
+     "Ammonia, nitrite or high nitrate"
+    ],
+    [
+     "Red blotches or sores on the body",
+     "Bacterial infection such as *Aeromonas* or *Pseudomonas*"
+    ],
+    [
+     "Red gills with fast breathing",
+     "Ammonia or nitrite"
+    ],
+    [
+     "Even red colour on a red strain",
+     "Normal"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Zero tolerance for ammonia"
+  },
+  {
+   "type": "p",
+   "text": "The website's discus requirements guide treats ammonia and nitrite as non-negotiable: both must read 0, and even **0.25 ppm** of ammonia irritates the gills and suppresses the immune system. Discus are fed rich, protein-heavy food at warm temperatures, so ammonia can rise quickly after an overfeed or a filter cleaned too hard. Nitrate should be under **10 ppm**, and never above 20."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite** straight away.",
+    "**Change 50% of the water** if either reads above 0, matched for temperature and pH, and repeat daily.",
+    "**Feed less** for a few days and remove leftovers within minutes.",
+    "**Move fish with sores** to a hospital tank. Bacterial infections in discus often need broad-spectrum antibiotics such as kanamycin, nitrofurazone or trimethoprim-sulfa, ideally on a vet's advice."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Septicaemia"
+  },
+  {
+   "type": "p",
+   "text": "When redness spreads across the body or appears at the base of the fins together with a swollen belly or bulging eyes, the infection may be in the bloodstream. This is serious in discus and needs prompt antibiotic treatment. Discus that are dark, not eating and covered in red blotches have the best chance when treated within a day or two."
+  },
+  {
+   "type": "h2",
+   "text": "Why discus tanks spike"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Beef heart and bloodworm leftovers rotting in warm water.",
+    "Large water changes skipped for a week.",
+    "A filter cleaned under tap water, killing its bacteria.",
+    "Adding several discus to a tank at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my discus have red streaks?",
+     "a": "Usually ammonia, nitrite or high nitrate. Test the water first."
+    },
+    {
+     "q": "Is a little ammonia harmful to discus?",
+     "a": "Yes. Even 0.25 ppm stresses discus."
+    },
+    {
+     "q": "When do red streaks need antibiotics?",
+     "a": "When there are sores or the redness spreads, especially if the fish stops eating."
+    },
+    {
+     "q": "Can overfeeding cause red streaks?",
+     "a": "Yes. Leftover food raises ammonia in a warm tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus water requirements",
+     "url": "/guides/discus-fish-care/requirements/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

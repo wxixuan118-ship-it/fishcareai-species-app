@@ -1,0 +1,136 @@
+{
+ "slug": "discus-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Breathing Fast or With One Gill: Flukes and Water",
+ "meta_description": "Fast breathing, especially through one gill, is a classic sign of gill flukes in discus. Ammonia, low oxygen and high temperature also speed breathing.",
+ "intro": "Watch a discus resting in mid-water and its gill covers move gently and evenly. When they pump fast, or one side stays flared while the other works, the fish is struggling. In discus, the classic cause of one-sided, fast breathing is gill flukes, small flatworms that damage the gill filaments.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Breathing through one gill, flared cover, flashing",
+     "Gill flukes"
+    ],
+    [
+     "All fish breathing fast, red gills",
+     "Ammonia or nitrite"
+    ],
+    [
+     "All fish breathing fast, tank warm, still surface",
+     "Low oxygen"
+    ],
+    [
+     "Fast breathing after medicine",
+     "Reaction to the treatment"
+    ],
+    [
+     "Fast breathing, white salt-grain spots",
+     "Ich on the gills"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes in discus"
+  },
+  {
+   "type": "p",
+   "text": "Flukes are common in newly bought discus and spread easily through a group, which is the main reason the website's guide insists on quarantine. Treatment is praziquantel, dosed by the product, usually two or three times three days apart. Fenbendazole is a less common alternative. Keep strong aeration during treatment, and repeat if breathing does not settle."
+  },
+  {
+   "type": "h2",
+   "text": "What to do now"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration** straight away.",
+    "**Test ammonia and nitrite;** change water if either reads above 0.",
+    "**Check the temperature,** which should be **82–86 °F**.",
+    "**Watch each fish.** One-sided breathing in one or two fish points to flukes.",
+    "**Start praziquantel** once the water is right."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine for new discus"
+  },
+  {
+   "type": "p",
+   "text": "A separate 20–30 gallon tank at **82–84 °F**, at least four weeks, two praziquantel treatments three days apart, and daily checks on appetite, droppings and breathing catches most flukes before they reach the group. Never share nets or hoses between the quarantine and display tanks."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "If every fish in the tank is breathing fast, the water is the problem, not flukes. Discus tanks run warm and are fed rich food, so ammonia can appear quickly after an overfeed. Change half the water, feed lightly for a few days and make sure the surface is moving."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Breathing that stays fast after flukes are treated may mean gill damage that takes time to heal. Keep the water spotless and oxygen high while it recovers."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fast breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus breathing with one gill?",
+     "a": "Gill flukes are the most likely cause."
+    },
+    {
+     "q": "How do I treat flukes in discus?",
+     "a": "Praziquantel, usually two or three treatments three days apart."
+    },
+    {
+     "q": "Is fast breathing in discus an emergency?",
+     "a": "It can be. Add aeration and test the water straight away."
+    },
+    {
+     "q": "Should I quarantine new discus?",
+     "a": "Yes, for four to six weeks, with praziquantel as a precaution."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

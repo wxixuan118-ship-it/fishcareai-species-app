@@ -1,0 +1,132 @@
+{
+ "slug": "discus-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Darting Into the Glass: Fright or Gill Flukes?",
+ "meta_description": "Discus are easily startled, and a frightened discus bolts into the glass or decor. Darting with flashing or fast breathing points to flukes or bad water.",
+ "intro": "Discus are nervous fish. A shadow over the tank, a door opening, a light snapping on or a hand reaching in can send a whole group bolting into the glass. Darting from fright stops as soon as the fright passes. Darting that keeps happening, or comes with scraping and fast breathing, is a health problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What sets off darting"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Whole group bolts when the room light comes on or someone walks past",
+     "Fright"
+    ],
+    [
+     "Darting, then rubbing on decor or gravel",
+     "Gill flukes, ich or other parasites"
+    ],
+    [
+     "Darting after a water change",
+     "Temperature, pH or chlorine shock"
+    ],
+    [
+     "Darting with gasping at the surface",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "One fish chased and darting away",
+     "Pecking order"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A calmer tank"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Put the tank where people do not walk right up to it, or cover the side facing a doorway.",
+    "Turn on a room light a few minutes before the tank light, and off again after.",
+    "Use a dark background and some tall plants or wood.",
+    "Keep a group of at least six, so fish feel safer.",
+    "Avoid fast, boisterous tank mates; the website's tank mate guide lists calm species that tolerate discus temperatures."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water change shock"
+  },
+  {
+   "type": "p",
+   "text": "Discus water is soft and slightly acidic, and many keepers use reverse osmosis water with minerals added back. A change with water that differs in temperature, pH or hardness can make discus dart and crash. Match new water to within about **1–2 °F** and a few tenths of pH, and keep changes regular rather than occasional and huge."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "Gill flukes are the most common parasite of discus and are often brought in on new fish. Darting, flashing, fast breathing and a gill held open are the usual signs. Praziquantel is the safest effective treatment, usually given two or three times, three days apart."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Repeated crashes into the glass can cause eye injuries and pop-eye. If one fish keeps panicking, find the trigger quickly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Darting discus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my discus get scared so easily?",
+     "a": "They are naturally nervous. Movement, light changes and small groups make it worse."
+    },
+    {
+     "q": "Can discus hurt themselves darting?",
+     "a": "Yes. They can injure their eyes, scales and fins on glass and decor."
+    },
+    {
+     "q": "Is darting a sign of flukes?",
+     "a": "It can be, especially with flashing and fast breathing."
+    },
+    {
+     "q": "Should I cover my discus tank?",
+     "a": "Covering the side facing a doorway often helps nervous fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus tank mates",
+     "url": "/guides/discus-fish-care/tank-mates/"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

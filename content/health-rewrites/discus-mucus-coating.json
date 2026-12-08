@@ -1,0 +1,124 @@
+{
+ "slug": "discus-mucus-coating",
+ "updated": "2026-12-09",
+ "meta_title": "Discus With a Slime Coat: Breeding Mucus or a Warning Sign?",
+ "meta_description": "Breeding discus grow a thick slime coat to feed their fry, which is normal. A grey film on a whole group can mean water problems, parasites or discus plague.",
+ "intro": "Discus are unusual among aquarium fish: parents feed their young on mucus from their own skin. A breeding pair produces a thicker, paler slime coat, and the fry graze on it for their first weeks. So a slimy-looking discus is not always sick. A grey, patchy film on fish that are not breeding, or on the whole group at once, is a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or not?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "A pair with fry nearby, both paler and slimier",
+     "Breeding mucus, normal"
+    ],
+    [
+     "Whole group dark, clear slime coat, not eating",
+     "Possible discus plague"
+    ],
+    [
+     "Grey film, fast breathing, flashing",
+     "Skin or gill parasites"
+    ],
+    [
+     "Film after a water change or new water source",
+     "pH or chemistry shock"
+    ],
+    [
+     "Film with red gills",
+     "Ammonia or nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Breeding mucus"
+  },
+  {
+   "type": "p",
+   "text": "Before and after spawning, discus parents darken, then become paler and develop a visible slime layer. Once the fry are free-swimming, they cling to the parents' sides and feed on it. The parents may look ragged after a few weeks of this. Feed them well, keep the water spotless, and move the fry on to baby brine shrimp as they grow. See the breeding guide for details."
+  },
+  {
+   "type": "h2",
+   "text": "Treating a problem slime coat"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia, nitrite, nitrate, pH and temperature.",
+    "**Change water** to bring nitrate under **10 ppm**, matched for pH and temperature.",
+    "**Look for flashing and fast breathing,** which point to flukes or skin parasites. Praziquantel treats flukes; avoid formalin, which the website's guide calls stressful for discus.",
+    "**If the whole group darkens and stops eating,** treat for discus plague: **86–88 °F** and **50–80%** daily water changes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "pH swings"
+  },
+  {
+   "type": "p",
+   "text": "Discus tolerate a range of pH, but not sudden changes. A fish moved from pH 6.2 to 7.2 in an afternoon, or a tank whose pH crashes because the KH is very low, will often coat itself in slime within hours. Keep KH at about **1–4 dKH** so pH stays put, and make changes with water prepared to match."
+  },
+  {
+   "type": "h2",
+   "text": "Mucus coating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus covered in slime?",
+     "a": "If it has fry, it is breeding mucus. Otherwise check the water and look for parasites."
+    },
+    {
+     "q": "Do discus feed their babies slime?",
+     "a": "Yes. The fry feed on mucus from their parents' skin for the first weeks."
+    },
+    {
+     "q": "What is discus plague?",
+     "a": "A poorly understood viral condition that darkens a whole group, adds a clear slime coat and stops them eating."
+    },
+    {
+     "q": "Is formalin safe for discus?",
+     "a": "The website's guide advises against it; praziquantel is safer for flukes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus breeding guide",
+     "url": "/guides/discus-fish-care/breeding/"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

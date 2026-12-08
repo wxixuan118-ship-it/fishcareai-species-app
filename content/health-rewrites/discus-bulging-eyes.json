@@ -1,0 +1,132 @@
+{
+ "slug": "discus-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Pop-Eye: One Eye After a Crash, Both Eyes From Water",
+ "meta_description": "A discus with one bulging eye has usually crashed into the glass. Both eyes bulging points to water quality or infection. How to treat each.",
+ "intro": "Discus are nervous fish, and a sudden fright sends them into the glass, rocks or wood. Their large eyes take a lot of those knocks. So when one eye swells and pushes outwards, an injury is the most likely reason. When both eyes bulge, look at the water and at the fish's overall health instead.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye or both?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "One eye",
+    "Both eyes"
+   ],
+   "rows": [
+    [
+     "Usual cause",
+     "Crash into glass or decor",
+     "Water quality or body-wide bacterial infection"
+    ],
+    [
+     "Other signs",
+     "Bloodshot or cloudy eye, otherwise normal",
+     "Dark colour, not eating, sometimes swelling"
+    ],
+    [
+     "Outlook",
+     "Usually heals in two to four weeks",
+     "Depends on finding the cause"
+    ],
+    [
+     "First step",
+     "Calm tank, clean water, Epsom salt",
+     "Test water, hospital tank, antibacterial"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating one swollen eye"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find the fright.** Room lights, people walking past, a hand in the tank or a boisterous tank mate.",
+    "**Keep the water very clean,** with nitrate under **10 ppm**.",
+    "**Add Epsom salt** at about **1 tablespoon per 10 gallons** in a hospital tank to help draw out fluid.",
+    "**Keep the lights low** while it heals.",
+    "**Be patient;** the eye may stay a little cloudy after the swelling goes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating both eyes"
+  },
+  {
+   "type": "p",
+   "text": "Test ammonia, nitrite, nitrate, pH and temperature first. Discus are kept warm, at **82–86 °F**, on rich food, and water quality can slip quickly. Fix any problem with daily water changes, then treat in a hospital tank with Epsom salt and a broad-spectrum antibacterial. If the body is swollen or scales stand out, see [bloated discus](/fish-health/discus-bloated). For serious bacterial infections, the website's discus guide suggests asking an aquatic vet about prescription antibiotics."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing eye injuries"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Turn a room light on before the tank light.",
+    "Place the tank away from doors and busy walkways, or cover the exposed side.",
+    "Keep at least six discus, so no single fish panics alone.",
+    "Avoid fast, boisterous tank mates.",
+    "Use smooth wood and rounded stones rather than sharp rock."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pop-eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my discus have one big eye?",
+     "a": "Most often it crashed into the glass or decor after a fright."
+    },
+    {
+     "q": "Can pop-eye in discus heal on its own?",
+     "a": "One-eyed pop-eye often heals with clean water and calm. Both eyes need more attention."
+    },
+    {
+     "q": "Is Epsom salt safe for discus?",
+     "a": "Yes, at a light dose for a short time in a hospital tank."
+    },
+    {
+     "q": "How do I stop my discus getting scared?",
+     "a": "Steady lighting, a quiet spot, a group of six or more and calm tank mates."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

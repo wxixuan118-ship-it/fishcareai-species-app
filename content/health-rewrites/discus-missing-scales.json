@@ -1,0 +1,129 @@
+{
+ "slug": "discus-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Missing Scales: Crash Injuries, Fights or Infection",
+ "meta_description": "Discus lose scales when they panic into glass or decor, or during pecking-order fights. Spreading patches with white edges point to infection. How to help.",
+ "intro": "Discus scales are small and fine, and a bare patch shows clearly on a smooth, round body. Most missing scales come from injuries: a crash into the glass or decor when the fish is startled, or a skirmish with another discus. Patches that grow, or have white or red edges, need a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One bare patch after a fright",
+     "Crash into glass or decor"
+    ],
+    [
+     "Patches on the lower-ranked fish",
+     "Pecking-order fights"
+    ],
+    [
+     "Scales missing near the mouth or head",
+     "Lip-locking or sparring, often a pair forming"
+    ],
+    [
+     "Patch with white, spreading edges",
+     "Columnaris or fungus"
+    ],
+    [
+     "Scales lifting rather than missing",
+     "Dropsy; see [bloated discus](/fish-health/discus-bloated)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Helping scales grow back"
+  },
+  {
+   "type": "p",
+   "text": "Scales regrow within a few weeks, sometimes in a slightly different colour. While the skin is bare, it is open to infection, so keep the water especially clean: ammonia and nitrite at 0, nitrate under **10 ppm**, temperature **82–86 °F**. If the patch looks raw or red, move the fish to a hospital tank. Watch for white fuzz, which means infection has started."
+  },
+  {
+   "type": "h2",
+   "text": "Reducing injuries"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the tank in a quiet spot and cover the side facing a doorway.",
+    "Use smooth driftwood and rounded rock instead of sharp edges.",
+    "Turn room lights on before tank lights.",
+    "Keep six or more discus in a tank of the size the website's guide recommends: **75 gallons** for six.",
+    "Remove a fish that is being attacked constantly, or the bully."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Keep an eye on the bare patch for a week. If its edges stay clean and the area slowly darkens and fills in, it is healing."
+  },
+  {
+   "type": "h2",
+   "text": "Pairs forming"
+  },
+  {
+   "type": "p",
+   "text": "When two discus pair off, they may push the others away from their chosen spot, and the others can lose scales in the process. The pair themselves sometimes lip-lock. If damage keeps happening, give the pair their own tank or add visual barriers."
+  },
+  {
+   "type": "h2",
+   "text": "Missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do discus scales grow back?",
+     "a": "Yes, usually within a few weeks."
+    },
+    {
+     "q": "Why is my discus losing scales?",
+     "a": "Most often crashes from fright, or fights within the group."
+    },
+    {
+     "q": "Is a discus with missing scales contagious?",
+     "a": "An injury is not. Columnaris is, so watch for spreading white edges."
+    },
+    {
+     "q": "Should I add salt for missing scales?",
+     "a": "Clean water matters more. Salt can help in a hospital tank if the skin looks raw."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus tank size by group size",
+     "url": "/guides/discus-fish-care/tank-size/"
+    },
+    {
+     "label": "Discus tank mates",
+     "url": "/guides/discus-fish-care/tank-mates/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

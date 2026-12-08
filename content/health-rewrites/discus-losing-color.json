@@ -1,0 +1,132 @@
+{
+ "slug": "discus-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Losing Color After Purchase: Diet, Hormones or Stress",
+ "meta_description": "Discus that fade weeks after purchase were often colour-fed or hormone-boosted at the farm. Stress, diet and water also fade colour. What actually helps.",
+ "intro": "Many keepers buy a vividly coloured discus and watch it fade over the next weeks. Sometimes the fish was raised on colour-enhancing food or, in some farms, hormones that push colour beyond its natural level, and the colour drops back once that stops. In other cases the fade comes from stress, diet or water at home.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why colour fades"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fades steadily in the first weeks, otherwise healthy",
+     "Colour feeding or hormones at the farm wearing off"
+    ],
+    [
+     "Fades with darkening and hiding",
+     "Stress: water, pecking order, busy room"
+    ],
+    [
+     "Fades with weight loss",
+     "Gut parasites; see [sunken belly](/fish-health/discus-sunken-belly)"
+    ],
+    [
+     "Fades over months on a single food",
+     "Diet lacking variety"
+    ],
+    [
+     "Looks washed out under new lights",
+     "Lighting"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Colour feeding and hormones"
+  },
+  {
+   "type": "p",
+   "text": "Red and orange strains are often fed carotenoid-rich foods such as astaxanthin to deepen their colour, and some farm-raised discus are given hormones that make juveniles colour up early. When the fish move to a normal diet, colour usually settles to what the genes allow. That is not illness. Buying from breeders who show the parents, and avoiding juveniles with adult-level colour, helps you know what to expect."
+  },
+  {
+   "type": "h2",
+   "text": "What brings colour back"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Stable water at **82–86 °F**, **pH 6.0–7.0** and nitrate under **10 ppm**.",
+    "A varied diet: frozen brine shrimp, bloodworm, beef heart mix and quality discus granules.",
+    "A colour-enhancing food with astaxanthin for red and orange strains.",
+    "A group of six or more, so no single fish is constantly stressed.",
+    "Plants, a dark background and a quiet spot."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lighting"
+  },
+  {
+   "type": "p",
+   "text": "Discus colours read differently under different lights. Cool white lights wash out reds and oranges; lights with more red in their spectrum bring them out. Some keepers use lights that exaggerate colour, which can make a discus look faded when you move it to another tank. Before blaming the fish, look at it under daylight."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pale colour together with dark bars, clamped fins or refusing food is a stress signal, not a diet problem. Test the water first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my new discus losing its colour?",
+     "a": "Often colour feeding or hormones at the farm wearing off. Stress and diet also play a part."
+    },
+    {
+     "q": "Can I get my discus's colour back?",
+     "a": "Partly, with stable water, low stress and colour-rich food. Genetic limits remain."
+    },
+    {
+     "q": "Do discus colours change with age?",
+     "a": "Yes. Many strains look different as juveniles and adults."
+    },
+    {
+     "q": "What food improves discus colour?",
+     "a": "Varied frozen foods plus a colour-enhancing food with astaxanthin."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "What discus eat: feeding guide",
+     "url": "/guides/discus-fish-care/food/"
+    },
+    {
+     "label": "Discus water requirements",
+     "url": "/guides/discus-fish-care/requirements/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

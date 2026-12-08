@@ -1,0 +1,129 @@
+{
+ "slug": "discus-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Discus: Cold Water, Dirty Water or Parasites",
+ "meta_description": "A discus that hangs still, dark and uninterested is usually too cold, in poor water or carrying flukes or gut parasites. What to check first.",
+ "intro": "A healthy discus glides around the tank, comes to the front at feeding time and holds its fins open. A lethargic discus hangs still near the bottom or in a corner, often darker than usual, and shows little interest in food. Because discus are sensitive to temperature and water quality, the cause is very often the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Most common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Tank at 80 °F (27 °C) or below",
+     "Too cold; immune system and digestion slow"
+    ],
+    [
+     "Several fish dull and dark",
+     "Water quality: ammonia, nitrite, nitrate"
+    ],
+    [
+     "Fast breathing, one gill flared",
+     "Gill flukes"
+    ],
+    [
+     "Thin, white stringy droppings",
+     "Hexamita or worms"
+    ],
+    [
+     "Pits on the head",
+     "Hole in the head disease"
+    ],
+    [
+     "Whole tank darkens suddenly, clear slime, not eating",
+     "Discus plague"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "Discus need **82–86 °F (28–30 °C)**. Below about **78 °F** their immune response slows and they pick up ich, bacterial infections and gill parasites far more easily. A heater that has failed or been knocked to a lower setting is one of the most common reasons for a sudden change in behaviour. For tanks over 55 gallons, the website's guide recommends two heaters, so one failing does not crash the temperature."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature** with a separate thermometer, not the heater dial.",
+    "**Test ammonia, nitrite and nitrate.** Nitrate should be under **10 ppm**, never above 20.",
+    "**Change 30–50% of the water,** matched for temperature and pH.",
+    "**Watch the gills and droppings** over the next day.",
+    "**Treat only once the water is right,** and only for what you can name."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Discus plague"
+  },
+  {
+   "type": "p",
+   "text": "When every discus in the tank suddenly turns dark, stops eating and develops a clear slime coat, a viral condition known as discus plague is possible. There is no specific cure. Supportive care is very warm water at **86–88 °F** and large daily water changes of **50–80%**. It usually follows the arrival of new fish, which is one more reason to quarantine."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic discus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus not moving?",
+     "a": "Often cold water or poor water quality. Check the temperature and test the water."
+    },
+    {
+     "q": "What temperature should a discus tank be?",
+     "a": "About 82–86 °F, or 82–84 °F in a community tank."
+    },
+    {
+     "q": "Can low temperature make discus sick?",
+     "a": "Yes. Below about 78 °F they become much more prone to disease."
+    },
+    {
+     "q": "What is discus plague?",
+     "a": "A poorly understood viral condition that darkens a whole group and stops them eating."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus water requirements",
+     "url": "/guides/discus-fish-care/requirements/"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

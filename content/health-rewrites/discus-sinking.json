@@ -1,0 +1,140 @@
+{
+ "slug": "discus-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Lying on the Bottom: Cold, Stress or Swim Bladder",
+ "meta_description": "A discus resting on the bottom is unwell: usually too cold, stressed by poor water or bullying, or struggling with a swim bladder problem. What to do.",
+ "intro": "Discus are mid-water fish. They rest close to plants or wood but stay upright and off the bottom. A discus lying on the gravel, tilting or sitting on its side, is telling you something is wrong. The first things to check are the heater and the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Tank below 80 °F (27 °C)",
+     "Cold"
+    ],
+    [
+     "Several fish low and dark",
+     "Ammonia, nitrite or high nitrate"
+    ],
+    [
+     "One fish on the bottom, always chased",
+     "Bullied by a dominant fish"
+    ],
+    [
+     "Tilted, struggles to rise",
+     "Swim bladder problem"
+    ],
+    [
+     "Thin, sunken belly",
+     "Gut parasites"
+    ],
+    [
+     "Fast breathing on the bottom",
+     "Gill flukes"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "First steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature** with a reliable thermometer. Discus need **82–86 °F**.",
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Change 30–50% of the water** with matched, dechlorinated water if anything is off.",
+    "**Watch the group** at feeding time for bullying.",
+    "**Move a struggling fish** to a hospital tank with shallow water and the same temperature."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bullied discus"
+  },
+  {
+   "type": "p",
+   "text": "A discus at the bottom of the pecking order may sit low in a corner, dark and with clamped fins. In groups smaller than six this is common. Feeding in several spots, adding visual barriers and enlarging the group help. If one fish is always the target, move it, or move the bully."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder"
+  },
+  {
+   "type": "p",
+   "text": "If the discus is tilted or cannot lift off the bottom, fast it for two or three days, keep the water warm, and then feed small meals of easily digested food. Constipation from a diet of bloodworm or beef heart is a common cause; see [bloated discus](/fish-health/discus-bloated)."
+  },
+  {
+   "type": "p",
+   "text": "Remember that discus are slow to recover from stress. After you fix the cause, give the fish several days of stable, warm, clean water before you judge whether it is improving."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A discus lying on its side, very dark and not eating, needs attention the same day. Check the water first, then look for flukes and gut parasites."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Discus on the bottom FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus lying on the bottom?",
+     "a": "Usually cold, poor water, bullying or a swim bladder problem."
+    },
+    {
+     "q": "Is it normal for discus to rest on the bottom?",
+     "a": "No. Healthy discus rest upright in mid-water."
+    },
+    {
+     "q": "Can a heater failure make discus sink?",
+     "a": "Yes. Below about 78 °F discus become sluggish and ill."
+    },
+    {
+     "q": "How do I help a discus that cannot swim up?",
+     "a": "Shallow, warm, clean water in a hospital tank and a short fast."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus water requirements",
+     "url": "/guides/discus-fish-care/requirements/"
+    },
+    {
+     "label": "Discus tank size by group size",
+     "url": "/guides/discus-fish-care/tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

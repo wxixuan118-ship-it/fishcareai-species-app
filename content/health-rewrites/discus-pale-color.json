@@ -1,0 +1,132 @@
+{
+ "slug": "discus-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Turning Pale Suddenly: Fright, Water or Illness?",
+ "meta_description": "A discus that washes out in minutes or hours is reacting to fright, a water change, low oxygen or illness. Most recover the same day once the cause goes.",
+ "intro": "Sudden paleness in a discus is a fast colour change: over minutes or hours, the fish looks washed out. It is a reaction to something happening now, which makes it different from the slow fading covered on the [losing colour](/fish-health/discus-losing-color) page. Most pale discus recover their colour within a day once the trigger is gone.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What makes discus pale"
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Just after being netted or moved",
+     "Handling stress"
+    ],
+    [
+     "Right after a water change",
+     "Temperature or pH difference"
+    ],
+    [
+     "Lights just came on",
+     "Night colouration"
+    ],
+    [
+     "Pale and breathing fast",
+     "Low oxygen, ammonia or gill flukes"
+    ],
+    [
+     "Pale with white stringy droppings",
+     "Gut parasites"
+    ],
+    [
+     "Pale and hiding after a scare",
+     "Fright"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Turn the lights down** and keep the room quiet for an hour.",
+    "**Check the temperature and pH** of the tank against the water you just added.",
+    "**Test ammonia and nitrite.**",
+    "**Add aeration** if the fish is breathing fast.",
+    "**Watch again the next day.** If it is still pale, look for slower causes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Matching water changes"
+  },
+  {
+   "type": "p",
+   "text": "Discus keepers often mix reverse osmosis water with tap water or add minerals back, and that makes it easy for new water to differ from the tank. Prepare change water a day ahead, heat it to the tank temperature, and check pH before adding it. Changes of the same size, at the same time, every week keep discus calmer than occasional big ones."
+  },
+  {
+   "type": "h2",
+   "text": "Pale and breathing fast"
+  },
+  {
+   "type": "p",
+   "text": "If a pale discus is also breathing quickly, check oxygen and gills before anything else. Warm discus water holds less oxygen, and gill flukes, the most common discus parasite, damage the gills so they take up oxygen poorly. Add an air stone, test ammonia and nitrite, and see [discus breathing fast](/fish-health/discus-rapid-breathing) if it continues."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pale colour with dark vertical bars is a stress pattern. It usually means the fish is uneasy rather than ill, but it is worth testing the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale discus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my discus suddenly go pale?",
+     "a": "Usually fright, a water change difference or a water problem."
+    },
+    {
+     "q": "Do discus lose colour at night?",
+     "a": "Many look paler when the lights first come on and colour up within half an hour."
+    },
+    {
+     "q": "How long does a pale discus take to recover?",
+     "a": "Often within a day once the cause is fixed."
+    },
+    {
+     "q": "Is a pale discus sick?",
+     "a": "Not necessarily, but check the water and its breathing."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus water requirements",
+     "url": "/guides/discus-fish-care/requirements/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "slug": "discus-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Torn Fins on Discus: Tank Mates, Bullying or Fin Rot?",
+ "meta_description": "Torn discus fins usually come from fin-nipping tank mates, pecking-order fights or crashes into decor. How to tell who did it, and when it is fin rot instead.",
+ "intro": "Discus have tall, soft fins that are easy to damage. Torn fins are usually an injury rather than a disease, and the pattern of damage tells you where to look. Fin rot looks different, and it is worth telling the two apart before treating.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Who did it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Neat bites from the edges of the fins",
+     "Fin-nipping tank mates"
+    ],
+    [
+     "Splits and tears on the lowest-ranked fish",
+     "Pecking-order fights"
+    ],
+    [
+     "A single tear after a fright",
+     "Crash into decor"
+    ],
+    [
+     "Ragged, milky edges getting shorter",
+     "[Fin rot](/fish-health/discus-fin-rot)"
+    ],
+    [
+     "Damage around the mouth and fins of a pair",
+     "Breeding scuffles"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Discus are slow, calm feeders, and many common community fish nip their fins or outcompete them at feeding time. The website's tank mate guide favours calm species that tolerate **82–86 °F**: cardinal tetras, rummy-nose tetras, sterbai corydoras and similar. Avoid tiger barbs, serpae tetras and other known nippers, and fast fish that stress discus."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove the cause:** rehome the nipper or the bully.",
+    "**Keep water very clean,** with nitrate under **10 ppm**.",
+    "**Keep the temperature at 82–86 °F,** which helps healing.",
+    "**Watch the edges.** Clear new tissue should appear within a week or two.",
+    "**Treat for infection** only if edges turn white, fuzzy or red."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Nets and handling"
+  },
+  {
+   "type": "p",
+   "text": "Discus fins tear easily in a coarse net. Use a large, fine-mesh net or guide the fish into a container, and avoid chasing it around the tank. Many keepers lower a clear jug or bag into the water instead, which also avoids crashes into the glass."
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "In small groups, one discus takes all the aggression and its fins suffer. Six or more fish spread it out. If one fish keeps getting torn fins even in a larger group, it may need a different tank."
+  },
+  {
+   "type": "h2",
+   "text": "Torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my discus's fins grow back?",
+     "a": "Yes, usually within a few weeks in clean, warm water."
+    },
+    {
+     "q": "Which fish nip discus fins?",
+     "a": "Tiger barbs, serpae tetras and other nippy species. Choose calm tank mates."
+    },
+    {
+     "q": "Do discus fight each other?",
+     "a": "They sort out a pecking order, and low-ranked fish can get torn fins."
+    },
+    {
+     "q": "How do I tell torn fins from fin rot?",
+     "a": "Tears have clean edges and heal. Rot is ragged, milky and gets shorter."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus tank mates",
+     "url": "/guides/discus-fish-care/tank-mates/"
+    },
+    {
+     "label": "Discus tank size by group size",
+     "url": "/guides/discus-fish-care/tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

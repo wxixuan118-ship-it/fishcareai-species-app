@@ -1,0 +1,127 @@
+{
+ "slug": "discus-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Hiding: Pecking Order, Stress or Illness?",
+ "meta_description": "A discus that hides is usually low in the pecking order, new, or living in too small a group. Hiding with dark colour or clamped fins can mean illness.",
+ "intro": "Discus are social cichlids that sort themselves into a strict pecking order. The fish at the bottom spends a lot of time behind plants or in a corner, often with darker colour, while the dominant fish takes the open water and the best feeding spot. That is why group size and tank layout matter so much for discus.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why a discus hides"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**It is low in the pecking order.** The lowest-ranked fish gets chased away from food and open water.",
+    "**The group is too small.** With four or fewer, one fish takes all the aggression; six or more spreads it out.",
+    "**It is new.** Most new discus hide for a few days.",
+    "**The tank is busy or bright.** Discus startle at movement outside the tank and at sudden light changes.",
+    "**It is sick.** Hiding often comes before clamped fins, darkening or refusing food."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Group size and space"
+  },
+  {
+   "type": "p",
+   "text": "The website's discus guide recommends a group of at least six, with about **10–15 gallons per adult**: 55 gallons as a minimum and **75 gallons** recommended for six. In that setting the lowest fish can get away from the top fish and still feed. In a small group, the bullied fish never gets a break, stops eating and becomes ill."
+  },
+  {
+   "type": "h2",
+   "text": "Signs that hiding means trouble"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Think about"
+   ],
+   "rows": [
+    [
+     "Turns very dark, refuses food",
+     "Bullying or water quality"
+    ],
+    [
+     "Fast breathing, one gill flared",
+     "[Gill flukes](/fish-health/discus-rapid-breathing)"
+    ],
+    [
+     "Thin, stringy white droppings",
+     "Gut parasites"
+    ],
+    [
+     "Clamped fins, still in the corner for days",
+     "Water or temperature"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and check the temperature is **82–86 °F**.",
+    "**Watch at feeding time.** If one fish is always chased off, feed in two or three places.",
+    "**Add cover** such as tall plants or wood, without blocking all the open water.",
+    "**Increase the group** to six or more if space allows, or rehome the dominant fish.",
+    "**Cover the side of the tank** facing a doorway if people walk past often."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Discus hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus hiding in the corner?",
+     "a": "Usually it is low in the pecking order, new, or stressed by the tank or its water."
+    },
+    {
+     "q": "Is it normal for discus to hide?",
+     "a": "Some hiding by new or low-ranked fish is normal. Long-term hiding with dark colour is not."
+    },
+    {
+     "q": "How many discus should be kept together?",
+     "a": "At least six, so aggression is spread across the group."
+    },
+    {
+     "q": "Do discus like plants?",
+     "a": "Yes. Tall plants and wood give them cover and make them feel safer."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus tank size by group size",
+     "url": "/guides/discus-fish-care/tank-size/"
+    },
+    {
+     "label": "Discus tank mates",
+     "url": "/guides/discus-fish-care/tank-mates/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

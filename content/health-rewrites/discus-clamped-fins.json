@@ -1,0 +1,138 @@
+{
+ "slug": "discus-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Discus With Clamped Fins: Temperature, Water or Flukes",
+ "meta_description": "Clamped fins are one of the first stress signs in discus. Water below 82 °F, ammonia, gill flukes and bullying are the usual causes. What to check first.",
+ "intro": "A relaxed discus carries its dorsal and anal fins open, framing its round body. When those fins fold tight and the fish hangs still, often darker than usual, it is uncomfortable. The website's discus guide lists clamped fins among the earliest signs of illness, so they are worth acting on before anything else appears.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Most likely causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Heater set low or failed",
+     "Cold: below 82 °F (28 °C)"
+    ],
+    [
+     "Several fish clamped and dark",
+     "Ammonia, nitrite or nitrate"
+    ],
+    [
+     "Fast breathing, one gill flared",
+     "Gill flukes"
+    ],
+    [
+     "One fish only, always chased",
+     "Low rank in the pecking order"
+    ],
+    [
+     "Thin, white droppings",
+     "Gut parasites"
+    ],
+    [
+     "New fish, first few days",
+     "Settling in"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Temperature first"
+  },
+  {
+   "type": "p",
+   "text": "Discus need **82–86 °F (28–30 °C)**, or **82–84 °F** in a community tank. Below about 78 °F they become stressed and much more prone to disease. Check the temperature with a separate thermometer rather than the heater dial, and in tanks over 55 gallons use two heaters so a single failure does not chill the tank."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the thermometer and heater.**",
+    "**Test ammonia, nitrite, nitrate and pH.**",
+    "**Change 30–50% of the water** if anything is off.",
+    "**Watch the breathing.** Fast gills with flashing mean flukes; treat with praziquantel.",
+    "**Watch the group** at feeding time for one fish being pushed out.",
+    "**Check the droppings** for white, stringy strands."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clamped fins in new discus"
+  },
+  {
+   "type": "p",
+   "text": "Most new discus clamp their fins for the first few days, especially if they travelled far or were bagged for a long time. Keep the lights low, the water warm and clean, and offer small amounts of a food the shop used. Fins that stay clamped for more than a week in good water point to flukes or gut parasites brought in with the fish."
+  },
+  {
+   "type": "h2",
+   "text": "Pecking order"
+  },
+  {
+   "type": "p",
+   "text": "In a group, one discus is always at the bottom. With six or more, the pressure is spread out; with four or fewer, one fish may be harassed constantly and keep its fins clamped all the time. The website's tank size guide recommends six discus in **75 gallons**, which gives the low-ranked fish room to escape."
+  },
+  {
+   "type": "h2",
+   "text": "Clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my discus's fins clamped?",
+     "a": "Usually cold, poor water, flukes or bullying."
+    },
+    {
+     "q": "Is a clamped discus sick?",
+     "a": "It is stressed. Find the cause before it becomes illness."
+    },
+    {
+     "q": "What temperature stops clamped fins in discus?",
+     "a": "82–86 °F in most cases, with clean water."
+    },
+    {
+     "q": "Can one discus bully others into clamping?",
+     "a": "Yes, especially in small groups."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus water requirements",
+     "url": "/guides/discus-fish-care/requirements/"
+    },
+    {
+     "label": "Discus tank size by group size",
+     "url": "/guides/discus-fish-care/tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

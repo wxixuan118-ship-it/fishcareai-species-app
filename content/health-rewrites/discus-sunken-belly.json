@@ -1,0 +1,127 @@
+{
+ "slug": "discus-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Discus Sunken Belly and Wasting: Hexamita and Worms",
+ "meta_description": "A discus that thins out despite eating, with white stringy droppings, usually has Hexamita, Capillaria or tapeworms. How to treat with medicated food.",
+ "intro": "Wasting is one of the classic discus problems. The fish seems to eat, but its belly hollows out behind the head, the forehead looks bony, it darkens and eventually stops eating. In most cases the reason is an intestinal parasite: *Hexamita* (also called *Spironucleus*), *Capillaria* worms or tapeworms. They are common in wild-caught discus and can arrive with new fish or live food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Signs of wasting"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A belly that curves inwards when the fish is seen from the side.",
+    "White, clear or stringy droppings instead of normal dark ones.",
+    "Spitting food out, then eating less and less.",
+    "Darker colour and hanging back from the group.",
+    "Sometimes pits on the head, the start of hole in the head disease."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Which parasite?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "White stringy droppings, spitting food, head pits",
+     "*Hexamita*",
+     "Metronidazole in food"
+    ],
+    [
+     "Thin despite eating, worms in droppings or nothing visible",
+     "*Capillaria* or tapeworms",
+     "Fenbendazole; praziquantel for tapeworms"
+    ],
+    [
+     "Several symptoms, not responding to one treatment",
+     "Mixed infection",
+     "Treat for more than one, one at a time"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fix the water first.** Nitrate under **10 ppm**, ammonia and nitrite at 0, temperature **84–86 °F**.",
+    "**Feed metronidazole-medicated food** at about **5 mg per gram** of food, for **10 to 14 days**. Medicated food works better than dosing the water because the drug reaches the gut.",
+    "**If droppings stay abnormal,** treat for worms with fenbendazole, following the label.",
+    "**Feed small, frequent meals** of easily digested food such as frozen brine shrimp.",
+    "**Watch the belly line** each week; it should fill out over two to four weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Quarantine every new discus for four to six weeks, watch its droppings, and avoid live foods from uncertain sources. Keep nitrate low with frequent water changes: chronic high nitrate stresses discus and lets gut parasites take hold."
+  },
+  {
+   "type": "h2",
+   "text": "Sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my discus getting thin?",
+     "a": "Most often an intestinal parasite such as Hexamita, especially with white stringy droppings."
+    },
+    {
+     "q": "Can a discus recover from wasting disease?",
+     "a": "Yes, if treated while it still eats. Fish that have stopped eating are much harder to save."
+    },
+    {
+     "q": "Should I dose metronidazole in the water or the food?",
+     "a": "Food, if the fish still eats. The drug works where the parasites are."
+    },
+    {
+     "q": "Are white droppings always parasites?",
+     "a": "Not always, but long, stringy white droppings with weight loss usually are."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Discus diseases, symptoms and treatment",
+     "url": "/guides/discus-fish-care/diseases/"
+    },
+    {
+     "label": "What discus eat: feeding guide",
+     "url": "/guides/discus-fish-care/food/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "slug": "discus-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Cloudy Eyes in Discus: Water, Injury or Bacterial Infection",
+ "meta_description": "A milky film over a discus's eye usually means nitrate or ammonia is too high, or the eye was scraped. When cloudy eyes need antibacterial treatment.",
+ "intro": "Discus have large, prominent eyes that show problems early. A grey or milky film over one or both eyes is common, and it is one of the signs the website's discus guide links to bacterial infection, though the infection itself usually follows poor water or an injury. Clean water fixes most cases.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is behind it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Both eyes, several fish, nitrate creeping up",
+     "Water quality"
+    ],
+    [
+     "One eye after a fright",
+     "Scrape from glass or decor"
+    ],
+    [
+     "Cloudy eye with fuzzy edges or a white patch",
+     "Bacterial or fungal infection"
+    ],
+    [
+     "Cloudy and bulging",
+     "See [discus pop-eye](/fish-health/discus-bulging-eyes)"
+    ],
+    [
+     "Old fish, deep cloudiness that never changes",
+     "Cataract"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.** Ammonia and nitrite must be 0; nitrate should be under **10 ppm**.",
+    "**Change 30–50% of the water** daily or every other day until the eye clears, matched for temperature and pH.",
+    "**Check that pH is stable,** not swinging between changes.",
+    "**Remove anything sharp** the fish could have hit.",
+    "**Treat with an antibacterial** only if the eye gets worse after a week, or shows fuzz."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why water quality slips in discus tanks"
+  },
+  {
+   "type": "p",
+   "text": "Discus are fed rich foods such as beef heart and bloodworm several times a day, at **82–86 °F**, where waste breaks down fast. Many serious keepers change a large share of the water several times a week. A tank that is changed once a fortnight builds up nitrate, and the eyes and skin are often the first places it shows."
+  },
+  {
+   "type": "h2",
+   "text": "Eye injuries from fright"
+  },
+  {
+   "type": "p",
+   "text": "A single cloudy eye after a panic in the tank is usually a scrape. It needs nothing more than clean water and calm, but find out what frightened the fish so it does not happen again."
+  },
+  {
+   "type": "h2",
+   "text": "Cataracts"
+  },
+  {
+   "type": "p",
+   "text": "A cataract lies behind the lens rather than on the surface. It looks deep and milky, does not change with water changes and is more common in older fish. It cannot be treated, but discus with a cataract can usually still find food."
+  },
+  {
+   "type": "h2",
+   "text": "Cloudy eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my discus's cloudy eye go away?",
+     "a": "Usually, within one to two weeks of clean water."
+    },
+    {
+     "q": "What causes cloudy eyes in discus?",
+     "a": "Mostly water quality and injuries, sometimes bacterial infection."
+    },
+    {
+     "q": "Should I use salt for cloudy eyes in discus?",
+     "a": "Clean water matters more. Salt can help mild irritation in a hospital tank."
+    },
+    {
+     "q": "How often should I change water for discus?",
+     "a": "Often. Many keepers change a large share of the water several times a week."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Discus water requirements",
+     "url": "/guides/discus-fish-care/requirements/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/discus"
+    }
+   ]
+  }
+ ]
+}
