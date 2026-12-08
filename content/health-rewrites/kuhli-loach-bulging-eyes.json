@@ -1,0 +1,138 @@
+{
+ "slug": "kuhli-loach-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Bulging Eyes: Small Eyes, Spines and Swelling",
+ "meta_description": "A kuhli's eyes are tiny and covered by clear skin, so swelling is easy to miss. Injury from traps or nets and poor water are the usual causes.",
+ "intro": "Kuhli loaches have small eyes set high on the head and covered by a thin, clear layer of skin, with a small spine just below each one. Swelling here shows up as an eye that looks larger, rounder or more prominent than its partner, sometimes with a cloudy or reddish look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Clues to the cause"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**One eye after a disturbance:** a net, a trap behind décor or a filter intake. The eye spine caught in a net can damage the area around the eye.",
+    "**Both eyes, several fish:** water quality, often waste trapped in the sand.",
+    "**Swelling with red skin or lethargy:** bacterial infection.",
+    "**Swelling with wasting over weeks:** a chronic infection."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate,** and change 25–30% of the water.",
+    "**Move the fish** to a hospital tank with a pipe or cave.",
+    "**Add Epsom salt** at about **1 tablespoon per 5 gallons**, dissolved first, to help reduce swelling.",
+    "**Keep the lights dim.**",
+    "**Use an antibacterial at half dose** if swelling worsens or the eye clouds."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing eye injuries"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Risk",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Nets",
+     "Catch with a container or a pipe"
+    ],
+    [
+     "Filter intakes",
+     "Sponge pre-filter"
+    ],
+    [
+     "Tight gaps under rocks",
+     "Rocks set firmly on the tank floor"
+    ],
+    [
+     "Sharp décor",
+     "Smooth wood and stones"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Kuhlis and sight"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis find food mostly by smell and with their barbels, so a fish with a damaged eye usually manages well. Check that it still comes out to feed at night."
+  },
+  {
+   "type": "h2",
+   "text": "Outlook"
+  },
+  {
+   "type": "p",
+   "text": "Swelling from an injury usually goes down in two to four weeks in clean water. The eye may stay slightly cloudy. Swelling caused by water problems improves as the water does."
+  },
+  {
+   "type": "p",
+   "text": "If several kuhlis develop swollen eyes at once, look at the sand first: pockets of rotting food or waste under the surface are a common hidden cause in loach tanks."
+  },
+  {
+   "type": "h2",
+   "text": "Bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my kuhli have a swollen eye?",
+     "a": "Usually an injury from a net, intake or trap."
+    },
+    {
+     "q": "Do kuhli loaches have spines?",
+     "a": "Yes, a small one under each eye."
+    },
+    {
+     "q": "How much Epsom salt for pop eye?",
+     "a": "About 1 tablespoon per 5 gallons, dissolved first."
+    },
+    {
+     "q": "Can a kuhli live with one bad eye?",
+     "a": "Yes. It feeds mostly by smell and touch."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

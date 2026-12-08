@@ -1,0 +1,138 @@
+{
+ "slug": "kuhli-loach-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Cloudy Eyes: Clear Skin Over the Eye, or Film?",
+ "meta_description": "Kuhli eyes are covered by a thin clear skin that can look slightly hazy. A white film that thickens means injury, water problems or infection.",
+ "intro": "A kuhli's eye sits under a thin layer of transparent skin, which can make it look a little glassy or hazy even in a healthy fish. A real problem looks different: a milky white or grey film that thickens over days, sometimes with the fish rubbing its head in the sand or hiding more than usual.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or cloudy?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Normal",
+    "Problem"
+   ],
+   "rows": [
+    [
+     "Slight glassy look, same on both eyes, unchanged for months",
+     "White or grey film that thickens"
+    ],
+    [
+     "Fish forages normally",
+     "Fish hides more or rubs its head"
+    ],
+    [
+     "Same in every kuhli in the group",
+     "One or a few fish affected"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Poor water,** especially waste trapped in the sand where kuhlis rest.",
+    "**Injury** from a net, an intake or a gap in the décor.",
+    "**Bacterial infection,** often after an injury.",
+    "**Medicine irritation,** especially dyes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change 25%.",
+    "**Stir the top layer of sand** lightly to release trapped waste, then siphon it.",
+    "**Change 20% daily for three days** if several fish are affected.",
+    "**If no improvement,** treat with an antibacterial at half dose in a hospital tank.",
+    "**Avoid dye-based medicines,** which kuhlis tolerate poorly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a fish with cloudy eyes"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis find food mostly by smell and touch, so cloudy eyes rarely stop them eating. Still, drop food close to a fish that seems slow, after lights out, and make sure it finds it."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "Cloudy eyes caused by water usually clear within one to two weeks. Those caused by injury clear over a similar time. If the film thickens despite clean water and treatment, ask an aquatic vet."
+  },
+  {
+   "type": "h2",
+   "text": "Sand hygiene"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis spend the day with their heads in or against the sand, so the cleanliness of the substrate matters for their eyes more than for mid-water fish. Keep the sand layer shallow enough to stay oxygenated, about an inch or two, and stir the surface gently at each water change."
+  },
+  {
+   "type": "h2",
+   "text": "Cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my kuhli's eyes look glassy?",
+     "a": "A clear skin covers them; a slight haze is normal."
+    },
+    {
+     "q": "What causes cloudy eyes in kuhlis?",
+     "a": "Poor water, injury or infection."
+    },
+    {
+     "q": "Can I use dye medicines on kuhlis?",
+     "a": "Better not; they tolerate them poorly."
+    },
+    {
+     "q": "Will cloudy eyes affect feeding?",
+     "a": "Rarely. Kuhlis feed mostly by smell and touch."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

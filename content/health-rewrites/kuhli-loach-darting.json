@@ -1,0 +1,134 @@
+{
+ "slug": "kuhli-loach-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Darting and Dancing: Normal Zooms or Itching?",
+ "meta_description": "Kuhlis often swim up and down the glass in the evening, which is normal. Darting with flicks against the sand, fast breathing or after dosing is not.",
+ "intro": "Kuhli owners often notice a sudden burst of activity around dusk: loaches swimming frantically up and down the front glass, twisting and turning, sometimes several at once. Keepers call it the kuhli dance, and it is usually normal. Darting becomes a concern when it happens with flicking against the sand, fast breathing, or straight after a medicine or water change.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal activity"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Glass surfing at dusk:** an evening rush of activity, especially in a newly settled group.",
+    "**Before feeding:** they learn the routine and become restless.",
+    "**After a water change:** a short burst of excitement is common.",
+    "**Weather changes:** many keepers notice more activity when air pressure drops."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Flicking or scraping against the sand",
+     "Skin parasites such as ich or flukes"
+    ],
+    [
+     "Fast gills, hanging near the surface",
+     "Low oxygen or ammonia"
+    ],
+    [
+     "Within hours of a dose",
+     "Medicine reaction"
+    ],
+    [
+     "Constant glass surfing for days",
+     "Stress: small group, bright tank, no cover"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Medicine reactions"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis have a scaleless head and a thin mucus coat. The website's kuhli pages warn that they tolerate full-strength copper and dyes poorly and that treatment should start at half dose. A kuhli that darts and breathes hard after dosing needs a 50% water change and fresh activated carbon straight away."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the timing.** Dusk activity that settles is normal.",
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Look for flicking** against sand or décor and for white spots.",
+    "**Remove recent medicine** with water changes and carbon if darting started after a dose.",
+    "**Add cover and grow the group** if surfing goes on all day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Stress surfing"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis kept alone or in twos and threes often hide all the time or surf the glass restlessly. In groups of six or more with fine sand, dim light and plenty of cover, they settle and come out calmly in the evening."
+  },
+  {
+   "type": "h2",
+   "text": "Darting kuhli FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my kuhli loaches swimming up and down the glass?",
+     "a": "Usually normal evening activity."
+    },
+    {
+     "q": "Is the kuhli dance normal?",
+     "a": "Yes, if it settles and the fish are otherwise well."
+    },
+    {
+     "q": "Can medicine make kuhlis dart?",
+     "a": "Yes. They are sensitive; use half doses."
+    },
+    {
+     "q": "How many kuhlis should I keep?",
+     "a": "At least six."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

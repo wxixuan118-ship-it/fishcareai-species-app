@@ -1,0 +1,141 @@
+{
+ "slug": "kuhli-loach-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Losing Colour: Pale Bands and Faded Orange",
+ "meta_description": "Kuhlis fade when stressed, on pale sand, in bright light or when unwell. How to bring back the contrast between bands and orange body.",
+ "intro": "A healthy kuhli has strong contrast: deep brown saddles against a warm salmon or golden body. When that contrast fades, with grey bands and a washed-out body, the fish is reacting to something. Sometimes it is the setting; sometimes it is the first sign of illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Pale sand, bright light, little cover",
+     "Fish lighten in exposed tanks"
+    ],
+    [
+     "Kept alone or in a pair",
+     "Chronic stress"
+    ],
+    [
+     "Whole group faded, nitrate high",
+     "Water quality"
+    ],
+    [
+     "One fish faded and thin",
+     "Internal parasites or illness"
+    ],
+    [
+     "Faded after a medicine",
+     "Medicine stress"
+    ],
+    [
+     "New arrivals",
+     "Shipping stress"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bringing the colour back"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Keep six or more** so the group feels secure.",
+    "**Use darker sand** and add leaf litter and driftwood.",
+    "**Dim the lighting** or add floating plants.",
+    "**Keep nitrate under 20 ppm** with weekly water changes.",
+    "**Feed bloodworms, brine shrimp and daphnia** alongside sinking pellets."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Blackwater setting"
+  },
+  {
+   "type": "p",
+   "text": "Wild kuhlis live in tannin-stained blackwater streams with soft, acidic water and leaf-covered sandy bottoms, as the website's pages describe. Recreating that with fine sand, dried leaves and driftwood not only suits the fish but deepens their colour."
+  },
+  {
+   "type": "h2",
+   "text": "When fading means illness"
+  },
+  {
+   "type": "p",
+   "text": "A single kuhli that fades while the others stay bright, and also stops coming to food or loses weight, needs a closer look. Check for red patches on the belly and barbels, white spots, and a hollow belly. Treat at half dose in a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Keep the water at **75–82 °F**, **pH 6.0–7.0**, with ammonia and nitrite at zero. Kuhlis are sensitive to dirty water and to sudden changes, so smaller, regular water changes suit them better than big occasional ones."
+  },
+  {
+   "type": "p",
+   "text": "Colour usually returns within one to two weeks once the group is larger, the tank darker and the water clean."
+  },
+  {
+   "type": "h2",
+   "text": "Losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my kuhli loach pale?",
+     "a": "Stress, an exposed tank, poor water or illness."
+    },
+    {
+     "q": "How do I make my kuhlis more colourful?",
+     "a": "Dark sand, leaf litter, dim light and a group of six or more."
+    },
+    {
+     "q": "Do kuhlis change colour?",
+     "a": "Yes, with mood, light and surroundings."
+    },
+    {
+     "q": "Do kuhlis like blackwater?",
+     "a": "Yes. They come from tannin-stained streams."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

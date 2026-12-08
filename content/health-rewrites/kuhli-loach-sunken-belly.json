@@ -1,0 +1,137 @@
+{
+ "slug": "kuhli-loach-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Sunken Belly: Worms, Hunger or Wasting",
+ "meta_description": "A thin kuhli is often a wild-caught fish with worms or one that never reaches the food. How to feed kuhlis properly and treat internal parasites.",
+ "intro": "Kuhlis are slim fish anyway, so a sunken belly can be hard to judge. Compare the fish with others in the group: the belly behind the head should be gently rounded, not pinched. A thin kuhli is usually either missing meals or carrying internal parasites, and many kuhlis arrive with parasites because they are wild-caught or farmed in outdoor ponds.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fed during the day, other fish eat everything",
+     "Never reaches the food"
+    ],
+    [
+     "Eats at night but stays thin",
+     "Internal parasites"
+    ],
+    [
+     "White, stringy droppings",
+     "Internal parasites"
+    ],
+    [
+     "Recently bought, thin from the start",
+     "Poor condition after import"
+    ],
+    [
+     "Slow wasting over months",
+     "Chronic infection or age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding kuhlis properly"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Feed after lights out,** as the website's kuhli pages advise.",
+    "**Use sinking pellets or wafers,** dropped in several places.",
+    "**Add frozen or live bloodworms, brine shrimp and daphnia** a few times a week.",
+    "**Check by torchlight** that the loaches are eating.",
+    "**Keep six or more,** so they feel safe enough to come out."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "If kuhlis eat well but stay thin, treat for internal parasites. Medicated food is gentlest for sensitive loaches. Praziquantel covers tapeworms and flukes; levamisole or flubendazole cover roundworms. Use the lower end of any dose range, remove carbon and keep aeration strong."
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine"
+  },
+  {
+   "type": "p",
+   "text": "Keep new kuhlis in quarantine for four weeks with sand or a bare bottom, a pipe to hide in and a lid. Feed them at night, watch their bellies and droppings, and deworm there if needed."
+  },
+  {
+   "type": "h2",
+   "text": "Competition"
+  },
+  {
+   "type": "p",
+   "text": "Corydoras, bristlenose plecos and other bottom-feeders often find sinking food first. Feeding in several spots at once, and adding a little more food after the others have settled, gives the kuhlis their share."
+  },
+  {
+   "type": "p",
+   "text": "Weigh up progress over a couple of weeks rather than days. A kuhli that is fed properly at night and dewormed if needed should look fuller within two to three weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my kuhli loach so thin?",
+     "a": "Missed meals or internal parasites."
+    },
+    {
+     "q": "Do wild-caught kuhlis have worms?",
+     "a": "Often. Quarantine and deworm if needed."
+    },
+    {
+     "q": "How do I make sure kuhlis eat?",
+     "a": "Feed sinking food after lights out."
+    },
+    {
+     "q": "Can I deworm kuhli loaches?",
+     "a": "Yes, gently, with medicated food."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "Kuhli loach tank size calculator",
+     "url": "/calculators/kuhli-loach-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

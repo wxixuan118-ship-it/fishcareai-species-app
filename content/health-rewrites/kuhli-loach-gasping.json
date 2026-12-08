@@ -1,0 +1,114 @@
+{
+ "slug": "kuhli-loach-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Gasping at the Surface: Oxygen Near the Bottom",
+ "meta_description": "A bottom-dwelling kuhli at the surface gulping air is short of oxygen. Still water, warmth and dirty sand are the usual causes. What to do straight away.",
+ "intro": "Seeing a kuhli loach at the surface is unusual in itself. These fish live in the sand, under leaves and in caves. When one, or several, rise to the top and gulp air, or rest high on plants with gills working hard, oxygen in the tank is running low. The website's kuhli profile describes them as needing high dissolved oxygen.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why bottom-dwellers suffer first"
+  },
+  {
+   "type": "p",
+   "text": "In a tank with poor circulation, oxygen is lowest near the bottom, where kuhlis live. Rotting food and waste in the sand use oxygen too. So kuhlis can show distress before mid-water fish do. Treat a gasping kuhli as a warning for the whole tank."
+  },
+  {
+   "type": "h2",
+   "text": "What drains the oxygen"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Heat:** at the warm end of the kuhli range the water simply carries less dissolved gas.",
+    "**A tired filter:** a clogged sponge or a stopped pump leaves the bottom layer stagnant.",
+    "**Buried leftovers:** food that sank into the sand overnight decays and uses up oxygen right where kuhlis rest.",
+    "**Dense planting:** after dark, plants consume oxygen instead of producing it.",
+    "**Ammonia in a young tank:** burned gills cannot take up the oxygen that is there."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emergency steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Get the surface moving:** an air stone, or the outlet turned upward.",
+    "**Check ammonia and nitrite.** A reading above zero calls for swapping half the water.",
+    "**Bring the heat down a little** if the tank is above about **82 °F**.",
+    "**Siphon the sand surface** to lift out rotting food.",
+    "**Rinse a clogged filter sponge** in a bucket of tank water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Keep the surface rippling, remove uneaten food in the morning, stir the sand lightly during water changes, and run an air stone through summer. Do not overstock: the website's calculator allows about six kuhlis in a 20 gallon long, with 2 gallons more for each extra fish."
+  },
+  {
+   "type": "h2",
+   "text": "Power cuts"
+  },
+  {
+   "type": "p",
+   "text": "Oxygen falls fast when the filter stops. During a power cut, kuhlis are often the first fish to appear at the surface. A battery air pump, or scooping and pouring water back into the tank every so often, keeps them going until the power returns."
+  },
+  {
+   "type": "h2",
+   "text": "Gasping kuhli FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "My kuhli keeps going up for air. Why?",
+     "a": "Oxygen near the bottom is running low."
+    },
+    {
+     "q": "Is an air stone worth it in a kuhli tank?",
+     "a": "Yes. They need plenty of oxygen near the bottom."
+    },
+    {
+     "q": "Can dirty sand lower oxygen?",
+     "a": "Yes. Rotting food uses oxygen."
+    },
+    {
+     "q": "Is a gasping kuhli an emergency?",
+     "a": "Yes. Add aeration straight away."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

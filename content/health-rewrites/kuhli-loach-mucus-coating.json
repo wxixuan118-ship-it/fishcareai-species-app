@@ -1,0 +1,141 @@
+{
+ "slug": "kuhli-loach-mucus-coating",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Slime Coat: Thin Skin, Parasites and Water",
+ "meta_description": "Kuhlis have a thin mucus coat and sensitive skin. Excess slime or a grey film points to parasites, poor water or a medicine. How to treat gently.",
+ "intro": "Kuhli loaches rely on a thin layer of mucus to protect their mostly scaleless skin. When something irritates them, they produce more, and the fish look cloudy, grey or stringy. Because their skin is so exposed, kuhlis react faster than many fish to dirty water, sudden changes and harsh medicines.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Flicking against sand, fast gills",
+     "Skin flukes or protozoan parasites"
+    ],
+    [
+     "After a medicine dose",
+     "Medicine irritation"
+    ],
+    [
+     "After a large water change",
+     "pH or temperature swing"
+    ],
+    [
+     "Whole group slimy, nitrate high",
+     "Poor water"
+    ],
+    [
+     "Patchy film with red skin",
+     "Bacterial infection"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Medicine sensitivity"
+  },
+  {
+   "type": "p",
+   "text": "The website's kuhli pages warn that their scaleless skin and thin mucus coat make them noticeably more sensitive to medicines than most fish. Full-strength copper and dyes are poorly tolerated. A kuhli that coats up after dosing needs a 50% water change and fresh carbon at once."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate and pH.**",
+    "**Change 20–25% of the water,** matched for temperature and pH.",
+    "**Look for flicking** and fast breathing, which point to parasites.",
+    "**Treat flukes with praziquantel,** which loaches generally tolerate at the label dose.",
+    "**Use other parasite medicines at half dose,** with carbon removed and strong aeration."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Soft, steady water"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis come from soft, acidic blackwater. They do well at **pH 6.0–7.0** and GH 2–12, but sudden swings strip their slime coat. Change smaller amounts more often, and match new water carefully."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "A slime coat caused by water settles within a few days of fixing the problem. One caused by parasites clears with treatment. Keep the lights low and the group undisturbed while their skin recovers."
+  },
+  {
+   "type": "h2",
+   "text": "Dechlorinator and tap water"
+  },
+  {
+   "type": "p",
+   "text": "Chlorine and chloramine in untreated tap water strip a fish's slime coat quickly, and kuhlis show it sooner than most. Always treat new water with a dechlorinator that also neutralises chloramine, and add it to the bucket before the water reaches the tank. If you top up evaporated water straight from the tap, switch to treated water."
+  },
+  {
+   "type": "h2",
+   "text": "Mucus coating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my kuhli loach slimy?",
+     "a": "Parasites, poor water, a pH swing or medicine."
+    },
+    {
+     "q": "Are kuhli loaches sensitive to medicine?",
+     "a": "Yes. Start at half dose."
+    },
+    {
+     "q": "Is praziquantel safe for kuhlis?",
+     "a": "Generally, at the label dose."
+    },
+    {
+     "q": "What pH do kuhlis need?",
+     "a": "About 6.0–7.0, kept steady."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

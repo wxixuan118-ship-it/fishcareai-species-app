@@ -1,0 +1,140 @@
+{
+ "slug": "kuhli-loach-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Clamped Fins: Reading a Fish With Tiny Fins",
+ "meta_description": "Kuhli fins are so small that clamping is hard to see. A stiff, straight body, no burrowing and lying in the open are better signs. What to check.",
+ "intro": "Clamped fins are a classic sign of stress in most fish, but on a kuhli loach the fins are so small that the change is hard to see. A stressed kuhli does fold its dorsal and tail fins tight, but other signs are easier to read: the body held stiff and straight instead of flexible, no interest in burrowing or foraging, and resting in the open.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Signs of a stressed kuhli"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Relaxed kuhli",
+    "Stressed kuhli"
+   ],
+   "rows": [
+    [
+     "Body flexible, curving through sand and plants",
+     "Body stiff and straight"
+    ],
+    [
+     "Fins open as it swims",
+     "Fins folded flat"
+    ],
+    [
+     "Hidden by day, foraging at night",
+     "Lying in the open"
+    ],
+    [
+     "Slow gills",
+     "Fast gills"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Cold:** below about **75 °F (24 °C)**.",
+    "**Poor water:** ammonia, nitrite, or nitrate over **20 ppm**.",
+    "**Low oxygen:** warm water with a still surface.",
+    "**Medicine:** full doses of copper or dyes.",
+    "**Parasites:** ich or flukes, often in new, wild-caught fish.",
+    "**Too few kuhlis:** fewer than six stay nervous."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the heater** and thermometer: aim for **75–82 °F**.",
+    "**Test the water** and change 25–30% if anything is off.",
+    "**Add surface movement.**",
+    "**Look for white spots** and flicking against sand.",
+    "**Remove any recent medicine** with water changes and carbon."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "After the cause is fixed"
+  },
+  {
+   "type": "p",
+   "text": "A kuhli that was stressed by water or temperature usually relaxes within a day or two, burrowing and foraging again. If it stays stiff and still, treat what you find at half dose in a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis kept alone or in small numbers are chronically stressed and hide constantly, as the website's pages note. The calculator recommends at least six in a 20 gallon long and suggests 29 gallons for a more comfortable group."
+  },
+  {
+   "type": "p",
+   "text": "Checking at night with a dim torch shows far more than daytime glances, because that is when a healthy group is out, flexible and busy."
+  },
+  {
+   "type": "h2",
+   "text": "Clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I tell if my kuhli is stressed?",
+     "a": "Stiff body, no burrowing, lying in the open."
+    },
+    {
+     "q": "Do kuhli loaches clamp their fins?",
+     "a": "Yes, but the fins are small and hard to see."
+    },
+    {
+     "q": "What temperature do kuhlis need?",
+     "a": "About 75–82 °F."
+    },
+    {
+     "q": "How many kuhlis should I keep?",
+     "a": "At least six."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

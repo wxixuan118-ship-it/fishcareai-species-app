@@ -1,0 +1,145 @@
+{
+ "slug": "kuhli-loach-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Spots on Fins: Tiny Fins, Hard to Read",
+ "meta_description": "Kuhli fins are small and set far back, so spots there are easy to miss. White grains mean ich; white edges mean fin damage. How to check them properly.",
+ "intro": "Kuhli loaches have very small fins. The dorsal fin sits far back along the body, and the tail is short and rounded. That makes fin problems easy to overlook. Checking needs a dim torch after lights out, when the loaches are out foraging, or a clear container to look at one fish up close.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which kind of spot?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White salt grains on fins and body",
+     "Ich"
+    ],
+    [
+     "White, frayed fin edges",
+     "[Fin rot](/fish-health/kuhli-loach-fin-rot)"
+    ],
+    [
+     "Red flecks at the fin base",
+     "Ammonia or bacterial infection"
+    ],
+    [
+     "Cottony tuft on a damaged fin",
+     "Fungus"
+    ],
+    [
+     "Dark dots matching the body pattern",
+     "Normal"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to look"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Wait until after lights out** and use a dim torch.",
+    "**Watch kuhlis as they cross open sand** and look at the dorsal and tail.",
+    "**Catch one in a clear container** for a closer look if needed; never chase with a net.",
+    "**Compare several fish** to see what is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why not a net?"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis have a small spine beneath each eye that can be raised when the fish is threatened. It easily snags in net mesh, and a struggling kuhli can injure itself. Guiding the fish into a clear cup or container is safer."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ich:** heat slowly to about 84 °F and use a loach-safe medicine at half dose.",
+    "**Fin damage or rot:** clean water first; a half-dose antibacterial if it spreads.",
+    "**Red flecks:** test ammonia and nitrite and change water.",
+    "**Fungus:** hospital tank and a half-dose antifungal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Fine sand, smooth décor and covered filter intakes prevent most fin damage in kuhlis. Quarantining new fish keeps ich out."
+  },
+  {
+   "type": "h2",
+   "text": "Spines and handling"
+  },
+  {
+   "type": "p",
+   "text": "The eye spine is part of the kuhli's defence: raised, it makes the fish hard for a predator to swallow. In a tank it mostly causes trouble during catching. Lifting a section of pipe or a cave with the loaches inside, then tipping them gently into a container, avoids both spine snags and torn fins."
+  },
+  {
+   "type": "h2",
+   "text": "Spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I check my kuhli's fins?",
+     "a": "With a dim torch after lights out, or in a clear container."
+    },
+    {
+     "q": "Should I use a net for kuhlis?",
+     "a": "Better not; their eye spines snag in mesh."
+    },
+    {
+     "q": "What are white spots on kuhli fins?",
+     "a": "Usually ich."
+    },
+    {
+     "q": "Do kuhlis have spines?",
+     "a": "Yes, a small one beneath each eye."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

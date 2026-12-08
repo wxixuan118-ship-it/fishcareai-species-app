@@ -1,0 +1,139 @@
+{
+ "slug": "kuhli-loach-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Curled Up: Resting Curve or Bent Spine?",
+ "meta_description": "Kuhlis are flexible and rest curled in sand and caves. A fixed bend that stays when swimming points to injury, toxins or a chronic illness.",
+ "intro": "A kuhli loach is about as flexible as a fish gets. It curls into a C or an S in the sand, ties itself around plant roots and twists into tight gaps. So a curled kuhli at rest is normal. The question is whether it straightens when it swims. A bend that stays fixed while moving is a problem with the spine or muscles.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting curve or fixed bend?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Resting curve",
+    "Fixed bend"
+   ],
+   "rows": [
+    [
+     "Straightens when swimming",
+     "Stays bent while swimming"
+    ],
+    [
+     "Changes shape freely",
+     "Same curve every time"
+    ],
+    [
+     "Fish forages normally",
+     "Fish struggles or swims awkwardly"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Causes of a fixed bend"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Injury:** caught in a filter intake, trapped under décor or crushed during maintenance.",
+    "**Toxins:** a medicine overdose, cleaning products or aerosols near the tank.",
+    "**Ammonia or nitrite spike:** fish may twist in distress.",
+    "**Chronic infection,** including fish TB, causing wasting and a bent spine over weeks.",
+    "**Old age.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sudden bending"
+  },
+  {
+   "type": "p",
+   "text": "If a kuhli bends suddenly, test the water at once and change 50%, matched for temperature. Add activated carbon to remove any chemicals. Kuhlis are particularly sensitive to medicines and dyes, so think back to anything recently dosed."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish swim** to see whether the curve is fixed.",
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Check intakes and décor** for places a kuhli could be trapped.",
+    "**Separate a wasting fish** with a fixed bend.",
+    "**Keep the water clean** and offer food it can reach easily."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Outlook"
+  },
+  {
+   "type": "p",
+   "text": "A kuhli with a fixed bend from an old injury can still forage and live normally. One with a worsening bend and weight loss is more likely to have a chronic infection, and should be kept apart from the group."
+  },
+  {
+   "type": "h2",
+   "text": "Safe maintenance"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis hide in sand and under décor, so they are easily trapped or pinched when rocks are moved or gravel is vacuumed. Move décor slowly, check underneath before setting it down, and keep the vacuum tube above the sand rather than pushing it in."
+  },
+  {
+   "type": "h2",
+   "text": "Curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my kuhli loach curled up?",
+     "a": "Usually resting; kuhlis are very flexible."
+    },
+    {
+     "q": "When is a curled kuhli a problem?",
+     "a": "When the bend stays while it swims."
+    },
+    {
+     "q": "Can filter intakes injure kuhlis?",
+     "a": "Yes. Cover them with a sponge."
+    },
+    {
+     "q": "Can a kuhli live with a bent spine?",
+     "a": "Often, if it still eats and forages."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Kuhli loach tank size calculator",
+     "url": "/calculators/kuhli-loach-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

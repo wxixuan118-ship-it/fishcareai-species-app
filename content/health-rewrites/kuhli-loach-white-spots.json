@@ -1,0 +1,140 @@
+{
+ "slug": "kuhli-loach-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach White Spots: Ich in New Fish, Treated Gently",
+ "meta_description": "White spots on kuhlis are usually ich, often arriving with wild-caught fish. How to treat scaleless loaches with heat and half-dose medicine.",
+ "intro": "Ich, the parasite behind most white spots, is one of the most common problems in newly bought kuhli loaches. Many kuhlis in the trade are wild-caught or pond-farmed, and the stress of shipping lets ich take hold. The spots are small, raised and white, like salt grains, and show clearly against the dark saddles.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Ich or something else?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Salt-grain spots, multiplying, flicking against sand",
+     "Ich"
+    ],
+    [
+     "Fine gold dust",
+     "Velvet"
+    ],
+    [
+     "White fuzz on a scrape",
+     "[Fungus](/fish-health/kuhli-loach-fuzzy-growth)"
+    ],
+    [
+     "White patches on the head or barbels",
+     "Abrasion or bacterial infection"
+    ],
+    [
+     "Pale cream spots between bands",
+     "Normal pattern"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich in kuhlis"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Raise the temperature slowly,** 1 °F a day, to about **84 °F (29 °C)**, with extra aeration.",
+    "**Use a loach-safe ich medicine at half dose,** as the website's kuhli pages advise.",
+    "**Avoid full-strength copper and dyes** such as malachite green.",
+    "**Remove activated carbon** while dosing.",
+    "**Keep going** for several days after the last spot falls off, usually two weeks in total."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Kuhlis spend the day buried in sand, where ich cysts also sit. Vacuum the sand surface gently during treatment to remove them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Heat-only option"
+  },
+  {
+   "type": "p",
+   "text": "Some keepers treat ich in kuhli tanks with heat alone, holding about **84 °F** for two weeks with strong aeration and gentle sand cleaning. It avoids medicine sensitivity but is slower and less certain. Watch the fish closely and switch to half-dose medicine if spots keep spreading."
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine"
+  },
+  {
+   "type": "p",
+   "text": "A four-week quarantine in a bare-bottom or fine-sand tank with a sponge filter, a pipe to hide in and a lid is the best defence. Treat there if ich appears."
+  },
+  {
+   "type": "h2",
+   "text": "Spotting ich on a hidden fish"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis spend the day out of sight, so ich can spread for days before anyone notices. Check the group by torchlight after lights out, especially in the first weeks after buying them. Flicking against the sand, fish out in the open by day and clamped, still bodies are the early clues."
+  },
+  {
+   "type": "h2",
+   "text": "White spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do new kuhli loaches get ich?",
+     "a": "Shipping stress; many are wild-caught."
+    },
+    {
+     "q": "Can I use ich medicine on kuhlis?",
+     "a": "Yes, a loach-safe one at half dose."
+    },
+    {
+     "q": "What temperature treats ich with kuhlis?",
+     "a": "Raise slowly to about 84 °F."
+    },
+    {
+     "q": "Is copper safe for kuhli loaches?",
+     "a": "Not at full strength."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "slug": "kuhli-loach-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Fuzzy Growth: Fungus on Scrapes, Columnaris",
+ "meta_description": "White fuzz on a kuhli usually grows on a scrape from gravel or a trap. Columnaris looks similar and spreads fast. Gentle treatment for sensitive loaches.",
+ "intro": "White or grey growth on a kuhli loach nearly always begins on damaged skin. Kuhlis scrape their bellies and heads on rough substrate, get caught in intakes and pinched under décor, and every scrape is a place where fungus or bacteria can settle. Fungus is fluffy and slow; columnaris is flatter and faster.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fungus or columnaris?"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fungus:** soft, cotton-wool tufts on a wound, growing over several days.",
+    "**Columnaris:** flat, greyish-white patches, often around the mouth or along the back, spreading within a day.",
+    "**Both** start where the skin is damaged and need clean water and treatment in a hospital tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment for sensitive loaches"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the fish** to a hospital tank with a sponge filter, a pipe and a lid.",
+    "**Use an antifungal at half dose** for fluffy fungus.",
+    "**Use an antibacterial at half dose** for columnaris, and keep the temperature at about **77 °F (25 °C)** rather than higher.",
+    "**Remove carbon** and keep aeration strong.",
+    "**Change a little water daily** during treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Many fungus treatments contain dyes such as malachite green or methylene blue. Kuhlis tolerate these poorly; use half doses and watch the fish closely."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fix the cause"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Switch to fine sand if the fish are on gravel.",
+    "Cover filter intakes with sponge.",
+    "Smooth décor with no tight traps.",
+    "Catch fish with a container, not a net."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Salt"
+  },
+  {
+   "type": "p",
+   "text": "Salt is often used against fungus in other fish, but kuhlis are sensitive. If you use it at all, keep it very light and short, no more than about 1 g/L, and stop if the fish seem stressed."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "Fungus on a small scrape usually clears within a week of treatment, and the skin heals over the following one to two weeks. Columnaris needs faster action, since small fish can die within a day or two, but responds well when caught early. Keep a recovering kuhli in the hospital tank until it is eating well again, and make sure the main tank's substrate and intakes are fixed before it goes back."
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white fuzz on my kuhli?",
+     "a": "Fungus or columnaris on a scrape."
+    },
+    {
+     "q": "How do I treat fungus on kuhlis?",
+     "a": "Half-dose antifungal in a hospital tank."
+    },
+    {
+     "q": "Can kuhlis handle salt?",
+     "a": "Only very light doses, if at all."
+    },
+    {
+     "q": "Why do kuhlis get fungus?",
+     "a": "Scrapes from gravel or traps let it in."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "Kuhli loach tank size calculator",
+     "url": "/calculators/kuhli-loach-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

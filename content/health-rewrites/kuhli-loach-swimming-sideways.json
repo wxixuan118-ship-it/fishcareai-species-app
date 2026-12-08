@@ -1,0 +1,133 @@
+{
+ "slug": "kuhli-loach-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach on Its Side: Normal Resting or a Problem?",
+ "meta_description": "Kuhli loaches often lie on their sides or even upside down when resting, which looks alarming but is normal. When sideways swimming does mean trouble.",
+ "intro": "Many new kuhli owners panic the first time they see one lying on its side in a cave, or upside down under a leaf, perfectly still. It looks like a dead fish. It is usually a resting one. Kuhlis rest in odd positions, wedged into gaps, twisted into curves or flat on their sides, and wake up the moment food arrives.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal positions"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**On its side in a cave or under wood.**",
+    "**Upside down against the underside of a leaf or rock.**",
+    "**Piled with other kuhlis** in a tangle.",
+    "**Half buried** in sand with only the head showing."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sideways swimming that is a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rolls over while trying to swim",
+     "Weakness or swim bladder problem"
+    ],
+    [
+     "On its side out in the open, not reacting",
+     "Serious illness"
+    ],
+    [
+     "After a medicine dose",
+     "Medicine reaction"
+    ],
+    [
+     "Fast gills, near the surface",
+     "Low oxygen or ammonia"
+    ],
+    [
+     "Red patches on belly or barbels",
+     "Bacterial infection"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quick check"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Tap gently near it** or drop a bloodworm close by. A resting kuhli wakes and moves normally.",
+    "**Watch its gills.** Slow and steady is rest; fast is trouble.",
+    "**Check it again after lights out.** It should be foraging.",
+    "**Test the water** if it stays on its side in the open."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is ill"
+  },
+  {
+   "type": "p",
+   "text": "Move the fish to a calm hospital tank with a sponge filter and a pipe to hide in. Keep the water clean and at **77–80 °F**. If there are red patches, use a broad-spectrum antibacterial at half dose, as the website's pages advise for scaleless loaches. Remove carbon before dosing and watch the fish closely after each dose."
+  },
+  {
+   "type": "h2",
+   "text": "Why kuhlis rest like this"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, kuhlis live among leaf litter and roots, wedged into tight spaces where they feel safe. Lying flat or twisted into a gap is simply how they sleep. A group that feels secure will rest this way openly in a tank with fine sand and plenty of cover."
+  },
+  {
+   "type": "h2",
+   "text": "Sideways kuhli FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my kuhli loach lying on its side?",
+     "a": "Usually resting. Kuhlis sleep in odd positions."
+    },
+    {
+     "q": "Do kuhli loaches play dead?",
+     "a": "They rest so still they look dead, but wake quickly."
+    },
+    {
+     "q": "When is a kuhli on its side sick?",
+     "a": "When it is in the open, not reacting, with fast gills."
+    },
+    {
+     "q": "How do I check if my kuhli is alive?",
+     "a": "Drop food nearby or watch its gills."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

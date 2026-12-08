@@ -1,0 +1,138 @@
+{
+ "slug": "kuhli-loach-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Not Eating: Night Feeding and Sinking Foods",
+ "meta_description": "Kuhlis feed at night on the bottom, so food eaten by day fish never reaches them. How to feed them properly, and when refusing food means illness.",
+ "intro": "Many kuhlis that seem not to eat simply never get the chance. They are nocturnal, shy and feed on the bottom, so if food goes in during the day, faster fish eat it before the loaches come out. The website's kuhli pages advise feeding after lights-out or at dusk, especially with new fish that will not compete until well settled.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why kuhlis miss out"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What to change"
+   ],
+   "rows": [
+    [
+     "Fed in daylight",
+     "Feed after lights out"
+    ],
+    [
+     "Floating flake only",
+     "Sinking pellets or wafers"
+    ],
+    [
+     "Corydoras or other bottom fish",
+     "Feed in several places"
+    ],
+    [
+     "New, wild-caught fish",
+     "Live or frozen bloodworms to start"
+    ],
+    [
+     "Single kuhli or a pair",
+     "Too stressed to come out; keep six or more"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Foods kuhlis take"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Sinking pellets or small wafers** as a staple.",
+    "**Frozen or live bloodworms, brine shrimp and daphnia,** which the website's pages list.",
+    "**Small pest snails,** which they hunt.",
+    "**Tiny live foods** such as blackworms for a fish that is reluctant."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is illness"
+  },
+  {
+   "type": "p",
+   "text": "If kuhlis are offered food at night in a calm tank and still ignore it, look for other signs. A hollow belly with stringy droppings suggests internal parasites, common in wild-caught kuhlis. Red patches on the belly or barbels suggest a bacterial infection, often after abrasion from gravel. White spots mean ich."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Feed after lights out** with sinking food spread in a few spots.",
+    "**Check by torchlight** whether they come to it.",
+    "**Test the water** and the temperature.",
+    "**Look over any fish that stays away** for spots, red skin or a thin belly.",
+    "**Treat for parasites** with medicated food if they eat but stay thin."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Settling in"
+  },
+  {
+   "type": "p",
+   "text": "Newly bought kuhlis can take a week or more to feed confidently. Keep the lights dim, provide caves and sand, and offer bloodworms at night."
+  },
+  {
+   "type": "p",
+   "text": "Leaving the room light on low for a few minutes after the tank light goes off gives you a chance to watch them find the food without startling them."
+  },
+  {
+   "type": "h2",
+   "text": "Not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my kuhli loaches eat?",
+     "a": "Often they never reach the food; feed at night."
+    },
+    {
+     "q": "What do kuhli loaches eat?",
+     "a": "Sinking pellets, wafers and frozen or live foods."
+    },
+    {
+     "q": "When should I feed kuhli loaches?",
+     "a": "After lights out or at dusk."
+    },
+    {
+     "q": "Do kuhlis eat snails?",
+     "a": "Yes, small pest snails."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "slug": "kuhli-loach-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Torn Fins: Intakes, Nets and Nippy Fish",
+ "meta_description": "Torn fins on a kuhli usually come from being trapped in a filter intake, caught in a net or nipped. How to find the cause and help the fins heal.",
+ "intro": "Kuhlis are not fin-nippers and do not fight, so torn fins on a kuhli come from outside the group. Their habit of squeezing into every gap is the most common reason: filter intakes, gaps behind décor and the space under a heater all catch them. Nets and nippy tank mates account for most of the rest.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Likely causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Torn tail, kuhli found in or near the filter",
+     "Filter intake"
+    ],
+    [
+     "Damage after moving fish",
+     "Net, with the eye spine caught in mesh"
+    ],
+    [
+     "Bites taken from fins",
+     "Nippy tank mates such as barbs"
+    ],
+    [
+     "Splits after rearranging décor",
+     "Trapped under rock or wood"
+    ],
+    [
+     "Ragged, white edges",
+     "Fin rot, not a tear"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Filter intakes"
+  },
+  {
+   "type": "p",
+   "text": "The website's kuhli pages warn that loaches investigate, and can get stuck in, any gap that fits their body, and advise covering filter intakes with a sponge pre-filter. A kuhli pulled against an intake can lose part of its tail or suffer worse. A sponge over every intake is cheap and solves it."
+  },
+  {
+   "type": "h2",
+   "text": "Helping torn fins heal"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fix the cause first.**",
+    "**Keep the water clean:** nitrate under **20 ppm**, ammonia and nitrite at 0.",
+    "**Keep the temperature steady** at about **77–80 °F**.",
+    "**Watch the edges:** clean tears heal; white, ragged edges point to [fin rot](/fish-health/kuhli-loach-fin-rot).",
+    "**Feed well** at night with bloodworms and sinking pellets."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Catching kuhlis safely"
+  },
+  {
+   "type": "p",
+   "text": "A kuhli has a small spine beneath each eye that it raises when threatened. In a net, that spine catches the mesh, and the fish tears its fins and skin trying to escape. Lift a piece of pipe with kuhlis inside, or guide them into a clear container instead."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Good companions are small, peaceful fish: tetras, rasboras, peaceful gouramis, and corydoras with enough floor space. Avoid barbs and other nippers."
+  },
+  {
+   "type": "p",
+   "text": "Count your kuhlis after any maintenance. A missing fish is often trapped somewhere, and finding it quickly can save its fins and its life."
+  },
+  {
+   "type": "h2",
+   "text": "Torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my kuhli's fins torn?",
+     "a": "Usually a filter intake, a net or a nippy tank mate."
+    },
+    {
+     "q": "Do kuhlis get stuck in filters?",
+     "a": "Yes. Cover intakes with sponge."
+    },
+    {
+     "q": "Why shouldn't I net a kuhli?",
+     "a": "Its eye spine catches in the mesh."
+    },
+    {
+     "q": "How long do kuhli fins take to heal?",
+     "a": "Usually two to four weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Kuhli loach tank size calculator",
+     "url": "/calculators/kuhli-loach-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

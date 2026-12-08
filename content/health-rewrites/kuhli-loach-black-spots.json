@@ -1,0 +1,138 @@
+{
+ "slug": "kuhli-loach-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Black Spots: Saddles, Species and Water Burns",
+ "meta_description": "A kuhli's dark bands vary between fish and species and change with mood. How to tell normal saddles from ammonia burns, bruising or black spot disease.",
+ "intro": "Every kuhli loach is patterned with dark chocolate saddles over a salmon-orange to yellow body, and no two fish are quite alike. The website's kuhli profile explains that many fish sold as kuhlis are actually close relatives, especially the half-banded loach, whose bands taper or split before reaching the belly. So irregular dark markings on a kuhli are usually just its pattern.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal dark markings"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Bands that stop short of the belly",
+     "Half-banded loach, Pangio semicincta"
+    ],
+    [
+     "Bands that split or join",
+     "Normal individual variation"
+    ],
+    [
+     "Bands darker at night, paler by day",
+     "Mood and light"
+    ],
+    [
+     "An all-dark brown loach in the group",
+     "A related \"black kuhli\" species"
+    ],
+    [
+     "Small dark dots between bands",
+     "Normal in many fish"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dark marks that are a problem"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia burns:** smudged, dark patches, often on the belly or head after a water problem.",
+    "**Bruising** from being trapped under décor or in an intake.",
+    "**Black spot disease:** tiny raised pepper-grain dots from a fluke larva; uncommon in tanks.",
+    "**Darkening with red edges:** a wound becoming infected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with other kuhlis** in the group.",
+    "**Test ammonia, nitrite and nitrate** if marks appeared suddenly.",
+    "**Look for raised dots** with a torch.",
+    "**Change 25% of the water** if anything is off.",
+    "**Treat black spot disease** with praziquantel, which loaches generally tolerate, only if dots are confirmed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mixed groups"
+  },
+  {
+   "type": "p",
+   "text": "Because different Pangio species are often sold together under one name, a group of kuhlis can vary a lot: some with full bands, some half-banded, some nearly solid. The website's pages note that their care is virtually identical, so a mixed group is not a problem."
+  },
+  {
+   "type": "h2",
+   "text": "Burns and sand"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia burns heal as the water improves, leaving dark patches that fade over two to three weeks. Kuhlis rest buried in the substrate, so pockets of waste in sand can burn their bellies. Stir the sand surface lightly during water changes and avoid overfeeding."
+  },
+  {
+   "type": "h2",
+   "text": "Black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my kuhlis have different patterns?",
+     "a": "Several related species are sold as kuhlis."
+    },
+    {
+     "q": "What is a half-banded kuhli?",
+     "a": "Pangio semicincta, whose bands stop before the belly."
+    },
+    {
+     "q": "Can ammonia cause dark patches on kuhlis?",
+     "a": "Yes. Burns heal dark and fade."
+    },
+    {
+     "q": "Is a black kuhli loach the same species?",
+     "a": "A related species with the same care."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

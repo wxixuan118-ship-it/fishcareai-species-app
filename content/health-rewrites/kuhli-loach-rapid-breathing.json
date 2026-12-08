@@ -1,0 +1,147 @@
+{
+ "slug": "kuhli-loach-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Breathing Fast: Gills, Sand and Medicine",
+ "meta_description": "Kuhlis sift sand through their gills, so dirty or sharp substrate irritates them. Fast breathing also means low oxygen, ammonia, parasites or medicine.",
+ "intro": "Kuhli loaches feed by taking mouthfuls of sand and sifting it through their gills to pick out tiny food. That makes their gills unusually exposed to whatever is in the substrate. Fast breathing in a resting kuhli, visible as rapid pulsing just behind the head, often points to something in the sand or the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several fish, after overfeeding",
+     "Ammonia from food rotting in the sand"
+    ],
+    [
+     "On coarse or sharp substrate",
+     "Gill irritation from sifting"
+    ],
+    [
+     "After a medicine dose",
+     "Medicine reaction"
+    ],
+    [
+     "Flicking against sand",
+     "Gill flukes or ich"
+    ],
+    [
+     "Warm, still water",
+     "Low oxygen"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Checks"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch a resting fish** for a minute and compare with others.",
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Check the temperature:** **75–82 °F**.",
+    "**Look at the substrate:** fine, rounded sand is right; gravel or sharp sand is not.",
+    "**Think back** to any recent medicine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia:** 50% water change, siphon the sand surface, feed less.",
+    "**Low oxygen:** add surface movement or an air stone.",
+    "**Medicine:** large water change and fresh carbon.",
+    "**Flukes:** praziquantel at the label dose.",
+    "**Ich:** heat slowly to about 84 °F with a half-dose, loach-safe medicine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Substrate"
+  },
+  {
+   "type": "p",
+   "text": "The website's kuhli pages call fine sand mandatory, partly because these loaches constantly sift particles through their gills. Fine, rounded aquarium sand rinsed well before use is ideal. Dusty or sharp sand irritates the gills."
+  },
+  {
+   "type": "h2",
+   "text": "Medicine reactions"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis are among the most medicine-sensitive fish in a community tank. Fast breathing that starts within hours of a dose is a reaction, not the disease getting worse. Change half the water, add fresh carbon and, if treatment is still needed, restart at a lower dose with strong aeration. The website's pages advise starting at half the recommended dose for kuhlis and avoiding full-strength copper and dyes."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia in the sand"
+  },
+  {
+   "type": "p",
+   "text": "Uneaten food that sinks into the sand rots where kuhlis feed and rest. Even when a test of the open water reads zero, pockets in the substrate can release ammonia right at gill level. Feed only what the group eats overnight and siphon the sand surface at each water change."
+  },
+  {
+   "type": "h2",
+   "text": "Rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my kuhli breathing fast?",
+     "a": "Ammonia, low oxygen, parasites, medicine or bad substrate."
+    },
+    {
+     "q": "Do kuhlis breathe through sand?",
+     "a": "They sift sand through their gills while feeding."
+    },
+    {
+     "q": "What sand is best for kuhlis?",
+     "a": "Fine, rounded, well-rinsed sand."
+    },
+    {
+     "q": "Can medicine make kuhlis breathe fast?",
+     "a": "Yes. Change the water if it does."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

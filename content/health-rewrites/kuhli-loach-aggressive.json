@@ -1,0 +1,132 @@
+{
+ "slug": "kuhli-loach-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Kuhli Loach? Feeding Scrums and Shrimp Snacks",
+ "meta_description": "Kuhli loaches are not aggressive. Tangled feeding scrums, nosing other fish and eating baby shrimp are normal. What to check if fish are actually hurt.",
+ "intro": "Kuhli loaches have no aggression to speak of. What sometimes looks like fighting is a feeding scrum: half a dozen eel-like fish piling onto a pellet, wriggling over each other, and pushing a corydoras aside in the process. They also poke into every gap, which can look like harassment. Real damage to other fish almost always has another cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you might be seeing"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Loaches tangled together over food",
+     "Normal group feeding"
+    ],
+    [
+     "Kuhlis piled together in one cave",
+     "Normal resting in a group"
+    ],
+    [
+     "Nosing along other fish or the glass",
+     "Searching for food with their barbels"
+    ],
+    [
+     "Baby shrimp disappearing",
+     "Kuhlis eat shrimplets they find while foraging"
+    ],
+    [
+     "Snails disappearing",
+     "Kuhlis hunt small pest snails"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Shrimp and snails"
+  },
+  {
+   "type": "p",
+   "text": "The website's kuhli pages note that kuhlis will eat shrimplets they come across while foraging, and that they hunt pest snails. Adult cherry shrimp are usually safe in a well-planted tank with moss and cover, but a shrimp breeding colony will lose some young. If shrimp numbers matter to you, keep them apart."
+  },
+  {
+   "type": "h2",
+   "text": "If fish are actually injured"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Torn fins or bites:** look at other tank mates; kuhlis have tiny mouths and do not bite fins.",
+    "**Scrapes on the kuhlis themselves:** sharp gravel or rough décor, not fighting.",
+    "**A kuhli stuck in a gap or intake:** they squeeze into any space that fits their body."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates that cause trouble"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis do not compete well. The website's pages warn against cichlids and other aggressive or territorial fish: a stressed kuhli simply disappears into hiding for weeks. Corydoras are good companions if there is enough floor space for both to forage."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping the peace"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Keep six or more** kuhlis, so they feel safe and spread out.",
+    "**Feed in several spots** after lights out.",
+    "**Give plenty of floor space:** the website's calculator suggests a 20 gallon long for six and recommends 29 gallons.",
+    "**Choose small, peaceful tank mates.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive kuhli FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are kuhli loaches aggressive?",
+     "a": "No. They are peaceful scavengers."
+    },
+    {
+     "q": "Do kuhli loaches eat shrimp?",
+     "a": "They may eat shrimplets; adult shrimp are usually safe."
+    },
+    {
+     "q": "Why are my kuhlis piled up together?",
+     "a": "They rest in groups; it is normal."
+    },
+    {
+     "q": "Can kuhlis live with corydoras?",
+     "a": "Yes, with enough floor space."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Kuhli loach tank size calculator",
+     "url": "/calculators/kuhli-loach-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

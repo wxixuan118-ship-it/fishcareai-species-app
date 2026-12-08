@@ -1,0 +1,140 @@
+{
+ "slug": "kuhli-loach-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Red Belly or Barbels: Abrasion and Infection",
+ "meta_description": "Redness on a kuhli's belly, head or barbels usually starts with scrapes from gravel and turns into infection. How to treat it at loach-safe doses.",
+ "intro": "Because kuhlis spend their lives pressed against the substrate, redness on the belly, chin or barbels is one of their most common health problems. The website's kuhli pages list skin and barbel abrasion from sharp gravel, followed by bacterial infection, among the main issues. Red streaks can also mean ammonia, especially near the sand where waste collects.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where is the red?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Location",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Belly and chin, kept on gravel",
+     "Abrasion, often infected"
+    ],
+    [
+     "Barbels red or worn down",
+     "Sharp substrate"
+    ],
+    [
+     "Fins and gills of several fish",
+     "Ammonia or nitrite"
+    ],
+    [
+     "Red patches with lethargy",
+     "Bacterial infection"
+    ],
+    [
+     "Red stripe along one side",
+     "Injury from an intake or décor"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite;** change 50% of the water if either reads above zero.",
+    "**Move affected fish** to a hospital tank with a bare bottom or fine sand and a pipe to hide in.",
+    "**Use a broad-spectrum antibacterial at reduced dose,** as the website's pages advise for kuhlis.",
+    "**Keep aeration strong** and the temperature at **77–80 °F**.",
+    "**Fix the substrate** in the main tank before returning them."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Waste collects in sand and gravel where kuhlis rest. Stir the top of the sand lightly during water changes and remove uneaten food the next morning."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Barbels"
+  },
+  {
+   "type": "p",
+   "text": "A kuhli's barbels are its main tool for finding food. Worn or red barbels make it harder to eat, so watch that an affected fish still feeds. Barbels regrow slowly once the cause is gone."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Fine sand, weekly water changes, feeding only what is eaten overnight and covered filter intakes prevent most red skin in kuhlis."
+  },
+  {
+   "type": "h2",
+   "text": "Gravel to sand"
+  },
+  {
+   "type": "p",
+   "text": "Changing substrate in an established tank is a big job, but for kuhlis it is worth it. Many keepers lay a sand area in one part of the tank first, which the loaches adopt at once, then replace the rest over several water changes. Rinse new sand well and choose a fine, rounded grade rather than sharp blasting sand."
+  },
+  {
+   "type": "h2",
+   "text": "Red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my kuhli have a red belly?",
+     "a": "Usually abrasion from gravel, sometimes infected."
+    },
+    {
+     "q": "Can kuhli barbels heal?",
+     "a": "Yes, slowly, once on sand."
+    },
+    {
+     "q": "What antibiotic dose for kuhlis?",
+     "a": "Reduced, often half the label dose."
+    },
+    {
+     "q": "Can ammonia build up in sand?",
+     "a": "Yes, where waste collects; stir it lightly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

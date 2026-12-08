@@ -46,6 +46,7 @@ SPECIES_NAMES = {
     'honey-gourami': ['honey gouramis', 'honey gourami', 'gouramis', 'gourami'],
     'bristlenose-pleco': ['bristlenose plecos', 'bristlenose pleco', 'bristlenoses', 'bristlenose', 'plecos', 'pleco'],
     'harlequin-rasbora': ['harlequin rasboras', 'harlequin rasbora', 'harlequins', 'harlequin', 'rasboras', 'rasbora'],
+    'kuhli-loach': ['kuhli loaches', 'kuhli loach', 'kuhlis', 'kuhli', 'loaches', 'loach'],
 }
 
 

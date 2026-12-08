@@ -1,0 +1,133 @@
+{
+ "slug": "kuhli-loach-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Floating or at the Surface: What It Means",
+ "meta_description": "Kuhlis are bottom-dwellers, so one hanging near the surface or floating is a warning. Low oxygen, poor water and swallowed air are the usual causes.",
+ "intro": "A kuhli loach belongs on the bottom, in the sand, under leaves and in caves. A quick wriggle up the glass in the evening is normal, but a kuhli that hangs near the surface, floats with its body limp, or keeps rising when it tries to dive is in trouble. Treat it as a warning about the water first.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several kuhlis near the surface, fast gills",
+     "Low oxygen"
+    ],
+    [
+     "After a water problem or overfeeding",
+     "Ammonia or nitrite"
+    ],
+    [
+     "One fish floating, belly swollen",
+     "Swallowed air or gut problem"
+    ],
+    [
+     "Floating limp, not responding",
+     "Severe illness or dying fish"
+    ],
+    [
+     "After a medicine dose",
+     "Medicine reaction"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oxygen"
+  },
+  {
+   "type": "p",
+   "text": "The website's kuhli profile describes them as needing high dissolved oxygen. Warm water, a still surface and a heavily planted tank at night all lower it. Bottom-dwellers suffer first because oxygen is lowest near the substrate in poorly circulated tanks. Add an air stone or point the filter outlet to ripple the surface."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add surface movement now.**",
+    "**Test ammonia and nitrite;** change 50% of the water if either is above zero.",
+    "**Check the temperature** is not above about **82 °F**.",
+    "**Remove any recent medicine** with water changes and carbon.",
+    "**Move a floating fish with a swollen belly** to a calm hospital tank and fast it for two days."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swallowed air"
+  },
+  {
+   "type": "p",
+   "text": "Some kuhlis gulp at the surface when they are short of oxygen, and swallowed air can leave them floating for a while. Once oxygen is restored, most settle back to the bottom within hours."
+  },
+  {
+   "type": "h2",
+   "text": "Hospital tank"
+  },
+  {
+   "type": "p",
+   "text": "A small tank with fine sand or a bare bottom, a sponge filter, a piece of pipe to hide in and a lid works well for a sick kuhli. Keep the water shallow if the fish is weak."
+  },
+  {
+   "type": "h2",
+   "text": "Floating kuhli FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my kuhli loach at the top of the tank?",
+     "a": "Usually low oxygen or poor water."
+    },
+    {
+     "q": "Do kuhli loaches need an air stone?",
+     "a": "They need well-oxygenated water; an air stone helps."
+    },
+    {
+     "q": "Is it normal for kuhlis to swim up the glass?",
+     "a": "Briefly in the evening, yes."
+    },
+    {
+     "q": "Can medicine make a kuhli float?",
+     "a": "Yes. They are sensitive to many treatments."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "slug": "kuhli-loach-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Missing Scales? Scrapes on Scaleless Skin",
+ "meta_description": "Kuhlis have tiny embedded scales and a scaleless head, so damage shows as scrapes rather than missing scales. Gravel, intakes and nets are the usual causes.",
+ "intro": "Kuhli loaches look scaleless. Their bodies are covered in tiny, deeply embedded scales, and their heads have none at all. So owners searching for \"missing scales\" have usually seen scraped, pale or raw-looking skin. In kuhlis that almost always traces back to the substrate, a filter intake, décor or a net.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you might be seeing"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Pale, rough patches on the belly",
+     "Abrasion from gravel"
+    ],
+    [
+     "Worn or shortened barbels",
+     "Sharp substrate"
+    ],
+    [
+     "Raw stripe along the side",
+     "Trapped in an intake or under décor"
+    ],
+    [
+     "Scrapes after moving fish",
+     "Net damage, spine caught in mesh"
+    ],
+    [
+     "White fuzz on a scrape",
+     "Fungus starting"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sand, not gravel"
+  },
+  {
+   "type": "p",
+   "text": "The website's kuhli pages are clear that fine sand is not optional. Kuhlis burrow constantly, and sharp gravel damages their scaleless undersides and sensitive barbels. Scrapes then become infected. If your kuhlis are on gravel, moving them to sand is the single most important fix."
+  },
+  {
+   "type": "h2",
+   "text": "Caring for scrapes"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove the cause:** sand, smooth décor, sponge on intakes.",
+    "**Keep the water very clean,** nitrate under **20 ppm**.",
+    "**Watch for redness or fuzz** over the next week.",
+    "**Treat infection** with a half-dose antibacterial if redness spreads.",
+    "**Avoid salt at high doses;** kuhlis are sensitive."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Catching kuhlis"
+  },
+  {
+   "type": "p",
+   "text": "A kuhli's small spine beneath each eye catches in net mesh, and a struggling fish tears its skin. Guide kuhlis into a clear container or a length of pipe instead. Lifting a pipe out with a kuhli inside is one of the easiest ways to move them."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Skin scrapes heal in one to three weeks in clean water. Worn barbels regrow slowly once the fish is on sand, often over several weeks."
+  },
+  {
+   "type": "p",
+   "text": "Check the tank for the cause even after the scrapes heal: a new kuhli added to the same setup will be hurt in the same way."
+  },
+  {
+   "type": "h2",
+   "text": "Missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do kuhli loaches have scales?",
+     "a": "Tiny embedded ones on the body; none on the head."
+    },
+    {
+     "q": "Why is my kuhli's belly scraped?",
+     "a": "Usually sharp gravel."
+    },
+    {
+     "q": "Do kuhli barbels grow back?",
+     "a": "Yes, slowly, on sand."
+    },
+    {
+     "q": "How do I catch a kuhli safely?",
+     "a": "With a container or a piece of pipe, not a net."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Kuhli loach tank size calculator",
+     "url": "/calculators/kuhli-loach-tank-size/"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

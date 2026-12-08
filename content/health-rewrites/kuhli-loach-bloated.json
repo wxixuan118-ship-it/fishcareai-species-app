@@ -1,0 +1,108 @@
+{
+ "slug": "kuhli-loach-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Kuhli Loach: Eggs, Overfeeding or Dropsy?",
+ "meta_description": "A plump kuhli may be a female full of eggs. Overfeeding and constipation also swell the belly; raised scales or a stiff, swollen body point to dropsy.",
+ "intro": "The website's kuhli pages note that females become visibly plumper with eggs. In a slim, eel-like fish, that swelling can look dramatic, and the eggs sometimes show as a greenish tint through the belly. A female carrying eggs eats and behaves normally. Swelling that comes with lethargy, a stiff body or loss of appetite is different.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sorting out the swelling"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Round but busy:** a female carrying eggs, especially if a greenish tint shows. Leave her be.",
+    "**The whole group round the morning after feeding:** too much food. Cut back.",
+    "**One loach swollen and passing little:** constipation. Fast it, then offer daphnia.",
+    "**Swollen, rigid and slow:** fluid building up, or dropsy. Hospital tank and treatment.",
+    "**A lump on one side only:** something internal; watch it and consult a vet if it grows."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Breeding in the tank"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis rarely breed in home aquariums. In the wild, spawning follows seasonal rains and changing water levels. A female may fill with eggs and then reabsorb them or scatter them unnoticed. If she stays active and eating, no action is needed."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "Hold back food for a couple of days with the tank at about **78–80 °F**, then restart with a little frozen daphnia, which helps the gut move. Bloodworm is rich and easy to overdo; mix it with sinking pellets and brine shrimp rather than feeding it every night."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "Dropsy in kuhlis is harder to spot than in scaled fish because there are no large scales to lift like a pinecone. Look instead for a swollen, rigid body and skin that looks stretched. Move the fish to a hospital tank, add Epsom salt at about **1 tablespoon per 5 gallons**, and use a broad-spectrum antibacterial at half dose. Act early; advanced dropsy rarely recovers."
+  },
+  {
+   "type": "h2",
+   "text": "How much to feed"
+  },
+  {
+   "type": "p",
+   "text": "Feed a group of kuhlis a small amount of sinking food after lights out, enough that it is gone by morning. Remove leftovers, which rot in the sand where they rest."
+  },
+  {
+   "type": "p",
+   "text": "If you are unsure whether a plump kuhli is a female with eggs or a sick fish, watch it for a few days. A female stays active and eats; a sick fish becomes slower, stiffer and more swollen."
+  },
+  {
+   "type": "h2",
+   "text": "Bloated kuhli FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my kuhli loach fat?",
+     "a": "Often a female with eggs."
+    },
+    {
+     "q": "Can kuhli loaches breed in a tank?",
+     "a": "Rarely; spawning is mostly accidental."
+    },
+    {
+     "q": "What does dropsy look like in kuhlis?",
+     "a": "A swollen, stiff body with stretched skin."
+    },
+    {
+     "q": "Can daphnia help a constipated kuhli?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

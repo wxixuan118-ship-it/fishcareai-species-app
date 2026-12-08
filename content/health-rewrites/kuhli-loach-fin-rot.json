@@ -1,0 +1,145 @@
+{
+ "slug": "kuhli-loach-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Fin Rot: Small Fins, Big Sensitivity",
+ "meta_description": "Fin rot in kuhlis shows on the short tail and back-set dorsal fin. It follows poor water or injury. How to treat it at half dose without harming the fish.",
+ "intro": "Kuhli loaches have small, rounded fins: a short tail, a dorsal fin set far back along the body, and tiny pectoral and pelvic fins. Fin rot on such small fins is easy to miss until a good part of the tail has gone. A torch after lights out, when the loaches are out foraging, is the best way to check.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Signs of fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "The tail looks shorter, ragged or uneven.",
+    "Fin edges are milky or white.",
+    "Red at the base of the tail or dorsal fin.",
+    "In advanced cases, the rot reaches the body, which in a slender kuhli is close to the fin base."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "What to change"
+   ],
+   "rows": [
+    [
+     "Waste collecting in the sand",
+     "Stir sand lightly during water changes"
+    ],
+    [
+     "Nitrate above 20 ppm",
+     "Weekly 20–25% water changes"
+    ],
+    [
+     "Fins damaged in intakes or by nets",
+     "Sponge on intakes; catch with a container"
+    ],
+    [
+     "Nipping tank mates",
+     "Rehome nippers"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Change 25–30% of the water** and keep up weekly changes.",
+    "**Move affected fish** to a hospital tank with a pipe to hide in.",
+    "**Use a broad-spectrum antibacterial at half dose,** as the website's kuhli pages advise.",
+    "**Remove carbon** before dosing, and keep aeration strong.",
+    "**Watch the fish** after each dose; heavy breathing means a water change."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Avoid treating kuhlis with full-strength copper or dye-based remedies. Their scaleless heads and thin mucus coat make them sensitive."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Kuhli fins regrow within a few weeks once the rot stops. Because the fins are small, regrowth is quick to complete, though the tail may stay slightly uneven."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Fin rot in kuhlis usually starts in the substrate. Fine sand, gentle stirring of the top layer, removing uneaten food the next morning and weekly water changes keep the bottom clean where the loaches spend their lives."
+  },
+  {
+   "type": "p",
+   "text": "Check the whole group when you find one fish with fin rot. If several are affected, the substrate and water are the cause, and fixing them matters more than medicine."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I spot fin rot in a kuhli?",
+     "a": "Check the tail and dorsal fin by torchlight at night."
+    },
+    {
+     "q": "Can I use antibiotics on kuhlis?",
+     "a": "Yes, at half dose with strong aeration."
+    },
+    {
+     "q": "Will kuhli fins grow back?",
+     "a": "Yes, usually within a few weeks."
+    },
+    {
+     "q": "What causes fin rot in loaches?",
+     "a": "Mostly dirty substrate and poor water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

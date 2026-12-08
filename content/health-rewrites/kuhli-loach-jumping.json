@@ -1,0 +1,137 @@
+{
+ "slug": "kuhli-loach-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Escaping the Tank: Lids, Gaps and Intakes",
+ "meta_description": "Kuhli loaches are escape artists. They slip through lid gaps and into filter intakes and turn up dried out on the floor. How to make the tank kuhli-proof.",
+ "intro": "Ask any kuhli keeper about escapes and you will hear stories. These slender, eel-like loaches find gaps that look far too small, climb up wet filter tubes and squeeze through cable cut-outs. The website's kuhli pages call them accomplished escape artists and insist on a tight-fitting lid. Most losses are found on the floor behind the tank or inside the filter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where kuhlis get out"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Escape route",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Gaps around heater cables and filter pipes",
+     "Cover with mesh or sponge"
+    ],
+    [
+     "Back strip of a lid",
+     "Seal with a strip of plastic or mesh"
+    ],
+    [
+     "Hang-on-back filter",
+     "Sponge over the intake; check the box"
+    ],
+    [
+     "Filter intake",
+     "Sponge pre-filter"
+    ],
+    [
+     "Open top during maintenance",
+     "Watch the loaches, close up promptly"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Filter intakes"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis investigate every opening that fits their body, and filter intakes are a common trap. The website's pages advise covering intakes with a sponge pre-filter. Kuhlis found inside a canister or hang-on-back filter are sometimes still alive; check the filter if a loach goes missing."
+  },
+  {
+   "type": "h2",
+   "text": "If you find one out of the tank"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Put it back straight away,** even if it looks dry and stiff; kuhlis sometimes recover.",
+    "**Keep the lights off** for the day.",
+    "**Watch for fungus or red patches** on dried skin over the next week.",
+    "**Find the escape route** before the next one goes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why they try to leave"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Natural exploring at night.",
+    "Poor water: ammonia, nitrite or low oxygen.",
+    "Too few hiding places.",
+    "A group too small to feel secure."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Counting your kuhlis"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis spend much of the day buried in sand or wedged in caves, so a missing fish is easy to overlook. Count them at feeding time after lights out a few times a week. If one is missing for several days, check the filter, behind the tank and under décor."
+  },
+  {
+   "type": "p",
+   "text": "A kuhli that escaped once will try the same route again, and so will the others. Fix the gap the same day."
+  },
+  {
+   "type": "h2",
+   "text": "Escaping kuhli FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can kuhli loaches escape the tank?",
+     "a": "Yes. They are known escape artists."
+    },
+    {
+     "q": "Do kuhli loaches get stuck in filters?",
+     "a": "Yes. Cover intakes with a sponge."
+    },
+    {
+     "q": "Can a dried-out kuhli survive?",
+     "a": "Sometimes. Put it back straight away."
+    },
+    {
+     "q": "How do I find a missing kuhli?",
+     "a": "Check the filter, sand and caves after lights out."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Kuhli loach tank size calculator",
+     "url": "/calculators/kuhli-loach-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

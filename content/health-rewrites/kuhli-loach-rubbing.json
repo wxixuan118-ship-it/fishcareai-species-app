@@ -1,0 +1,141 @@
+{
+ "slug": "kuhli-loach-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Kuhli Loach Rubbing on Sand: Burrowing or Flashing?",
+ "meta_description": "Kuhlis spend their lives pushing through sand, so contact with the substrate is normal. Quick sideways flicks are flashing: itching from parasites or water.",
+ "intro": "Watching a kuhli loach, you will see it nosing into sand, pushing under leaves and threading through gaps all night. All of that is foraging and burrowing. Flashing looks different: a fast, deliberate flick where the fish throws its side against the sand or a stone and darts away, repeated over and over. That means its skin or gills itch.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Burrowing or flashing?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Burrowing (normal)",
+    "Flashing (itching)"
+   ],
+   "rows": [
+    [
+     "Slow, nose-first into sand",
+     "Sudden sideways flick"
+    ],
+    [
+     "Fish disappears under the sand",
+     "Fish bounces off and swims on"
+    ],
+    [
+     "At night, while feeding",
+     "Any time, repeatedly"
+    ],
+    [
+     "Calm breathing",
+     "Often fast breathing"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes of flashing"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ich:** very common in new, wild-caught kuhlis; white spots appear within days.",
+    "**Skin or gill flukes:** invisible, often with fast breathing.",
+    "**Ammonia, nitrite or high nitrate.**",
+    "**Sudden changes in pH or temperature.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and fix anything off.",
+    "**Watch for white spots** over the next two or three days.",
+    "**For ich,** raise the temperature slowly to about **84 °F (29 °C)** and use a loach-safe ich medicine at **half dose**.",
+    "**For flukes,** praziquantel at the label dose is generally tolerated.",
+    "**Keep aeration strong** during any treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Avoid full-strength copper and dyes such as malachite green with kuhlis. Their scaleless heads and thin mucus coat make them sensitive."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sand matters"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis should only ever be kept on fine sand. Sharp gravel scrapes their scaleless undersides and barbels as they burrow, and those scrapes can look like irritation or become infected. If your kuhlis are on gravel, switching to sand is the most useful change you can make."
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine"
+  },
+  {
+   "type": "p",
+   "text": "Because so many kuhlis are wild-caught, ich and flukes often arrive with them. Keep new kuhlis in a quarantine tank with fine sand or a bare bottom, a sponge filter, a piece of pipe and a lid for four weeks. Treat there at half dose if anything appears, so the main tank never needs dosing."
+  },
+  {
+   "type": "h2",
+   "text": "Rubbing kuhli FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my kuhli loach rubbing on the sand?",
+     "a": "Burrowing is normal; sudden flicks mean itching."
+    },
+    {
+     "q": "Do kuhli loaches need sand?",
+     "a": "Yes. Gravel injures them."
+    },
+    {
+     "q": "How do I treat ich with kuhlis?",
+     "a": "Heat slowly and use half-dose, loach-safe medicine."
+    },
+    {
+     "q": "Can kuhlis handle copper?",
+     "a": "Not at full strength."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}

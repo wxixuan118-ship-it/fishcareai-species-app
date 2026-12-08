@@ -1,0 +1,144 @@
+{
+ "slug": "kuhli-loach-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Kuhli Loach: Daytime Rest or Something Wrong?",
+ "meta_description": "Kuhlis rest buried or piled in caves all day, so stillness is normal. Lethargy means no foraging at night, fast breathing or lying in the open.",
+ "intro": "Kuhli loaches are nocturnal, and a settled group often spends the day buried in sand, tangled together in a cave or lying motionless under a leaf. That is how they are meant to live. Lethargy is when they stay still at night too, ignore food, or lie out in the open in a way they normally would not.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting or unwell?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Normal rest",
+    "Lethargic"
+   ],
+   "rows": [
+    [
+     "Hidden or buried in the day",
+     "Lying in the open, not hiding"
+    ],
+    [
+     "Out and foraging after dark",
+     "Still after dark"
+    ],
+    [
+     "Eats when food lands",
+     "Ignores food"
+    ],
+    [
+     "Gills move slowly",
+     "Gills move fast"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Cold:** below about **75 °F (24 °C)** kuhlis slow right down.",
+    "**Poor water:** ammonia, nitrite, or nitrate above **20 ppm**.",
+    "**Low oxygen:** kuhlis need well-oxygenated water.",
+    "**Medicine:** full doses of many treatments stress them.",
+    "**Hunger:** food eaten by day-active fish before kuhlis come out.",
+    "**Internal parasites,** common in wild-caught fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the heater:** kuhlis need **75–82 °F**.",
+    "**Test the water** and change 25–30% if anything is off.",
+    "**Add surface movement** for oxygen.",
+    "**Feed sinking food after lights out** and watch whether they come for it.",
+    "**Look for a hollow belly** or red patches on a fish that stays still."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Checking a hidden group"
+  },
+  {
+   "type": "p",
+   "text": "A dim torch an hour after lights out is the best way to see what kuhlis are really doing. A healthy group will be out sifting sand and searching the tank. If they stay buried even then, start with the water and the temperature."
+  },
+  {
+   "type": "h2",
+   "text": "Age"
+  },
+  {
+   "type": "p",
+   "text": "Kuhlis can live 10 years or more. Older fish may be slower but should still forage at night."
+  },
+  {
+   "type": "h2",
+   "text": "Wild-caught fish"
+  },
+  {
+   "type": "p",
+   "text": "Many kuhlis in shops are wild-caught or farmed in outdoor ponds, as the website's kuhli pages note. They can arrive carrying internal parasites that leave them listless and thin for weeks. A group that stays sluggish after the water is right, with fish that eat but do not fill out, may need treating with medicated food. Quarantining new kuhlis for four weeks catches most of these problems before they reach the main tank."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic kuhli FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my kuhli loach not moving?",
+     "a": "Probably resting; check whether it forages at night."
+    },
+    {
+     "q": "What temperature do kuhli loaches need?",
+     "a": "About 75–82 °F."
+    },
+    {
+     "q": "Why are my kuhlis always hiding?",
+     "a": "They are nocturnal and shy; keep six or more."
+    },
+    {
+     "q": "How long do kuhli loaches live?",
+     "a": "Often 10 years or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kuhli-loach"
+    }
+   ]
+  }
+ ]
+}
