@@ -1,0 +1,133 @@
+{
+ "slug": "harlequin-rasbora-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Spots on Fins: Reading the Clear Fins",
+ "meta_description": "Harlequin fins are clear with a red or orange tint, so spots stand out. White grains, gold dust, red flecks and white edges each point to a different cause.",
+ "intro": "A harlequin's fins are mostly clear, often with a reddish or orange tint near the body and along the dorsal and tail. That makes them an excellent early-warning panel. Most problems show on the fins before the body: parasites, bacterial damage and water burns all leave their own kind of mark.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the spots tell you"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White salt grains",
+     "Ich"
+    ],
+    [
+     "Fine gold or rust dust, seen with a torch",
+     "Velvet"
+    ],
+    [
+     "Red flecks or streaks",
+     "Ammonia, nitrite or bacterial infection"
+    ],
+    [
+     "Milky edges that recede",
+     "Fin rot"
+    ],
+    [
+     "White lump on one fin",
+     "Lymphocystis, a virus, or a cyst"
+    ],
+    [
+     "Black specks",
+     "Black spot disease, rarely"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Normal fin colour"
+  },
+  {
+   "type": "p",
+   "text": "Males usually have more intense colour in the fins than females, especially the red-orange near the body. Colour deepens when fish are relaxed and well fed, and fades when stressed or at night. These changes are normal and affect the whole fin evenly, not as spots."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look under good light** against a dark background, ideally with a torch from the side.",
+    "**Check several fish** in the school.",
+    "**Test the water** if you see red flecks or receding edges.",
+    "**Match treatment to the spot:** heat and medicine for ich, a copper medicine with dim light for velvet, clean water and an antibacterial if needed for fin rot.",
+    "**Treat in a hospital tank** if you keep shrimp or snails."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Velvet"
+  },
+  {
+   "type": "p",
+   "text": "Velvet is less common than ich but more dangerous. It shows as a fine dusting rather than distinct grains, often on the fins and back first. Shine a torch along the fish in a dark room to see it. Treat promptly with a copper-based medicine at the label dose and keep the lights off for several days."
+  },
+  {
+   "type": "p",
+   "text": "Keep a note of when each spot first appeared. Ich and velvet change within a day or two, lymphocystis over weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What are the spots on my harlequin's fins?",
+     "a": "Often ich; red flecks point to water or infection."
+    },
+    {
+     "q": "How do I check for velvet?",
+     "a": "Shine a torch from the side in a dark room."
+    },
+    {
+     "q": "Do male harlequins have more fin colour?",
+     "a": "Usually, yes."
+    },
+    {
+     "q": "Can I treat fin spots with shrimp in the tank?",
+     "a": "Use a hospital tank for most medicines."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

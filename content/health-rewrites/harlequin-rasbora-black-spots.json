@@ -1,0 +1,138 @@
+{
+ "slug": "harlequin-rasbora-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Black Spots: Wedge, Variants or Disease?",
+ "meta_description": "The black triangle is the harlequin's trademark, and it differs by sex and strain. How to tell normal markings from ammonia burns or black spot disease.",
+ "intro": "Every harlequin carries a bold black triangle, the \"harlequin\" patch, running from the middle of the body to the base of the tail. Its exact shape differs between males and females, and line-bred forms vary it further. So before treating black marks on a harlequin, it helps to know what the normal wedge looks like.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal black markings"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Black triangle from mid-body to tail",
+     "The normal harlequin wedge"
+    ],
+    [
+     "Lower front corner of the wedge sharp and reaching forward",
+     "Typical of males"
+    ],
+    [
+     "Lower edge of the wedge straight or rounded",
+     "Typical of females"
+    ],
+    [
+     "Black patch spread over much of the body",
+     "Line-bred black form"
+    ],
+    [
+     "A slimmer, lamb-chop shaped patch",
+     "Possibly a lambchop rasbora"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lookalikes"
+  },
+  {
+   "type": "p",
+   "text": "The lambchop rasbora, Trigonostigma espei, is often sold alongside harlequins and has a narrower, chop-shaped patch on a more orange body. Mixed batches happen in shops. A \"harlequin\" with a thinner wedge may simply be the other species, with the same care needs."
+  },
+  {
+   "type": "h2",
+   "text": "Black marks that are a problem"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia burns:** smudged dark patches on the fins or body after a water problem; they fade as the skin heals.",
+    "**Black spot disease:** tiny raised pepper-like dots from a fluke larva; rare in tanks without snails and birds.",
+    "**Darkening fin edges with fraying:** possible [fin rot](/fish-health/harlequin-rasbora-fin-rot).",
+    "**General darkening** with hiding and fast breathing: stress or illness."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare the fish with others in the school.** Matching marks are normal.",
+    "**Test ammonia, nitrite and nitrate** if marks appeared suddenly.",
+    "**Look for raised dots** with a torch and magnifier.",
+    "**Change 25% of the water** if anything is off.",
+    "**Treat black spot disease** with praziquantel only if raised dots are confirmed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A wedge that changes"
+  },
+  {
+   "type": "p",
+   "text": "The wedge itself stays the same shape throughout a harlequin's life, but its intensity changes. It looks deepest black on a relaxed, well-fed fish over dark substrate and greyer on a stressed or newly moved one. A faded wedge that darkens again within a day or two is a sign of a fish settling in, not of disease."
+  },
+  {
+   "type": "h2",
+   "text": "Black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my harlequin have a black triangle?",
+     "a": "It is the species' normal marking."
+    },
+    {
+     "q": "How do I tell male and female harlequins apart?",
+     "a": "Males have a sharper, forward-reaching wedge corner and are slimmer."
+    },
+    {
+     "q": "What is a black harlequin rasbora?",
+     "a": "A line-bred form with a larger black area."
+    },
+    {
+     "q": "Can ammonia cause black patches?",
+     "a": "Yes. Burns can leave dark marks that fade."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Lambchop rasbora profile",
+     "url": "/species/lambchop-rasbora"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

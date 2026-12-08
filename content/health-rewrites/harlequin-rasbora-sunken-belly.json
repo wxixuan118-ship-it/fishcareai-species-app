@@ -1,0 +1,145 @@
+{
+ "slug": "harlequin-rasbora-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Sunken Belly: Parasites, Wasting or Age",
+ "meta_description": "A thin harlequin with a hollow belly may have internal parasites, a wasting disease such as fish TB, or simply be old. How to tell and what to do.",
+ "intro": "Harlequins are usually quick to the food and keep a gently rounded belly. A fish whose belly curves inward, with the head looking too big for the body, is losing weight. In a school, one thin fish among well-fed ones is a strong sign that the problem is inside the fish rather than in the feeding.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Eats well but thin, white stringy droppings",
+     "Internal parasites"
+    ],
+    [
+     "Red threads from the vent",
+     "Camallanus worms"
+    ],
+    [
+     "Slow wasting, curved spine, sometimes sores",
+     "Fish TB"
+    ],
+    [
+     "Thin since bought",
+     "Poor condition from import"
+    ],
+    [
+     "Old fish, gradual decline",
+     "Age"
+    ],
+    [
+     "Never reaches the food",
+     "Outcompeted by larger fish"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fish TB"
+  },
+  {
+   "type": "p",
+   "text": "Mycobacteriosis, often called fish TB, is a slow bacterial disease that can come in with imported batches of small schooling fish. It causes wasting, a bent spine, sometimes sores and pop eye, often one fish at a time over months. There is no reliable cure. Remove affected fish, keep the water very clean, and wear gloves when working in the tank, since it can infect cuts on human skin."
+  },
+  {
+   "type": "h2",
+   "text": "Treating internal parasites"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Medicated food** is best while the fish still eats.",
+    "**Praziquantel** covers tapeworms and flukes.",
+    "**Levamisole or flubendazole** cover roundworms such as Camallanus.",
+    "**Treat the whole school,** since parasites spread through shared water.",
+    "**Repeat** as the label directs."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding"
+  },
+  {
+   "type": "p",
+   "text": "Feed small amounts twice a day with a mix of micro pellets and frozen foods. If larger tank mates grab everything, feed at both ends of the tank at once."
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine"
+  },
+  {
+   "type": "p",
+   "text": "Quarantine new harlequins as a group for four weeks and watch their droppings and bellies. That catches most parasites and gives time for slower problems to show."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "Harlequins live about 5–8 years. In the last year or so, some fish thin out gradually even when eating well, with a slightly hollow belly and duller colour. If there are no droppings problems, sores or spinal changes and the rest of the school is fine, age may be the explanation."
+  },
+  {
+   "type": "h2",
+   "text": "Sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my harlequin getting thin?",
+     "a": "Internal parasites, wasting disease or age."
+    },
+    {
+     "q": "What is fish TB?",
+     "a": "A slow bacterial disease causing wasting; it has no reliable cure."
+    },
+    {
+     "q": "How do I deworm harlequins?",
+     "a": "Medicated food with praziquantel, levamisole or flubendazole."
+    },
+    {
+     "q": "Is one thin harlequin a concern for the school?",
+     "a": "Yes. Watch the others and isolate it if needed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "Harlequin rasbora tank size calculator",
+     "url": "/calculators/harlequin-rasbora-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "slug": "harlequin-rasbora-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Breathing Fast: Gills, Water or Heat",
+ "meta_description": "Fast gill movement in harlequins comes from ammonia, low oxygen, heat or gill parasites. Compare one fish with the school to narrow down the cause.",
+ "intro": "Small fish breathe faster than large ones, so a harlequin's gills always move fairly quickly. The useful comparison is between fish: if one harlequin is pumping its gills much harder than its schoolmates, that fish has a problem. If the whole school is breathing hard, look at the water and the temperature.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Narrowing it down"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Whole school, after overfeeding or filter cleaning",
+     "Ammonia or nitrite"
+    ],
+    [
+     "Whole school, warm day, still surface",
+     "Low oxygen"
+    ],
+    [
+     "Whole school, in a tank under 2 months old",
+     "New tank syndrome"
+    ],
+    [
+     "One or a few fish, flashing",
+     "Gill flukes"
+    ],
+    [
+     "One fish, white spots",
+     "Ich"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Checks"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare the breathing** of several fish in the school.",
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Check the temperature:** **72–82 °F**.",
+    "**Look at the surface:** it should ripple gently.",
+    "**Look for spots and flashing** on any fish breathing hard."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia or nitrite:** change 50% of the water, matched for temperature, and repeat daily until both read zero.",
+    "**Low oxygen:** add an air stone or point a spray bar along the surface, keeping the current gentle.",
+    "**Heat:** lower the temperature slowly; turn off the tank light on hot days.",
+    "**Flukes:** praziquantel following the label.",
+    "**Ich:** heat to about **82 °F** with an ich medicine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Medicines"
+  },
+  {
+   "type": "p",
+   "text": "Some medicines lower oxygen or irritate the gills. If harlequins start breathing hard after a dose, add aeration, and if it gets worse, change 30–50% of the water and add carbon. Always remove carbon before dosing and follow the label exactly."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Weekly 20–25% water changes, a mature filter that is never cleaned all at once, and feeding only what the school eats in a minute or two keep ammonia away. Quarantine new fish for four weeks to keep gill parasites out."
+  },
+  {
+   "type": "h2",
+   "text": "Rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my harlequins breathing fast?",
+     "a": "Ammonia, low oxygen, heat or gill parasites."
+    },
+    {
+     "q": "Is one harlequin breathing faster than the others a problem?",
+     "a": "Yes. That fish may have gill parasites or illness."
+    },
+    {
+     "q": "How do I add oxygen without strong current?",
+     "a": "An air stone or a spray bar along the surface."
+    },
+    {
+     "q": "Can medicine make fish breathe fast?",
+     "a": "Yes. Add aeration while treating."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

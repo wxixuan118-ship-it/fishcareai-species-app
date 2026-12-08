@@ -1,0 +1,135 @@
+{
+ "slug": "harlequin-rasbora-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Harlequin Rasbora: Plump Female, Overfed or Dropsy?",
+ "meta_description": "Female harlequins are naturally plumper than males and fill out with eggs. A swollen belly can also mean overfeeding, constipation or dropsy.",
+ "intro": "Before worrying about a round harlequin, check whether it is a female. The website's harlequin profile describes females as visibly plumper and rounder in the belly than the slim males, and a female carrying eggs fills out further. Real bloating looks different: a sudden swelling, a fish that stops eating, or scales that start to lift.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which kind of round belly?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Plump fish, eats and schools normally",
+     "Female, possibly with eggs",
+     "Nothing"
+    ],
+    [
+     "Several fish round after heavy feeding",
+     "Overfeeding",
+     "Feed less"
+    ],
+    [
+     "One fish swollen, few droppings",
+     "Constipation",
+     "Fast, then daphnia"
+    ],
+    [
+     "Scales lifting like a pinecone",
+     "Dropsy",
+     "Hospital tank, treat"
+    ],
+    [
+     "Swelling on one side only",
+     "Tumour or internal problem",
+     "Watch, ask a vet"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sexing harlequins"
+  },
+  {
+   "type": "p",
+   "text": "Males are slimmer and more brightly coloured, and the lower front corner of their black wedge reaches further forward in a sharp point. Females are deeper-bodied and slightly larger, with a straighter or rounded lower edge to the wedge. A school with several round females is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding the fish for two days.**",
+    "**Keep the temperature at 78–80 °F** to help digestion.",
+    "**Feed frozen daphnia** when you start again; it acts as a gentle laxative.",
+    "**Switch some feeds to frozen foods** rather than dry flake only.",
+    "**Watch for normal droppings** within a few days."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "When scales stand out from the body, fluid is building inside. In harlequins it usually follows a bacterial infection or organ failure, sometimes after long exposure to poor water. Move the fish to a hospital tank, add Epsom salt at about **1 tablespoon per 5 gallons**, and use a broad-spectrum antibacterial following the label. Many small fish with advanced dropsy do not recover, so act at the first sign."
+  },
+  {
+   "type": "h2",
+   "text": "How much to feed"
+  },
+  {
+   "type": "p",
+   "text": "Harlequins need small amounts twice a day, as much as the school eats in a minute or two. Micro pellets or fine flake with frozen daphnia, cyclops and baby brine shrimp a few times a week keep them in good shape."
+  },
+  {
+   "type": "h2",
+   "text": "Bloated harlequin FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my harlequin fat?",
+     "a": "It may be a female; they are naturally plumper."
+    },
+    {
+     "q": "How do I tell male and female harlequins apart?",
+     "a": "Males are slimmer with a sharper wedge corner."
+    },
+    {
+     "q": "What does dropsy look like in harlequins?",
+     "a": "Scales lifting like a pinecone."
+    },
+    {
+     "q": "Can daphnia help a constipated harlequin?",
+     "a": "Yes. It helps move the gut."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

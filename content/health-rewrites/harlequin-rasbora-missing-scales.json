@@ -1,0 +1,133 @@
+{
+ "slug": "harlequin-rasbora-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Missing Scales: Nets, Jumps and Nippers",
+ "meta_description": "Missing scales on a harlequin usually come from netting, a jump or a boisterous tank mate. How to protect the wound while the scales regrow.",
+ "intro": "Harlequins have fairly large, reflective scales for their size, so a missing patch shows up as a dark or dull gap in the copper side. It is almost always physical damage. In a peaceful school, the usual causes are a rough netting, a jump, or a tank mate that is too boisterous for such a small fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Working back from the damage"
+  },
+  {
+   "type": "table",
+   "head": [
+    "When you noticed it",
+    "Most likely reason"
+   ],
+   "rows": [
+    [
+     "Right after fish were caught or moved",
+     "Damage from the net"
+    ],
+    [
+     "The morning after the cover was left off",
+     "A leap against the rim"
+    ],
+    [
+     "Fins nipped too",
+     "Tank mates such as tiger barbs"
+    ],
+    [
+     "A graze along one flank",
+     "Sharp stone or wood"
+    ],
+    [
+     "Scales standing out across the whole body",
+     "Not injury at all: [dropsy](/fish-health/harlequin-rasbora-bloated)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "While it heals"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Deal with whatever did the damage first.**",
+    "**Hold nitrate under 20 ppm** with extra water changes over the next fortnight.",
+    "**Watch for white fluff** or flat white patches on the wound, signs of fungus or columnaris.",
+    "**A large or angry-looking graze** can go into a hospital tank with salt at **1 g/L**.",
+    "**Keep the fish with its school** if it is otherwise well; isolation stresses harlequins."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Catching harlequins gently"
+  },
+  {
+   "type": "p",
+   "text": "Netting a fast school often damages scales. Use a fine, soft net, or better, two nets: one held still and one guiding fish into it. Lowering the water level first helps. Many keepers catch small schooling fish with a clear container instead of a net."
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Replacement scales appear within about a month. They often lack the full copper sheen to begin with and blend in over the following weeks. A fish that eats and schools normally while healing is doing fine."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Suitable companions named on the harlequin profile include neon and cardinal tetras, corydoras, otocinclus, small gouramis and bettas as good companions. Avoid fin-nippers and fish large enough to bully a 2 inch rasbora."
+  },
+  {
+   "type": "p",
+   "text": "If several harlequins lose scales at once without an obvious cause, check the lid, the décor and the tank mates again before thinking of disease."
+  },
+  {
+   "type": "h2",
+   "text": "Missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How long do harlequin scales take to regrow?",
+     "a": "Roughly two to four weeks."
+    },
+    {
+     "q": "What usually knocks scales off a harlequin?",
+     "a": "A net, a jump or a rough tank mate."
+    },
+    {
+     "q": "Should I isolate a harlequin with missing scales?",
+     "a": "Only if the wound is large or infected."
+    },
+    {
+     "q": "How do I catch harlequins safely?",
+     "a": "With two soft nets or a clear container."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

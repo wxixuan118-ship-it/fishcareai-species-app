@@ -1,0 +1,138 @@
+{
+ "slug": "harlequin-rasbora-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Darting: Startled School or Itchy Fish?",
+ "meta_description": "A whole school of harlequins darting at once has been startled. One fish darting and flicking against plants is itching. How to tell and what to check.",
+ "intro": "Schools move as one. When something startles harlequins, a shadow, a hand, the light switching on, the whole group darts together and then regroups. That is how schooling fish are supposed to react. A single fish darting on its own, or the whole school darting repeatedly with nothing obvious to set them off, is a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Group or individual?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely meaning"
+   ],
+   "rows": [
+    [
+     "Whole school darts once, then regroups",
+     "Startle reaction; normal"
+    ],
+    [
+     "Whole school dashing repeatedly, all day",
+     "Water problem"
+    ],
+    [
+     "One fish darting and flicking against plants",
+     "Skin parasites such as ich or flukes"
+    ],
+    [
+     "Darting after a water change",
+     "Temperature or chemistry shock"
+    ],
+    [
+     "Darting with fast gills",
+     "Ammonia, nitrite or gill parasites"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Reducing startles"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Turn on the room light before the tank light.",
+    "Add floating plants and dense planting behind.",
+    "Keep a school of **8–10** or more; small groups panic more.",
+    "Place the tank away from doors and busy walkways."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is itching"
+  },
+  {
+   "type": "p",
+   "text": "A harlequin that darts and then rubs its side against a leaf or the gravel is flashing. Look closely at the fins and body over the next day or two for white grains of [ich](/fish-health/harlequin-rasbora-white-spots). If none appear but flashing continues, gill or skin flukes are likely; praziquantel following the label is the usual treatment."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate and pH.**",
+    "**Check the temperature** is **72–82 °F** and steady.",
+    "**Look for spots** on the clear fins against a dark background.",
+    "**Watch which fish dart:** all of them or one.",
+    "**Treat the cause** you find in a hospital tank if possible."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "After a water change"
+  },
+  {
+   "type": "p",
+   "text": "Harlequins come from very soft, acidic water, though captive-bred fish handle neutral water well. A big change with water much harder, softer or colder than the tank can send them darting. Change 20–25% weekly, as the website's harlequin profile suggests, and match the temperature."
+  },
+  {
+   "type": "h2",
+   "text": "Darting harlequin FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my harlequin school darting around?",
+     "a": "Usually a startle; repeated darting means checking the water."
+    },
+    {
+     "q": "Why is one harlequin darting and rubbing?",
+     "a": "It is itching, often from ich or flukes."
+    },
+    {
+     "q": "Can water changes make harlequins dart?",
+     "a": "Yes, if the new water differs a lot."
+    },
+    {
+     "q": "How big should a harlequin school be?",
+     "a": "At least 8–10."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

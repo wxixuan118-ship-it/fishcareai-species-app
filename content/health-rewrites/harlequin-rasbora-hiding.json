@@ -1,0 +1,138 @@
+{
+ "slug": "harlequin-rasbora-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Hiding: Small School, Strong Flow, Stress",
+ "meta_description": "Harlequins hide when the school is too small, the current too strong or the tank too bright and open. How to make them swim out in the open again.",
+ "intro": "A healthy group of harlequins spends the day in open water in the middle and upper part of the tank, moving together past the plants. When the whole group hangs behind the filter or deep in the plants, the tank is doing something they dislike. When one fish hides alone while the rest school normally, that fish may be unwell.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The whole school hiding"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fewer than 8 fish",
+     "Small groups are shy and stressed"
+    ],
+    [
+     "Fish clustered behind decor near the outlet",
+     "Current too strong"
+    ],
+    [
+     "Bright light, bare tank, pale substrate",
+     "Feeling exposed"
+    ],
+    [
+     "Large or boisterous tank mates",
+     "Fear"
+    ],
+    [
+     "New tank or new arrivals",
+     "Settling in"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Current"
+  },
+  {
+   "type": "p",
+   "text": "The website's harlequin profile warns that strong current exhausts harlequins and makes them cluster behind decor. They come from slow, shaded peat swamp streams. A sponge filter or a spray bar, or turning the outlet towards the glass, usually brings them out within a day."
+  },
+  {
+   "type": "h2",
+   "text": "One fish hiding"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Look at its belly, fins and skin for spots, fuzz or redness.",
+    "Watch its breathing compared with the others.",
+    "Check whether it still comes to food.",
+    "If it stays apart for more than a day, move it to a small hospital tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Making harlequins confident"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Keep a school of at least 8–10;** bigger is better, up to about 11 in a 20 gallon long.",
+    "**Plant the back and sides densely** and leave open water at the front.",
+    "**Add floating plants** to soften the light.",
+    "**Use a dark substrate,** which also brings out their copper colour.",
+    "**Keep tank mates small and peaceful.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Test the water if the school suddenly starts hiding in a tank where they used to swim openly. Aim for ammonia and nitrite at 0, nitrate under **20 ppm**, **72–82 °F** and steady pH. A school that hides only after the lights come on usually needs more cover, not medicine."
+  },
+  {
+   "type": "h2",
+   "text": "Hiding harlequin FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my harlequin rasboras hiding?",
+     "a": "Usually a small school, strong flow or an exposed tank."
+    },
+    {
+     "q": "Do harlequins like strong current?",
+     "a": "No. Strong flow exhausts them."
+    },
+    {
+     "q": "How many harlequins make them confident?",
+     "a": "At least 8–10."
+    },
+    {
+     "q": "Why is one harlequin hiding alone?",
+     "a": "It may be sick; look it over and watch its breathing."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Harlequin rasbora tank size calculator",
+     "url": "/calculators/harlequin-rasbora-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

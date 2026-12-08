@@ -1,0 +1,137 @@
+{
+ "slug": "harlequin-rasbora-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Losing Colour: Small School or Stress?",
+ "meta_description": "Harlequins lose their copper colour in small groups, bright bare tanks, poor water or illness. How to bring the colour back, and when it signals disease.",
+ "intro": "The copper-orange body and crisp black wedge of a harlequin are at their best in a relaxed fish. The website's harlequin profile is clear that small groups of three or four show chronic shyness and dull colour, while larger schools colour up. So when harlequins fade, look first at how many there are and how they are kept.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why harlequins fade"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Group of fewer than 8",
+     "Stress from a small school"
+    ],
+    [
+     "Bright light, pale substrate, few plants",
+     "Exposed, stressed fish"
+    ],
+    [
+     "Whole school dull, nitrate high",
+     "Water quality"
+    ],
+    [
+     "One fish fading, others bright",
+     "Illness in that fish"
+    ],
+    [
+     "Faded at night or on waking",
+     "Normal night colour"
+    ],
+    [
+     "Old fish, slow decline",
+     "Age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bringing the colour back"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Grow the school** to at least 8–10.",
+    "**Use a dark substrate and driftwood,** which the website's pages say enhance their copper colour.",
+    "**Plant the back and sides** and add floating plants for shade.",
+    "**Feed frozen daphnia and baby brine shrimp** a few times a week alongside micro pellets.",
+    "**Keep nitrate under 20 ppm** with weekly 20–25% water changes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When fading is illness"
+  },
+  {
+   "type": "p",
+   "text": "A single fish that loses colour while the rest stay bright, and also hides, eats poorly or breathes fast, is likely ill. Look for white spots, a grey film, red patches or a hollow belly. Columnaris, a fast-moving bacterial infection, can start with pale, washed-out patches before white areas appear."
+  },
+  {
+   "type": "h2",
+   "text": "Males and females"
+  },
+  {
+   "type": "p",
+   "text": "Males are slimmer and more intensely coloured, particularly along the orange borders of the black wedge. Females are plumper and slightly paler. In a group with both, the males usually show the most colour, especially when sparring."
+  },
+  {
+   "type": "h2",
+   "text": "How fast colour returns"
+  },
+  {
+   "type": "p",
+   "text": "Harlequins moved into a larger group or a darker, planted tank usually show better colour within one to two weeks. Colour lost through illness returns as the fish recovers, often over a similar time. If a whole school stays dull after these changes, test the water again and look at the tank mates; a single bully can keep a school nervous."
+  },
+  {
+   "type": "h2",
+   "text": "Losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my harlequins pale?",
+     "a": "Often a small school, bright tank or poor water."
+    },
+    {
+     "q": "How many harlequins should I keep for good colour?",
+     "a": "At least 8–10."
+    },
+    {
+     "q": "Does substrate affect harlequin colour?",
+     "a": "Yes. Dark substrate brings out their copper."
+    },
+    {
+     "q": "Are female harlequins less colourful?",
+     "a": "Slightly, yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Harlequin rasbora tank size calculator",
+     "url": "/calculators/harlequin-rasbora-tank-size/"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

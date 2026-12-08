@@ -1,0 +1,137 @@
+{
+ "slug": "harlequin-rasbora-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Swimming Sideways: Balance Problems",
+ "meta_description": "A harlequin tilting or swimming on its side has a balance problem, usually the swim bladder, but sometimes a serious infection. Steps to take today.",
+ "intro": "Harlequins school in tight, level formation, so a fish that tilts, rolls or swims on its side stands out at once. Balance problems in small fish come from the swim bladder, the gas-filled organ that keeps them level, or from general weakness. Sometimes it passes in a few days; sometimes it is the start of something more serious.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Possible causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Round belly, after heavy feeding",
+     "Constipation pressing on the swim bladder"
+    ],
+    [
+     "After a jump or netting",
+     "Injury"
+    ],
+    [
+     "Swelling, lifting scales",
+     "Dropsy or infection"
+    ],
+    [
+     "Thin, slow decline",
+     "Wasting disease"
+    ],
+    [
+     "Spinning or whirling",
+     "Nerve damage or severe infection"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "First steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fast the fish for two days.**",
+    "**Move it to a shallow hospital tank** so it can rest without being swept by current.",
+    "**Keep the water at 78–80 °F** and very clean.",
+    "**Offer daphnia** when you start feeding again.",
+    "**Watch for swelling** or raised scales."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is serious"
+  },
+  {
+   "type": "p",
+   "text": "If the fish spins, cannot right itself at all, or develops red patches or a swollen body, a bacterial infection is more likely. Use a broad-spectrum antibacterial in the hospital tank following the label. If several fish in the school develop balance problems, test the water and consider an infection spreading through the group."
+  },
+  {
+   "type": "h2",
+   "text": "Current"
+  },
+  {
+   "type": "p",
+   "text": "A harlequin struggling to stay level is easily pushed around by filter flow. The website's harlequin pages already warn that strong current exhausts them. Turn the flow down or use a sponge filter in the hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Outlook"
+  },
+  {
+   "type": "p",
+   "text": "Balance problems from constipation usually clear within a few days. Those from injury can take a couple of weeks. Problems that come with swelling or wasting have a poorer outlook, so act early."
+  },
+  {
+   "type": "h2",
+   "text": "Protecting the school"
+  },
+  {
+   "type": "p",
+   "text": "If one harlequin has an infection that affects its balance, watch the rest of the school closely for the next two weeks. Keep the water especially clean, avoid adding new fish, and look for any others that start to tilt, lose weight or stop eating."
+  },
+  {
+   "type": "h2",
+   "text": "Swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my harlequin swimming on its side?",
+     "a": "Usually a swim bladder problem."
+    },
+    {
+     "q": "Can swim bladder problems be fixed?",
+     "a": "Often, if caused by food or a minor injury."
+    },
+    {
+     "q": "Should I isolate a harlequin swimming sideways?",
+     "a": "Yes, in a shallow, calm hospital tank."
+    },
+    {
+     "q": "Is spinning a bad sign?",
+     "a": "Yes. It points to a more serious problem."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

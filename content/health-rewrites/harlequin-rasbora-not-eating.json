@@ -1,0 +1,139 @@
+{
+ "slug": "harlequin-rasbora-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Not Eating: Food Size, Stress or Illness",
+ "meta_description": "Harlequins have small mouths, so standard pellets are often too big. New fish, cold water and illness also put them off food. How to get them eating.",
+ "intro": "Harlequins are usually keen eaters, rising together to take food from the surface and mid-water. When they ignore food, the reason is often simple: the food is too big. The website's harlequin pages point out that standard pellets are often too large for their small mouths. If the food is right and they still refuse it, look at stress and water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Matching the refusal to a cause"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What the school does",
+    "Probable reason",
+    "First fix"
+   ],
+   "rows": [
+    [
+     "Mouth food and spit it out",
+     "Food too large",
+     "Micro pellets or crushed flake"
+    ],
+    [
+     "New fish, staying in the plants",
+     "Settling in",
+     "Small live or frozen foods"
+    ],
+    [
+     "Whole school off food",
+     "Cold or poor water",
+     "Check heater and test"
+    ],
+    [
+     "One fish not eating, others fine",
+     "Illness in that fish",
+     "Look it over"
+    ],
+    [
+     "Food sinks past them",
+     "They feed high in the water",
+     "Slow-sinking or floating food"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A menu sized for a small mouth"
+  },
+  {
+   "type": "p",
+   "text": "A harlequin's mouth is tiny, so think crumbs rather than pellets. Crushed flake or micro granules make a good everyday base. Twice a day, give only what the school clears in a minute or two. Two or three times a week, swap one meal for frozen daphnia, cyclops or baby brine shrimp; the website's harlequin pages recommend all three. Newly hatched live brine shrimp are the surest way to tempt a stubborn fish."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Switch to smaller food** first.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Check the temperature** is **72–82 °F**.",
+    "**Pause or slow the filter** for a few minutes at mealtimes so crumbs drift down slowly.",
+    "**Look closely at any fish** that does not join in."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "Harlequins are often shy for the first few days, especially in a small group or a bright tank. Keep the lights low, add a few more fish if the group is under eight, and offer frozen or live foods. Most start eating within two or three days."
+  },
+  {
+   "type": "h2",
+   "text": "When it is illness"
+  },
+  {
+   "type": "p",
+   "text": "A single harlequin that refuses food for more than two days, while the others eat, may have internal parasites, a bacterial infection or columnaris. Look for a hollow belly, white stringy droppings, red patches or white areas around the mouth."
+  },
+  {
+   "type": "h2",
+   "text": "Not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "My harlequins spit out their pellets. Why?",
+     "a": "The pellets are too big for their mouths; crush them or use micro food."
+    },
+    {
+     "q": "Which foods do harlequins like best?",
+     "a": "Frozen daphnia, cyclops and baby brine shrimp, alongside fine flake."
+    },
+    {
+     "q": "Is twice a day too often for harlequins?",
+     "a": "No, as long as each meal is tiny."
+    },
+    {
+     "q": "How long can a harlequin go without food?",
+     "a": "Several days, but find the cause sooner."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

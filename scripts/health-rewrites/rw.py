@@ -45,6 +45,7 @@ SPECIES_NAMES = {
     'flowerhorn-cichlid': ['flowerhorn cichlids', 'flowerhorn cichlid', 'flowerhorns', 'flowerhorn'],
     'honey-gourami': ['honey gouramis', 'honey gourami', 'gouramis', 'gourami'],
     'bristlenose-pleco': ['bristlenose plecos', 'bristlenose pleco', 'bristlenoses', 'bristlenose', 'plecos', 'pleco'],
+    'harlequin-rasbora': ['harlequin rasboras', 'harlequin rasbora', 'harlequins', 'harlequin', 'rasboras', 'rasbora'],
 }
 
 

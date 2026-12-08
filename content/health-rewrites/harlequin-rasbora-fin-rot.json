@@ -1,0 +1,145 @@
+{
+ "slug": "harlequin-rasbora-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Fin Rot: Signs, Causes and Treatment",
+ "meta_description": "Fin rot in harlequins shows as milky, ragged fin edges, usually after poor water or nipping. How to treat a school and help the fins regrow.",
+ "intro": "A harlequin's fins are small, clear and delicate, so fin rot can be easy to miss until the tail looks noticeably shorter. Look at the tail fork and the dorsal fin: healthy edges are clean and complete. Rot shows as a milky or whitish margin, ragged edges and, sometimes, red at the fin base.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What to look for"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A whitish or milky rim on the fins.",
+    "Tail fork looking shorter or uneven.",
+    "Red streaks at the fin base.",
+    "In bad cases, rot reaching the body."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "What to change"
+   ],
+   "rows": [
+    [
+     "Nitrate building up",
+     "Weekly 20–25% water changes"
+    ],
+    [
+     "Nippy tank mates",
+     "Rehome tiger barbs or serpae tetras"
+    ],
+    [
+     "Overcrowding",
+     "Stock to the calculator, about 11 in a 20 gallon long"
+    ],
+    [
+     "Stress from a small school",
+     "Keep 8–10 or more"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Change 25–30% of the water** and keep up weekly changes.",
+    "**Move badly affected fish** to a hospital tank with a sponge filter.",
+    "**Add salt** at **1–2 g/L** for 7–10 days in the hospital tank.",
+    "**Use an antibacterial** following the label if rot keeps advancing or reaches the body.",
+    "**Keep the temperature steady** at **76–80 °F**."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "If several harlequins have fin rot at once, the water is the main cause. Fix it before reaching for medicine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Fins grow back in two to six weeks once the rot stops. New fin tissue is clear at first and gains its colour later. Slight unevenness at the edge is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot or columnaris?"
+  },
+  {
+   "type": "p",
+   "text": "Columnaris can also eat into fins, but it usually starts as a white patch that spreads quickly, sometimes with a white mouth or a pale saddle on the back. If damage spreads within hours rather than days, treat it as [columnaris](/fish-health/harlequin-rasbora-fuzzy-growth)."
+  },
+  {
+   "type": "p",
+   "text": "Treat a whole school only when several fish show rot; otherwise, a single fish in a hospital tank is easier to manage and spares the main tank's plants and filter."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What does fin rot look like on harlequins?",
+     "a": "Milky, ragged fin edges that get shorter."
+    },
+    {
+     "q": "Will harlequin fins grow back?",
+     "a": "Yes, in two to six weeks."
+    },
+    {
+     "q": "What causes fin rot in harlequins?",
+     "a": "Mostly poor water and nippy tank mates."
+    },
+    {
+     "q": "Is fin rot contagious?",
+     "a": "The bacteria are common; poor water lets them take hold."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Harlequin rasbora tank size calculator",
+     "url": "/calculators/harlequin-rasbora-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "slug": "harlequin-rasbora-mucus-coating",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Mucus Coating: Dull Skin and Grey Film",
+ "meta_description": "A grey film or dull skin on harlequins means irritation from water changes, parasites or poor water. Soft-water origins make them sensitive to swings.",
+ "intro": "Healthy harlequins have bright, reflective copper sides. A school that suddenly looks as if it is behind frosted glass, greyish and flat, is shedding extra slime because something is bothering the skin. In harlequins, the cause is often a change in the water, because they come from very soft, acidic peat swamp water and dislike sudden swings.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Tracing the irritation"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What came before",
+    "Probable trigger"
+   ],
+   "rows": [
+    [
+     "A large water change",
+     "Sudden shift in pH, hardness or temperature"
+    ],
+    [
+     "Ammonia or nitrite above zero",
+     "Water quality"
+    ],
+    [
+     "Grey blotches plus scraping and quick gills",
+     "Protozoan skin parasites"
+    ],
+    [
+     "After medicine",
+     "Chemical irritation"
+    ],
+    [
+     "One fish, pale patches that grow",
+     "Columnaris"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Soft-water origins"
+  },
+  {
+   "type": "p",
+   "text": "Wild harlequins live in water with a pH as low as 4.5–6. Captive-bred fish tolerate pH **6.0–7.5** and neutral water well, as the website's pages note, but they still dislike sudden changes. A 50% change with tap water much harder or more alkaline than the tank can leave them coated in slime within hours. Change 20–25% weekly and match the temperature."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Run tests for ammonia, nitrite, nitrate and pH.**",
+    "**Check your tap water** against the tank; large differences call for smaller, more frequent changes.",
+    "**Change 20% of the water,** matched for temperature.",
+    "**If the fish keep scraping and breathing hard,** treat for skin parasites with a broad-spectrum treatment following the label, or salt at **1–2 g/L** in a hospital tank.",
+    "**Watch for growing pale patches,** which point to columnaris."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "Once the water is right again, the grey film usually sloughs off over two or three days and the copper shine comes back. Where parasites were to blame, the skin clears as the treatment works."
+  },
+  {
+   "type": "h2",
+   "text": "Peat and soft water"
+  },
+  {
+   "type": "p",
+   "text": "Some keepers filter through peat or add leaf litter to soften the water and lower the pH for harlequins. This can bring out colour and suits their origins, but it also lowers the buffering of the water, making pH swings more likely. If you go this way, test pH weekly and make changes gradually."
+  },
+  {
+   "type": "h2",
+   "text": "Mucus coating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my harlequins look dull and grey?",
+     "a": "Extra slime from water swings, poor water or parasites."
+    },
+    {
+     "q": "What pH do harlequins need?",
+     "a": "About 6.0–7.5, kept steady."
+    },
+    {
+     "q": "Why did my harlequins go grey after a water change?",
+     "a": "The new water was too different in pH, hardness or temperature."
+    },
+    {
+     "q": "How do I treat skin parasites?",
+     "a": "A parasite treatment or salt in a hospital tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

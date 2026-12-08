@@ -1,0 +1,117 @@
+{
+ "slug": "harlequin-rasbora-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Bulging Eyes: Pop Eye Causes and Care",
+ "meta_description": "Pop eye in a harlequin usually follows an injury or poor water. Fish TB can also cause it in a school. How to tell, treat and protect the other fish.",
+ "intro": "Pop eye makes one or both eyes swell and push out from the head. On a fish as small as a harlequin it is easy to notice: the normally neat, rounded eye looks prominent, sometimes with a cloudy or bloody look behind it. The cause can be as simple as a knock or as serious as a chronic infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Working out the cause"
+  },
+  {
+   "type": "p",
+   "text": "Start by looking at how many eyes and how many fish. A single swollen eye on one fish, after you moved décor or caught fish, is usually an injury and often heals on its own. Both eyes on one fish, or swelling on several fish, points to the water or to an infection. Pop eye in a fish that is also losing weight over weeks raises the possibility of fish TB."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate;** change 30% of the water.",
+    "**Move the fish to a hospital tank** with a sponge filter.",
+    "**Add Epsom salt** at about **1 tablespoon per 5 gallons**, dissolved first, to help reduce swelling.",
+    "**Keep the lights dim.**",
+    "**Use a broad-spectrum antibacterial** following the label if both eyes swell or the eye clouds."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Injuries in a school"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A school bolting into décor or the glass after a fright.",
+    "Rough netting.",
+    "A jump against the lid.",
+    "Boisterous tank mates."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Smooth décor, a lid, peaceful tank mates and a large enough school all reduce panicked dashes and the knocks that come with them."
+  },
+  {
+   "type": "h2",
+   "text": "Fish TB"
+  },
+  {
+   "type": "p",
+   "text": "If pop eye comes with wasting, a bent spine or sores, and more than one fish is affected over time, fish TB is possible. There is no reliable cure; remove affected fish and wear gloves when working in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "After the swelling"
+  },
+  {
+   "type": "p",
+   "text": "Injury-related swelling usually goes down within two to four weeks. The eye may stay slightly cloudy. Harlequins school by sight, but a fish with one damaged eye usually keeps up with the group."
+  },
+  {
+   "type": "h2",
+   "text": "Bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my harlequin have a swollen eye?",
+     "a": "Usually injury; both eyes point to water or infection."
+    },
+    {
+     "q": "How much Epsom salt for pop eye?",
+     "a": "About 1 tablespoon per 5 gallons, dissolved first."
+    },
+    {
+     "q": "Can fish TB cause pop eye?",
+     "a": "Yes, often with wasting."
+    },
+    {
+     "q": "Will pop eye heal on its own?",
+     "a": "Injury-related pop eye often does in clean water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

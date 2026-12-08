@@ -1,0 +1,146 @@
+{
+ "slug": "harlequin-rasbora-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Torn Fins: Finding the Fin Nipper",
+ "meta_description": "Harlequins do not nip fins, so torn fins usually mean a tank mate, sharp décor or a net. How to find the cause and help the fins heal cleanly.",
+ "intro": "Harlequins are not fin-nippers. The website's harlequin profile says they never nip fins or harass other fish. So when a harlequin has torn or split fins, something else in the tank is usually to blame. Finding it is the main part of the fix, because torn fins heal quickly once the damage stops.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Likely culprits"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Source",
+    "Clue"
+   ],
+   "rows": [
+    [
+     "Tiger barbs, serpae tetras",
+     "Bites from fins, often at feeding time"
+    ],
+    [
+     "Larger, boisterous fish",
+     "Chasing, harlequins hiding"
+    ],
+    [
+     "Sharp décor or plastic plants",
+     "Splits on fish that swim close to them"
+    ],
+    [
+     "Rough netting",
+     "Damage after moving fish"
+    ],
+    [
+     "A jump",
+     "Damage after a night with the lid off"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Finding the nipper"
+  },
+  {
+   "type": "p",
+   "text": "Watch the tank early in the morning after the lights come on, and at feeding time, when nippers are most active. Look for fish following the harlequins closely and darting in. Torn fins with crescent-shaped bites point to a nipper; clean straight splits point to décor or nets."
+  },
+  {
+   "type": "h2",
+   "text": "Helping fins heal"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove or rehome the cause.**",
+    "**Keep the water clean,** nitrate under **20 ppm**.",
+    "**Keep the temperature steady** around **78 °F**.",
+    "**Watch the edges:** clean tears heal; milky, ragged edges point to [fin rot](/fish-health/harlequin-rasbora-fin-rot).",
+    "**Feed well** with micro pellets and frozen foods."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Good tank mates"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Neon and cardinal tetras.",
+    "Corydoras and otocinclus.",
+    "Small, peaceful gouramis and bettas.",
+    "Other small rasboras."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Male sparring"
+  },
+  {
+   "type": "p",
+   "text": "Male harlequins spar by swimming side by side with fins spread. This rarely causes damage. If you see small tears only on males and no other culprit, sparring in a small or crowded school may be responsible; a larger group spreads the attention."
+  },
+  {
+   "type": "h2",
+   "text": "Plastic plants and décor"
+  },
+  {
+   "type": "p",
+   "text": "Hard plastic plants and ornaments with sharp edges can split thin fins as a school weaves through them. Live or silk plants are gentler. Run a fingertip along décor; anything that would catch a stocking will catch a fin."
+  },
+  {
+   "type": "h2",
+   "text": "Torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do harlequin rasboras nip fins?",
+     "a": "No. Look for another culprit."
+    },
+    {
+     "q": "Why are my harlequin's fins torn?",
+     "a": "Usually a nippy tank mate, sharp décor or a net."
+    },
+    {
+     "q": "How long do torn fins take to heal?",
+     "a": "Usually two to four weeks."
+    },
+    {
+     "q": "Which fish should not live with harlequins?",
+     "a": "Tiger barbs and other nippers."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Harlequin rasbora tank size calculator",
+     "url": "/calculators/harlequin-rasbora-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

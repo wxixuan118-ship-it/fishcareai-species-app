@@ -1,0 +1,136 @@
+{
+ "slug": "harlequin-rasbora-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Red Streaks: Ammonia or Infection?",
+ "meta_description": "Red streaks in harlequin fins or red patches on the body mean ammonia, nitrite or a bacterial infection. Test first, then treat the fish that need it.",
+ "intro": "Harlequins have a natural red-orange tint in their fins and near the black wedge, so not every red tone is a problem. Red streaks are different: thin lines of blood in the fins, red patches on the body, or redness around the gills or vent. These mean inflamed blood vessels, usually from water quality or infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal red or a problem?"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Normal:** an even red-orange tint in the fins and along the wedge, stronger in males.",
+    "**Problem:** thin dark-red lines in the fins, red blotches on the body, red at the base of the fins, red gills."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several fish, after overfeeding or filter cleaning",
+     "Ammonia or nitrite"
+    ],
+    [
+     "In a tank under two months old",
+     "New tank syndrome"
+    ],
+    [
+     "One fish, red patches, not eating",
+     "Bacterial infection"
+    ],
+    [
+     "Red with ragged fins",
+     "Fin rot"
+    ],
+    [
+     "Red at the vent, thin fish",
+     "Internal parasites"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite at once.** If either is above zero, change 50% of the water, matched for temperature.",
+    "**Repeat daily** until both read zero.",
+    "**Feed lightly** for a few days.",
+    "**Move an individual fish** with spreading red patches to a hospital tank.",
+    "**Use a broad-spectrum antibacterial** following the label."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Many fish or one?"
+  },
+  {
+   "type": "p",
+   "text": "When several harlequins in the school show red streaks at once, the water is the cause. When one fish has red patches and the rest are clear, that fish probably has a bacterial infection, often after an injury or as a result of stress. Treat the individual and keep an eye on the rest."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Feed small amounts twice a day, clean only part of the filter at a time in tank water, and change 20–25% weekly. Do not add a full school to a new tank all at once; add fish in stages so the filter can keep up."
+  },
+  {
+   "type": "h2",
+   "text": "Red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my harlequins have red streaks?",
+     "a": "Usually ammonia, nitrite or a bacterial infection."
+    },
+    {
+     "q": "Is red in harlequin fins normal?",
+     "a": "An even red tint is; thin red lines are not."
+    },
+    {
+     "q": "How do I treat red streaks?",
+     "a": "Fix the water, then use an antibacterial if needed."
+    },
+    {
+     "q": "Should I add a whole school at once?",
+     "a": "Not to a new tank; add them in stages."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "slug": "harlequin-rasbora-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Cloudy Eyes: Water, Injury or Infection",
+ "meta_description": "A milky film over a harlequin's eye usually comes from poor water, a knock or a bacterial infection. Questions to answer first, and when to treat.",
+ "intro": "A harlequin's eye is normally dark and clear with a bright rim. When a white or grey film spreads across it, the surface of the eye is irritated or infected. Because harlequins live in schools, you have a useful comparison right there: are other fish affected, or just this one?",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Questions to answer first"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Is it one fish or several?** Several fish point to the water.",
+    "**One eye or both?** One eye often means a knock; both suggest water or infection.",
+    "**Did anything happen recently?** A move, netting, new décor, a missed water change.",
+    "**Is the fish eating and schooling?** If yes, there is time to fix the water first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several fish, nitrate or ammonia high",
+     "Water quality"
+    ],
+    [
+     "One eye after netting or a fright",
+     "Injury"
+    ],
+    [
+     "Film thickening, fish off food",
+     "Bacterial infection"
+    ],
+    [
+     "With flashing",
+     "Parasites, occasionally"
+    ],
+    [
+     "Old fish, slow haze",
+     "Age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change 25–30%.",
+    "**Change 20% daily for three days** if more than one fish is affected.",
+    "**Move a badly affected fish** to a hospital tank.",
+    "**Use an antibacterial** following the label if there is no improvement after three days.",
+    "**Keep the lights dim** while the eyes heal."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Harlequins find food by sight. Drop food close to a fish with cloudy eyes and make sure it is eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Weekly 20–25% water changes, nitrate under **20 ppm**, gentle netting and a lid prevent most cloudy eyes. Smooth décor helps a startled school avoid knocks."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "p",
+   "text": "Cloudiness caused by the water usually begins to clear within a few days of daily changes and is gone in one to two weeks. Cloudiness after an injury clears over a similar time. If the film thickens, turns fluffy or spreads to the other eye, treat for infection without waiting longer."
+  },
+  {
+   "type": "h2",
+   "text": "Old fish"
+  },
+  {
+   "type": "p",
+   "text": "Older harlequins sometimes develop a faint haze in the eye that does not change and does not bother them. If the fish eats, schools and the haze stays the same, there is nothing to treat."
+  },
+  {
+   "type": "h2",
+   "text": "Cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my harlequin's eyes cloudy?",
+     "a": "Usually poor water, sometimes injury or infection."
+    },
+    {
+     "q": "Will cloudy eyes clear on their own?",
+     "a": "Often, with clean water."
+    },
+    {
+     "q": "When should I use medicine?",
+     "a": "If there is no improvement after about three days."
+    },
+    {
+     "q": "Can cloudy eyes spread through the school?",
+     "a": "If the water is the cause, several fish can be affected."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

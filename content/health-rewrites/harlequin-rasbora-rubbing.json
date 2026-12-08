@@ -1,0 +1,138 @@
+{
+ "slug": "harlequin-rasbora-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Rubbing on Plants: Flashing Explained",
+ "meta_description": "Harlequins rubbing their sides on leaves or gravel are flashing: their skin or gills itch. Ich, flukes and water problems are the usual causes.",
+ "intro": "Flashing is easy to spot in harlequins because of their reflective sides. A fish suddenly turns on its side, scrapes against a leaf, a stone or the gravel, and the copper flank catches the light as it flicks away. One flash now and then is nothing to worry about. Several fish doing it many times an hour means their skin or gills are irritated.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White salt-grain spots within a few days",
+     "Ich"
+    ],
+    [
+     "Fast breathing, no spots",
+     "Gill flukes"
+    ],
+    [
+     "Grey film on the skin",
+     "Skin parasites such as costia"
+    ],
+    [
+     "After a water change",
+     "Chlorine, or a pH or temperature swing"
+    ],
+    [
+     "Ammonia or nitrite above zero",
+     "Water quality"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate and pH.**",
+    "**Change 25% of the water,** dechlorinated and matched for temperature.",
+    "**Look for white spots** on the clear fins over the next two days.",
+    "**If spots appear,** raise the temperature slowly to about **82 °F** and use an ich medicine at the label dose.",
+    "**If no spots appear** and flashing continues, treat for flukes with praziquantel."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating a whole school"
+  },
+  {
+   "type": "p",
+   "text": "Because harlequins live in groups, parasites usually affect several fish at once. Treat the whole tank rather than one fish, unless only one fish is affected and it can be moved. Remove activated carbon before dosing, and keep the lights low during treatment. If the tank holds shrimp or snails, check the medicine label, as many parasite treatments harm invertebrates."
+  },
+  {
+   "type": "h2",
+   "text": "Plants and decor"
+  },
+  {
+   "type": "p",
+   "text": "Harlequins sometimes brush against plants as they school, which is not flashing. Flashing is a deliberate turn onto the side and a scrape. Watch for that motion specifically."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new fish and plants for four weeks.",
+    "Dechlorinate all tap water.",
+    "Keep nitrate under **20 ppm** with weekly 20–25% changes.",
+    "Avoid sudden temperature swings."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rubbing harlequin FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my harlequins rubbing against plants?",
+     "a": "They are flashing from itchy skin or gills."
+    },
+    {
+     "q": "Is flashing always ich?",
+     "a": "No. Flukes and water problems cause it too."
+    },
+    {
+     "q": "How do I treat flashing harlequins?",
+     "a": "Fix the water, then treat ich or flukes as needed."
+    },
+    {
+     "q": "Do I treat the whole school?",
+     "a": "Usually, since parasites spread through the group."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

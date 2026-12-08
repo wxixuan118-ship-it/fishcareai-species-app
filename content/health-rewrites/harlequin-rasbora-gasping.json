@@ -1,0 +1,133 @@
+{
+ "slug": "harlequin-rasbora-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Gasping at the Surface: Oxygen or Ammonia",
+ "meta_description": "Harlequins at the surface with mouths at the waterline are short of oxygen or have damaged gills. Act fast, but keep the current gentle.",
+ "intro": "Harlequins naturally swim in the upper water, so seeing them near the top is normal. Gasping looks different: fish hanging right at the surface with their mouths at the waterline, gulping, and the school breaking up as each fish tries to get air. That is an emergency for any fish, and harlequins, being small and active, use oxygen quickly.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What sets it off"
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "What is going on"
+   ],
+   "rows": [
+    [
+     "First thing in the morning, easing by midday",
+     "Plants used up oxygen overnight"
+    ],
+    [
+     "Soon after the filter was switched off or scrubbed",
+     "Lost flow, or an ammonia rise"
+    ],
+    [
+     "After overfeeding",
+     "Ammonia and decay using oxygen"
+    ],
+    [
+     "In hot weather",
+     "Warm water holds less oxygen"
+    ],
+    [
+     "With flashing and fast gills",
+     "Gill parasites"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emergency steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Break the surface:** drop in an air stone or tilt the outlet upward until the water ripples.",
+    "**Run an ammonia and nitrite test;** any reading above zero means swapping out half the water.",
+    "**Read the thermometer;** much above **84 °F**, bring it down a degree or two at a time.",
+    "**Skip the next meal or two.**",
+    "**Look at the filter:** is it running, and is the sponge clogged?"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aeration without a strong current"
+  },
+  {
+   "type": "p",
+   "text": "The website's harlequin pages warn that strong current exhausts harlequins. The answer is surface movement, not flow through the whole tank. An air stone or a spray bar pointed along the surface adds oxygen without pushing the school around."
+  },
+  {
+   "type": "h2",
+   "text": "Planted tanks at night"
+  },
+  {
+   "type": "p",
+   "text": "Plants produce oxygen in the light but use it in the dark. A densely planted tank with little surface movement can run low on oxygen by morning, especially if CO2 is injected. If your harlequins gasp only early in the morning, add an air stone on a timer for the dark hours, or stop CO2 an hour before lights out."
+  },
+  {
+   "type": "h2",
+   "text": "When the water tests fine"
+  },
+  {
+   "type": "p",
+   "text": "Harlequins that keep hanging at the top after the oxygen and water problems are fixed, especially if they also flick against plants or hold one gill cover open, probably have flukes on their gills. A praziquantel treatment, dosed by the label, is the standard answer."
+  },
+  {
+   "type": "h2",
+   "text": "Gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What does gasping at the surface mean in harlequins?",
+     "a": "They are short of oxygen or their gills are damaged."
+    },
+    {
+     "q": "Is an air stone safe with harlequins?",
+     "a": "Yes, if it ripples the surface without creating a current."
+    },
+    {
+     "q": "Why do my fish gasp in the morning?",
+     "a": "Plants use oxygen at night."
+    },
+    {
+     "q": "Will an air stone make the current too strong?",
+     "a": "Not if it only ripples the surface."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

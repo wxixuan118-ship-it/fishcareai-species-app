@@ -1,0 +1,138 @@
+{
+ "slug": "harlequin-rasbora-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Jumping: Why Schools Leap, How to Stop It",
+ "meta_description": "Harlequins can jump when a school is startled or chased. Open lids, small schools and poor water make it more likely. Simple ways to keep them in.",
+ "intro": "Harlequins are upper and mid-water fish, and when a whole school bolts from a fright, one or two can end up clearing the surface. Owners usually find out the next morning, when a dried fish turns up on the floor or the lid. Most jumps can be prevented with a cover and a calmer tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What makes harlequins jump"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Trigger",
+    "Clue"
+   ],
+   "rows": [
+    [
+     "Sudden fright",
+     "Lights on in a dark room, a knock on the glass"
+    ],
+    [
+     "Chased by a tank mate",
+     "Larger or nippy fish in the tank"
+    ],
+    [
+     "Small school",
+     "Fewer than 8 fish, nervous and jumpy"
+    ],
+    [
+     "Poor water",
+     "Darting and fast breathing too"
+    ],
+    [
+     "Open top",
+     "No lid, or large gaps around equipment"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If you find one out of the water"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Put it back straight away,** even if it looks lifeless; small fish sometimes recover.",
+    "**Turn the lights down** for the rest of the day.",
+    "**Watch for fungus** on any dried patches over the next few days.",
+    "**Check the cover** and what startled the school."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Keeping harlequins in"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**A lid or glass cover** with gaps around the filter and heater covered with mesh.",
+    "**Floating plants** that give the school cover at the top.",
+    "**A school of 8–10 or more,** so the fish feel secure.",
+    "**Peaceful tank mates** of a similar size.",
+    "**Room light on first,** then the tank light."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "A school that keeps trying to jump may be reacting to the water. Test ammonia, nitrite and nitrate, and check the temperature is **72–82 °F**. In a [new tank](/guides/new-tank-syndrome/), ammonia can rise without warning."
+  },
+  {
+   "type": "h2",
+   "text": "Small gaps matter"
+  },
+  {
+   "type": "p",
+   "text": "Harlequins are only about 2 inches long, so they fit through surprisingly small gaps. Cut-outs for filter pipes and heater cables are the usual escape routes. Cover them with mesh or a piece of sponge, and check the gap around the lid hinge, which fish find more often than you would expect."
+  },
+  {
+   "type": "h2",
+   "text": "Jumping harlequin FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do harlequin rasboras jump?",
+     "a": "Yes, especially when a school is startled."
+    },
+    {
+     "q": "Does a harlequin tank need a lid?",
+     "a": "Yes, with the gaps around equipment covered."
+    },
+    {
+     "q": "Why did my harlequin jump out?",
+     "a": "Most often a sudden fright or an open gap."
+    },
+    {
+     "q": "Can a harlequin survive jumping out?",
+     "a": "Sometimes, if found quickly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "Harlequin rasbora tank size calculator",
+     "url": "/calculators/harlequin-rasbora-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

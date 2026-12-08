@@ -1,0 +1,133 @@
+{
+ "slug": "harlequin-rasbora-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Sinking to the Bottom: Weakness or Illness",
+ "meta_description": "Harlequins belong in mid and upper water. One resting on the bottom is weak or unwell: cold, poor water, swim bladder trouble or wasting are common.",
+ "intro": "A harlequin on the gravel is out of place. They are mid- and upper-water schooling fish, and a healthy one rarely touches the bottom except to grab a sinking crumb. A fish that settles on the substrate and stays there, or sinks back down after every attempt to swim, is weak or has a buoyancy problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why a harlequin sinks"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several fish low and still, tank cool",
+     "Cold water"
+    ],
+    [
+     "Several fish low, breathing fast",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "One fish, tries to rise and falls back",
+     "Swim bladder problem"
+    ],
+    [
+     "One thin fish",
+     "Wasting disease or parasites"
+    ],
+    [
+     "Old fish",
+     "Age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the heater:** harlequins need **72–82 °F**.",
+    "**Test ammonia, nitrite and nitrate,** and change water if anything is off.",
+    "**Check the surface ripples gently** for oxygen.",
+    "**Look over a sinking fish closely** for a hollow belly, spots or red patches.",
+    "**Move it to a shallow hospital tank** if it stays down for more than a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder"
+  },
+  {
+   "type": "p",
+   "text": "A swim bladder problem makes a fish sink if the bladder loses air, or float if it holds too much. In harlequins it often follows constipation or an infection. Fasting for two days and offering daphnia helps when food is the cause. A shallow hospital tank, about 6 inches deep, saves a weak fish the effort of swimming."
+  },
+  {
+   "type": "h2",
+   "text": "The school as a guide"
+  },
+  {
+   "type": "p",
+   "text": "If the whole school is lower in the tank than usual, look at the tank: temperature, water quality and oxygen. If only one fish has sunk, look at that fish. That simple comparison saves time."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "Harlequins live about 5–8 years. Older fish may spend more time lower in the water and slow down. If they still eat, there may be nothing to treat."
+  },
+  {
+   "type": "h2",
+   "text": "Sinking harlequin FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my harlequin on the bottom of the tank?",
+     "a": "Cold, poor water, swim bladder trouble or illness."
+    },
+    {
+     "q": "Is it normal for harlequins to rest on the bottom?",
+     "a": "No. They live in mid and upper water."
+    },
+    {
+     "q": "How deep should a hospital tank be?",
+     "a": "About 6 inches for a weak fish."
+    },
+    {
+     "q": "Can a sinking harlequin recover?",
+     "a": "Often, if the cause is found quickly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

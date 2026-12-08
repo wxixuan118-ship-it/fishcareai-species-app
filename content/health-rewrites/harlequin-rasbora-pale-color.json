@@ -1,0 +1,138 @@
+{
+ "slug": "harlequin-rasbora-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Harlequin Rasbora: New Fish, Night Colour or Stress",
+ "meta_description": "Harlequins look pale when newly bought, at night, under stress or when unwell. How to tell a temporary fade from a sign of disease in the school.",
+ "intro": "Harlequins are often pale in the shop and for the first week or two at home. They are also paler in the early morning and at night, and they fade within minutes when frightened. A pale harlequin is not necessarily a sick one. The signal to watch is paleness that lasts, affects one fish more than the others, or comes with odd behaviour.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Temporary pale colour"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New arrivals:** pale for up to two weeks while they settle.",
+    "**Lights just on:** colour returns within the hour.",
+    "**After a fright:** returns in minutes.",
+    "**After a water change:** mild, returns the same day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale and unwell"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Think about"
+   ],
+   "rows": [
+    [
+     "Grey film on the skin",
+     "[Mucus coating](/fish-health/harlequin-rasbora-mucus-coating)"
+    ],
+    [
+     "Pale patches turning white, near the mouth or back",
+     "Columnaris"
+    ],
+    [
+     "Hollow belly, thin",
+     "Internal parasites or wasting"
+    ],
+    [
+     "Fast breathing",
+     "Ammonia, nitrite or gill problems"
+    ],
+    [
+     "Clamped fins, hiding",
+     "General illness or stress"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for a day:** temporary paleness passes.",
+    "**Test the water** and keep nitrate under **20 ppm**.",
+    "**Check the school size:** fewer than eight fish stay nervous and pale.",
+    "**Look closely at a pale individual** for spots, film or white patches.",
+    "**Move a sick fish** to a small hospital tank for treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Columnaris warning"
+  },
+  {
+   "type": "p",
+   "text": "Columnaris is common in shipments of small schooling fish. It can start as a pale or greyish patch, often on the back (sometimes called saddleback) or around the mouth, and spread within a day. If a pale patch is growing, treat it promptly with an antibacterial following the label, and keep the temperature at the lower end of the range, around **74–76 °F**."
+  },
+  {
+   "type": "h2",
+   "text": "Lighting and colour"
+  },
+  {
+   "type": "p",
+   "text": "Very bright, cool-white lighting over a bare tank makes harlequins look washed out even when healthy. Warmer lighting, a dark background and floating plants make their copper sides glow. If your school looks pale only under the tank light, the light may be the reason."
+  },
+  {
+   "type": "h2",
+   "text": "Pale harlequin FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my new harlequin pale?",
+     "a": "New fish take up to two weeks to colour up."
+    },
+    {
+     "q": "Are harlequins pale at night?",
+     "a": "Yes, colour fades in the dark."
+    },
+    {
+     "q": "What is saddleback in fish?",
+     "a": "A pale patch on the back from columnaris."
+    },
+    {
+     "q": "When is a pale harlequin sick?",
+     "a": "When the paleness lasts and comes with other signs."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

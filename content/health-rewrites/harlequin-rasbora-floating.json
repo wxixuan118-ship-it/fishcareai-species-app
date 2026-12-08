@@ -1,0 +1,143 @@
+{
+ "slug": "harlequin-rasbora-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Floating: Swim Bladder or Normal Habit?",
+ "meta_description": "Harlequins swim in the upper water, which is normal. A fish stuck at the surface or tilted up has a swim bladder problem, often from dry food.",
+ "intro": "Harlequins naturally school in the upper and middle water, often just below the surface or under floating plants. Seeing them high in the tank is normal. Floating is different: a fish that drifts to the surface and cannot stay down, or hangs tail-up or head-up apart from the school. That is a buoyancy problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or a problem?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Normal",
+    "Problem"
+   ],
+   "rows": [
+    [
+     "School swims high, moves freely",
+     "One fish stuck at the top"
+    ],
+    [
+     "Level body",
+     "Tilted, tail-up or belly-up"
+    ],
+    [
+     "Swims down to feed",
+     "Struggles to dive"
+    ],
+    [
+     "Rests under floating plants",
+     "Drifts with the current"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Swallowed air** from floating flake taken at the surface.",
+    "**Constipation** pressing on the swim bladder.",
+    "**Overfeeding,** especially dry foods that swell.",
+    "**Infection or dropsy:** swelling with lifting scales.",
+    "**Injury** after a jump or rough netting."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fast the fish for two days.**",
+    "**Keep the temperature at 78–80 °F.**",
+    "**Feed frozen daphnia** first when feeding resumes.",
+    "**Soak flake** for a few seconds before feeding, or use slow-sinking micro pellets.",
+    "**Move it to a hospital tank** if it does not improve in a few days, or if scales lift."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Keeping it with the school"
+  },
+  {
+   "type": "p",
+   "text": "A floating harlequin separated from its school becomes more stressed. If the fish is otherwise well and not contagious, keep it in the main tank while you fast it, unless it is being pushed around by the current or tank mates. Lower the filter flow if it is being swept about."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "Most floating caused by food or swallowed air clears within a few days. If a harlequin keeps floating for more than a week, or the belly swells, an internal infection is more likely."
+  },
+  {
+   "type": "h2",
+   "text": "Food for upper-water fish"
+  },
+  {
+   "type": "p",
+   "text": "Because harlequins feed high in the water, many owners use floating flake, which encourages gulping at the surface. A mix of slow-sinking micro pellets and frozen foods lets the school feed in mid-water instead and cuts down on swallowed air."
+  },
+  {
+   "type": "h2",
+   "text": "Floating harlequin FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my harlequin at the top of the tank?",
+     "a": "Harlequins swim high normally; stuck at the top is a problem."
+    },
+    {
+     "q": "What causes swim bladder in harlequins?",
+     "a": "Swallowed air, constipation or overfeeding."
+    },
+    {
+     "q": "Should I soak flakes?",
+     "a": "It helps reduce swallowed air."
+    },
+    {
+     "q": "How long does floating last?",
+     "a": "Usually a few days if caused by food."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

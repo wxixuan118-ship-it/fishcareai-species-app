@@ -1,0 +1,139 @@
+{
+ "slug": "harlequin-rasbora-coughing",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Coughing: Gill Flicks, Flukes or Ammonia",
+ "meta_description": "Harlequins sometimes flick their gills to clear them. Frequent coughing points to gill irritation: ammonia, gill flukes, ich or debris after cleaning.",
+ "intro": "Fish do not cough the way we do, but they do flush their gills: a sudden snap of the mouth and gill covers, sometimes with a little jerk backwards. A harlequin does this now and then to clear a speck from its gills. When it happens many times an hour, or several fish in the school are doing it, something is irritating the gills.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Occasional or frequent?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely meaning"
+   ],
+   "rows": [
+    [
+     "Once in a while, one fish",
+     "Normal gill clearing"
+    ],
+    [
+     "Several fish after gravel vacuuming",
+     "Stirred-up debris; settles in hours"
+    ],
+    [
+     "Many fish, repeatedly, with fast breathing",
+     "Ammonia, nitrite or chlorine"
+    ],
+    [
+     "Coughing with flashing, no spots",
+     "Gill flukes"
+    ],
+    [
+     "Coughing with white spots",
+     "Ich on the gills"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia or nitrite:** often after overfeeding or a filter clean.",
+    "**Chlorine or chloramine:** if tap water was not treated.",
+    "**Gill flukes:** invisible, often arriving with new fish.",
+    "**Ich:** often starts on the gills before spots show on the body.",
+    "**Fine particles** from a freshly stirred substrate."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite** straight away.",
+    "**Change 25–30% of the water** with dechlorinated water matched for temperature.",
+    "**Watch for flashing** and for white spots over the next two days.",
+    "**If flashing continues without spots,** treat for flukes with praziquantel following the label.",
+    "**If spots appear,** treat for [ich](/fish-health/harlequin-rasbora-white-spots)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Treat all tap water with a dechlorinator, change 20–25% weekly, and quarantine new harlequins for four weeks. Because harlequins live in groups and are often bought in batches, quarantining the whole new group together is easy and catches most gill parasites."
+  },
+  {
+   "type": "h2",
+   "text": "Gill damage"
+  },
+  {
+   "type": "p",
+   "text": "Repeated irritation can thicken the gill tissue, leaving fish breathing harder even after the cause is fixed. Catching the problem early, while coughing is still occasional, prevents this. Keep the water especially clean for a few weeks after any gill problem, so the tissue can recover."
+  },
+  {
+   "type": "h2",
+   "text": "Coughing harlequin FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my harlequin coughing?",
+     "a": "It is clearing its gills; frequent coughing means irritation."
+    },
+    {
+     "q": "Can ammonia make fish cough?",
+     "a": "Yes. It irritates the gills."
+    },
+    {
+     "q": "What are gill flukes?",
+     "a": "Tiny parasites on the gills; treated with praziquantel."
+    },
+    {
+     "q": "Should I quarantine new harlequins?",
+     "a": "Yes, as a group, for four weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

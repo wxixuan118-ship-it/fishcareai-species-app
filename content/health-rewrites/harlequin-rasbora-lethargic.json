@@ -1,0 +1,135 @@
+{
+ "slug": "harlequin-rasbora-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Harlequin Rasbora: When the School Slows Down",
+ "meta_description": "Harlequins are active schooling fish. One fish lagging behind may be sick or old; a whole school hanging still points to cold, poor water or low oxygen.",
+ "intro": "A healthy harlequin school is always moving, turning back and forth through the open water together. Lethargy shows up as a fish that falls behind the group, rests near the bottom or among plants, and comes late to food. Because harlequins live in groups, it is worth noticing whether one fish has slowed down or the whole school has.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One fish or all of them?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Think about"
+   ],
+   "rows": [
+    [
+     "One fish lagging, rest normal",
+     "Illness in that fish, or old age"
+    ],
+    [
+     "Whole school sluggish",
+     "Cold, poor water, low oxygen"
+    ],
+    [
+     "Whole school slow after a medicine",
+     "Medicine stress"
+    ],
+    [
+     "Slow and pale with fast gills",
+     "Ammonia or nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Cold:** below about **72 °F (22 °C)** harlequins slow down.",
+    "**Poor water:** ammonia, nitrite, or nitrate above **20 ppm**.",
+    "**Low oxygen:** warm water with a still surface.",
+    "**Illness in one fish:** look for spots, fuzz, a hollow belly or red patches.",
+    "**Age:** harlequins live about 5–8 years; older fish slow down."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the heater and thermometer.**",
+    "**Test ammonia, nitrite and nitrate,** and change 25% if anything is off.",
+    "**Make sure the surface ripples gently** without strong current.",
+    "**Look over a lagging fish closely** under good light.",
+    "**Move a sick individual** to a small hospital tank so it can rest and be treated."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "A harlequin in its last year often becomes slower, thinner and paler, and may develop a slight curve in the spine. If it still eats and the rest of the school is fine, there may be nothing to treat. Keep it comfortable and keep the water clean."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping the school active"
+  },
+  {
+   "type": "p",
+   "text": "Harlequins are most active in a school of eight or more, in a planted tank with open space at the front and gentle flow. The website's calculator recommends a 20 gallon long for about 11 fish; a long tank gives them room to swim back and forth."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic harlequin FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my harlequin rasbora not moving much?",
+     "a": "Cold, poor water, illness or old age."
+    },
+    {
+     "q": "Why is one harlequin behind the school?",
+     "a": "It may be sick or old; look it over."
+    },
+    {
+     "q": "What temperature do harlequins need?",
+     "a": "About 72–82 °F."
+    },
+    {
+     "q": "How long do harlequin rasboras live?",
+     "a": "About 5–8 years."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

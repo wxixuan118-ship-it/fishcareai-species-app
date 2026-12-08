@@ -1,0 +1,151 @@
+{
+ "slug": "harlequin-rasbora-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora Fuzzy Growth: Columnaris Comes First",
+ "meta_description": "White growth on harlequins is often columnaris, a fast bacterial disease in new schools. Fungus is slower and fluffier. How to tell them apart and treat.",
+ "intro": "When a harlequin develops a white, fluffy or greyish patch, the first thing to rule out is columnaris. It is a bacterial infection that often arrives with new batches of schooling fish and spreads quickly through a group. True fungus, cotton-like tufts on a wound, is slower and usually affects one fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Columnaris or fungus?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Columnaris",
+    "Fungus"
+   ],
+   "rows": [
+    [
+     "Look",
+     "Flat grey-white patches, sometimes fuzzy edges",
+     "Fluffy white tufts"
+    ],
+    [
+     "Where",
+     "Mouth, back, fins, gills",
+     "On a wound"
+    ],
+    [
+     "Speed",
+     "Hours to a day",
+     "Several days"
+    ],
+    [
+     "Spread",
+     "Several fish",
+     "Usually one fish"
+    ],
+    [
+     "Treatment",
+     "Antibacterial",
+     "Antifungal"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating columnaris"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Act quickly:** small fish can die within a day or two.",
+    "**Lower the temperature** to about **74–76 °F**; warmth speeds columnaris.",
+    "**Use an antibacterial** labelled for columnaris, following the label.",
+    "**Add salt** at **1 g/L** in a hospital tank, if no plants or invertebrates share it.",
+    "**Change water daily** during treatment to keep bacterial numbers down."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating fungus"
+  },
+  {
+   "type": "p",
+   "text": "A fluffy tuft on a single fish, usually where it was injured by a net or a jump, is fungus. Treat it with an antifungal in a hospital tank and keep the water very clean. Most fish recover within a week or two."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Columnaris spreads through a school fast. If more than one harlequin shows white patches, treat the whole tank, not just one fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new harlequins as a group for four weeks.",
+    "Avoid crowding; the website's calculator gives about 11 harlequins for a 20 gallon long.",
+    "Keep nitrate under **20 ppm** with weekly changes.",
+    "Net gently to avoid damaging the skin."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "After an outbreak"
+  },
+  {
+   "type": "p",
+   "text": "Once the patches have gone, keep the school under observation for another week, because columnaris can return if water quality slips. Clean the hospital tank and nets thoroughly, since the bacteria survive on equipment. Damaged fins and skin regrow over the following weeks. Losses in a columnaris outbreak are most common in the first two days, which is why fast treatment matters more than anything else."
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white fuzz on my harlequin?",
+     "a": "Often columnaris; sometimes fungus on a wound."
+    },
+    {
+     "q": "Is columnaris contagious?",
+     "a": "Yes. Treat the whole school."
+    },
+    {
+     "q": "What temperature for columnaris?",
+     "a": "Lower, about 74–76 °F."
+    },
+    {
+     "q": "Can harlequins recover from columnaris?",
+     "a": "Yes, if treated early."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "Harlequin rasbora tank size calculator",
+     "url": "/calculators/harlequin-rasbora-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

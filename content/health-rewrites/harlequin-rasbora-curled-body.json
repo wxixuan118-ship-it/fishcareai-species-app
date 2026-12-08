@@ -1,0 +1,134 @@
+{
+ "slug": "harlequin-rasbora-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora With a Bent or Curled Body: Causes",
+ "meta_description": "A bent spine in a harlequin can come from fish TB, toxins, injury, nutrition or age. How to tell sudden from slow curving, and what it means for the school.",
+ "intro": "A harlequin with a curved spine stands out in a school of straight, diamond-shaped fish. Whether the curve came on suddenly or slowly makes a big difference. A sudden curl in a fish that was healthy yesterday points to something acute in the water. A bend that appeared over weeks, often with weight loss, points to a chronic disease.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sudden curve"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia or nitrite spike.**",
+    "**Toxins:** cleaning products, aerosol sprays, a medicine overdose.",
+    "**Electric shock** from a faulty heater, rarely.",
+    "**Injury** from a jump or a fall during netting."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Test the water at once and change 50%, matched for temperature. Add activated carbon to remove chemicals. If a toxin was the cause, fish may straighten again within a day or two."
+  },
+  {
+   "type": "h2",
+   "text": "Slow curve"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Wasting, sometimes sores, one fish at a time",
+     "Fish TB"
+    ],
+    [
+     "Young fish bent from early on",
+     "Developmental"
+    ],
+    [
+     "Old fish, slow decline",
+     "Age"
+    ],
+    [
+     "Several fish over months, poor diet",
+     "Nutrition"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fish TB in a school"
+  },
+  {
+   "type": "p",
+   "text": "Fish TB, or mycobacteriosis, is the most important cause to rule out in a school of harlequins, because it can spread slowly through the group. Affected fish waste over weeks to months and may develop bent spines. There is no reliable cure. Remove affected fish, keep the water very clean, and wear gloves when your hands are in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Note when the curve appeared** and whether it is getting worse.",
+    "**Separate a wasting fish** from the school.",
+    "**Feed a varied diet** with frozen foods as well as dry.",
+    "**Watch the rest of the school** for weight loss."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A harlequin with a fixed, stable bend that still eats and schools can live normally for a long time. The concern is a worsening bend combined with weight loss."
+  },
+  {
+   "type": "h2",
+   "text": "Curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my harlequin bent?",
+     "a": "Toxins, injury, fish TB, genetics or age."
+    },
+    {
+     "q": "Can a bent harlequin recover?",
+     "a": "If a toxin caused it, sometimes; a fixed bend stays."
+    },
+    {
+     "q": "Is fish TB contagious?",
+     "a": "Yes, between fish, and it can infect cuts on people."
+    },
+    {
+     "q": "Should I remove a bent harlequin?",
+     "a": "If it is wasting, yes, to protect the school."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}

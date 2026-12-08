@@ -1,0 +1,140 @@
+{
+ "slug": "harlequin-rasbora-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Harlequin Rasbora White Spots: Ich and How to Treat a School",
+ "meta_description": "White salt-grain spots on harlequins are almost always ich. How to spot it on the clear fins, and how to treat the whole school with heat and medicine.",
+ "intro": "Ich is the most common reason for white spots on harlequins. The spots are small, raised and white, like grains of salt, and appear on the fins and body over a few days. The clear fins of a harlequin are the best place to look, against a dark background. Because harlequins live in schools, ich nearly always reaches several fish at once.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Telling ich from its lookalikes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Appearance",
+    "Diagnosis"
+   ],
+   "rows": [
+    [
+     "Distinct white dots that multiply daily",
+     "Ich"
+    ],
+    [
+     "A dusty golden sheen",
+     "Velvet"
+    ],
+    [
+     "Cottony tufts",
+     "[Fungus](/fish-health/harlequin-rasbora-fuzzy-growth)"
+    ],
+    [
+     "Flat white patches near the mouth or back",
+     "Columnaris"
+    ],
+    [
+     "Fins whitening and fraying at the margins",
+     "[Fin rot](/fish-health/harlequin-rasbora-fin-rot)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A treatment plan for the school"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Warm the tank gradually,** one degree a day, until it reaches roughly **82 °F (28 °C)**, the upper end of what harlequins like.",
+    "**Add gentle aeration** so oxygen stays up in warm water.",
+    "**Take out any carbon,** then dose a white spot remedy exactly as its label says.",
+    "**Dose the whole tank, not a single fish,** and carry on for a few days past the moment the final spot has gone, typically two weeks overall.",
+    "**Vacuum the gravel** during treatment to remove cysts."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Many ich medicines harm shrimp and snails. If they share the tank, move them out first, or use heat and daily gravel vacuuming instead."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Where ich comes from"
+  },
+  {
+   "type": "p",
+   "text": "Ich usually comes in with new fish or plants. Harlequins are bought in groups, so one infected batch can bring ich to the whole tank. Give each new group a month in a separate quarantine tank before they join the main school, and keep a steady temperature, since a sudden chill can trigger an outbreak in fish already carrying it."
+  },
+  {
+   "type": "h2",
+   "text": "After treatment"
+  },
+  {
+   "type": "p",
+   "text": "Once the spots are gone, harlequins regain their colour and schooling within a few days. Keep the temperature at the normal **72–82 °F** range and continue weekly 20–25% water changes."
+  },
+  {
+   "type": "h2",
+   "text": "Heat-only treatment"
+  },
+  {
+   "type": "p",
+   "text": "In a tank with shrimp, some keepers treat ich with heat alone: about **82 °F** for two weeks with extra aeration and daily gravel vacuuming. It is slower and less certain than medicine, so watch the fish closely and switch to a hospital tank with medicine if spots keep increasing."
+  },
+  {
+   "type": "h2",
+   "text": "White spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do white spots on harlequins always mean ich?",
+     "a": "Nearly always, though velvet and fungus can look similar."
+    },
+    {
+     "q": "How warm should the tank be for ich?",
+     "a": "Raise it slowly to around 82 °F and add medicine."
+    },
+    {
+     "q": "Do I need to treat the whole tank?",
+     "a": "Yes. Ich spreads through the school."
+    },
+    {
+     "q": "How long does ich treatment take?",
+     "a": "About 10–14 days."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/harlequin-rasbora"
+    }
+   ]
+  }
+ ]
+}
