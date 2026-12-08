@@ -1,0 +1,130 @@
+{
+ "slug": "honey-gourami-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Jumping: Why Labyrinth Fish Need a Lid",
+ "meta_description": "Honey gouramis can jump, and as labyrinth fish they also need warm, humid air above the water. Why a lid matters twice over, and what makes them jump.",
+ "intro": "The website's honey gourami pages note that labyrinth fish occasionally jump, partly because their air-breathing organ lets them survive briefly out of water. A honey gourami is small and light, so it can clear the rim from the surface with one flick. A lid solves the jumping problem and a second one at the same time: it keeps the air above the water warm.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why honey gouramis jump"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Trigger",
+    "Clue"
+   ],
+   "rows": [
+    [
+     "Startled",
+     "Lights on suddenly, a hand in the tank, a tap on the glass"
+    ],
+    [
+     "Chased",
+     "A rival male or a boisterous tank mate"
+    ],
+    [
+     "Poor water",
+     "Darting, fast breathing, flashing"
+    ],
+    [
+     "Open surface with no plants",
+     "Nowhere to retreat at the top"
+    ],
+    [
+     "Chasing food at the surface",
+     "During feeding"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The lid and the labyrinth organ"
+  },
+  {
+   "type": "p",
+   "text": "Honey gouramis breathe air from the surface as well as through their gills. If the room is cold and the tank is open, they gulp cold air. The website's honey gourami pages warn that consistently cold air above the water can cause infections of the labyrinth organ. A lid that covers the whole tank keeps the air warm and humid and stops jumps at the same time. Leave a small gap of air between the water and the lid so they can reach the surface."
+  },
+  {
+   "type": "h2",
+   "text": "If you find one out of the tank"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Put it back straight away,** even if it looks dry.",
+    "**Dim the lights** and keep the tank quiet.",
+    "**Watch for injuries** over the next days: missing scales, torn fins, fungus.",
+    "**Check what scared it** and fix that."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing jumps"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A full lid, with filter and heater cut-outs covered.",
+    "Floating plants such as frogbit or water lettuce for cover at the surface.",
+    "Calm tank mates; no tiger barbs or large gouramis.",
+    "Room lights on before the tank light.",
+    "Water quality in range: nitrate under **20 ppm**, ammonia and nitrite at 0."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do honey gouramis jump?",
+     "a": "Yes, occasionally, especially when startled."
+    },
+    {
+     "q": "Does a honey gourami tank need a lid?",
+     "a": "Yes. It stops jumps and keeps the air above the water warm."
+    },
+    {
+     "q": "Why does warm air matter for gouramis?",
+     "a": "They breathe surface air; cold air can harm the labyrinth organ."
+    },
+    {
+     "q": "How much gap should I leave under the lid?",
+     "a": "A small air space so they can reach the surface."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Honey gourami encyclopedia entry",
+     "url": "/wiki/honey-gourami/"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

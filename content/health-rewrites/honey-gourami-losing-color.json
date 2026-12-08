@@ -1,0 +1,138 @@
+{
+ "slug": "honey-gourami-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Losing Colour: Breeding Fade or Stress?",
+ "meta_description": "A male honey gourami fades when his breeding mood ends, and any honey gourami pales under stress or illness. How to tell which it is and what helps.",
+ "intro": "Honey gourami colour changes a lot from day to day. A male can be glowing orange with a black throat one week and pale beige the next, simply because he has stopped trying to breed. Fading becomes a concern when it comes with hiding, clamped fins, a poor appetite or fast breathing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal colour changes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**After spawning,** or when a nest is abandoned, males lose their breeding colour within days.",
+    "**At night** colour fades and the side stripe shows more.",
+    "**After a move** fish are pale for a week or two.",
+    "**Females** are always paler than breeding males."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Colour loss that needs attention"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fast breathing, gold dust under a torch",
+     "Velvet"
+    ],
+    [
+     "White spots, flashing",
+     "[Ich](/fish-health/honey-gourami-white-spots)"
+    ],
+    [
+     "Hiding from one tank mate",
+     "Bullying"
+    ],
+    [
+     "Nitrate high, several fish pale",
+     "Water quality"
+    ],
+    [
+     "Tank cold, fish slow",
+     "Temperature below 72 °F"
+    ],
+    [
+     "Thin with white droppings",
+     "Internal parasites"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gold honey gouramis"
+  },
+  {
+   "type": "p",
+   "text": "Many honey gouramis sold today are a gold or red colour form in which both sexes are orange all the time. These fish fade too when stressed, and a gold form that turns whitish is telling you the same thing as a wild-type fish going grey."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and keep nitrate under **20 ppm**.",
+    "**Check the temperature:** **74–80 °F** is a good middle of the range.",
+    "**Look for velvet** by shining a torch along the fish in a dark room.",
+    "**Watch for bullying** and add plants or rehome the bully.",
+    "**Feed some frozen or live food** a few times a week."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Colour usually returns within a week or two once the cause is fixed. A male that stays pale but is otherwise healthy, eating and active may simply have no reason to breed. Adding a second female or some floating plants for a nest site often brings the colour back."
+  },
+  {
+   "type": "h2",
+   "text": "Losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my honey gourami lose its colour?",
+     "a": "Often the end of breeding mood, or stress."
+    },
+    {
+     "q": "Do honey gouramis change colour?",
+     "a": "Yes. Males colour up to breed and fade afterwards."
+    },
+    {
+     "q": "Is a pale honey gourami sick?",
+     "a": "Not necessarily. Look for other signs."
+    },
+    {
+     "q": "What is a gold honey gourami?",
+     "a": "A colour form in which both sexes are orange."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

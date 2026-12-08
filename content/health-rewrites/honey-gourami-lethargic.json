@@ -1,0 +1,128 @@
+{
+ "slug": "honey-gourami-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Honey Gourami: Slow by Nature, or Unwell?",
+ "meta_description": "Honey gouramis are slow, deliberate fish. Real lethargy means hanging still, not eating and losing colour. Cold, velvet and poor water are the usual causes.",
+ "intro": "Honey gouramis are not busy fish. A healthy one drifts among the plants, hovers near the surface and pokes at things with its feelers. That calm pace is normal. Lethargy looks different: a fish that sits on the bottom or wedges itself in plants for hours, ignores food, and has faded to grey. That fish needs checking.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Calm or sick?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Healthy and calm",
+    "Lethargic"
+   ],
+   "rows": [
+    [
+     "Hovers in mid water or near the surface",
+     "Sits on the bottom or hangs in a corner"
+    ],
+    [
+     "Fins open, feelers moving",
+     "Fins clamped, feelers still"
+    ],
+    [
+     "Comes to food",
+     "Ignores food"
+    ],
+    [
+     "Rises to breathe air regularly",
+     "Struggles to reach the surface"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Cold water:** below about **72 °F (22 °C)** honey gouramis slow right down.",
+    "**Cold air above the water:** can lead to a labyrinth organ infection; the fish struggles at the surface.",
+    "**Velvet:** gold dust visible with a torch, often with fast breathing.",
+    "**Poor water:** ammonia, nitrite, or nitrate above **20 ppm**.",
+    "**Bullying:** a fish chased by tank mates gives up and hides.",
+    "**Old age:** honey gouramis live about 4–8 years."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the heater and thermometer.** Aim for **74–80 °F** for a sick fish.",
+    "**Make sure the tank has a lid** so the air above the water stays warm.",
+    "**Test the water** and change 25–30% if anything is off.",
+    "**Look with a torch** for gold dust or white spots.",
+    "**Watch tank mates** for chasing."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "A honey gourami that slowed down because of cold or water usually perks up within a day or two of the fix. If it stays still and stops eating, move it to a small hospital tank with a sponge filter so you can treat it without harming shrimp, snails or plants. Velvet is treated with copper following the label and the lights kept low for several days."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic honey gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami not moving?",
+     "a": "Cold, poor water, velvet or bullying are common causes."
+    },
+    {
+     "q": "Are honey gouramis lazy fish?",
+     "a": "They are slow and calm, but not still for hours."
+    },
+    {
+     "q": "What temperature do honey gouramis need?",
+     "a": "About 72–82 °F."
+    },
+    {
+     "q": "How long do honey gouramis live?",
+     "a": "About 4–8 years."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

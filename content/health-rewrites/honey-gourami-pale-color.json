@@ -1,0 +1,131 @@
+{
+ "slug": "honey-gourami-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Honey Gourami: Female, Shop Colours or Stressed Fish?",
+ "meta_description": "Most honey gouramis in shops are pale, and females always are. A pale fish that also hides or breathes fast is stressed or sick. How to tell the difference.",
+ "intro": "Many owners buy honey gouramis that look plain silvery-beige in the shop and wonder whether they are healthy. The website's honey gourami pages point out that breeding males are far more vibrant than typical shop colouration. Pale is the normal colour of females, young fish and males that are not breeding. It only signals a problem when the fish also behaves unwell.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal pale"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fish",
+    "Normal colour"
+   ],
+   "rows": [
+    [
+     "Female",
+     "Silvery beige with a brown side stripe"
+    ],
+    [
+     "Young fish",
+     "Pale, with a faint stripe"
+    ],
+    [
+     "Male not breeding",
+     "Light orange to beige"
+    ],
+    [
+     "New arrival",
+     "Pale for one to two weeks"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale and unwell"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Hiding** for days, see [hiding honey gourami](/fish-health/honey-gourami-hiding).",
+    "**Fast breathing** or gasping hard at the surface.",
+    "**Clamped fins** and drooping feelers.",
+    "**Refusing food** even when given a fair chance.",
+    "**Gold dust** on the skin, visible with a torch: velvet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Check the temperature** is **72–82 °F** and the tank is covered.",
+    "**Add floating plants** and dim the light if the tank is open and bright.",
+    "**Check tank mates** for chasing.",
+    "**Give new fish time:** two weeks before judging their colour."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Setting up for good colour"
+  },
+  {
+   "type": "p",
+   "text": "Honey gouramis show their best colour in a planted tank with floating plants, soft light, gentle flow from a sponge filter and peaceful tank mates. A dark substrate helps. A group of one male and two females gives the male a reason to colour up. The website's calculator suggests 20 gallons for a group of three."
+  },
+  {
+   "type": "h2",
+   "text": "Food and colour"
+  },
+  {
+   "type": "p",
+   "text": "Diet affects colour too. A honey gourami fed only flake may stay dull even when healthy. Adding frozen brine shrimp, daphnia or bloodworms a few times a week, and live baby brine shrimp now and then, usually brings out warmer tones within a few weeks. Colour-enhancing foods with natural carotenoids help as well, but no food will turn a female into an orange male."
+  },
+  {
+   "type": "h2",
+   "text": "Pale honey gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami so pale?",
+     "a": "Females, young fish and non-breeding males are naturally pale."
+    },
+    {
+     "q": "How do I tell a male honey gourami from a female?",
+     "a": "Breeding males turn orange with a dark throat; females stay beige."
+    },
+    {
+     "q": "Do honey gouramis colour up in a new tank?",
+     "a": "Often within a few weeks, if comfortable."
+    },
+    {
+     "q": "Is pale colour a sign of disease?",
+     "a": "Only with hiding, fast breathing or not eating."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Honey gourami encyclopedia entry",
+     "url": "/wiki/honey-gourami/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

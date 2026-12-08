@@ -1,0 +1,133 @@
+{
+ "slug": "honey-gourami-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Red Streaks: Water Burns or Infection?",
+ "meta_description": "Red streaks on a honey gourami's fins or body mean ammonia, nitrite or a bacterial infection. Not DGIV: honey gouramis are not affected. What to do.",
+ "intro": "Red lines in the fins or red blotches on the body mean blood vessels near the skin are inflamed. On a honey gourami, the clear fins show red streaks clearly. In the small, planted tanks honey gouramis usually live in, a spike in ammonia or nitrite is the first thing to rule out, then a bacterial infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it appeared",
+    "Most likely reason"
+   ],
+   "rows": [
+    [
+     "A day or two after heavy feeding or a filter clean",
+     "Ammonia or nitrite"
+    ],
+    [
+     "In a tank set up in the last two months",
+     "New tank syndrome"
+    ],
+    [
+     "With hiding, no appetite and dull colour",
+     "Bacterial infection"
+    ],
+    [
+     "Next to a scrape or bite",
+     "Infected wound"
+    ],
+    [
+     "Alongside ragged fin edges",
+     "[Fin rot](/fish-health/honey-gourami-fin-rot)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Not dwarf gourami disease"
+  },
+  {
+   "type": "p",
+   "text": "Owners who have kept dwarf gouramis often fear dwarf gourami iridovirus (DGIV) when they see red sores. The website's honey gourami pages note that honey gouramis are not affected by DGIV. Red streaks in a honey gourami are much more likely to come from water quality or a treatable bacterial infection."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite at once.** Any reading above zero calls for a large water change, about half the tank, with water at the same temperature.",
+    "**Repeat water changes daily** until both read zero.",
+    "**Separate the fish into a small hospital tank** if the red spreads or it stops eating.",
+    "**Dose an antibacterial** there, by the label, so shrimp and snails in the main tank are spared.",
+    "**Keep the lid on** and the temperature at **76–80 °F**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Small tanks"
+  },
+  {
+   "type": "p",
+   "text": "Honey gouramis are often kept in 10 to 20 gallon tanks, where ammonia can rise quickly after overfeeding or a dead snail. Feed small amounts twice a day, remove anything dead straight away, and clean only part of the filter at a time in tank water."
+  },
+  {
+   "type": "h2",
+   "text": "After treatment"
+  },
+  {
+   "type": "p",
+   "text": "Red streaks caused by ammonia usually fade within a week once the water is clean. Streaks from a bacterial infection fade as the medicine works, usually over the course of treatment. Fins damaged by the inflammation regrow over a few weeks. If the redness returns after you stop treating, test the main tank again and look for a hidden source of waste."
+  },
+  {
+   "type": "h2",
+   "text": "Red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What are the red lines in my honey gourami's fins?",
+     "a": "Inflamed blood vessels, most often from ammonia or nitrite."
+    },
+    {
+     "q": "Can honey gouramis get DGIV?",
+     "a": "No. They are not affected by dwarf gourami iridovirus."
+    },
+    {
+     "q": "Do red streaks need medicine?",
+     "a": "Not if clean water clears them; use an antibacterial if they spread."
+    },
+    {
+     "q": "Can a dead snail harm my gouramis?",
+     "a": "Yes. In a small tank it can push ammonia up quickly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

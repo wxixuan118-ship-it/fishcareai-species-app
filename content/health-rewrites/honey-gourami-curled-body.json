@@ -1,0 +1,129 @@
+{
+ "slug": "honey-gourami-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Curled or Bent Body: Causes and Outlook",
+ "meta_description": "A curved spine in a honey gourami can come from poor water, nutrition, injury, TB or age. A sudden curl in a sick fish is a sign of distress. What to check.",
+ "intro": "A honey gourami with a bent or curled body is not a common sight, and it is worth working out whether it happened suddenly or slowly. A sudden curl in a fish that is also sick is usually a sign of severe distress. A bend that appeared slowly over weeks or months points to the spine itself.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sudden or gradual?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Sudden curl with gasping, darting or collapse",
+     "Poisoning, ammonia spike or severe illness"
+    ],
+    [
+     "Curled after a jump or being netted",
+     "Spinal injury"
+    ],
+    [
+     "Slow bend over weeks, with weight loss",
+     "Fish TB or other chronic infection"
+    ],
+    [
+     "Bend in a young fish from the start",
+     "Genetic or developmental"
+    ],
+    [
+     "Slow bend in an old fish",
+     "Age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sudden curling"
+  },
+  {
+   "type": "p",
+   "text": "Test the water right away. Ammonia or nitrite above zero, a cleaning product, aerosol spray or medicine overdose can all cause fish to twist. Change 50% of the water, matched for temperature, and add activated carbon to take out anything chemical. If it was a toxin, the fish may straighten in a day or two."
+  },
+  {
+   "type": "h2",
+   "text": "Slow curving"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fish TB** causes slow wasting, a bent spine and sometimes sores. It cannot be cured reliably; remove the fish and wear gloves when working in the tank.",
+    "**Nutrition:** a narrow diet over a long time may play a part; feed a varied mix of quality pellets and frozen foods.",
+    "**Long exposure to high nitrate** stresses fish over months; keep it under **20 ppm**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Change 30–50% of the water** if anything is off.",
+    "**Watch whether the curve changes** over a few days.",
+    "**Separate the fish** if it is wasting or has sores.",
+    "**Keep it comfortable:** shallow water and food it can reach easily."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A honey gourami with a fixed bend that still swims, eats and breathes normally can live comfortably for a long time. One with a worsening curve and weight loss is a concern for the rest of the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami bent?",
+     "a": "Injury, toxins, TB, genetics or age."
+    },
+    {
+     "q": "Can a bent spine in a gourami be fixed?",
+     "a": "Usually not, but many fish live well with it."
+    },
+    {
+     "q": "Is fish TB contagious?",
+     "a": "Yes, to other fish, and it can infect people through cuts."
+    },
+    {
+     "q": "Can poor water make a gourami curl?",
+     "a": "Yes, sudden ammonia or toxins can."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

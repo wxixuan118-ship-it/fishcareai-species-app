@@ -1,0 +1,141 @@
+{
+ "slug": "honey-gourami-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Not Eating: Shy Feeder, Big Food or Illness",
+ "meta_description": "Honey gouramis are shy, slow feeders with tiny mouths and often miss out. Why one stops eating, and how small foods and calm tank mates help.",
+ "intro": "Many honey gouramis that seem to have stopped eating are simply losing the race. They are slow and shy and have small mouths, and the website's honey gourami pages warn that they lose out to faster tank mates at feeding time. A honey gourami that truly refuses food, even when it gets a fair chance, is usually stressed or unwell.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common reasons"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause",
+    "What to try"
+   ],
+   "rows": [
+    [
+     "Food gone before it arrives",
+     "Outcompeted",
+     "Feed in two places, calmer tank mates"
+    ],
+    [
+     "Mouths food and spits it out",
+     "Pellets too large",
+     "Micro pellets, crushed flake"
+    ],
+    [
+     "New fish, hiding",
+     "Settling-in stress",
+     "Plants, low light, live or frozen food"
+    ],
+    [
+     "Fast breathing, gold dust under a torch",
+     "Velvet",
+     "Copper in a hospital tank"
+    ],
+    [
+     "Thin, stringy white droppings",
+     "Internal parasites",
+     "Medicated food or a dewormer"
+    ],
+    [
+     "Cold tank",
+     "Slowed metabolism",
+     "Warm to 74–80 °F"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Foods honey gouramis take"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Micro pellets or fine flake** as the staple.",
+    "**Frozen daphnia, cyclops, brine shrimp** and small bloodworms.",
+    "**Live baby brine shrimp or microworms,** which tempt almost any honey gourami.",
+    "Small amounts **twice a day**, as the website's pages suggest."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a shy fish in a community tank"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Feed the fast fish first** at one end of the tank.",
+    "**Drop a pinch of food near the honey gourami** a few seconds later, at the surface or by the plants.",
+    "**Use floating food:** honey gouramis feed near the top.",
+    "**Turn the filter flow down** during feeding so food does not blow away.",
+    "**Check tank mates:** tiger barbs and other nippy fish can keep them from food altogether."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is illness"
+  },
+  {
+   "type": "p",
+   "text": "If a honey gourami refuses even live food in a calm tank, look for other signs: gold dust, white spots, fast breathing, a hollow belly or white droppings. Treat the cause in a hospital tank, since shrimp and snails do not tolerate many medicines."
+  },
+  {
+   "type": "h2",
+   "text": "Not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my honey gourami eat?",
+     "a": "Often it is outcompeted, or the food is too big."
+    },
+    {
+     "q": "What do honey gouramis eat?",
+     "a": "Micro pellets, fine flake and small frozen or live foods."
+    },
+    {
+     "q": "How long can a honey gourami go without food?",
+     "a": "About a week, but find the cause sooner."
+    },
+    {
+     "q": "How often should I feed honey gouramis?",
+     "a": "Small amounts twice a day."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Honey gourami encyclopedia entry",
+     "url": "/wiki/honey-gourami/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

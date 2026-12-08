@@ -1,0 +1,134 @@
+{
+ "slug": "honey-gourami-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Gasping at the Surface: Normal or Distress?",
+ "meta_description": "Honey gouramis breathe air at the surface, so gulping is normal. Constant gasping with fast gills is not. How to tell the two apart and what to check.",
+ "intro": "New owners are often worried to see their honey gourami rising to gulp air. The website's honey gourami pages are clear that this is entirely normal. Like all gouramis, they have a labyrinth organ above the gills that lets them breathe air. Gasping becomes a concern when the fish stays at the surface, gulps over and over, and breathes fast with its gills.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or distress?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Normal air breathing",
+    "Distress"
+   ],
+   "rows": [
+    [
+     "Rises, gulps once, swims back down",
+     "Stays at the surface, gulping repeatedly"
+    ],
+    [
+     "A few times an hour",
+     "Every few seconds"
+    ],
+    [
+     "Gills move calmly",
+     "Gills move fast, or are held open"
+    ],
+    [
+     "Fish active, colours normal",
+     "Fish pale, fins clamped"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Causes of real gasping"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia or nitrite** damaging the gills, so the fish relies more on air.",
+    "**Velvet,** which often attacks the gills first; look for gold dust with a torch.",
+    "**Gill flukes,** invisible to the eye, with flashing.",
+    "**Labyrinth organ infection** from breathing cold air over an open tank.",
+    "**Very warm water** above about **84 °F**, combined with poor surface movement."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite.** If either is above zero, change 50% of the water, matched for temperature.",
+    "**Make sure the fish can reach the surface easily;** do not cover every inch with floating plants.",
+    "**Check the lid is on** and the air above the water is warm.",
+    "**Look for velvet** with a torch.",
+    "**Add gentle aeration**, keeping the surface fairly calm."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never cut off access to the surface. Honey gouramis need to breathe air and can drown if they cannot reach it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Floating plants"
+  },
+  {
+   "type": "p",
+   "text": "Floating plants are good for honey gouramis, giving them cover and a place for bubble nests. But a surface completely covered by frogbit or duckweed can make it hard to get air. Keep some open patches, especially in front of the filter outlet."
+  },
+  {
+   "type": "h2",
+   "text": "Gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my honey gourami go to the surface?",
+     "a": "To breathe air with its labyrinth organ. It is normal."
+    },
+    {
+     "q": "When is gasping a problem?",
+     "a": "When it is constant and the gills move fast."
+    },
+    {
+     "q": "Can honey gouramis drown?",
+     "a": "Yes, if they cannot reach the surface."
+    },
+    {
+     "q": "Does a honey gourami need an air stone?",
+     "a": "Not usually, but gentle aeration helps when sick."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

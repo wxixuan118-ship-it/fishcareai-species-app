@@ -1,0 +1,129 @@
+{
+ "slug": "honey-gourami-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Missing Scales: Jumps, Nips and Rough Decor",
+ "meta_description": "Missing scales on a honey gourami usually come from a jump, a nipping tank mate or rough decor. How to keep the wound clean while the scales regrow.",
+ "intro": "Honey gouramis are delicate, slow fish with small scales. A patch of missing scales usually means an injury: a jump against the lid, a tank mate that nips, a rival male, or scraping against rough rock or a heater. Scales grow back, and the important part is keeping the wound clean while they do.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where missing scales come from"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "After a night with the lid off",
+     "A jump"
+    ],
+    [
+     "Patches on the sides, fins nipped too",
+     "Nippy tank mate, such as tiger barbs"
+    ],
+    [
+     "On a female near a nest",
+     "Chased by the male"
+    ],
+    [
+     "Scrapes on one side",
+     "Rough rock, wood or heater"
+    ],
+    [
+     "Scales lifting all over",
+     "[Dropsy](/fish-health/honey-gourami-bloated)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Caring for the wound"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find and remove the cause.**",
+    "**Keep the water very clean,** nitrate under **20 ppm**, for two weeks.",
+    "**Watch for white fluff** on the wound, a sign of fungus.",
+    "**Use salt at 1–2 g/L** in a hospital tank if the wound is large or inflamed.",
+    "**Keep the lid on** to stop more jumps."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Scales usually grow back in two to four weeks. New scales may look a slightly different shade, which fades over time. A fish that is eating and active while it heals is doing well."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "The website's honey gourami pages list nano tetras, chili rasboras, corydoras, otocinclus and shrimp as good companions, and warn against tiger barbs, cichlids, larger gouramis and bettas. Most cases of missing scales in community tanks trace back to one unsuitable tank mate."
+  },
+  {
+   "type": "h2",
+   "text": "Netting gently"
+  },
+  {
+   "type": "p",
+   "text": "A honey gourami can lose scales thrashing in a coarse net. Use a soft, fine net and guide the fish into a cup or container under water, then lift the cup. Lowering the water level first helps. Better still, catch the fish when you need to with two nets, one to guide it and one to hold it, rather than chasing it around the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my honey gourami's scales grow back?",
+     "a": "Yes, usually in two to four weeks."
+    },
+    {
+     "q": "Why is my honey gourami missing scales?",
+     "a": "Jumps, nippy tank mates, a chasing male or rough decor."
+    },
+    {
+     "q": "Which fish nip honey gouramis?",
+     "a": "Tiger barbs and other nippy or aggressive fish."
+    },
+    {
+     "q": "Can I use salt for a scale wound?",
+     "a": "Yes, 1–2 g/L in a hospital tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "slug": "honey-gourami-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Honey Gourami: Bubble Nest Guarding and Rivals",
+ "meta_description": "Honey gouramis are the gentlest gouramis, but males chase rivals and guard bubble nests. Why it happens, when it is a problem and how to calm the tank.",
+ "intro": "Honey gouramis have a reputation as the most peaceful gourami, and most of the time they earn it. So owners are surprised when a male starts chasing everything that comes near one corner of the tank. Almost always there is a reason: a bubble nest, a female he is courting, or a second male he sees as a rival.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why a honey gourami turns pushy"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely reason"
+   ],
+   "rows": [
+    [
+     "Male deep orange with a dark throat, chasing near floating plants",
+     "Guarding a bubble nest"
+    ],
+    [
+     "Male chasing one female persistently",
+     "Courting, or a female not ready to spawn"
+    ],
+    [
+     "Two males flaring and circling",
+     "Rivalry in too small a tank"
+    ],
+    [
+     "Chasing shrimp near the nest",
+     "Nest defence; adult shrimp are usually safe"
+    ],
+    [
+     "Fighting a betta or dwarf gourami",
+     "Competition for the surface"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bubble nests"
+  },
+  {
+   "type": "p",
+   "text": "A male honey gourami in breeding condition turns a rich honey-orange with a blue-black throat and belly, then builds a small nest of bubbles under floating plants. He defends the area around it, sometimes for days. This is normal and usually harmless in a planted tank of 20 gallons or more. If the female is chased constantly, she needs more plant cover or a break in another tank."
+  },
+  {
+   "type": "h2",
+   "text": "Getting the group right"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**One male with two or three females** is the usual group, as the website's honey gourami pages suggest.",
+    "**Two males** need at least 30 gallons and plenty of plants breaking up sight lines.",
+    "**10 gallons** is enough for one fish or a pair, not a group.",
+    "**Avoid bettas, dwarf gouramis and larger gouramis**, which compete for the surface."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for 10 minutes** to see who is chasing whom and where.",
+    "**Add floating plants and tall stems** so fish can break line of sight.",
+    "**Rebalance the group** to one male and two or more females.",
+    "**Separate a fish** that is being chased into hiding or losing fins.",
+    "**Remove a nest** only if the chasing is causing injuries; the male often calms down."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Look for torn fins or missing scales on the fish being chased. A bullied honey gourami stops eating, hides and loses colour, and is then more likely to pick up an infection."
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive honey gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are honey gouramis aggressive?",
+     "a": "Rarely. Males can chase rivals and guard bubble nests."
+    },
+    {
+     "q": "Can two male honey gouramis live together?",
+     "a": "In 30 gallons or more with dense plants, usually."
+    },
+    {
+     "q": "Why is my honey gourami chasing the female?",
+     "a": "Courting, or she is not ready to spawn."
+    },
+    {
+     "q": "Can honey gouramis live with bettas?",
+     "a": "Sometimes, in a large planted tank; watch for chasing."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Honey gourami tank size calculator",
+     "url": "/calculators/honey-gourami-tank-size/"
+    },
+    {
+     "label": "Betta and honey gourami compatibility",
+     "url": "/compatibility/betta-fish-and-honey-gourami/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

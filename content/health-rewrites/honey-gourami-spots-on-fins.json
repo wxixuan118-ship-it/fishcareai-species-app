@@ -1,0 +1,135 @@
+{
+ "slug": "honey-gourami-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Spots on Fins: Ich, Velvet or Lymphocystis?",
+ "meta_description": "Spots on a honey gourami's fins can be ich, velvet, lymphocystis or the start of fin rot. How to identify each, and the treatment that fits.",
+ "intro": "The fins of a honey gourami are thin and fairly clear, so spots show up there first. That makes the fins the best place to look when you suspect something. The type of spot tells you a lot: salt-grain white, golden dust, cauliflower lumps and pale edges each point to a different problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Identifying fin spots"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot",
+    "Likely cause",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "White salt grains, spreading",
+     "Ich",
+     "Heat to about 82 °F, ich medicine"
+    ],
+    [
+     "Gold or rust dust",
+     "Velvet",
+     "Copper, low light"
+    ],
+    [
+     "White or pink lumps like cauliflower",
+     "Lymphocystis",
+     "Clean water, time"
+    ],
+    [
+     "Pale or white edge, fraying",
+     "Fin rot",
+     "Clean water, antibacterial"
+    ],
+    [
+     "Red spots or lines",
+     "Ammonia or infection",
+     "Water change, then treat"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lymphocystis"
+  },
+  {
+   "type": "p",
+   "text": "Gouramis are among the fish most often seen with lymphocystis, a virus that causes white or pinkish growths on the fins and skin. It looks alarming but is rarely dangerous. Stress and poor water bring it out. There is no direct cure; good water, varied food and a calm tank usually see the lumps shrink and fall off over a few weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Velvet"
+  },
+  {
+   "type": "p",
+   "text": "Velvet often shows on the fins first as a fine golden sheen. Shine a torch from the side in a dark room to see it. The website's honey gourami pages recommend a copper-based medicine and reduced light. Move the fish to a hospital tank first if you keep shrimp or snails, which copper kills."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look closely** with a torch and, if possible, a magnifier.",
+    "**Test the water** and keep nitrate under **20 ppm**.",
+    "**Match the treatment** to the spot type in the table.",
+    "**Use a hospital tank** with a sponge filter for any medicine.",
+    "**Keep the lid on** and the temperature steady."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Write down when the spots first appeared and check again each day. Ich and velvet change within a day or two; lymphocystis grows over weeks; markings do not change at all."
+  },
+  {
+   "type": "h2",
+   "text": "Spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What are white lumps on my honey gourami's fin?",
+     "a": "Probably lymphocystis, a usually harmless virus."
+    },
+    {
+     "q": "How do I spot velvet on a gourami?",
+     "a": "Shine a torch from the side to see gold dust."
+    },
+    {
+     "q": "Does lymphocystis need medicine?",
+     "a": "No. Clean water and time usually clear it."
+    },
+    {
+     "q": "Is copper safe for honey gouramis?",
+     "a": "At label dose, yes, but not for shrimp or snails."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "slug": "honey-gourami-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Bulging Eyes: Injury or Water Problem?",
+ "meta_description": "One bulging eye on a honey gourami is usually an injury from a jump or decor. Both eyes bulging points to water quality or infection. What to do.",
+ "intro": "Pop eye in a honey gourami looks dramatic on such a small fish: one or both eyes swell and push outwards, sometimes with a cloudy surface. The key question is whether one eye is affected or both, because that points to the cause and to the treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye or both?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "One eye",
+    "Both eyes"
+   ],
+   "rows": [
+    [
+     "Usual cause",
+     "Injury",
+     "Water quality or infection"
+    ],
+    [
+     "History",
+     "A jump, netting, sharp decor, a fight",
+     "High nitrate, ammonia, a neglected filter"
+    ],
+    [
+     "Outlook",
+     "Usually heals in 2–4 weeks",
+     "Good if caught early"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Change 25–30% of the water** and test ammonia, nitrite and nitrate.",
+    "**Move the fish to a hospital tank** with a sponge filter.",
+    "**Add Epsom salt** at about **1 tablespoon per 5 gallons**, dissolved first, to help reduce swelling.",
+    "**Keep the lights dim** and the lid on.",
+    "**Add an antibacterial** following the label if both eyes swell, or the eye clouds or bleeds."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Injuries"
+  },
+  {
+   "type": "p",
+   "text": "Honey gouramis occasionally jump, and a fish that strikes the lid or the rim can injure an eye. A rival male, a nippy tank mate or sharp decor can do the same. Remove the cause: keep a full lid on, choose smooth decor and rehome fin nippers."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Both eyes swelling together usually follows a period of poor water. In a 10 gallon tank, a missed water change or a dead snail can push ammonia up quickly. Keep nitrate under **20 ppm** and ammonia and nitrite at zero with weekly changes and a filter that is never cleaned all at once."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Keep shrimp and snails out of water with medicine in it. Epsom salt is gentler, but treat in a hospital tank all the same."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "After the swelling goes down"
+  },
+  {
+   "type": "p",
+   "text": "An eye that was badly swollen may stay slightly cloudy or a little larger than the other. Most honey gouramis see well enough to feed and behave normally. If an eye is lost, the fish usually adapts within days."
+  },
+  {
+   "type": "h2",
+   "text": "Bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami's eye swollen?",
+     "a": "One eye: injury. Both eyes: water or infection."
+    },
+    {
+     "q": "How much Epsom salt for pop eye?",
+     "a": "About 1 tablespoon per 5 gallons, dissolved first."
+    },
+    {
+     "q": "Will pop eye go away on its own?",
+     "a": "Injury-related pop eye often does in clean water."
+    },
+    {
+     "q": "Can a honey gourami live with one eye?",
+     "a": "Yes. Most adapt well."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

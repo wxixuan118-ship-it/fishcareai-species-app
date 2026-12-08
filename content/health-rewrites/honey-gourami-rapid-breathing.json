@@ -1,0 +1,137 @@
+{
+ "slug": "honey-gourami-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Breathing Fast: Velvet, Gills or Water?",
+ "meta_description": "Fast gill movement in a honey gourami often comes before visible illness. Velvet, gill flukes and ammonia are the usual causes. What to check first.",
+ "intro": "A resting honey gourami breathes slowly, with gentle movements of the gill covers, and rises now and then for air. When the gills pump fast while the fish is still, something is affecting its breathing. In gouramis, fast breathing is often the first sign of velvet, a parasite that attacks the gills before it shows on the skin.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Gold dust visible with a torch, clamped fins",
+     "Velvet"
+    ],
+    [
+     "Flashing on plants, no spots",
+     "Gill flukes"
+    ],
+    [
+     "After overfeeding, a dead snail or filter cleaning",
+     "Ammonia or nitrite"
+    ],
+    [
+     "In a new tank",
+     "New tank syndrome"
+    ],
+    [
+     "Water above 84 °F",
+     "Heat"
+    ],
+    [
+     "Male near a nest, otherwise fine",
+     "Excitement; settles quickly"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Checks"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish at rest** for a few minutes, with no one near the tank.",
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Check the temperature:** **72–82 °F**.",
+    "**Shine a torch** along the body and fins in a dark room.",
+    "**Look at the gills:** red, swollen or pale gills point to damage."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating velvet"
+  },
+  {
+   "type": "p",
+   "text": "The website's honey gourami pages recommend a copper-based medicine and reduced light for velvet. Move the fish to a hospital tank with a sponge filter first, because copper kills shrimp and snails. Keep the tank dark, follow the label dose and duration, and treat every fish that shared the tank, since velvet spreads."
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes"
+  },
+  {
+   "type": "p",
+   "text": "If water and velvet are ruled out and the fish flashes and breathes fast, gill flukes are likely, especially in newly bought fish. Praziquantel following the label is the usual treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia"
+  },
+  {
+   "type": "p",
+   "text": "In a small tank, ammonia can rise fast. Change 50% of the water if it reads above zero and repeat daily until it is gone. Feed less in the meantime, and never clean the whole filter at once, which removes the bacteria that process ammonia. If the tank is new, see the new tank syndrome guide below."
+  },
+  {
+   "type": "h2",
+   "text": "Rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami breathing fast?",
+     "a": "Velvet, gill flukes, ammonia or heat."
+    },
+    {
+     "q": "How do I check for velvet?",
+     "a": "Shine a torch from the side in a dark room."
+    },
+    {
+     "q": "Is fast breathing an emergency?",
+     "a": "It can be. Test the water and look for velvet the same day."
+    },
+    {
+     "q": "Can I treat velvet with shrimp in the tank?",
+     "a": "No. Use a hospital tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

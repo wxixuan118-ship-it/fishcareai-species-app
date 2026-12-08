@@ -1,0 +1,137 @@
+{
+ "slug": "honey-gourami-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Clamped Fins: Cold, Velvet or Poor Water?",
+ "meta_description": "A honey gourami holding its fins tight and its feelers still is stressed or sick. Cold water or air, velvet and water quality are the usual causes.",
+ "intro": "A relaxed honey gourami holds its dorsal and tail fins open and keeps its feelers moving as it explores. When the fins fold tight against the body and the feelers hang still, the fish is not comfortable. Clamped fins are an early warning, often showing a day or two before the cause becomes obvious.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Tank under 72 °F, or open top in a cool room",
+     "Cold water or cold air"
+    ],
+    [
+     "Fast breathing, gold dust with a torch",
+     "Velvet"
+    ],
+    [
+     "White spots, flashing",
+     "Ich"
+    ],
+    [
+     "After a water change or overfeeding",
+     "Ammonia, nitrite or pH swing"
+    ],
+    [
+     "Hiding from a tank mate",
+     "Bullying"
+    ],
+    [
+     "New fish",
+     "Transport stress"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cold"
+  },
+  {
+   "type": "p",
+   "text": "Honey gouramis need **72–82 °F (22–28 °C)**. They also breathe the air just above the water, and the website's honey gourami pages warn that cold air over the tank can cause labyrinth organ infections. A heater rated for the tank and a lid that keeps the air warm prevent both problems."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the thermometer** and make sure the tank is covered.",
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Shine a torch** along the fish in a dark room to look for velvet.",
+    "**Watch the tank mates** for chasing or nipping.",
+    "**Change 25–30% of the water** if anything is off."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When to treat"
+  },
+  {
+   "type": "p",
+   "text": "If the fins open again within a day or two of fixing the temperature or water, no medicine is needed. If they stay clamped, or you find gold dust or white spots, treat the cause in a hospital tank: copper and low light for velvet, heat to about 82 °F with medicine for ich. Keep shrimp and snails out of any medicated water."
+  },
+  {
+   "type": "h2",
+   "text": "A note on new fish"
+  },
+  {
+   "type": "p",
+   "text": "Newly bought honey gouramis often clamp their fins for the first few days. Keep the lights low, add floating plants, and offer small frozen foods. If clamping lasts more than a week, check for velvet, which is common in newly imported gouramis."
+  },
+  {
+   "type": "h2",
+   "text": "Clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami clamping its fins?",
+     "a": "Cold, velvet, poor water or stress."
+    },
+    {
+     "q": "Does a honey gourami tank need a lid?",
+     "a": "Yes, to keep the air above the water warm."
+    },
+    {
+     "q": "Are clamped fins serious?",
+     "a": "They are an early warning. Find the cause."
+    },
+    {
+     "q": "Do new honey gouramis clamp their fins?",
+     "a": "Often for a few days while they settle."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

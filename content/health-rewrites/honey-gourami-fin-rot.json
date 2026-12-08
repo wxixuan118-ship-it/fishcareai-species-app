@@ -1,0 +1,141 @@
+{
+ "slug": "honey-gourami-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Fin Rot: Causes, Treatment and Fin Regrowth",
+ "meta_description": "Fin rot in honey gouramis usually starts with nipped fins or poor water in a small tank. Spot frayed or white edges early and treat in a hospital tank.",
+ "intro": "Bacteria that normally live harmlessly in the tank can invade damaged fin tissue and eat it away from the edge inwards. Honey gourami fins are thin and fairly clear, so the early signs are easy to see if you look: a whitish or milky margin, a ragged outline, a fin a little shorter than last week. Caught at that stage, it nearly always clears up with clean water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What to look for"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A milky or white rim on the tail and dorsal fin.",
+    "Streaks of blood where the fin joins the body.",
+    "Feelers shortening, or ending in a pale tip.",
+    "In late cases, the rot creeping onto the body itself."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Where it starts in a honey gourami tank"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Trigger",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Fins nipped by tiger barbs or other nippy fish",
+     "Rehome the nipper"
+    ],
+    [
+     "High nitrate in a small tank",
+     "Weekly water changes, nitrate under 20 ppm"
+    ],
+    [
+     "A male chasing females",
+     "More females, more plants"
+    ],
+    [
+     "Cold water or cold air above it",
+     "Heater and a lid"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Change 25–30% of the water** and keep up weekly changes.",
+    "**Set up a small hospital tank** with a sponge filter if the rot keeps advancing, especially if shrimp share the main tank.",
+    "**Dissolve aquarium salt** into the hospital tank, **1–2 g/L**, for 7–10 days.",
+    "**Switch to an antibacterial medicine** by the label if salt and clean water have not stopped it within a week.",
+    "**Keep the water at 76–80 °F** and the tank covered."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Clean, sharp-edged splits are injuries, not fin rot. They heal on their own in good water. Rot looks ragged and discoloured and spreads."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Fins grow back in two to six weeks once the infection stops. New tissue is often clear at first and fills in with colour later. Feelers regrow more slowly. A fin that heals with a slightly wavy edge is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Small tanks"
+  },
+  {
+   "type": "p",
+   "text": "The website's honey gourami calculator gives 10 gallons for one fish or a pair and recommends 20 for a group of three. In the smaller size, water quality can slip quickly, so weekly water changes matter more than in a large tank."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I know my honey gourami has fin rot?",
+     "a": "The fin margins turn milky and ragged and slowly recede."
+    },
+    {
+     "q": "Do gourami fins regrow after fin rot?",
+     "a": "Yes, usually within two to six weeks."
+    },
+    {
+     "q": "Can I treat fin rot in a tank with shrimp?",
+     "a": "Salt and many medicines harm shrimp; use a hospital tank."
+    },
+    {
+     "q": "Why did my honey gourami get fin rot?",
+     "a": "Nipping tank mates and slipping water quality are the usual start."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Honey gourami tank size calculator",
+     "url": "/calculators/honey-gourami-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

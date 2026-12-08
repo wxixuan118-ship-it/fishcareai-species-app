@@ -1,0 +1,129 @@
+{
+ "slug": "honey-gourami-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Swimming Sideways: Swim Bladder or Weakness?",
+ "meta_description": "A honey gourami swimming on its side or tilting usually has a swim bladder problem from overfeeding, injury or infection. Steps to take and when to worry.",
+ "intro": "A healthy honey gourami holds itself level, even when hovering still with only its pectoral fins moving. Leaning to one side, rolling or swimming at an angle means it is struggling to control its balance. In honey gouramis this is most often a swim bladder problem, though serious illness can look similar.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Round belly, after heavy feeding",
+     "Constipation pressing on the swim bladder"
+    ],
+    [
+     "After a jump or a fight",
+     "Injury"
+    ],
+    [
+     "Swollen with raised scales",
+     "Dropsy or infection"
+    ],
+    [
+     "Fast breathing, gold dust",
+     "Velvet, with exhaustion"
+    ],
+    [
+     "Old fish, slow decline",
+     "Age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "First steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two or three days.**",
+    "**Move the fish to a shallow hospital tank** so it can reach air easily.",
+    "**Keep the water at 78–80 °F** and the air above it warm under a lid.",
+    "**Offer frozen daphnia** when feeding resumes.",
+    "**Watch the belly and scales** for swelling or pinecone scales."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why gouramis need special care here"
+  },
+  {
+   "type": "p",
+   "text": "Unlike most community fish, honey gouramis must reach the surface to breathe air. A fish swimming sideways may not manage it in a deep tank. A shallow hospital tank, about 6 inches of water with floating plants to lean on, takes away that strain while it recovers."
+  },
+  {
+   "type": "h2",
+   "text": "Dwarf gourami worries"
+  },
+  {
+   "type": "p",
+   "text": "Owners who have lost dwarf gouramis to dwarf gourami iridovirus (DGIV) often fear the same. The website's honey gourami pages note that honey gouramis are not affected by DGIV, which makes them much hardier. A honey gourami swimming sideways most likely has an ordinary swim bladder or digestive problem. See the [dwarf gourami profile](/species/dwarf-gourami) for how the two species differ."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing a repeat"
+  },
+  {
+   "type": "p",
+   "text": "Feed small amounts twice a day with one fasting day a week, mix frozen daphnia or brine shrimp into the diet, and keep the tank warm and covered. A lid with floating plants underneath also cuts down on jumps, which are another common cause of swim bladder injury."
+  },
+  {
+   "type": "h2",
+   "text": "Swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami swimming on its side?",
+     "a": "Usually a swim bladder problem, often from overfeeding."
+    },
+    {
+     "q": "Can honey gouramis get dwarf gourami disease?",
+     "a": "No. They are not affected by DGIV."
+    },
+    {
+     "q": "How do I fix swim bladder in a honey gourami?",
+     "a": "Fast, keep it warm and shallow, then feed daphnia."
+    },
+    {
+     "q": "How long does swim bladder take to clear?",
+     "a": "Often a few days if caused by feeding."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

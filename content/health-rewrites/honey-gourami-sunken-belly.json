@@ -1,0 +1,140 @@
+{
+ "slug": "honey-gourami-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Sunken Belly: Outcompeted, Worms or Wasting",
+ "meta_description": "A thin honey gourami is often just missing meals to faster fish. If it eats and still thins, think internal parasites or TB. How to tell and treat.",
+ "intro": "A honey gourami should have a gently rounded belly. When the belly line curves inward and the fish looks pinched behind the head, it is losing weight. The first suspect is not disease but competition: the website's honey gourami pages warn that these slow, shy feeders lose out to faster tank mates at feeding time.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Never reaches the food in time",
+     "Outcompeted"
+    ],
+    [
+     "Eats well but stays thin, white stringy droppings",
+     "Internal parasites"
+    ],
+    [
+     "Red threads from the vent",
+     "Camallanus worms"
+    ],
+    [
+     "Slow wasting over months, sores or bent spine",
+     "Fish TB"
+    ],
+    [
+     "Thin since it was bought",
+     "Poor condition from import"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a shy fish"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Feed the fast fish first** at one end of the tank.",
+    "**Then drop small floating food** near the honey gourami.",
+    "**Feed twice a day** in small amounts.",
+    "**Add frozen foods** such as brine shrimp, daphnia and small bloodworms.",
+    "**Consider rehoming boisterous tank mates** such as barbs."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "If the gourami eats well and still loses weight, treat for internal parasites. Medicated food is the best route while it still eats. Praziquantel covers tapeworms and flukes; levamisole or flubendazole cover roundworms such as Camallanus. Treat in a hospital tank if you keep shrimp or snails, as some dewormers harm invertebrates."
+  },
+  {
+   "type": "h2",
+   "text": "New fish"
+  },
+  {
+   "type": "p",
+   "text": "Imported gouramis sometimes arrive thin after a long journey. Quarantine new fish in a small tank with a sponge filter for four weeks, feed them well and watch their droppings. That catches most parasites before they reach the main tank."
+  },
+  {
+   "type": "h2",
+   "text": "Tracking progress"
+  },
+  {
+   "type": "p",
+   "text": "Look at the fish from the side and from above once a week, at the same time of day before feeding. A belly that is filling out again within two or three weeks means the feeding changes or treatment are working. A fish that keeps thinning despite eating well needs a closer look."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If wasting continues after parasite treatment, consider fish TB. Wear gloves when working in the tank and ask an aquatic vet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami getting thin?",
+     "a": "Usually missing meals, sometimes internal parasites."
+    },
+    {
+     "q": "How do I make sure my honey gourami eats?",
+     "a": "Feed the fast fish first, then drop food near it."
+    },
+    {
+     "q": "Can honey gouramis get worms?",
+     "a": "Yes, including Camallanus."
+    },
+    {
+     "q": "Should I quarantine new honey gouramis?",
+     "a": "Yes, for four weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Honey gourami tank size calculator",
+     "url": "/calculators/honey-gourami-tank-size/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

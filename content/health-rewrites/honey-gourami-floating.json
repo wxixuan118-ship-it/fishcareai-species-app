@@ -1,0 +1,130 @@
+{
+ "slug": "honey-gourami-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Floating at the Top: Normal Hovering or Bloat?",
+ "meta_description": "Honey gouramis live near the surface and breathe air, so hovering at the top is normal. Floating stuck, tilted or upside down is not. How to tell the two apart.",
+ "intro": "Owners new to gouramis are often alarmed by fish that spend most of the day near the surface. For a honey gourami that is normal. They are labyrinth fish that breathe air, males build bubble nests under floating plants, and they feed at the top. Floating becomes a problem when the fish cannot swim down when it wants to.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or a problem?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Normal surface behaviour",
+    "Problem floating"
+   ],
+   "rows": [
+    [
+     "Swims up and down freely",
+     "Pops back up when it tries to swim down"
+    ],
+    [
+     "Level body",
+     "Tail-up, head-up or tilted"
+    ],
+    [
+     "Gulps air and returns",
+     "Stuck at the surface"
+    ],
+    [
+     "Male near a bubble nest",
+     "Belly swollen, scales raised"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Causes of problem floating"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Overfeeding or constipation:** gas and a full gut press on the swim bladder.",
+    "**Gulping air with dry food:** floating flake soaks up air at the surface.",
+    "**Swim bladder injury** after a jump or a fight.",
+    "**Bacterial infection or dropsy:** swelling with raised scales."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fast the fish for two or three days.**",
+    "**Keep the water at 78–80 °F** to help digestion.",
+    "**Feed soaked or sinking micro pellets** and frozen daphnia when you start again; daphnia helps move a blocked gut.",
+    "**Move the fish to a hospital tank** if it stays stuck or the belly swells.",
+    "**Watch for raised scales,** which point to dropsy rather than constipation."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "See [bloated honey gourami](/fish-health/honey-gourami-bloated) for swelling without floating problems."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Feed small amounts twice a day, with one day off a week, and vary the diet with frozen foods. Keep the tank warm and covered, and the water clean with nitrate under **20 ppm**. Most floating problems in honey gouramis come back to feeding."
+  },
+  {
+   "type": "p",
+   "text": "Floating flake is the usual culprit, because the fish takes in air with every bite at the surface. Soaking flake for a few seconds before feeding, or switching part of the diet to slow-sinking micro pellets, cuts down on the air swallowed."
+  },
+  {
+   "type": "h2",
+   "text": "Floating honey gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami always at the top?",
+     "a": "Usually normal: they breathe air and feed near the surface."
+    },
+    {
+     "q": "Is my honey gourami floating because of swim bladder?",
+     "a": "If it cannot swim down, often yes."
+    },
+    {
+     "q": "Can daphnia help a constipated honey gourami?",
+     "a": "Yes. It helps move a blocked gut."
+    },
+    {
+     "q": "Should I fast a floating honey gourami?",
+     "a": "For two or three days, yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

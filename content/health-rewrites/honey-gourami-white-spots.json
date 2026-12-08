@@ -1,0 +1,132 @@
+{
+ "slug": "honey-gourami-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami White Spots: Ich, and How to Treat With Shrimp",
+ "meta_description": "White salt-grain spots on a honey gourami are ich. Raise heat to about 82 °F and medicate, but move the fish first if you keep shrimp or snails.",
+ "intro": "Ich shows as small white grains, like salt, scattered over the body and fins. On a pale honey gourami the spots can be hard to see at first; look at the clear fins against a dark background. The website's honey gourami pages recommend raising the temperature to about **82 °F (28 °C)** and using a suitable medicine.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Ich or something else?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Salt-grain white spots, more each day, flashing",
+     "Ich"
+    ],
+    [
+     "Fine gold or rust dust, seen best with a torch",
+     "Velvet"
+    ],
+    [
+     "White cauliflower lumps on fins",
+     "Lymphocystis"
+    ],
+    [
+     "Cottony tufts",
+     "[Fungus](/fish-health/honey-gourami-fuzzy-growth)"
+    ],
+    [
+     "White fin edges",
+     "[Fin rot](/fish-health/honey-gourami-fin-rot)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Raise the temperature slowly** to about **82 °F (28 °C)**, about 1 °F a day.",
+    "**Add aeration** and keep the lid on so the air above the water stays warm.",
+    "**Use an ich medicine** at the label dose.",
+    "**Treat for 10–14 days,** and for several days after the last spot drops off.",
+    "**Vacuum the gravel** to remove parasite cysts."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Most ich medicines and copper are toxic to cherry shrimp and snails, which often share honey gourami tanks. Move the fish to a hospital tank, or treat with heat alone and daily gravel vacuuming if you cannot."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Heat-only treatment"
+  },
+  {
+   "type": "p",
+   "text": "In a shrimp tank where medicine is not an option, some keepers hold the temperature at **82 °F** for two weeks with extra aeration and daily water changes with gravel vacuuming. It works for many outbreaks but is slower and less reliable than medicine. Honey gouramis tolerate 82 °F well; shrimp may be stressed, so watch them."
+  },
+  {
+   "type": "h2",
+   "text": "Where it came from"
+  },
+  {
+   "type": "p",
+   "text": "Ich usually arrives with new fish or plants, or breaks out when a tank gets cold. A heater failing in winter, or cold air over an open tank, are common triggers. Quarantine new fish for four weeks in a small tank with a sponge filter."
+  },
+  {
+   "type": "h2",
+   "text": "White spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What are the white spots on my honey gourami?",
+     "a": "Usually ich: salt-grain spots that multiply."
+    },
+    {
+     "q": "What temperature treats ich in honey gouramis?",
+     "a": "About 82 °F, with medicine."
+    },
+    {
+     "q": "Can I treat ich in a shrimp tank?",
+     "a": "Use a hospital tank, or heat alone with care."
+    },
+    {
+     "q": "How long does ich take to clear?",
+     "a": "About 10–14 days of treatment."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

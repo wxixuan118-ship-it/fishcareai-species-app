@@ -1,0 +1,126 @@
+{
+ "slug": "honey-gourami-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Black Belly: Breeding Colour or Disease?",
+ "meta_description": "A male honey gourami with a black throat and belly is in breeding colour, not sick. How to tell this and the brown side stripe from ammonia burns or black spot.",
+ "intro": "The most common \"black spot\" question about honey gouramis is not about spots at all. When a male comes into breeding condition, his body turns a rich honey-orange and his throat and belly go a deep blue-black. Owners who bought a pale fish from a shop are often alarmed by the change. It is the best sign of a healthy, settled male.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal dark markings"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Male with black throat and belly, orange body",
+     "Breeding colour"
+    ],
+    [
+     "Brown horizontal stripe along the side",
+     "Normal pattern of females and resting males"
+    ],
+    [
+     "Dark colouring fades after a few days",
+     "Breeding mood passing"
+    ],
+    [
+     "Stripe darker at night or when frightened",
+     "Stress colouring"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dark marks that are a problem"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia burns:** smudged dark patches on the skin or fin edges after a water problem; they fade as the skin heals.",
+    "**Black spot disease:** tiny raised black dots like ground pepper, caused by a fluke larva. Rare in tanks because it needs snails and birds to complete its cycle.",
+    "**Darkening fin edges** with fraying: possible [fin rot](/fish-health/honey-gourami-fin-rot).",
+    "**Dark, sunken patches** with weight loss: chronic infection."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at where the dark colour is.** Throat and belly on an orange male is breeding colour.",
+    "**Test ammonia, nitrite and nitrate** if dark patches appeared suddenly elsewhere.",
+    "**Look closely for raised dots** with a torch or magnifier.",
+    "**Change 25–30% of the water** if anything is off.",
+    "**Treat black spot disease** only if you see raised dots; praziquantel is the usual choice, in a hospital tank if you keep shrimp or snails."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bringing out breeding colour"
+  },
+  {
+   "type": "p",
+   "text": "Males colour up in a warm, planted tank with floating plants, around **78–80 °F**, with frozen or live foods such as brine shrimp and daphnia, and with females present. The website's honey gourami pages describe breeding males as far more vibrant than typical shop colouration. If your male shows the black belly, he is comfortable."
+  },
+  {
+   "type": "h2",
+   "text": "Black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami's belly black?",
+     "a": "A male in breeding colour has a dark throat and belly."
+    },
+    {
+     "q": "Is a black stripe on a honey gourami normal?",
+     "a": "Yes, a brown side stripe is normal on females and resting males."
+    },
+    {
+     "q": "Can ammonia cause black patches on gouramis?",
+     "a": "Yes. Burns heal dark and fade."
+    },
+    {
+     "q": "How do I get my honey gourami to colour up?",
+     "a": "Warmth, plants, live or frozen food and females."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Honey gourami encyclopedia entry",
+     "url": "/wiki/honey-gourami/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "slug": "honey-gourami-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Sinking to the Bottom: Weak or Swim Bladder?",
+ "meta_description": "A honey gourami lying on the bottom is unusual for a fish that lives near the surface. Cold, poor water, velvet and swim bladder problems are the usual causes.",
+ "intro": "Honey gouramis spend most of their time in the upper half of the tank. A fish that sinks and lies on the gravel, or struggles to rise to breathe, stands out at once. Because they need to reach the surface for air, a sinking honey gourami can be in more danger than a sinking tetra. Act on the same day.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why a honey gourami sinks"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Sitting still on the bottom, pale, tank cool",
+     "Cold water"
+    ],
+    [
+     "Fast breathing, gold dust under a torch",
+     "Velvet"
+    ],
+    [
+     "Tries to swim up but falls back",
+     "Swim bladder problem or weakness"
+    ],
+    [
+     "After a big water change",
+     "Temperature or chemistry shock"
+    ],
+    [
+     "Thin and sinking over weeks",
+     "Internal parasites or old age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Helping it breathe"
+  },
+  {
+   "type": "p",
+   "text": "A weak honey gourami may not manage the swim to the surface for air. Lower the water level in a hospital tank to about 6 inches so it can reach the top without effort, and add floating plants it can rest against. Keep a lid on so the air stays warm."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature:** **74–80 °F** for a sick fish.",
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Look for gold dust** or white spots with a torch.",
+    "**Move it to a shallow hospital tank** with a sponge filter.",
+    "**Treat the cause you find:** copper for velvet, heat and medicine for ich, fasting and daphnia for swim bladder problems from overfeeding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder problems"
+  },
+  {
+   "type": "p",
+   "text": "Sinking from a swim bladder problem often follows overfeeding, constipation, or an injury from a jump. A short fast and a warm, shallow tank help many fish. A honey gourami that sinks with a hollow belly over weeks is more likely to have parasites or be nearing the end of its 4–8 year lifespan."
+  },
+  {
+   "type": "h2",
+   "text": "Sinking honey gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami lying on the bottom?",
+     "a": "Cold, poor water, velvet or a swim bladder problem."
+    },
+    {
+     "q": "Is sinking dangerous for gouramis?",
+     "a": "Yes, because they need to reach the surface for air."
+    },
+    {
+     "q": "How shallow should a hospital tank be?",
+     "a": "About 6 inches, so it can reach the surface easily."
+    },
+    {
+     "q": "Can a honey gourami recover from swim bladder problems?",
+     "a": "Often, with fasting and warm, shallow water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

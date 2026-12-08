@@ -1,0 +1,125 @@
+{
+ "slug": "honey-gourami-mucus-coating",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Mucus Coating: Velvet, Parasites or Bad Water",
+ "meta_description": "A grey or golden film on a honey gourami can be velvet, other skin parasites or irritation from water. How to tell and how to treat it safely.",
+ "intro": "A honey gourami's skin should look smooth and slightly glossy. When it looks dusty, cloudy or coated in a thin film, the fish is producing extra slime or carrying a parasite. In gouramis, the first thing to rule out is velvet, which can look like a mucus coat until you look closely with a torch.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which kind of coating?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Gold or rust-coloured dust, best seen with a torch",
+     "Velvet"
+    ],
+    [
+     "Grey-blue film, fish flashing",
+     "Skin parasites such as costia or chilodonella"
+    ],
+    [
+     "General dullness after a water problem",
+     "Ammonia, nitrite or high nitrate"
+    ],
+    [
+     "After a medicine overdose",
+     "Chemical irritation"
+    ],
+    [
+     "Patchy film with sores",
+     "Bacterial infection"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Checking for velvet"
+  },
+  {
+   "type": "p",
+   "text": "Darken the room and shine a torch along the side of the fish. Velvet shows as a fine golden or rusty sheen, often on the back and fins. Fish with velvet usually breathe fast and may hold their fins clamped. The website's honey gourami pages recommend copper-based medication with reduced light; velvet parasites need light to thrive, so keep the tank dark during treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate and pH,** and fix anything off.",
+    "**Change 25–30% of the water,** matched for temperature.",
+    "**Move the fish to a hospital tank** if medicine is needed, to protect shrimp and snails.",
+    "**For velvet,** use copper at the label dose and keep the lights off for several days.",
+    "**For other skin parasites,** a broad-spectrum parasite treatment or salt at **1–2 g/L** helps."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Honey gouramis tolerate a wide pH range, **6.0–7.5**, and hardness of **3–8 dGH**, but not sudden swings. A large water change with water of very different chemistry can bring on a mucus coat overnight. Change smaller amounts more often and match the temperature. If your tap water differs a lot from the tank, let new water stand in a bucket with a heater for a few hours before using it."
+  },
+  {
+   "type": "h2",
+   "text": "Mucus coating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my honey gourami look dusty?",
+     "a": "Velvet is likely; check with a torch."
+    },
+    {
+     "q": "How do I treat velvet in a honey gourami?",
+     "a": "Copper at label dose in a dark hospital tank."
+    },
+    {
+     "q": "Can bad water cause a slime coat?",
+     "a": "Yes. Ammonia and pH swings are common causes."
+    },
+    {
+     "q": "Is velvet contagious?",
+     "a": "Yes. Watch the other fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

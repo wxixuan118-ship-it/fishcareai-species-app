@@ -1,0 +1,132 @@
+{
+ "slug": "honey-gourami-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Darting: Startled, Chased or Itchy Skin?",
+ "meta_description": "Honey gouramis are slow, shy fish. Sudden darting means a fright, a chasing tank mate, poor water or skin parasites such as ich or velvet. What to check.",
+ "intro": "A honey gourami normally moves slowly and deliberately, hovering among plants and inspecting things with its long, thread-like feelers. Sudden bursts of speed are out of character. A dart now and then after a fright is nothing, but repeated darting, especially with flashing against plants or gravel, points to something in the water or on the skin.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What causes darting"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Darting when lights switch on or someone approaches",
+     "Startle in an open, bright tank"
+    ],
+    [
+     "Darting away from one tank mate",
+     "Being chased"
+    ],
+    [
+     "Darting and rubbing on plants or gravel",
+     "Ich, velvet or gill flukes"
+    ],
+    [
+     "Darting after a water change",
+     "Temperature or pH shock"
+    ],
+    [
+     "Darting with fast gills",
+     "Ammonia, nitrite or velvet on the gills"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Velvet"
+  },
+  {
+   "type": "p",
+   "text": "Gouramis are known for picking up velvet, a parasite that leaves a fine gold or rust-coloured dust on the skin. It is easy to miss: shine a torch along the side of the fish in a dark room and the dust shows up. Fish with velvet often dart, flash and breathe fast before the coating is visible. The website's honey gourami pages recommend a copper-based medicine and reduced light."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.** Nitrate should be under **20 ppm**.",
+    "**Check the temperature:** **72–82 °F (22–28 °C)**, and steady.",
+    "**Look closely with a torch** for white spots or gold dust.",
+    "**Watch the tank mates** for chasing, especially barbs and larger fish.",
+    "**Add floating plants and dim the light** if the fish startles easily."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Copper and many parasite medicines kill shrimp and snails. Honey gouramis often share tanks with both, so treat them in a hospital tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A calmer tank"
+  },
+  {
+   "type": "p",
+   "text": "Honey gouramis come from weedy, slow-moving waters in India and Bangladesh. They feel safest with floating plants overhead, dense planting at mid level, gentle flow from a sponge filter and calm tank mates such as small tetras, rasboras and corydoras. In that setup, darting is rare unless something is wrong."
+  },
+  {
+   "type": "h2",
+   "text": "Darting honey gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my honey gourami swimming fast and erratically?",
+     "a": "Fright, chasing, water problems or skin parasites."
+    },
+    {
+     "q": "How can I tell if my honey gourami has velvet?",
+     "a": "Shine a torch along its side; look for gold dust."
+    },
+    {
+     "q": "Is darting normal for honey gouramis?",
+     "a": "Not often. They are slow, deliberate swimmers."
+    },
+    {
+     "q": "Can I treat velvet in a tank with shrimp?",
+     "a": "No. Copper kills shrimp; use a hospital tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

@@ -43,6 +43,7 @@ SPECIES_NAMES = {
     'discus': ['discus fish', 'discus'],
     'koi': ['koi fish', 'koi'],
     'flowerhorn-cichlid': ['flowerhorn cichlids', 'flowerhorn cichlid', 'flowerhorns', 'flowerhorn'],
+    'honey-gourami': ['honey gouramis', 'honey gourami', 'gouramis', 'gourami'],
 }
 
 

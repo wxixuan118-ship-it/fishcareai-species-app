@@ -1,0 +1,121 @@
+{
+ "slug": "honey-gourami-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Fuzzy Growth: Fungus or Columnaris on Gouramis",
+ "meta_description": "Cottony growth on a honey gourami is fungus on a wound; flat white patches that spread fast are columnaris. How to tell them apart and treat them.",
+ "intro": "White, fuzzy growth on a honey gourami nearly always starts on damaged skin: a scrape from a jump, a nip from a tank mate, or an area weakened by poor water. Fungus grows slowly in cotton-like tufts. Columnaris, a bacterial infection common in farmed gouramis, can be mistaken for it, yet it moves much faster and is treated with an antibacterial rather than an antifungal.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Telling the two apart"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fungus** grows as soft, hair-like tufts that wave in the current, sits on an existing wound and spreads over several days.",
+    "**Columnaris** forms flat, off-white or greyish patches, often on the lips, gills or across the back, and can double in size overnight.",
+    "**Fungus** is treated with an antifungal; **columnaris** with an antibacterial. Using the wrong one wastes days."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Set up a hospital tank** with a sponge filter, and keep shrimp and snails out of it.",
+    "**Dissolve aquarium salt** to **1–2 g/L** over a day; honey gouramis cope with it for a short course.",
+    "**Treat fungus** with an antifungal following the label.",
+    "**Treat columnaris** with an antibacterial following the label, and keep the temperature near **76 °F (24 °C)** rather than at the top of the range, because columnaris spreads faster in warm water.",
+    "**Change a little water every day** while treating."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Columnaris can kill small fish within a day or two. If patches spread overnight or appear around the mouth, start antibacterial treatment straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mouth growths"
+  },
+  {
+   "type": "p",
+   "text": "White or grey growth on the lips of a gourami is often columnaris rather than fungus, despite the common name \"mouth fungus\". Treat it as bacterial. A fish with mouth damage may struggle to eat for a while; offer small, soft frozen foods such as daphnia."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new fish for four weeks.",
+    "Weekly water changes to hold nitrate below **20 ppm**.",
+    "Avoid nippy tank mates.",
+    "A lid to prevent jump injuries.",
+    "No rough rock or unguarded heaters in a small tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "Fungus on a small wound usually clears within a week of treatment, and the skin underneath heals over the following one to two weeks. Columnaris that is caught early also responds well. Keep the fish in the hospital tank until it has been eating normally for several days, and test the main tank before returning it, because the original wound or infection often started with a water problem there."
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my honey gourami have cotton on its body?",
+     "a": "Usually fungus growing on a wound, or columnaris."
+    },
+    {
+     "q": "Is columnaris contagious?",
+     "a": "Yes, between fish. Treat quickly."
+    },
+    {
+     "q": "Can honey gouramis take salt?",
+     "a": "Yes, at 1–2 g/L short-term in a hospital tank."
+    },
+    {
+     "q": "Why do gouramis get mouth fungus?",
+     "a": "It is usually columnaris, a bacterial infection."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}

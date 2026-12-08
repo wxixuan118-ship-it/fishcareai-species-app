@@ -1,0 +1,137 @@
+{
+ "slug": "honey-gourami-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Honey Gourami Torn Fins and Feelers: Nippers and Rivals",
+ "meta_description": "Torn fins or short feelers on a honey gourami usually mean a nippy tank mate or a rival male. How to find the culprit and help the fins regrow.",
+ "intro": "Honey gouramis are slow and gentle, and their long pelvic fins, thread-like feelers they use to touch and taste things, are an easy target for nippy tank mates. Torn fins and shortened feelers are among the most common problems in community tanks. Finding the fish responsible is usually the whole fix.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Who did it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tank mate",
+    "Risk"
+   ],
+   "rows": [
+    [
+     "Tiger barbs",
+     "Notorious fin nippers; avoid"
+    ],
+    [
+     "Serpae tetras and other nippy tetras",
+     "Often nip slow fish"
+    ],
+    [
+     "Betta or dwarf gourami",
+     "Compete for the surface; may fight"
+    ],
+    [
+     "A second male honey gourami",
+     "Rivalry in small tanks"
+    ],
+    [
+     "Nano tetras, rasboras, corydoras, shrimp",
+     "Usually peaceful"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Finding the culprit"
+  },
+  {
+   "type": "p",
+   "text": "Nipping often happens at feeding time or early in the morning. Watch the tank for 10 to 15 minutes after lights come on, and again during feeding. Look for a fish that follows the gourami closely. The website's honey gourami pages warn against tiger barbs, cichlids, larger gouramis and bettas as tank mates."
+  },
+  {
+   "type": "h2",
+   "text": "Helping fins heal"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Separate or rehome the nipper.**",
+    "**Keep the water clean,** nitrate under **20 ppm**.",
+    "**Keep the temperature steady** at about **78 °F (26 °C)** to support healing.",
+    "**Watch the torn edges:** clean tears heal; white, ragged edges that spread point to [fin rot](/fish-health/honey-gourami-fin-rot).",
+    "**Feed varied foods,** including frozen daphnia and brine shrimp."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feelers"
+  },
+  {
+   "type": "p",
+   "text": "The feelers are modified pelvic fins. A honey gourami uses them to explore plants, food and other fish. A bitten feeler regrows, but slowly, over several weeks, and may end up a little shorter or kinked. A gourami with short feelers manages fine, but repeated nipping will stop it from ever growing them back."
+  },
+  {
+   "type": "h2",
+   "text": "Other causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Rough decor or plastic plants** with sharp edges.",
+    "**A jump** against the lid.",
+    "**Netting** with a coarse net."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "If no tank mate is to blame and the tears keep appearing, look at the decor and the lid. Silk plants and live plants are gentler on fins than hard plastic ones."
+  },
+  {
+   "type": "h2",
+   "text": "Torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my honey gourami's fins torn?",
+     "a": "Usually a nippy tank mate or a rival male."
+    },
+    {
+     "q": "Do honey gourami feelers grow back?",
+     "a": "Yes, slowly, over several weeks."
+    },
+    {
+     "q": "What fish nip honey gouramis?",
+     "a": "Tiger barbs, serpae tetras and similar nippy fish."
+    },
+    {
+     "q": "How long do torn fins take to heal?",
+     "a": "A few weeks in clean water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/honey-gourami"
+    }
+   ]
+  }
+ ]
+}
