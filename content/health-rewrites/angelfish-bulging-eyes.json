@@ -1,0 +1,154 @@
+{
+ "slug": "angelfish-bulging-eyes",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Pop-Eye: Bulging Eyes After Injury or Infection",
+ "meta_description": "A bulging eye on an angelfish usually comes from a collision or a fight. Both eyes bulging points to the water or an infection. What to do and how long it takes.",
+ "intro": "Angelfish are tall, nervous fish that panic when startled. A single bulging eye on an angel is usually the result of a collision with the glass, a rock or the net, or a fight with another angel. When both eyes bulge, the cause is more likely the water or a bacterial infection. Pop-eye in angels is treatable, but the eye may stay scarred.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye or both?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Most likely cause"
+   ],
+   "rows": [
+    [
+     "One eye swollen after lights came on or the tank was cleaned",
+     "**Startle injury**"
+    ],
+    [
+     "One eye swollen, torn fins, a dominant angel in the tank",
+     "**Fight damage**"
+    ],
+    [
+     "Both eyes swollen, nitrate high",
+     "**Poor water**"
+    ],
+    [
+     "Eye swollen and cloudy, angel not eating",
+     "**Bacterial infection**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish get pop-eye"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Panic.** Angels dart and crash when lights switch on in a dark room or a hand enters the tank.",
+    "**Fights.** Pairs and rivals lock jaws and ram each other, especially when spawning.",
+    "**Netting.** Angels are hard to net because of their shape, and they are easily hurt.",
+    "**Nitrate build-up.** Large angels and heavy feeding with frozen food raise nitrate quickly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Move the angel to a hospital tank** if it is being picked on.",
+    "**Add Epsom salt** to the hospital tank, about **1 level teaspoon per 5 L**, for up to a week.",
+    "**Keep the temperature at 26–28 °C.**",
+    "**Treat with an antibacterial** if the eye turns cloudy or the angel stops eating. See the [pop-eye treatment guide](/guides/pop-eye-treatment/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing injury"
+  },
+  {
+   "type": "p",
+   "text": "Turn the room lights on before the tank light, or use a light that fades up slowly. Give angels a tall tank, at least 45 cm deep, with plants and wood to break up lines of sight. Catch them with a container instead of a net when you can. If a pair has formed and is bullying the rest, rearrange the decor or move the pair to its own tank. The [angelfish disease guide](/aquarium-fish-diseases/angelfish-diseases/) covers the other common problems."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Injury: one to three weeks.",
+    "Water-related: one to three weeks.",
+    "Infection: two to four weeks with treatment.",
+    "The eye may stay cloudy or slightly enlarged."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the eye looks ready to burst, the angel stops eating, or several fish are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish pop-eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my angelfish have one bulging eye?",
+     "a": "Usually an injury from panicking or fighting."
+    },
+    {
+     "q": "Can angelfish recover from pop-eye?",
+     "a": "Yes, most do, though the eye may stay scarred."
+    },
+    {
+     "q": "Is pop-eye contagious?",
+     "a": "Not on its own, but bacterial causes can spread."
+    },
+    {
+     "q": "How do I stop my angelfish getting startled?",
+     "a": "Turn room lights on first, add cover, and avoid sudden movement near the tank."
+    },
+    {
+     "q": "Can I use Epsom salt in the main tank?",
+     "a": "It is better in a hospital tank, where you can control the dose."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

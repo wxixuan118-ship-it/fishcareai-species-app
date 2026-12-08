@@ -1,0 +1,161 @@
+{
+ "slug": "guppy-red-streaks",
+ "updated": "2026-12-08",
+ "meta_title": "Red Streaks in Guppy Tails: Natural Color or a Warning Sign?",
+ "meta_description": "Guppy tails come in red patterns, so red streaks can be normal. New thin red lines or red patches on the body point to ammonia or infection. How to tell.",
+ "intro": "Red is one of the most common guppy colours, so red in a guppy's tail is often just its pattern. What matters is change: thin, branching red lines that appear in a tail that was not red before, red gills, or red patches on the body. Those point to irritation from ammonia or nitrite, or to a bacterial infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Pattern or problem?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Red color in a regular pattern, matched on both sides",
+     "**Natural color**"
+    ],
+    [
+     "Thin red lines appearing along the rays of a pale tail",
+     "**Irritation**: ammonia or nitrite"
+    ],
+    [
+     "Red streaks with a ragged tail edge",
+     "**Fin rot**"
+    ],
+    [
+     "Red patches on the body, guppy lethargic",
+     "**Bacterial infection**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies get red streaks"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Overcrowding.** Guppies breed fast and fill a tank with waste.",
+    "**Uncycled tanks.** Guppies are often added too early.",
+    "**Bacterial infection.** Usually follows poor water.",
+    "**Damage to long tails.** Torn tails become irritated and red."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Change 30–50%** if anything is off, and repeat until stable.",
+    "**Thin out the tank** if it is crowded.",
+    "**Add aquarium salt** at **1 g per litre** if your tank mates tolerate it.",
+    "**Treat with an antibacterial** if red patches spread or several guppies are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Keeping a guppy tank stable"
+  },
+  {
+   "type": "p",
+   "text": "Guppy tanks get crowded quickly. A pair can produce hundreds of offspring within a year. Plan for it: keep only males, rehome young guppies regularly, or keep a fry-eating tank mate. Test the water weekly and change 25–30% each time. The [guppy tank size calculator](/calculators/guppy-tank-size/) shows how many guppies a tank can hold."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Irritation: about a week of clean water.",
+    "Fin rot: one to two weeks.",
+    "Infection: two to three weeks with treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several guppies have red patches, fish are dying, or red spreads to the body."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red gills in guppies"
+  },
+  {
+   "type": "p",
+   "text": "Bright red or swollen gills, with the gill covers flared and the guppy breathing fast, usually mean ammonia or nitrite. Check the water straight away. Gills that are red at the edges and pale in the middle, or a guppy that rubs and breathes fast, may have gill parasites."
+  },
+  {
+   "type": "h2",
+   "text": "Guppy red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my guppy's tail have red lines?",
+     "a": "If they are new, usually ammonia or nitrite. Test the water."
+    },
+    {
+     "q": "Is red normal in guppies?",
+     "a": "Yes, many guppies are red. Look for changes rather than the colour itself."
+    },
+    {
+     "q": "Can red streaks spread to other guppies?",
+     "a": "If they come from poor water or bacteria, yes."
+    },
+    {
+     "q": "Do guppies need salt?",
+     "a": "No, but a little salt can help during recovery."
+    },
+    {
+     "q": "How long does recovery take?",
+     "a": "Usually one to two weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Guppy tank size calculator",
+     "url": "/calculators/guppy-tank-size/"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

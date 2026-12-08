@@ -1,0 +1,165 @@
+{
+ "slug": "molly-red-streaks",
+ "updated": "2026-12-08",
+ "meta_title": "Red Streaks on Mollies: Ammonia at High pH or Infection",
+ "meta_description": "Red streaks in a molly's fins often mean ammonia, which is more toxic in the hard, alkaline water mollies need. Red patches can mean infection. What to do.",
+ "intro": "Mollies need hard, alkaline water, and that makes ammonia more dangerous for them. At a pH of 8, much more of the ammonia in the water is in its toxic form than at pH 7. So even a small rise in ammonia can cause red streaks in a molly's fins, red gills and stress. Red streaks are easy to see in white, dalmatian and gold mollies.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Thin red lines in the fins",
+     "**Ammonia**"
+    ],
+    [
+     "Red gills, fast breathing",
+     "**Ammonia or nitrite**"
+    ],
+    [
+     "Red patches on the body",
+     "**Bacterial infection**"
+    ],
+    [
+     "Red streaks and frayed fins",
+     "**Fin rot**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies get red streaks"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**High pH ammonia.** Mollies need **pH 7.5–8.5**, where ammonia is most toxic.",
+    "**Crowding.** Mollies are large and breed fast.",
+    "**Overfeeding.** Leftover food raises ammonia.",
+    "**Bacterial infection.** Usually follows poor water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia now.** Any reading above 0 is serious at high pH.",
+    "**Change 30–50%** of the water, matched for pH and temperature.",
+    "**Use an ammonia binder** until the filter catches up.",
+    "**Feed less** for a few days.",
+    "**Treat with an antibacterial** if red patches spread."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why high pH matters"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia exists in two forms: ammonium, which is fairly harmless, and free ammonia, which burns gills and fins. The higher the pH and temperature, the more of it is in the toxic form. At **pH 8 and 26 °C**, roughly ten times more is toxic than at pH 7. Mollies need that high pH, so the only safe level of ammonia in a molly tank is zero."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ammonia burn: about a week of clean water.",
+    "Bacterial infection: two to three weeks with treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** red patches spread, several mollies are affected, or fish are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Test ammonia weekly; in a molly tank anything above 0 matters.",
+    "Use a filter rated for a larger tank than you have.",
+    "Rinse filter media in tank water, never tap water.",
+    "Keep stocking light and rehome fry regularly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my molly have red streaks in its fins?",
+     "a": "Usually ammonia. Test the water first."
+    },
+    {
+     "q": "Is ammonia more dangerous for mollies?",
+     "a": "Yes, because mollies need high pH, where ammonia is most toxic."
+    },
+    {
+     "q": "Can salt help mollies with red streaks?",
+     "a": "Salt reduces stress, but it does not remove ammonia."
+    },
+    {
+     "q": "How long does recovery take?",
+     "a": "Usually about a week once ammonia is at 0."
+    },
+    {
+     "q": "Why are red streaks easy to see on my white molly?",
+     "a": "Pale fins show blood vessels clearly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

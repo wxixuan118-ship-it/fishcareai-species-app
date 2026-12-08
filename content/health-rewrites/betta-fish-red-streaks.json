@@ -1,0 +1,153 @@
+{
+ "slug": "betta-fish-red-streaks",
+ "updated": "2026-12-08",
+ "meta_title": "Red Streaks in Betta Fins: Ammonia Burn, Fin Rot or Color?",
+ "meta_description": "Red streaks in a betta's fins are usually ammonia burn or early fin rot, though red bettas can have natural red veining. How to tell which and what to do first.",
+ "intro": "Red streaks in a betta's fins look like thin, branching red lines running along the fin rays, sometimes with a reddish edge. In most cases they are small blood vessels showing through irritated tissue: the fins are reacting to ammonia, to the start of fin rot, or to an infection. Before you treat, though, check the colour of the betta: many red, multicolour and koi bettas have natural red in their fins.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Color or blood?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Red color evenly spread through the fin, there since you bought the betta",
+     "**Natural coloring**"
+    ],
+    [
+     "Thin, branching red lines along the rays of a pale fin, new",
+     "**Blood vessels**: irritation or infection"
+    ],
+    [
+     "Red streaks plus ragged or receding edges",
+     "**Fin rot**"
+    ],
+    [
+     "Red patches on the body, not just the fins",
+     "**Bacterial infection** (septicemia)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas get red streaks"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia in small tanks.** A betta in a bowl or an uncycled tank lives with ammonia that burns the thin fin tissue.",
+    "**Early fin rot.** Red streaks often appear before the fin edges start to fray.",
+    "**Tail biting.** Bettas that bite their own fins leave red, sore edges.",
+    "**Bacterial infection.** Red patches on the body or around the gills point to infection spreading through the blood."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water now:** ammonia and nitrite must be 0. If not, change 50% of the water with dechlorinated water at the same temperature.",
+    "**Keep changing water daily** until ammonia stays at 0. An ammonia binder helps in the meantime.",
+    "**Keep the temperature at 26–27 °C.**",
+    "**Watch the fin edges.** If they start to fray, treat for fin rot. The [fin rot treatment guide](/guides/fin-rot-treatment/) covers it.",
+    "**If red patches appear on the body,** use a broad-spectrum antibacterial."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bettas in small tanks"
+  },
+  {
+   "type": "p",
+   "text": "Most red streaks in bettas come from water that is not cycled. A betta produces little waste, but a 5 L bowl cannot dilute it, and there is no filter bacteria to process it. A heated, filtered tank of at least 20 L, cycled before the betta goes in, stops most of these problems. If you are keeping a betta in an uncycled tank for now, change half the water every day or two."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ammonia burn: streaks fade within a week of clean water.",
+    "Early fin rot: one to two weeks.",
+    "Bacterial infection: two to three weeks with treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** red patches appear on the body, the betta stops eating, or the streaks spread despite clean water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my betta have red streaks in its fins?",
+     "a": "Usually ammonia irritation or early fin rot. Test the water first."
+    },
+    {
+     "q": "Are red streaks the same as fin rot?",
+     "a": "They often come first. Fin rot adds ragged, receding edges."
+    },
+    {
+     "q": "Can red veins be natural in bettas?",
+     "a": "Yes, many red and multicolour bettas have red in their fins. New, thin red lines are different."
+    },
+    {
+     "q": "How long does ammonia burn take to heal?",
+     "a": "Usually about a week once ammonia stays at 0."
+    },
+    {
+     "q": "Should I use salt?",
+     "a": "Clean water matters more. Salt can help some bettas, but use it carefully."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Betta tank setup",
+     "url": "/guides/betta-fish-care/tank-setup/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "slug": "betta-fish-rubbing",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Rubbing Against Decor: Velvet, Ich or Water?",
+ "meta_description": "A betta that rubs against plants, gravel or the heater is usually itching from velvet, ich or poor water. How to check for velvet with a flashlight and what to do.",
+ "intro": "A betta that scrapes its body against plants, gravel or the heater, sometimes called flashing, is trying to relieve irritated skin. One scrape now and then is nothing to worry about. Repeated rubbing, several times an hour, usually means a parasite or a water problem. In bettas, the parasite to rule out first is velvet, because it is common, hard to see, and serious if missed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is causing the itch?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rubbing, clamped fins, fine gold or rust dust on the skin",
+     "**Velvet**"
+    ],
+    [
+     "Rubbing, white grains like salt on the body and fins",
+     "**Ich (white spot)**"
+    ],
+    [
+     "Rubbing and fast breathing, no visible spots",
+     "**Gill parasites** or ammonia"
+    ],
+    [
+     "Rubbing after a water change",
+     "**Chlorine** or a sudden temperature change"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Checking for velvet"
+  },
+  {
+   "type": "p",
+   "text": "Velvet is caused by a tiny parasite that covers the skin with a fine, gold or rust-coloured dust. On a red or dark betta it is almost invisible in normal light. Turn off the room lights and shine a flashlight across the betta from the side: velvet shows as a dull golden sheen, like fine powder. A betta with velvet often clamps its fins, sits near the surface, and stops eating."
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas itch"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Velvet.** Bettas are one of the species most often affected.",
+    "**Ich.** Often after a temperature drop, such as a cold room at night.",
+    "**Ammonia** in a small, unfiltered tank.",
+    "**Untreated tap water.** Chlorine irritates skin and gills."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0. Always use a dechlorinator.",
+    "**Check for velvet** with a flashlight, and look for white spots.",
+    "**For velvet,** dim or cover the tank (the parasite uses light), raise the temperature to about **28 °C**, and use a velvet treatment, usually copper-based or a specific anti-parasite product. Follow the label exactly.",
+    "**For ich,** raise the temperature to **28–29 °C** and treat. See the [ich treatment guide](/guides/ich-treatment/).",
+    "**Keep treating for the full course,** even after the spots are gone."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: a day or two.",
+    "Ich: about a week of treatment.",
+    "Velvet: about one to two weeks; caught late, it can be fatal."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** you see gold dust, the betta stops eating, or it breathes fast."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my betta rub against things?",
+     "a": "Usually itching from velvet, ich or poor water."
+    },
+    {
+     "q": "How do I check for velvet?",
+     "a": "Shine a flashlight across the betta in a dark room and look for a gold dust."
+    },
+    {
+     "q": "Is velvet contagious?",
+     "a": "Yes. Treat every fish that shares water with an infected betta."
+    },
+    {
+     "q": "Is it normal for a betta to rub sometimes?",
+     "a": "An occasional scrape is normal. Repeated rubbing is not."
+    },
+    {
+     "q": "Can a betta rub because of the water?",
+     "a": "Yes, ammonia and chlorine both irritate the skin."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Betta water temperature",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "slug": "goldfish-fuzzy-growth",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish White Fuzzy Growth: Fungus, Epistylis or Columnaris",
+ "meta_description": "White fuzz on a goldfish may be fungus, columnaris, or Epistylis, a parasite common in goldfish. How to tell them apart and what to do for each one.",
+ "intro": "White fuzz on a goldfish is often called fungus, and sometimes it is. But goldfish get two other common conditions that look similar. Columnaris is a bacterial infection that produces flat grey patches. Epistylis is a parasite that grows in fuzzy tufts in water with a lot of organic waste, which is why it turns up so often in goldfish tanks and ponds. Each needs a different treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Three look-alikes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Condition",
+    "What it looks like",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "True fungus",
+     "Soft cotton tufts on wounds or damaged fins",
+     "Antifungal"
+    ],
+    [
+     "Columnaris",
+     "Flat, grey-white patches, eroded mouth, fast spread",
+     "Antibacterial"
+    ],
+    [
+     "Epistylis",
+     "White tufts that can become red sores, usually in dirty water",
+     "Better water plus an antiparasitic or salt"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish get fuzzy growths"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Waste.** Goldfish produce a lot of it, and Epistylis and fungus thrive in water rich in organic matter.",
+    "**Injury.** Goldfish damage scales and fins on decor or when spawning chases get rough.",
+    "**Cold water.** Fungus is more common in cooler water, especially in ponds in spring.",
+    "**Overcrowding.** Several goldfish in a small tank quickly overwhelm the filter."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**. Change 30–50%.",
+    "**Clean the filter in tank water** and vacuum the gravel to remove waste.",
+    "**Add aquarium salt** at about **1 g per litre**. Goldfish tolerate it well, and it helps against mild fungus and Epistylis.",
+    "**Use an antifungal** for clear cotton tufts on wounds.",
+    "**Use an antibacterial** for flat grey patches or an eroded mouth."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ponds in spring"
+  },
+  {
+   "type": "p",
+   "text": "Pond goldfish are most likely to develop fuzzy growths in spring. The water is still cool, the fish are weak after winter, and their immune systems are slow to restart. Feed lightly until the water is above about 10 °C, net out dead leaves and debris, and watch for fish with white patches. Treat the pond if more than one or two are affected."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fungus: one to two weeks.",
+    "Columnaris: one to two weeks with treatment.",
+    "Epistylis: two to three weeks, plus time for sores to heal."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** sores turn red and open, several goldfish are affected, or the fuzz spreads within a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my goldfish have white fuzz?",
+     "a": "Usually fungus on a wound, columnaris, or Epistylis in dirty water."
+    },
+    {
+     "q": "Can I use salt for goldfish fungus?",
+     "a": "Yes, goldfish tolerate aquarium salt well. It helps with mild cases."
+    },
+    {
+     "q": "Is goldfish fungus contagious?",
+     "a": "Fungus spores are always present. It grows on fish that are injured or stressed. Columnaris spreads between fish."
+    },
+    {
+     "q": "What is Epistylis?",
+     "a": "A parasite that forms fuzzy tufts on fish in water with a lot of organic waste."
+    },
+    {
+     "q": "Can white fuzz be goldfish eggs?",
+     "a": "Unfertilised goldfish eggs grow fungus in the tank, but that is on the eggs, not the fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish water parameters",
+     "url": "/guides/goldfish-care/water-parameters/"
+    },
+    {
+     "label": "Goldfish injuries",
+     "url": "/guides/goldfish-care/injuries/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

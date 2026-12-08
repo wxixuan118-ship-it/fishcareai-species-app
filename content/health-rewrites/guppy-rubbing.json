@@ -1,0 +1,170 @@
+{
+ "slug": "guppy-rubbing",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Rubbing or Flashing: Gyrodactylus, Ich or Water",
+ "meta_description": "Guppies that rub against decor often carry Gyrodactylus skin flukes, common in farmed guppies, or ich. How to spot them, treat the tank and keep them out.",
+ "intro": "Guppies that scrape their sides on plants, gravel or decor usually have skin parasites. In guppies, two stand out. Gyrodactylus skin flukes are so common in farmed guppies that they are almost part of the trade. Ich is the other usual cause, especially after a temperature drop. Water problems can cause rubbing too.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is causing it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rubbing, clamped tail, ragged tail edges, guppy thinning",
+     "**Gyrodactylus flukes**"
+    ],
+    [
+     "Rubbing, white grains like salt",
+     "**Ich**"
+    ],
+    [
+     "Rubbing after a water change",
+     "**Chlorine or a sudden change**"
+    ],
+    [
+     "Several guppies rubbing, water untested for a while",
+     "**Ammonia or nitrite**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gyrodactylus in guppies"
+  },
+  {
+   "type": "p",
+   "text": "Gyrodactylus flukes are tiny worms that live on the skin and fins, and they give birth to live young, so their numbers can explode in a crowded guppy tank. Infected guppies clamp their tails, rub, and lose condition. Tails may look ragged or greyish. Praziquantel treats them; a second dose after about a week is usually needed."
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies itch"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Farmed stock.** Gyrodactylus is common in mass-bred guppies.",
+    "**Temperature drops.** Ich often appears after a cold night.",
+    "**Crowding.** Parasites spread faster in a full tank.",
+    "**Water changes** with untreated tap water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Look closely** for white spots and clamped, ragged tails.",
+    "**For flukes,** treat the whole tank with praziquantel, then repeat after a week.",
+    "**For ich,** raise the temperature to **28 °C** and treat. See the [ich treatment guide](/guides/ich-treatment/).",
+    "**Quarantine new guppies** for two to four weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Flukes: one to two weeks.",
+    "Ich: about a week.",
+    "Water: a day or two."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several guppies are thin, clamped and rubbing, or guppies are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing a repeat"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new guppies for two to four weeks, with a preventive praziquantel treatment.",
+    "Buy from a breeder or shop whose guppies are active and not clamping their tails.",
+    "Keep the temperature steady at **24–26 °C**; avoid cold rooms at night.",
+    "Do not let the tank become crowded; parasites spread faster in a full tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my guppies rubbing against things?",
+     "a": "Usually skin flukes or ich. Check the water too."
+    },
+    {
+     "q": "What is Gyrodactylus?",
+     "a": "A skin fluke common in guppies, treated with praziquantel."
+    },
+    {
+     "q": "Can I see flukes on guppies?",
+     "a": "Not usually without a microscope. Clamped, ragged tails and rubbing are the clues."
+    },
+    {
+     "q": "Should I quarantine new guppies?",
+     "a": "Yes, for two to four weeks."
+    },
+    {
+     "q": "Is occasional rubbing normal?",
+     "a": "Yes, an occasional flash is normal."
+    },
+    {
+     "q": "Can I use salt for guppy ich?",
+     "a": "Guppies tolerate aquarium salt at about 1–3 g per litre. It helps alongside heat, but check that your plants and tank mates tolerate it."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

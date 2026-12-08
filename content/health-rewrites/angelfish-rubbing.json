@@ -1,0 +1,177 @@
+{
+ "slug": "angelfish-rubbing",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Rubbing or Flashing: Gill Flukes, Ich or Water",
+ "meta_description": "Angelfish that rub against decor and breathe fast often have gill flukes. Others have ich or react to poor water. How to tell which and how to treat each one.",
+ "intro": "Angelfish that scrape against plants, rocks or the substrate, often while breathing fast, usually have gill flukes. Flukes are common in angelfish, especially newly bought ones, and they irritate both the gills and the skin. Ich is the other usual cause. Poor water, especially high nitrate in a tank of large angels, can cause rubbing too.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is causing it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rubbing, fast breathing, one gill held open",
+     "**Gill flukes**"
+    ],
+    [
+     "Rubbing, white grains like salt",
+     "**Ich**"
+    ],
+    [
+     "Rubbing, several angels, nitrate high",
+     "**Poor water**"
+    ],
+    [
+     "Rubbing, cloudy skin",
+     "**Protozoan parasites**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes in angelfish"
+  },
+  {
+   "type": "p",
+   "text": "Flukes are tiny worms that attach to the gills and skin. In angelfish they cause fast breathing, rubbing, and sometimes a gill held partly open. Praziquantel is the usual treatment, often given twice about a week apart. Many angelfish breeders treat new arrivals preventively, because flukes are so common."
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish itch"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New fish.** Flukes arrive with new angels.",
+    "**Temperature drops.** Ich follows cold nights or heater failure.",
+    "**Nitrate.** Large angels produce a lot of waste.",
+    "**Stress.** Bullying and constant chasing weaken angels."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Look for white spots** and watch the breathing.",
+    "**For flukes,** use praziquantel and repeat after a week.",
+    "**For ich,** raise the temperature to **28–29 °C** and treat. See the [ich treatment guide](/guides/ich-treatment/).",
+    "**Quarantine new angels** for at least two weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Flukes: one to two weeks.",
+    "Ich: about one to two weeks.",
+    "Water: a few days."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the angel breathes very fast, stops eating, or several fish are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Heater failures and ich"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish need **26–28 °C**, and many ich outbreaks in angel tanks start the night a heater sticks off or the room gets cold. A drop of four or five degrees overnight is enough to weaken them. Check a separate thermometer every day, not just the heater dial, and replace heaters every few years. In large tanks, two smaller heaters are safer than one big one: if one fails, the other keeps the water from crashing."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing a repeat"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new angels for two to four weeks, with a preventive praziquantel dose.",
+    "Change 25–30% of the water weekly and keep nitrate under **20 ppm**.",
+    "Give angels enough room; crowded angels fight, and stressed angels pick up parasites."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish rubbing against things?",
+     "a": "Usually gill flukes or ich."
+    },
+    {
+     "q": "Can angelfish get gill flukes?",
+     "a": "Yes, very commonly."
+    },
+    {
+     "q": "What treats flukes?",
+     "a": "Praziquantel, usually two doses a week apart."
+    },
+    {
+     "q": "Is occasional rubbing normal?",
+     "a": "Yes, once in a while."
+    },
+    {
+     "q": "Should I quarantine new angelfish?",
+     "a": "Yes, for at least two weeks."
+    },
+    {
+     "q": "Can rubbing damage an angelfish?",
+     "a": "Yes. Repeated scraping strips the slime coat and can tear scales, which lets bacteria in. Treat the cause quickly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

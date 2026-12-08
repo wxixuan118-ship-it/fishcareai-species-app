@@ -1,0 +1,154 @@
+{
+ "slug": "guppy-bulging-eyes",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Bulging Eyes: Pop-Eye, Water Problems or Fish TB",
+ "meta_description": "Pop-eye in guppies comes from crowded water, injury or infection. When it comes with weight loss and a bent spine, think fish TB. What to check and what to do.",
+ "intro": "Pop-eye is less common in guppies than in goldfish or bettas, so a guppy with a swollen, protruding eye deserves attention. One eye on one fish usually points to an injury. Several guppies with bulging eyes points to the tank. And a guppy with bulging eyes that is also thin and bent may have fish tuberculosis, which mass-bred guppies carry more often than most species.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the pattern tells you"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One guppy, one eye, otherwise active",
+     "**Injury**: chasing, netting or decor"
+    ],
+    [
+     "Several guppies with swollen eyes",
+     "**Poor water**: overcrowding and nitrate"
+    ],
+    [
+     "Bulging eyes, weight loss, bent spine, slow decline",
+     "**Fish TB (mycobacteriosis)**"
+    ],
+    [
+     "Bulging eyes with a swollen body and raised scales",
+     "**Dropsy**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies get pop-eye"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Overcrowding.** Guppies breed every month. A tank that started with six fish can hold sixty within a year, and the water cannot keep up.",
+    "**Males chasing females** constantly into plants and decor.",
+    "**Bacterial infection** after injury or poor water.",
+    "**Mycobacteriosis.** A slow bacterial disease common in farmed guppies, causing wasting, bulging eyes, sores and curved spines."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Thin out the tank** if it is crowded with fry and juveniles.",
+    "**Move the affected guppy to a hospital tank** with an Epsom salt bath, about **1 level teaspoon per 5 L**.",
+    "**Treat with an antibacterial** if the eye turns cloudy or several fish are affected. See the [pop-eye treatment guide](/guides/pop-eye-treatment/).",
+    "**Watch the rest of the tank** for thin fish with curved backs."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fish TB in guppies"
+  },
+  {
+   "type": "p",
+   "text": "Mycobacteriosis has no reliable cure. Infected guppies decline over weeks or months, and the bacteria spread when other fish eat dead tankmates. Remove guppies with the full set of signs, take out dead fish quickly, and do not use fish from that tank for breeding. The same bacteria can cause skin infections in people, so wear gloves when your hands have cuts and wash after working in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Injury: one to two weeks.",
+    "Water-related: one to three weeks.",
+    "Bacterial infection: two to three weeks with treatment.",
+    "Fish TB: does not recover."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several guppies are affected, fish are wasting, or guppies are dying one after another."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy pop-eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my guppy have a bulging eye?",
+     "a": "One eye is usually an injury. Several fish with bulging eyes points to the water."
+    },
+    {
+     "q": "Is pop-eye contagious in guppies?",
+     "a": "Not by itself, but bacterial causes and fish TB can spread."
+    },
+    {
+     "q": "Can people catch fish TB from guppies?",
+     "a": "Rarely, through cuts on the hands. Wear gloves and wash your hands."
+    },
+    {
+     "q": "Should I remove a guppy with pop-eye?",
+     "a": "Yes, to a hospital tank, so you can treat it without medicating the whole tank."
+    },
+    {
+     "q": "Do guppies recover from pop-eye?",
+     "a": "Most do if the cause is injury or water quality."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Guppy tank size calculator",
+     "url": "/calculators/guppy-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

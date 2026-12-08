@@ -1,0 +1,154 @@
+{
+ "slug": "molly-bulging-eyes",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Bulging Eyes: Pop-Eye, Soft Water or Dropsy",
+ "meta_description": "A molly with bulging eyes may have an injury, poor or soft water, or dropsy. Mollies are prone to dropsy, so check the scales. What to do and how to prevent it.",
+ "intro": "Mollies develop pop-eye for the same reasons as other fish, injury, poor water and infection, but two things make them a little different. They need hard, alkaline water, and in soft or acidic water they become stressed and prone to infections. And mollies, especially balloon mollies, are prone to dropsy, where pop-eye is often the first visible sign.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One eye swollen, molly otherwise active",
+     "**Injury**"
+    ],
+    [
+     "Both eyes swollen, water soft or pH below 7",
+     "**Water chemistry** stress and infection"
+    ],
+    [
+     "Bulging eyes with raised scales",
+     "**Dropsy**"
+    ],
+    [
+     "Bulging eyes in several mollies, tank crowded",
+     "**Poor water**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies get pop-eye"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft or acidic water.** Mollies need **pH 7.5–8.5** and **GH 15–30**. Outside that range they lose condition.",
+    "**Overcrowding.** Mollies are large livebearers and breed fast.",
+    "**Injury.** Males chase females hard, and both can hit decor.",
+    "**Dropsy.** Fluid build-up from organ failure or infection swells the body and pushes the eyes out."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **25 ppm**, pH and hardness in range.",
+    "**Move the molly to a hospital tank** with an Epsom salt bath, about **1 level teaspoon per 5 L**.",
+    "**Keep the temperature at 25–27 °C.**",
+    "**Treat with an antibacterial** if the eye turns cloudy or the body swells. See the [pop-eye treatment guide](/guides/pop-eye-treatment/).",
+    "**Raise hardness gradually** in the main tank if it is soft, using crushed coral or a mineral supplement."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Check for dropsy"
+  },
+  {
+   "type": "p",
+   "text": "Look down at the molly from above. A healthy molly is slim from above. If the belly bulges out on both sides and the scales stand up like a pinecone, the molly has dropsy. Pregnant mollies are swollen too, but their scales lie flat, and the swelling is low and square at the front of the belly. A molly with dropsy needs a hospital tank, Epsom salt and an antibacterial, and even then many do not recover."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Injury: one to two weeks.",
+    "Water-related: one to three weeks.",
+    "Infection: two to four weeks with treatment.",
+    "Dropsy: often fatal, especially when advanced."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the scales stand out, the molly stops eating, or several fish are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly pop-eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my molly have bulging eyes?",
+     "a": "Usually injury, poor water or soft water. Check for dropsy if the body is swollen."
+    },
+    {
+     "q": "Is pop-eye in mollies contagious?",
+     "a": "Not on its own. Bacterial causes can spread."
+    },
+    {
+     "q": "Can mollies recover from pop-eye?",
+     "a": "Yes, if it is caught early and the cause is fixed."
+    },
+    {
+     "q": "How do I tell dropsy from pregnancy?",
+     "a": "Raised scales mean dropsy. A pregnant molly's scales lie flat."
+    },
+    {
+     "q": "Can I add salt for mollies with pop-eye?",
+     "a": "Epsom salt in a hospital tank helps with swelling. Aquarium salt helps with general stress."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

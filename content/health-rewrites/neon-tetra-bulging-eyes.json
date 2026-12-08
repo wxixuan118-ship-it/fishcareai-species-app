@@ -1,0 +1,154 @@
+{
+ "slug": "neon-tetra-bulging-eyes",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Bulging Eyes: Pop-Eye, Infection or Water",
+ "meta_description": "Pop-eye is uncommon in neon tetras and usually means infection, injury or water trouble. Small fish are hard to treat, so act early. What to check first.",
+ "intro": "Neon tetras have large eyes for their size, so swelling is easy to see once it starts. Pop-eye in neons is uncommon and usually means something is wrong beyond a simple knock: poor water, a bacterial infection, or a chronic disease working through the school. Because neons are so small, they have little reserve, and early action matters.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One neon with one swollen eye",
+     "**Injury**, often from a panic at lights-on or netting"
+    ],
+    [
+     "Several neons with swollen or cloudy eyes",
+     "**Poor water** or a bacterial infection"
+    ],
+    [
+     "Bulging eyes with wasting and a bent spine",
+     "**Fish TB** or late neon tetra disease"
+    ],
+    [
+     "Bulging eyes and a swollen body",
+     "**Dropsy**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neons get pop-eye"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New or unstable tanks.** Neons are sensitive to ammonia, nitrite and pH swings.",
+    "**Panic.** A school startled by a sudden light or a hand in the tank can hit the glass and decor.",
+    "**Bacterial infection,** often after shipping stress.",
+    "**Chronic disease.** Mycobacteriosis and neon tetra disease both cause wasting, and bulging eyes can appear late."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**, pH steady.",
+    "**Keep the temperature at 23–25 °C.**",
+    "**Move the affected neon** to a small hospital tank with gentle filtration.",
+    "**Use Epsom salt at a low dose,** about **half a teaspoon per 5 L**, for a few days.",
+    "**Treat with an antibacterial** if several neons are affected, following the label for small fish. See the [pop-eye treatment guide](/guides/pop-eye-treatment/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating small fish"
+  },
+  {
+   "type": "p",
+   "text": "Neons do not handle large doses of medication or salt well. Use a hospital tank, measure the water volume rather than guessing, and dose carefully. Keep lights dim and add a plant or two so the neon does not panic on its own. If you have a group of neons with bulging eyes and weight loss, removing the sickest fish quickly is often the best way to protect the rest."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Injury: one to two weeks.",
+    "Water-related: a week or two after the water is fixed.",
+    "Infection: two to three weeks with treatment.",
+    "Chronic disease: usually does not recover."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several neons are affected, fish are losing weight, or neons are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra pop-eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my neon tetra's eyes bulging?",
+     "a": "Usually injury, poor water or infection. Several affected fish points to the water or a disease in the group."
+    },
+    {
+     "q": "Is pop-eye common in neon tetras?",
+     "a": "No. That is why it is worth investigating quickly."
+    },
+    {
+     "q": "Can neon tetras recover from pop-eye?",
+     "a": "Yes, if it is caused by injury or water and treated early."
+    },
+    {
+     "q": "Can I use Epsom salt for neon tetras?",
+     "a": "Yes, at a low dose in a hospital tank."
+    },
+    {
+     "q": "Is it neon tetra disease?",
+     "a": "Neon tetra disease mainly causes pale patches and a bent spine. Bulging eyes can appear late, but they are not the main sign."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "Neon tetra tank size calculator",
+     "url": "/calculators/neon-tetra-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

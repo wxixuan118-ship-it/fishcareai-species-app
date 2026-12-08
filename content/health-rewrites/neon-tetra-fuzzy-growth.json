@@ -1,0 +1,162 @@
+{
+ "slug": "neon-tetra-fuzzy-growth",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra White Fuzz: Columnaris, Fungus or Neon Disease",
+ "meta_description": "White fuzz or pale patches on a neon tetra may be columnaris, fungus or neon tetra disease. How to tell them apart and treat a delicate schooling fish safely.",
+ "intro": "White patches on a neon tetra can be confusing. A fuzzy, cotton-like growth on a wound is fungus. A flat, grey-white patch that spreads quickly is usually columnaris, sometimes called false neon tetra disease. And a pale area under the skin, without fuzz, is the sign of true neon tetra disease. They need different approaches.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Three conditions that look alike"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Condition",
+    "What it looks like",
+    "Outlook"
+   ],
+   "rows": [
+    [
+     "Fungus",
+     "Cotton tufts on a wound or fin",
+     "Good with treatment"
+    ],
+    [
+     "Columnaris (false neon disease)",
+     "Flat white patches, frayed fins or mouth, fast spread",
+     "Fair if treated quickly"
+    ],
+    [
+     "Neon tetra disease",
+     "Pale patch under the skin, stripe fading, bent spine",
+     "No cure"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neons get it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Shipping stress.** Most neons are farmed, shipped long distances and sold quickly.",
+    "**New tanks.** Ammonia and nitrite weaken the skin.",
+    "**Warm water.** Above 26 °C columnaris spreads faster.",
+    "**Fin nipping and injury.** Open wounds attract fungus."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Keep the temperature at 23–24 °C.**",
+    "**Look closely.** Fuzz on the surface means fungus or columnaris; a pale patch under the skin means neon tetra disease.",
+    "**Treat columnaris with an antibacterial,** following the label for small fish.",
+    "**Treat fungus with an antifungal** in a hospital tank.",
+    "**Remove neons with neon tetra disease,** because there is no cure."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating neons safely"
+  },
+  {
+   "type": "p",
+   "text": "Neons are small and sensitive to some medications. Read the label for warnings about tetras, measure the water volume carefully, and use a hospital tank if possible. Keep the lights dim. Do not add large amounts of salt: neons come from soft water and tolerate only low doses."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fungus: one to two weeks.",
+    "Columnaris: one to two weeks.",
+    "Neon tetra disease: no recovery."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** several neons have white patches or the patches spread within a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "p",
+   "text": "Most fuzzy growths on neons follow a new tank, a shipment or a sudden change. Keep neons in a cycled, stable tank with soft to medium water at **22–24 °C**, add them in small groups, and quarantine new arrivals. Remove any neon that looks pale or patchy before others nibble it."
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my neon tetra have a white patch?",
+     "a": "It could be fungus, columnaris or neon tetra disease. Look at whether it is fuzzy or under the skin."
+    },
+    {
+     "q": "What is false neon tetra disease?",
+     "a": "Columnaris, a treatable bacterial infection that looks similar early on."
+    },
+    {
+     "q": "Can I use salt for neon tetras?",
+     "a": "Only at low doses. Neons come from soft water."
+    },
+    {
+     "q": "Is neon tetra disease contagious?",
+     "a": "Yes, mainly when fish eat dead tankmates. Remove infected fish quickly."
+    },
+    {
+     "q": "Can neons recover from columnaris?",
+     "a": "Yes, if treated early."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

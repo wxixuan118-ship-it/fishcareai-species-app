@@ -1,0 +1,154 @@
+{
+ "slug": "betta-fish-fuzzy-growth",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Fuzzy White Growth: Fungus or Columnaris?",
+ "meta_description": "White fuzz on a betta is either true fungus or columnaris, a fast bacterial infection that looks like fungus. How to tell them apart and treat each one quickly.",
+ "intro": "White or grey fuzz on a betta is usually one of two things. True fungus grows as soft, cotton-like tufts, usually on a wound or the ragged edge of fin rot. Columnaris is a bacterial infection that looks like fungus but spreads faster: flat, grey-white patches, often on the back, the mouth or the fin edges. Bettas, often kept in small tanks and shipped in cups, get both, and the treatment is different.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fungus or columnaris?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "True fungus",
+    "Columnaris"
+   ],
+   "rows": [
+    [
+     "Look",
+     "Soft cotton-wool tufts that wave in the water",
+     "Flat, grey-white or yellowish patches; sometimes slimy"
+    ],
+    [
+     "Where",
+     "On wounds, torn fins, fin rot edges",
+     "Mouth, back, gills, fin edges"
+    ],
+    [
+     "Speed",
+     "Spreads over days",
+     "Can spread within a day"
+    ],
+    [
+     "Treatment",
+     "Antifungal",
+     "Antibacterial"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas get fuzzy growths"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fin damage.** Long-finned bettas tear their fins on decor and bite their own tails. Fungus grows on the damaged edges.",
+    "**Cold or dirty water.** Bettas in unheated bowls are much more prone to both.",
+    "**Shipping stress.** Columnaris often appears in the first weeks after buying a betta.",
+    "**Uneaten food.** Leftover pellets in a small tank grow fungus and raise ammonia."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Change 30–50% of the water** and test it: ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Keep the temperature at 26 °C.** Do not raise it higher if you suspect columnaris; warmth speeds it up.",
+    "**Decide which it is.** Fluffy tufts on a wound mean fungus; flat patches on the mouth or back mean columnaris.",
+    "**For fungus,** use an antifungal treatment in a hospital container. Methylene blue works but stains silicone and harms filter bacteria.",
+    "**For columnaris,** use an antibacterial labelled for it, and treat quickly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cotton mouth in bettas"
+  },
+  {
+   "type": "p",
+   "text": "Columnaris on the lips looks like a white, fluffy or eroded mouth, and it is often called cotton mouth. A betta with it stops eating because its mouth hurts. It needs antibacterial treatment straight away; left alone, it can kill within days. After treatment, the lips may stay slightly shortened, but bettas eat normally again."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fungus on a fin: one to two weeks.",
+    "Columnaris: one to two weeks with treatment.",
+    "Fins regrow over several weeks afterwards."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** patches appear on the mouth or back, spread within a day, or the betta stops eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my betta have white fuzz on its fins?",
+     "a": "Usually fungus growing on damaged fins, or columnaris. Look at the shape and how fast it spreads."
+    },
+    {
+     "q": "Is columnaris contagious?",
+     "a": "Yes. Treat quickly and keep nets and equipment separate."
+    },
+    {
+     "q": "Can I use salt for betta fungus?",
+     "a": "Aquarium salt can help with mild fungus, but it does not replace a proper treatment for columnaris."
+    },
+    {
+     "q": "Will my betta's fins grow back?",
+     "a": "Yes, usually, once the infection is gone and the water is clean."
+    },
+    {
+     "q": "What is cotton mouth?",
+     "a": "Columnaris on the lips. It needs antibacterial treatment straight away."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

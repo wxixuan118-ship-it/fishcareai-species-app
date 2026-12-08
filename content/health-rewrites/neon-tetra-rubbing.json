@@ -1,0 +1,169 @@
+{
+ "slug": "neon-tetra-rubbing",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Rubbing or Flashing: Ich, Water or Parasites",
+ "meta_description": "Neons that dart and rub against gravel or plants usually have ich or are reacting to the water. How to treat a sensitive schooling fish without harming it.",
+ "intro": "A neon tetra that suddenly darts, twists and scrapes its side on the gravel or a plant is flashing. Neons are often stressed by shipping and new tanks, and ich is common in newly bought fish. Water problems, especially ammonia and pH swings, also cause neons to rub. Because neons are sensitive to some medications, it helps to know the cause before treating.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is causing it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rubbing, white grains on the body or fins",
+     "**Ich**"
+    ],
+    [
+     "Rubbing in a new tank, several neons",
+     "**Ammonia or nitrite**"
+    ],
+    [
+     "Rubbing after a large water change",
+     "**pH or temperature swing**"
+    ],
+    [
+     "Rubbing, fast breathing, no spots",
+     "**Gill parasites**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neons itch"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New fish.** Ich and other parasites often arrive with newly bought neons.",
+    "**New tanks.** Ammonia and nitrite irritate the skin and gills.",
+    "**pH swings.** Neons prefer soft, slightly acidic water and dislike sudden changes.",
+    "**Stress.** A small group or bullying tank mates weaken neons."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Look closely** for white spots.",
+    "**For ich,** raise the temperature gradually to **27–28 °C** and use an ich treatment. Read the label for warnings about tetras; some products recommend a reduced dose. See the [ich treatment guide](/guides/ich-treatment/).",
+    "**Avoid large salt doses.** Neons tolerate only low levels.",
+    "**Change water in small amounts** to avoid pH swings."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating neons safely"
+  },
+  {
+   "type": "p",
+   "text": "Neons are small and absorb medication quickly. Measure the real water volume (gravel and decor take up space), dose carefully, and keep lights low. Treat for the full time on the label, because ich has a life cycle and only the free-swimming stage is killed by medication."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: a day or two.",
+    "Ich: about one to two weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several neons are rubbing and breathing fast, or neons are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing a repeat"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Buy neons that have been in the shop for a week or more and are eating, rather than a fresh shipment.",
+    "Quarantine new neons for two weeks before adding them to an established school.",
+    "Keep the temperature steady at **22–24 °C**; ich often follows a cold night.",
+    "Keep a school of eight to ten or more, so the fish are less stressed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my neon tetras rubbing on the gravel?",
+     "a": "Usually ich or poor water."
+    },
+    {
+     "q": "Can neon tetras get ich?",
+     "a": "Yes, often after being bought."
+    },
+    {
+     "q": "Are neons sensitive to medication?",
+     "a": "Some products recommend reduced doses for tetras. Read the label."
+    },
+    {
+     "q": "Can I use salt for neons?",
+     "a": "Only at low doses."
+    },
+    {
+     "q": "Is occasional flashing normal?",
+     "a": "Yes, once in a while."
+    },
+    {
+     "q": "Why do my neons rub after a water change?",
+     "a": "Usually because the new water had chlorine or a different temperature or pH. Use a dechlorinator and change smaller amounts."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

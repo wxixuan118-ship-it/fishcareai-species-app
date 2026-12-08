@@ -1,0 +1,174 @@
+{
+ "slug": "molly-rubbing",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Rubbing or Flashing: Ich, Soft Water or Parasites",
+ "meta_description": "Mollies rub against decor when they have ich or other parasites, or when the water is too soft. Mollies tolerate salt, which helps treatment. What to do.",
+ "intro": "Mollies that flash against decor are usually itching from ich or other skin parasites, or reacting to water that does not suit them. Mollies are hardy in the right conditions but stress quickly in soft, acidic or cold water, and stressed mollies pick up ich easily. One advantage: mollies tolerate salt well, which makes some treatments easier.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is causing it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rubbing, white grains on the body",
+     "**Ich**"
+    ],
+    [
+     "Rubbing and shimmying in soft water",
+     "**Water too soft**"
+    ],
+    [
+     "Rubbing, several mollies, water untested",
+     "**Ammonia or nitrite**"
+    ],
+    [
+     "Rubbing, clamped fins, no spots",
+     "**Flukes or protozoa**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies itch"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft water.** Mollies need **pH 7.5–8.5** and **GH 15–30**.",
+    "**Temperature drops.** Ich follows cold nights.",
+    "**New fish.** Parasites arrive with new livebearers.",
+    "**Crowding.** Mollies breed quickly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water,** including pH and hardness.",
+    "**Look for white spots.**",
+    "**For ich,** raise the temperature to **28 °C** and treat, or use salt at about **3 g per litre** if your tank mates tolerate it. See the [ich treatment guide](/guides/ich-treatment/).",
+    "**For flukes,** use praziquantel.",
+    "**Raise hardness gradually** if the water is soft."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Salt and mollies"
+  },
+  {
+   "type": "p",
+   "text": "Mollies tolerate salt well and can even live in brackish water. Salt at about 3 g per litre helps against ich and some other parasites. Raise the level gradually and check tank mates first: many plants, catfish and tetras do not tolerate it."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ich: about one to two weeks.",
+    "Flukes: one to two weeks.",
+    "Water: a few days."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several mollies are affected, or fish breathe fast or die."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Shimmying or rubbing?"
+  },
+  {
+   "type": "p",
+   "text": "Mollies have two itch-like behaviours that are easy to confuse. Rubbing, or flashing, is when the molly scrapes its side against decor or the substrate. Shimmying is a side-to-side rocking in one place, without touching anything. Shimmying usually means the water is too soft, too cold or too acidic, not a parasite. A molly that does both may have a parasite on top of poor conditions."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing a repeat"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the water hard and alkaline, and check pH and hardness monthly.",
+    "Hold the temperature at **25–27 °C** with a reliable heater.",
+    "Quarantine new mollies and other livebearers for two to four weeks.",
+    "Rehome fry before the tank becomes crowded."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my molly rubbing against things?",
+     "a": "Usually ich or soft water."
+    },
+    {
+     "q": "Can I use salt for mollies with ich?",
+     "a": "Yes, mollies tolerate salt well."
+    },
+    {
+     "q": "Do mollies need hard water?",
+     "a": "Yes, pH 7.5–8.5 and GH 15–30."
+    },
+    {
+     "q": "Is occasional rubbing normal?",
+     "a": "Yes, once in a while."
+    },
+    {
+     "q": "Should I quarantine new mollies?",
+     "a": "Yes, for two to four weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

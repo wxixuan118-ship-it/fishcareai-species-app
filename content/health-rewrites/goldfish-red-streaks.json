@@ -1,0 +1,153 @@
+{
+ "slug": "goldfish-red-streaks",
+ "updated": "2026-12-08",
+ "meta_title": "Red Streaks in Goldfish Fins: Ammonia, Infection or Color?",
+ "meta_description": "Red streaks in goldfish fins are a classic sign of ammonia or nitrite. Sometimes they mean infection. How to tell blood streaks from natural colour and what to do.",
+ "intro": "Red streaks in goldfish fins are one of the most common warning signs in goldfish keeping. Goldfish produce a lot of waste, and when ammonia or nitrite rises, the thin tissue in the fins and tail becomes irritated and blood vessels show through. Red streaks can also mean a bacterial infection, especially if red patches spread to the body. And some goldfish simply have red or orange fins.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Color, burn or infection?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Even orange or red color, always been there",
+     "**Natural color**"
+    ],
+    [
+     "Thin red lines along the fin rays, new",
+     "**Ammonia or nitrite burn**"
+    ],
+    [
+     "Red streaks plus frayed fin edges",
+     "**Fin rot**"
+    ],
+    [
+     "Red blotches on the body or a red, sore patch",
+     "**Bacterial infection**, early ulcer"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish get red streaks"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Small tanks and bowls.** Goldfish need far more water than most people expect.",
+    "**Overfeeding.** Uneaten food raises ammonia.",
+    "**New tanks.** A goldfish added to an uncycled tank is exposed to ammonia and then nitrite for weeks.",
+    "**Bacterial infection.** Aeromonas bacteria cause red patches that can become open ulcers, especially in ponds."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Change 50% of the water** if ammonia or nitrite are present, and repeat daily.",
+    "**Feed less** until the water is stable.",
+    "**Add aquarium salt** at about **1 g per litre** if nitrite is present; salt reduces nitrite toxicity.",
+    "**Treat with an antibacterial** if red patches spread to the body or turn into sores."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How much space goldfish need"
+  },
+  {
+   "type": "p",
+   "text": "A single fancy goldfish needs at least **75 L**, plus about **40 L** for each additional fish. Common and comet goldfish grow over 25 cm and need a pond or a very large tank. Most goldfish with red streaks are living in tanks that are too small, and the streaks disappear once they move to a bigger tank with a strong filter. See [how to lower ammonia](/guides/how-to-lower-ammonia-in-aquarium/) for short-term fixes."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ammonia or nitrite burn: one to two weeks of clean water.",
+    "Fin rot: one to two weeks.",
+    "Bacterial infection: two to four weeks with treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** red patches turn into open sores, scales lift, or the goldfish stops eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my goldfish have red streaks in its tail?",
+     "a": "Usually ammonia or nitrite. Test the water first."
+    },
+    {
+     "q": "Can salt help goldfish with red streaks?",
+     "a": "Yes, especially when nitrite is present. Goldfish tolerate salt well."
+    },
+    {
+     "q": "Is it natural color or blood?",
+     "a": "Natural color is even; blood streaks are thin, branching lines that appear suddenly."
+    },
+    {
+     "q": "Can red streaks turn into ulcers?",
+     "a": "If they come from a bacterial infection, yes. Treat early."
+    },
+    {
+     "q": "How long do red streaks take to fade?",
+     "a": "Usually a week or two once the water is clean."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Goldfish water parameters",
+     "url": "/guides/goldfish-care/water-parameters/"
+    },
+    {
+     "label": "Goldfish tank setup",
+     "url": "/guides/goldfish-care/tank-setup/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

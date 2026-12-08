@@ -1,0 +1,158 @@
+{
+ "slug": "goldfish-bulging-eyes",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Bulging Eyes: Pop-Eye, Injury or a Telescope Breed?",
+ "meta_description": "Some goldfish are bred with bulging eyes; others develop pop-eye from injury, poor water or gas bubbles. How to tell the difference and what to do about it.",
+ "intro": "Before treating a goldfish for bulging eyes, check what kind of goldfish it is. Telescopes, black moors, celestials and bubble eyes are bred to have protruding eyes, and that is normal for them. Pop-eye is different: one or both eyes swell outward over a few days, often with a cloudy or bloodshot ring. In goldfish it usually comes from injury or from the large amount of waste goldfish produce.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal eyes or pop-eye?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Both eyes large and protruding since you bought the fish, clear and even",
+     "**Normal** for telescope, black moor and celestial goldfish"
+    ],
+    [
+     "One eye swelling over days, sometimes with a red ring",
+     "**Injury**, often from decor or the net"
+    ],
+    [
+     "Both eyes swelling in a crowded or under-filtered tank",
+     "**Poor water** or bacterial infection"
+    ],
+    [
+     "Tiny bubbles visible in the eye or fins",
+     "**Gas bubble disease**"
+    ],
+    [
+     "Bulging eyes plus raised scales",
+     "**Dropsy**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish get pop-eye"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Waste.** Goldfish produce more ammonia than most aquarium fish. In a small or overstocked tank it builds up quickly.",
+    "**Injury.** Protruding-eye breeds knock their eyes on rocks and ornaments, and any goldfish can be hurt during netting.",
+    "**Gas supersaturation.** Water drawn cold from the tap and warmed in the tank, or a leaking pump in a pond, can release tiny gas bubbles into the tissues, including behind the eyes.",
+    "**Bacterial infection.** Usually follows poor water or an injury."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**. Goldfish need large, frequent water changes.",
+    "**Remove rough decor,** especially if you keep telescopes, moors or bubble eyes.",
+    "**Use an Epsom salt bath** in a separate container: about **1 level teaspoon per 5 L**, for up to a week, to reduce swelling.",
+    "**Let fresh tap water stand or splash it in** rather than pumping it in under pressure, if you suspect gas bubbles.",
+    "**Treat with an antibacterial** if the eye turns cloudy, red or keeps swelling. See the [pop-eye treatment guide](/guides/pop-eye-treatment/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Telescope and bubble eye goldfish"
+  },
+  {
+   "type": "p",
+   "text": "Breeds with protruding eyes have poor vision and big, exposed eyes. They bump into things, they lose out to faster goldfish at feeding time, and their eyes are easily scratched. Keep them with other slow fancy goldfish, use smooth decor and soft plants, and avoid sharp gravel. Bubble eyes can tear a fluid sac; it usually regrows if the water stays clean. The [telescope goldfish eye guide](/guides/telescope-goldfish-care/eye-problems/) covers these breeds in detail."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Injury: one to three weeks.",
+    "Poor water: one to three weeks after the water is corrected.",
+    "Bacterial infection: two to four weeks with treatment.",
+    "A badly damaged eye may stay cloudy or be lost."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the eye is bleeding, both eyes and the body swell, or the goldfish stops eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my goldfish have big bulging eyes?",
+     "a": "If it is a telescope, black moor or celestial, that is how it was bred. If the eyes have changed recently, it may be pop-eye."
+    },
+    {
+     "q": "Is pop-eye contagious in goldfish?",
+     "a": "Pop-eye itself is not, but its causes, such as poor water or bacteria, can affect the whole tank."
+    },
+    {
+     "q": "Can a goldfish lose an eye from pop-eye?",
+     "a": "Occasionally, in severe cases. Goldfish manage well with one eye."
+    },
+    {
+     "q": "Can I use aquarium salt instead of Epsom salt?",
+     "a": "Aquarium salt helps with stress and some parasites. Epsom salt is better for drawing out fluid from swelling."
+    },
+    {
+     "q": "How do I stop my telescope goldfish hurting its eyes?",
+     "a": "Use smooth decor, soft plants and fine sand, and keep it with other slow goldfish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Telescope goldfish eye problems",
+     "url": "/guides/telescope-goldfish-care/eye-problems/"
+    },
+    {
+     "label": "Goldfish injuries",
+     "url": "/guides/goldfish-care/injuries/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

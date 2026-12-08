@@ -1,0 +1,160 @@
+{
+ "slug": "neon-tetra-red-streaks",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Red Streaks: When the Red Is Not the Stripe",
+ "meta_description": "Every neon has a red stripe. Red streaks in the fins, red gills or red patches on the body are different and usually mean ammonia, nitrite or bacteria.",
+ "intro": "Neon tetras have a bright red stripe along the rear half of the body, so red on a neon is normal in the right place. A problem looks different: thin red streaks in the clear fins, red or inflamed gills, or blotchy red patches on the silver belly or the blue stripe. Those usually come from ammonia or nitrite, or from a bacterial infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal red and problem red"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Solid red stripe from the middle of the body to the tail",
+     "**Normal**"
+    ],
+    [
+     "Thin red lines in the clear fins",
+     "**Irritation**: ammonia or nitrite"
+    ],
+    [
+     "Red, inflamed gills, fast breathing",
+     "**Ammonia or nitrite**"
+    ],
+    [
+     "Red blotches on the belly or the blue stripe",
+     "**Bacterial infection**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neons get red streaks"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New tanks.** Neons are often added before the tank has finished cycling.",
+    "**Overstocking.** A school of neons produces more waste than people expect.",
+    "**pH swings.** Neons come from soft, acidic water and react badly to sudden changes.",
+    "**Bacterial infection.** Usually after shipping or poor water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Change 25%** of the water, matched for temperature and pH; repeat daily if needed.",
+    "**Use an ammonia binder** while the tank settles.",
+    "**Avoid large water changes** that swing the pH.",
+    "**Treat with an antibacterial** if red blotches spread."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neons in new tanks"
+  },
+  {
+   "type": "p",
+   "text": "Most neon problems happen in the first two months. Wait until the tank has cycled, meaning ammonia and nitrite have stayed at 0 for at least a week with fish food or an ammonia source, before adding neons. Add them in small groups. The [new tank syndrome guide](/guides/new-tank-syndrome/) explains how to get through the first weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Irritation: about a week.",
+    "Bacterial infection: two to three weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several neons have red patches, breathe fast, or are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red gills and breathing"
+  },
+  {
+   "type": "p",
+   "text": "Neon gills are tiny, but if you look from the side you can see whether they are inflamed. Red gills with fast breathing and neons hanging near the surface point to ammonia or nitrite. That needs water changes straight away, even before you have confirmed the reading."
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is the red stripe on my neon tetra normal?",
+     "a": "Yes. The red stripe along the rear half of the body is normal."
+    },
+    {
+     "q": "Why does my neon have red gills?",
+     "a": "Usually ammonia or nitrite. Test the water."
+    },
+    {
+     "q": "Can neons recover from ammonia burn?",
+     "a": "Yes, if the water is fixed quickly."
+    },
+    {
+     "q": "Why are my neons losing their red color?",
+     "a": "Stress, poor water or normal night-time fading. See [neon tetra losing color](/fish-health/neon-tetra-losing-color)."
+    },
+    {
+     "q": "Is red on the belly normal?",
+     "a": "No. Red blotches on the silver belly point to infection."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "How to cycle a fish tank",
+     "url": "/guides/how-to-cycle-a-fish-tank/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "slug": "angelfish-red-streaks",
+ "updated": "2026-12-08",
+ "meta_title": "Red Streaks on Angelfish: Ammonia, Nitrate or Infection",
+ "meta_description": "Red streaks in an angelfish's fins or body usually mean poor water or a bacterial infection, often after a move. What to check first and when to treat.",
+ "intro": "Angelfish have large, thin fins, so red streaks show up clearly, especially in silver, white and marble angels. Red lines in the fins usually mean the water has gone bad, often nitrate from heavy feeding or ammonia after a filter problem. Red patches on the body or around the gills, especially soon after a move, are more likely a bacterial infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Thin red lines in the fins",
+     "**Poor water**"
+    ],
+    [
+     "Red streaks and frayed fin edges",
+     "**Fin rot**"
+    ],
+    [
+     "Red patches on the body, angel hiding",
+     "**Bacterial infection**"
+    ],
+    [
+     "Red around the gills, fast breathing",
+     "**Ammonia, nitrite or gill flukes**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish get red streaks"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Nitrate.** Large angels eat a lot of frozen food and produce a lot of waste.",
+    "**Filter problems.** A filter cleaned in tap water or switched off loses its bacteria.",
+    "**Shipping.** Newly bought angels often develop red patches within days.",
+    "**Fights.** Damaged fins become irritated and infected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Change 30–50%** of the water.",
+    "**Keep the temperature at 26–28 °C.**",
+    "**Treat with an antibacterial** if red patches spread to the body.",
+    "**Check the gills** if breathing is fast. See the [angelfish disease guide](/aquarium-fish-diseases/angelfish-diseases/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Keeping nitrate down"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish are large, messy eaters. Feed only what they eat in two minutes, remove leftovers, and vacuum the substrate weekly. Live plants also take up nitrate. If nitrate rises above 20 ppm between weekly water changes, change more water or feed less. See [how to lower nitrates](/guides/how-to-lower-nitrates-in-aquarium/)."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Poor water: one to two weeks.",
+    "Bacterial infection: two to four weeks with treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** red patches spread, the angel stops eating, or several fish are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red patches after shipping"
+  },
+  {
+   "type": "p",
+   "text": "Newly bought angels sometimes develop red blotches at the base of the fins, on the belly or around the vent within a week. That usually means a bacterial infection in the blood, often from Aeromonas bacteria, brought on by shipping stress. Move the angel to a hospital tank, keep the water very clean and use a broad-spectrum antibacterial early. The outlook is much better if the angel is still eating."
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my angelfish have red streaks in its fins?",
+     "a": "Usually poor water. Test it first."
+    },
+    {
+     "q": "Can red streaks be a bacterial infection?",
+     "a": "Yes, especially if red patches spread to the body."
+    },
+    {
+     "q": "Why does my new angelfish have red patches?",
+     "a": "Shipping stress often leads to bacterial infections. Treat early."
+    },
+    {
+     "q": "How much should I feed angelfish?",
+     "a": "What they eat in two minutes, once or twice a day."
+    },
+    {
+     "q": "Can angelfish recover?",
+     "a": "Yes, usually, if the cause is fixed early."
+    },
+    {
+     "q": "Do red streaks mean my angelfish is dying?",
+     "a": "Not usually. Red streaks from poor water clear quickly. Spreading red patches with loss of appetite are more serious."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "What angelfish eat",
+     "url": "/guides/what-do-angelfish-eat/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

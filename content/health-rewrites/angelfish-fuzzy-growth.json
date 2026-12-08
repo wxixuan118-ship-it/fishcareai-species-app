@@ -1,0 +1,171 @@
+{
+ "slug": "angelfish-fuzzy-growth",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish White Fuzzy Growth: Fungus, Columnaris or Warts",
+ "meta_description": "White fuzz on an angelfish may be fungus, columnaris or lymphocystis, a virus that forms warty lumps. How to tell them apart and what each one needs.",
+ "intro": "Angelfish can develop three kinds of white growths. True fungus forms cotton-like tufts, usually on a wound or the eggs. Columnaris forms flat, grey patches that spread quickly. And occasionally an angel develops lymphocystis, a virus that causes firm, white, cauliflower-like lumps on the fins or body. Only the first two need medication.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fluffy white tufts on a wound or torn fin",
+     "**Fungus**"
+    ],
+    [
+     "Flat grey patch, frayed fins or mouth, spreading fast",
+     "**Columnaris**"
+    ],
+    [
+     "Hard, white, bumpy lumps on the fins",
+     "**Lymphocystis** (virus)"
+    ],
+    [
+     "White fuzz on eggs",
+     "**Fungus on unfertilised eggs**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish get it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fights and injuries.** Angels nip and ram each other.",
+    "**Poor water.** Large angels and heavy feeding raise nitrate.",
+    "**Shipping.** Newly bought angels are often stressed and carry columnaris.",
+    "**Eggs.** Fungus grows on unfertilised eggs and can spread to healthy ones."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Keep the temperature at 26–27 °C.**",
+    "**Treat fungus with an antifungal** in a hospital tank.",
+    "**Treat columnaris with an antibacterial** labelled for it.",
+    "**Leave lymphocystis alone.** It usually disappears on its own over weeks to months in clean water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fungus on angelfish eggs"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish lay hundreds of eggs, and unfertilised ones turn white and fuzzy within a day. Parents usually pick these off. If you raise eggs yourself, a drop of methylene blue in the hatching container and gentle aeration help prevent the fungus spreading to healthy eggs. That fuzz on eggs is not a sign of disease in the parents."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fungus: one to two weeks.",
+    "Columnaris: one to two weeks with treatment.",
+    "Lymphocystis: weeks to months, without treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** patches spread within a day, or the angel stops eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new angels for two to four weeks; columnaris often arrives with them.",
+    "Remove uneaten frozen food within a few minutes.",
+    "Remove unfertilised eggs if the parents do not.",
+    "Change 25–30% of the water weekly and vacuum the substrate.",
+    "Keep the temperature steady rather than at the top of the range."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my angelfish have white fuzz?",
+     "a": "Usually fungus on a wound, or columnaris."
+    },
+    {
+     "q": "What is lymphocystis?",
+     "a": "A virus that causes white, warty lumps. It usually clears on its own."
+    },
+    {
+     "q": "Is columnaris contagious?",
+     "a": "Yes. Treat quickly."
+    },
+    {
+     "q": "Why are my angelfish eggs turning white?",
+     "a": "Unfertilised eggs turn white and grow fungus. That is normal."
+    },
+    {
+     "q": "Can I use salt for angelfish fungus?",
+     "a": "At low doses, but an antifungal is more reliable."
+    },
+    {
+     "q": "Is a white mouth on an angelfish columnaris?",
+     "a": "Often, yes. A white, eroded mouth usually means columnaris and needs antibacterial treatment."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "slug": "goldfish-rubbing",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Rubbing or Flashing: Flukes, Parasites or Water",
+ "meta_description": "Goldfish that rub against gravel and decor are usually carrying flukes or other skin parasites, or reacting to poor water. How to work out which and treat it.",
+ "intro": "Goldfish that dart and scrape their sides against gravel, rocks or the tank floor are flashing. It is one of the most common goldfish problems, and the cause is usually a skin or gill parasite. Goldfish carry a wider range of parasites than most aquarium fish, partly because so many come from ponds. Flukes are the most common culprit, but ich, costia and visible parasites such as anchor worms and fish lice also cause rubbing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is making the goldfish itch?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rubbing, fast breathing, one gill held open, no visible spots",
+     "**Gill flukes**"
+    ],
+    [
+     "Rubbing, white grains like salt",
+     "**Ich**"
+    ],
+    [
+     "A thin thread or worm hanging from the skin",
+     "**Anchor worm**"
+    ],
+    [
+     "Flat, round, see-through disc moving on the skin",
+     "**Fish louse (Argulus)**"
+    ],
+    [
+     "Rubbing, cloudy grey film on the skin",
+     "**Costia or other protozoa**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish get skin parasites"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New fish.** Goldfish from ponds and wholesale tanks often carry flukes.",
+    "**Pond life.** Birds, frogs and new plants bring parasites into ponds.",
+    "**Waste.** Dirty water lets protozoa multiply.",
+    "**Spring.** Parasites multiply as the water warms, before the fish's immune system catches up."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Look closely** with a flashlight for spots, worms and lice.",
+    "**For flukes,** use praziquantel, following the label. A second dose is usually needed after a week.",
+    "**For ich,** raise the temperature gradually to about **25 °C** and treat. See the [ich treatment guide](/guides/ich-treatment/).",
+    "**Add aquarium salt** at about **1–3 g per litre** for protozoa; goldfish tolerate it well.",
+    "**Remove anchor worms and lice** with tweezers if you can, and treat the tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine new goldfish"
+  },
+  {
+   "type": "p",
+   "text": "Most parasite outbreaks start with a new fish. Keep new goldfish in a separate tank for two to four weeks before adding them. Many keepers give a preventive praziquantel treatment during that time, because flukes are so common in goldfish and hard to see."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Flukes: one to two weeks.",
+    "Ich: one to two weeks.",
+    "Anchor worm and lice: one to three weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the goldfish breathes fast, rests on the bottom, or several fish are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my goldfish rubbing against the gravel?",
+     "a": "Usually skin or gill parasites, often flukes. Check the water too."
+    },
+    {
+     "q": "Can goldfish get flukes?",
+     "a": "Yes, very commonly."
+    },
+    {
+     "q": "Can salt treat goldfish parasites?",
+     "a": "Salt helps with some protozoa. Flukes need praziquantel."
+    },
+    {
+     "q": "Is occasional rubbing normal?",
+     "a": "One flash now and then is normal. Repeated flashing is not."
+    },
+    {
+     "q": "What are anchor worms?",
+     "a": "Parasitic crustaceans that attach to the skin and look like a thin thread."
+    },
+    {
+     "q": "Can goldfish rub because of ammonia?",
+     "a": "Yes. Ammonia and nitrite irritate the skin and gills. Test the water before treating for parasites."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Goldfish water parameters",
+     "url": "/guides/goldfish-care/water-parameters/"
+    },
+    {
+     "label": "Goldfish pond care",
+     "url": "/guides/goldfish-care/pond/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

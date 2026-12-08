@@ -1,0 +1,166 @@
+{
+ "slug": "guppy-fuzzy-growth",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy White Fuzz: Columnaris, Fungus or Mouth Rot",
+ "meta_description": "White fuzz on a guppy is often columnaris, which spreads fast in livebearer tanks. How to tell it from fungus, treat it quickly and protect the rest of the tank.",
+ "intro": "In guppy tanks, white fuzz is more often columnaris than true fungus. Columnaris is a bacterial infection that spreads quickly through crowded livebearer tanks. It starts as grey or white patches, often on the mouth or back, and can kill several fish within days. True fungus is slower and usually grows on a wound or the edge of a torn tail.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White, eroded mouth",
+     "**Columnaris** (mouth rot)"
+    ],
+    [
+     "Grey patch on the back, like a saddle",
+     "**Columnaris**"
+    ],
+    [
+     "Cotton tufts on a torn tail",
+     "**True fungus**"
+    ],
+    [
+     "Several guppies affected in days",
+     "**Columnaris**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies get it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Crowding.** A tank full of fry and juveniles produces a lot of waste.",
+    "**Mass-farmed stock.** Shop guppies are often kept in crowded tanks and carry columnaris.",
+    "**Tail damage.** Heavy fancy tails tear and become infected.",
+    "**Warm water.** Columnaris spreads faster above 26 °C."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove dead guppies immediately.**",
+    "**Change 30–50% of the water.** Test it: ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Lower the temperature to about 24 °C** if it is higher.",
+    "**Treat columnaris with an antibacterial** labelled for it.",
+    "**Treat true fungus with an antifungal,** and add aquarium salt at **1–2 g per litre** if your tank mates tolerate it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mouth rot in guppies"
+  },
+  {
+   "type": "p",
+   "text": "A guppy with columnaris in the mouth can no longer eat properly. The lips turn white, then look ragged and eroded. Treat the whole tank as soon as you see it, because by the time one guppy shows it, others are usually infected. Quarantine new guppies for two to four weeks to keep it out in the first place."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Columnaris: one to two weeks with treatment.",
+    "Fungus: one to two weeks.",
+    "Tails regrow over several weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** several guppies are affected, the mouth is eroded, or fish are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new guppies for two to four weeks.",
+    "Keep the temperature at **24–26 °C** rather than higher.",
+    "Change 25–30% of the water weekly.",
+    "Remove dead fish quickly; columnaris spreads from them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my guppy have white fuzz on its mouth?",
+     "a": "Usually columnaris. Treat with an antibacterial straight away."
+    },
+    {
+     "q": "Is columnaris contagious in guppies?",
+     "a": "Yes, very. Treat the whole tank."
+    },
+    {
+     "q": "Can salt cure columnaris?",
+     "a": "Salt helps guppies cope, but columnaris needs an antibacterial."
+    },
+    {
+     "q": "Should I quarantine new guppies?",
+     "a": "Yes, for two to four weeks. Many outbreaks start with new fish."
+    },
+    {
+     "q": "Can guppies recover from fungus?",
+     "a": "Yes, if it is treated early and the water is clean."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

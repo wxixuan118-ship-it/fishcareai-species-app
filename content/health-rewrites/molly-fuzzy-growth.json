@@ -1,0 +1,165 @@
+{
+ "slug": "molly-fuzzy-growth",
+ "updated": "2026-12-08",
+ "meta_title": "Molly White Fuzzy Growth: Columnaris, Fungus or Mouth Rot",
+ "meta_description": "White fuzz on a molly is often columnaris, which spreads fast in soft or crowded water. How to tell it from fungus, treat it, and why hard water protects mollies.",
+ "intro": "Mollies are one of the fish most often affected by columnaris. The bacteria cause flat, white or grey patches that can look like fungus, often on the mouth, back or fins. Mollies in soft or crowded water are especially vulnerable. True fungus also appears, usually on a wound, but in a molly tank columnaris is the first thing to rule out.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White, ragged mouth",
+     "**Columnaris**"
+    ],
+    [
+     "Grey patch on the back or sides",
+     "**Columnaris**"
+    ],
+    [
+     "Cotton tufts on a wound",
+     "**Fungus**"
+    ],
+    [
+     "Several mollies affected, water soft",
+     "**Columnaris** in weakened fish"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies get it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft water.** Mollies need **pH 7.5–8.5** and **GH 15–30**. In soft water their skin and slime coat weaken.",
+    "**Crowding.** Mollies are large and breed fast.",
+    "**Warm water.** Columnaris spreads faster above 27 °C.",
+    "**New fish.** Shop mollies often carry it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Change 30–50% of the water** and check pH and hardness.",
+    "**Add aquarium salt** at about **2–3 g per litre**. Mollies tolerate salt well, and it helps the slime coat.",
+    "**Treat columnaris with an antibacterial.**",
+    "**Treat fungus with an antifungal** if the tufts are clearly cotton-like.",
+    "**Keep the temperature at 25–26 °C.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hard water as protection"
+  },
+  {
+   "type": "p",
+   "text": "Mollies kept in hard, alkaline water with a little salt get columnaris much less often. If your tap water is soft, add crushed coral or aragonite to the filter, or use a mineral supplement, and raise hardness gradually. Many keepers also keep mollies in slightly brackish water, which mollies tolerate well. Check that their tank mates can handle it first."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Columnaris: one to two weeks.",
+    "Fungus: one to two weeks.",
+    "The mouth may stay slightly shortened after columnaris."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** several mollies are affected or the mouth is eroding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine for new mollies"
+  },
+  {
+   "type": "p",
+   "text": "Mollies are one of the fish most often sold with columnaris. Keep new mollies in a separate tank for two to four weeks, with hard water and a little salt. Watch the mouth, the back and the fin edges every day. If a grey patch appears, treat in the quarantine tank, where you can dose accurately and keep the infection away from your main tank."
+  },
+  {
+   "type": "h2",
+   "text": "Molly fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my molly have white fuzz on its mouth?",
+     "a": "Usually columnaris. Treat with an antibacterial straight away."
+    },
+    {
+     "q": "Can salt cure columnaris in mollies?",
+     "a": "Salt helps mollies cope, but columnaris needs an antibacterial."
+    },
+    {
+     "q": "Do mollies need salt?",
+     "a": "Not always, but they tolerate it well, and it can help in soft water."
+    },
+    {
+     "q": "Is columnaris contagious?",
+     "a": "Yes. Treat the whole tank."
+    },
+    {
+     "q": "Can mollies live in brackish water?",
+     "a": "Yes. Mollies tolerate brackish water well."
+    },
+    {
+     "q": "Why do my mollies keep getting columnaris?",
+     "a": "Usually soft water, crowding or new fish. Fix the water and quarantine new arrivals."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}
