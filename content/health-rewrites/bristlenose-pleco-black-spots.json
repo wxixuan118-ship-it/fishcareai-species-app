@@ -1,0 +1,130 @@
+{
+ "slug": "bristlenose-pleco-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Black Spots: Pattern, Shading or Disease",
+ "meta_description": "Bristlenose plecos change shade and pattern with mood, lighting and substrate, and calico forms are blotched by nature. When dark spots point to a problem.",
+ "intro": "A wild-type bristlenose is dark olive to brown with pale spots, and it can shift several shades darker or lighter within minutes. Calico and piebald forms are blotched black and orange by design. So black patches on a bristlenose are often just the fish matching its surroundings or showing its strain.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal dark colouring"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Fish much darker on dark substrate or wood",
+     "Camouflage"
+    ],
+    [
+     "Darker at night, paler in the day",
+     "Normal shading"
+    ],
+    [
+     "Black and orange patches on a calico fish",
+     "Strain pattern"
+    ],
+    [
+     "Pale spots on a dark body",
+     "Normal wild-type pattern"
+    ],
+    [
+     "Darker male guarding a cave",
+     "Breeding colour"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dark marks that are a problem"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia burns:** dark, smudgy patches on the belly or fins after a water problem; they fade as the skin heals.",
+    "**Bruising on the head plates** after a fight over a cave or a fall from décor.",
+    "**Black spot disease:** tiny raised pepper-grain dots from a fluke larva; rare in indoor tanks.",
+    "**Darkening that does not lift** with fast breathing or hiding: stress or illness."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish for a day.** Shading that changes with light and place is normal.",
+    "**Test ammonia, nitrite and nitrate** if patches appeared suddenly.",
+    "**Look for raised dots** with a torch and a magnifier.",
+    "**Change 30% of the water** if anything is off.",
+    "**Use half doses** if any medicine is needed; plecos are sensitive."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Varieties"
+  },
+  {
+   "type": "p",
+   "text": "The website's bristlenose profile lists the common brown, longfin, albino, gold or super red, and piebald or calico forms as the same fish with the same care. Calico patterns vary fish to fish and can shift as the fish grows. Spots on a super red fish that darken with age are usually part of that change."
+  },
+  {
+   "type": "h2",
+   "text": "Black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bristlenose pleco turning black?",
+     "a": "Usually shading to match dark substrate or wood, or mood."
+    },
+    {
+     "q": "Do bristlenose plecos change colour?",
+     "a": "Yes, often within minutes."
+    },
+    {
+     "q": "Are black patches on a calico bristlenose normal?",
+     "a": "Yes. The pattern varies fish to fish."
+    },
+    {
+     "q": "Can ammonia cause dark patches on plecos?",
+     "a": "Yes. Burns can leave dark marks that fade."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

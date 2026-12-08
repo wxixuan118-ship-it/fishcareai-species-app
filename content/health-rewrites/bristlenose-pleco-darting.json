@@ -1,0 +1,133 @@
+{
+ "slug": "bristlenose-pleco-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Darting Around: Night Zooms or Flukes?",
+ "meta_description": "Bristlenose plecos often zoom around at night or dash to the surface. Constant darting with flashing points to skin flukes, low oxygen or a medicine reaction.",
+ "intro": "A bristlenose that spends the day glued to the glass can surprise owners at night by suddenly racing around the tank, along the front glass and up to the surface and back. Short bursts like this are normal, especially at feeding time and in young fish. Darting all day, with rubbing on surfaces or fast breathing, is a different story.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or a warning?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Likely meaning"
+   ],
+   "rows": [
+    [
+     "Short bursts after lights out",
+     "Normal night activity"
+    ],
+    [
+     "Rushing to a wafer, then settling",
+     "Feeding excitement"
+    ],
+    [
+     "Darting and scraping against wood or gravel",
+     "Skin flukes or other parasites"
+    ],
+    [
+     "Dashing to the surface again and again",
+     "Low oxygen"
+    ],
+    [
+     "Darting soon after a medicine was added",
+     "Medicine irritation"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Skin flukes"
+  },
+  {
+   "type": "p",
+   "text": "The website's bristlenose pages list skin flukes as a common problem, with flashing and excess mucus as the signs. Flukes are invisible to the eye. Praziquantel is the usual treatment and is tolerated well by plecos at the label dose. Remove activated carbon before dosing."
+  },
+  {
+   "type": "h2",
+   "text": "Low oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Bristlenoses come from moving, oxygen-rich water. A pleco that keeps dashing to the surface, or rests high on the glass with fast gills at night, is short of air. Increase surface movement with the filter outlet or an air stone, and check the temperature is not above about **80 °F**."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Add surface movement.**",
+    "**Watch for flashing** against wood, rock or gravel.",
+    "**If you dosed medicine,** change 30–50% of the water and add carbon.",
+    "**Treat for flukes** with praziquantel if flashing continues in clean, well-oxygenated water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Medicine sensitivity"
+  },
+  {
+   "type": "p",
+   "text": "Plecos are sensitive to copper and to full doses of malachite green and formalin. A bristlenose that starts darting and breathing fast after a dose is reacting to it. The website's pages advise half doses, strong aeration and removing the pleco from a tank being treated with anything not labelled safe for catfish."
+  },
+  {
+   "type": "h2",
+   "text": "Darting pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my bristlenose swim around at night?",
+     "a": "It is nocturnal; night activity is normal."
+    },
+    {
+     "q": "Why is my pleco going to the surface?",
+     "a": "Often low oxygen; add surface movement."
+    },
+    {
+     "q": "What are the signs of flukes in a pleco?",
+     "a": "Flashing and excess mucus."
+    },
+    {
+     "q": "Is praziquantel safe for bristlenose plecos?",
+     "a": "Yes, at the label dose."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "slug": "bristlenose-pleco-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Fin Rot: Longfins, Water and Safe Doses",
+ "meta_description": "Fin rot in bristlenose plecos starts with torn fins or dirty water, and longfin forms are most at risk. How to spot it and treat at pleco-safe doses.",
+ "intro": "A bristlenose's fins are usually held flat and close to the body, so fin rot can go unnoticed for a while. Look at the tail and the dorsal fin when the fish is on the glass. Healthy fins have clean, even edges with the spotted pattern running right to the tips. Rot shows as a pale, ragged margin that creeps back towards the body.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Signs of fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Milky or white fin edges, often on the tail first.",
+    "Ragged, uneven margins that get shorter over days.",
+    "Red at the base of the fins.",
+    "On longfin fish, long trailing fins splitting and shrinking."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Longfin bristlenoses"
+  },
+  {
+   "type": "p",
+   "text": "Longfin, or butterfly, bristlenoses have greatly extended fins that tear on sharp rocks and attract fin-nippers, as the website's profile notes. Every tear is an entry point for bacteria. If you keep longfins, choose smooth wood and rock, avoid barbs and other nippers, and keep the water especially clean. See [torn fins](/fish-health/bristlenose-pleco-torn-fins) for injuries that have not turned into rot."
+  },
+  {
+   "type": "h2",
+   "text": "Causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "What to change"
+   ],
+   "rows": [
+    [
+     "Nitrate building up from pleco waste",
+     "Weekly water changes; nitrate under 20 ppm"
+    ],
+    [
+     "Torn fins from décor or nippers",
+     "Smooth décor, peaceful tank mates"
+    ],
+    [
+     "Fights between males over caves",
+     "A cave for each male"
+    ],
+    [
+     "Low oxygen and warm water",
+     "Surface movement, 72–80 °F"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Change 30% of the water** and keep up regular changes.",
+    "**Add salt lightly,** at most **0.5 g/L**, dissolved and added over 24 hours, for up to 10 days.",
+    "**If rot keeps spreading,** use an antibacterial at half dose, with carbon removed and strong aeration.",
+    "**Treat in a 15 gallon hospital tank** with a cave and a piece of wood if possible.",
+    "**Watch for regrowth** over the following weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Plecos are sensitive to many medicines. Watch the fish after each dose; fast breathing or lying flat means a large water change straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Fins regrow in two to six weeks once the rot stops. Longfin fins take longer and may grow back slightly shorter or uneven."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What does fin rot look like on a bristlenose?",
+     "a": "Pale, ragged fin edges that get shorter."
+    },
+    {
+     "q": "Are longfin bristlenoses more prone to fin rot?",
+     "a": "Yes. Their fins tear more easily."
+    },
+    {
+     "q": "How much salt can a pleco take?",
+     "a": "At most 0.5 g/L for up to 10 days."
+    },
+    {
+     "q": "Will my pleco's fins grow back?",
+     "a": "Yes, usually in two to six weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Bristlenose pleco torn fins",
+     "url": "/fish-health/bristlenose-pleco-torn-fins"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

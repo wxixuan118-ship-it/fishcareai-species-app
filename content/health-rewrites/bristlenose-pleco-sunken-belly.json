@@ -1,0 +1,140 @@
+{
+ "slug": "bristlenose-pleco-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Sunken Belly: The Early Sign of Starving",
+ "meta_description": "A hollow belly is the most reliable early warning in a bristlenose pleco. Algae is not enough food. How to check the belly and feed it back to health.",
+ "intro": "The website's bristlenose pages call a sunken, hollow belly the most reliable early warning that a pleco is not getting enough to eat. The easiest way to check is when the fish clings to the front glass: a healthy bristlenose has a gently rounded belly; a hungry one looks flat or concave, with the outline of the body plates showing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why bristlenoses go hungry"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What is happening"
+   ],
+   "rows": [
+    [
+     "Bought as an algae eater, never fed",
+     "Algae alone does not feed a pleco"
+    ],
+    [
+     "Tank kept very clean",
+     "Little algae or biofilm left"
+    ],
+    [
+     "Fed in daylight",
+     "Other fish eat the food first"
+    ],
+    [
+     "Corydoras or loaches in the tank",
+     "They reach wafers before the pleco"
+    ],
+    [
+     "No driftwood",
+     "Missing fibre and grazing surface"
+    ],
+    [
+     "Eats well but still thin",
+     "Internal parasites"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding plan"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Every evening:** an algae wafer or sinking vegetable pellet, dropped after the lights dim.",
+    "**Several times a week:** blanched courgette, cucumber, peas or sweet potato, weighted down and removed after 24 hours.",
+    "**Once a week:** frozen bloodworm, daphnia or chopped shrimp for protein.",
+    "**Always:** a piece of driftwood to rasp."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Checking progress"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at the belly on the glass** at the same time each evening.",
+    "**Expect improvement within one to two weeks** of regular feeding.",
+    "**If it eats but stays thin,** treat for internal parasites; medicated food is easiest.",
+    "**Keep the water clean:** nitrate under **20 ppm**."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Feeding after lights out matters. Bristlenoses are most active at dusk and at night, and the rest of the tank is quieter then."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fry and young plecos"
+  },
+  {
+   "type": "p",
+   "text": "Young bristlenoses from a home spawning need food from the start: crushed algae wafers, blanched courgette and spirulina powder. A tank full of fry can strip algae quickly and leave the young thin. Feed them twice a day."
+  },
+  {
+   "type": "h2",
+   "text": "Sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bristlenose pleco so skinny?",
+     "a": "Usually it is not getting enough food beyond algae."
+    },
+    {
+     "q": "How often should I feed a bristlenose pleco?",
+     "a": "Every evening, plus vegetables several times a week."
+    },
+    {
+     "q": "Can a bristlenose live on algae alone?",
+     "a": "No. It slowly starves."
+    },
+    {
+     "q": "How do I check a pleco's belly?",
+     "a": "Look when it clings to the front glass."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Bristlenose pleco not eating",
+     "url": "/fish-health/bristlenose-pleco-not-eating"
+    },
+    {
+     "label": "Pleco care guide",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

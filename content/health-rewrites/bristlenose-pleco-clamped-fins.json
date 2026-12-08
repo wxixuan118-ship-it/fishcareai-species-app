@@ -1,0 +1,136 @@
+{
+ "slug": "bristlenose-pleco-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Clamped Fins: Resting Pose or Real Stress?",
+ "meta_description": "A bristlenose folds its dorsal fin flat when resting, which is normal. Fins held tight while it hides, breathes fast or stops eating mean stress.",
+ "intro": "Clamped fins are a useful warning sign in most fish, but with a bristlenose you need to know its normal posture first. A resting bristlenose keeps its dorsal fin folded flat along its back and its tail closed. It raises the tall dorsal fin and spreads the pectoral fins when alert, displaying, or defending a cave. So a folded fin on a fish stuck to the glass in daylight is usually nothing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or stressed?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Normal",
+    "Stressed"
+   ],
+   "rows": [
+    [
+     "Dorsal folded while resting in the day",
+     "Fins tight even when moving at night"
+    ],
+    [
+     "Fins spread when feeding or displaying",
+     "Fins never spread"
+    ],
+    [
+     "Clings firmly, rounded belly",
+     "Slides off surfaces, hollow belly"
+    ],
+    [
+     "Slow, steady gill movement",
+     "Fast gills"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes of real clamping"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Low oxygen:** warm water with little surface movement.",
+    "**Poor water:** ammonia, nitrite or nitrate above **20 ppm**.",
+    "**Skin flukes:** with flashing and extra slime.",
+    "**Medicine reaction:** after copper or full doses of other treatments.",
+    "**Cold:** below about **72 °F (22 °C)**.",
+    "**Bullying:** a male kept out of every cave."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish after lights out** to see whether it spreads its fins while feeding.",
+    "**Test the water** and check the temperature.",
+    "**Add surface movement.**",
+    "**Look for flashing** and slime.",
+    "**Make sure each male has a cave.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When to treat"
+  },
+  {
+   "type": "p",
+   "text": "If fins stay clamped once the water and oxygen are right, look for the cause you can see: flukes treated with praziquantel, or a medicine that needs removing with water changes and carbon. Plecos need half doses of most treatments. The website's pages recommend removing activated carbon before treating and never combining two medicines unless the label says they are compatible."
+  },
+  {
+   "type": "h2",
+   "text": "A note on new fish"
+  },
+  {
+   "type": "p",
+   "text": "Newly bought bristlenoses often hide with their fins folded for the first week. Give them a cave and wood, feed after lights out, and check the belly. A fish that eats is settling in."
+  },
+  {
+   "type": "h2",
+   "text": "Clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bristlenose's fin folded down?",
+     "a": "It folds the dorsal fin flat when resting; that is normal."
+    },
+    {
+     "q": "When are clamped fins a problem in plecos?",
+     "a": "When the fins stay tight at night and the fish stops eating."
+    },
+    {
+     "q": "What temperature does a bristlenose need?",
+     "a": "About 72–80 °F."
+    },
+    {
+     "q": "Do plecos raise their fins?",
+     "a": "Yes, when alert, feeding or displaying."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "slug": "bristlenose-pleco-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Cloudy Eyes: Iris, Albino or Infection?",
+ "meta_description": "A pleco's omega-shaped iris and an albino's red eyes can look odd but are normal. A milky film over the eye means injury, water problems or infection.",
+ "intro": "Owners looking closely at a bristlenose's eyes for the first time are often surprised by them. Plecos have an iris with a flap that drops down over the pupil in bright light, making a shape like the Greek letter omega. Albino bristlenoses have red or pink eyes. Neither is cloudiness. A true cloudy eye has a milky, white or grey film over the surface.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal eyes that look odd"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**The omega iris:** a curved flap over the pupil that opens in dim light and closes in bright light.",
+    "**Albino eyes:** red or pink, sometimes looking pale in bright light.",
+    "**Gold and super red forms:** eyes may look lighter than a brown fish's."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What causes real cloudiness"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause",
+    "First step"
+   ],
+   "rows": [
+    [
+     "One eye, after a fight or moving décor",
+     "Injury",
+     "Clean water, wait"
+    ],
+    [
+     "Both eyes, nitrate or ammonia high",
+     "Water quality",
+     "Water changes"
+    ],
+    [
+     "Spreading film, fish off food",
+     "Bacterial infection",
+     "Half-dose antibacterial"
+    ],
+    [
+     "Albino fish in a bright, bare tank",
+     "Light stress",
+     "Shade and caves"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Albino bristlenoses and light"
+  },
+  {
+   "type": "p",
+   "text": "The website's profile suggests shaded caves for albino bristlenoses. Without pigment, their eyes are more sensitive to strong light. An albino kept under bright lights with nowhere to hide may squint, hide constantly and be more prone to eye problems. Plenty of wood, caves and some floating plants help."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change 30% if anything is off.",
+    "**Change 20–25% daily for three days** if both eyes are cloudy.",
+    "**Dim the lights** and add shade.",
+    "**If no improvement after three days,** treat with an antibacterial at half dose in a hospital tank.",
+    "**Keep feeding after lights out;** a pleco with cloudy eyes can still find food by smell."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Most cloudy eyes caused by water or a minor knock clear within one to two weeks. If the cloudiness thickens, spreads to the other eye or the fish stops eating, move to treatment sooner rather than later."
+  },
+  {
+   "type": "h2",
+   "text": "Cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my pleco's eye look strange?",
+     "a": "Plecos have an omega-shaped iris; that is normal."
+    },
+    {
+     "q": "Are red eyes on a bristlenose normal?",
+     "a": "Yes, on albino fish."
+    },
+    {
+     "q": "What causes cloudy eyes in plecos?",
+     "a": "Injury, poor water or infection."
+    },
+    {
+     "q": "Do albino plecos need shade?",
+     "a": "Yes. Give them caves and shaded areas."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

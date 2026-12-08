@@ -1,0 +1,133 @@
+{
+ "slug": "bristlenose-pleco-mucus-coating",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Slime Coat: Flukes, Water or Medicine?",
+ "meta_description": "A grey film or excess slime on a bristlenose usually means skin flukes, poor water or a medicine reaction. How to treat it at pleco-safe doses.",
+ "intro": "A bristlenose should look clean and slightly matt, with crisp spots. When it looks greyish, cloudy or coated in strands of slime, the skin is irritated. The website's bristlenose pages name skin flukes, with flashing and excess mucus, as a common health issue. Water problems and medicines can look the same.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Flashing against wood or gravel",
+     "Skin flukes"
+    ],
+    [
+     "Slime after a water problem",
+     "Ammonia, nitrite or high nitrate"
+    ],
+    [
+     "Slime soon after a medicine dose",
+     "Medicine reaction"
+    ],
+    [
+     "After a big change with different water",
+     "pH or temperature swing"
+    ],
+    [
+     "Patchy grey with sores",
+     "Bacterial infection"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating flukes"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and fix anything off first.",
+    "**Remove activated carbon.**",
+    "**Treat with praziquantel** at the label dose; plecos tolerate it well.",
+    "**Repeat as the label directs,** since fluke eggs hatch after the first dose.",
+    "**Keep aeration strong** throughout."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Medicine reactions"
+  },
+  {
+   "type": "p",
+   "text": "Plecos are sensitive to copper and to full doses of malachite green and formalin. A bristlenose that coats up in slime or breathes fast after a dose is being harmed. Change 50% of the water, add fresh carbon and do not dose again at that strength. The website's pages advise half doses for most treatments with plecos."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Bristlenoses handle a wide range, **pH 6.5–7.5** and GH 2–20, but not sudden swings or dirty water. They produce a lot of waste for their size, so nitrate rises quickly in small tanks. Keep it under **20 ppm** with regular water changes."
+  },
+  {
+   "type": "h2",
+   "text": "After treatment"
+  },
+  {
+   "type": "p",
+   "text": "Once flukes are cleared, the slime coat returns to normal within a few days and colour comes back. Watch for flashing over the next two weeks; a second round of treatment is sometimes needed. Quarantining new fish for four weeks, as the website's bristlenose quarantine plan suggests, stops most fluke outbreaks before they start. Remember that flukes often come in on other fish, not on the pleco itself."
+  },
+  {
+   "type": "h2",
+   "text": "Mucus coating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bristlenose pleco slimy?",
+     "a": "Usually skin flukes, poor water or a medicine."
+    },
+    {
+     "q": "Is praziquantel safe for plecos?",
+     "a": "Yes, at the label dose."
+    },
+    {
+     "q": "Can medicine harm a bristlenose?",
+     "a": "Yes. Copper and full doses of some treatments."
+    },
+    {
+     "q": "What water does a bristlenose need?",
+     "a": "pH 6.5–7.5, 72–80 °F, nitrate under 20 ppm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "Pleco care guide",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

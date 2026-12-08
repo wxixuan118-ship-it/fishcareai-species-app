@@ -1,0 +1,133 @@
+{
+ "slug": "bristlenose-pleco-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Bristlenose Pleco: Cave Wars and Feeding Shoves",
+ "meta_description": "Male bristlenose plecos fight over caves and shove other bottom fish at feeding. Why it happens, when it gets serious, and how to keep the peace.",
+ "intro": "Bristlenose plecos are peaceful with almost all fish, but males are territorial over caves. Two males in a tank with one good cave will fight, and a hungry bristlenose will push corydoras and loaches off a wafer. Most of this is noise. It turns into a problem when one fish is kept from food or shelter for days.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the aggression looks like"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Two males side by side, tails slapping, bristles flared",
+     "Cave dispute"
+    ],
+    [
+     "Male blocking a cave entrance",
+     "Defending eggs or territory"
+    ],
+    [
+     "Pushing other fish off food",
+     "Competition, often hunger"
+    ],
+    [
+     "Latching onto the side of a slow fish at night",
+     "Rare; usually a starving pleco"
+    ],
+    [
+     "Broken snout bristles",
+     "Evidence of fights"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Males and caves"
+  },
+  {
+   "type": "p",
+   "text": "Adult males are easy to spot: a crown of branched tentacles on the snout and spiny bristles on the gill covers and pectoral fins. Females have few short tentacles around the mouth or none. The website's calculator notes that two males need about 40 gallons, each with his own cave placed out of sight of the other."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping the peace"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**One cave per male,** plus a spare, at different ends of the tank.",
+    "**Break up sight lines** with driftwood and rock.",
+    "**Feed in several places** after lights out so every fish gets some.",
+    "**Add more vegetables:** a fed pleco does not chase others.",
+    "**Rehome a male** if one is constantly kept out of every cave."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Latching on other fish"
+  },
+  {
+   "type": "p",
+   "text": "Some plecos rasp at the slime coat of slow, flat-sided fish such as angelfish or discus at night. It is much less common with bristlenoses than with larger plecos, and almost always means the pleco is hungry. Feed more vegetables and wafers after dark and watch the other fish for pale, scraped patches."
+  },
+  {
+   "type": "h2",
+   "text": "Injuries from fighting"
+  },
+  {
+   "type": "p",
+   "text": "Broken bristles grow back if the water stays clean, as the website's health baseline notes. Torn fins and scrapes on the head plates heal in a few weeks. Watch the wounds for white fuzz, a sign of fungus."
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are bristlenose plecos aggressive?",
+     "a": "Only males, and mostly towards each other over caves."
+    },
+    {
+     "q": "Can two male bristlenoses live together?",
+     "a": "In about 40 gallons with a cave each."
+    },
+    {
+     "q": "Why is my pleco chasing my corydoras?",
+     "a": "Competition at feeding; feed in several places."
+    },
+    {
+     "q": "Do bristlenose bristles grow back?",
+     "a": "Yes, in clean water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Bristlenose pleco tank size calculator",
+     "url": "/calculators/bristlenose-pleco-tank-size/"
+    },
+    {
+     "label": "Pleco care guide",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "slug": "bristlenose-pleco-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Red Belly or Streaks: Burns or Infection?",
+ "meta_description": "Red on a bristlenose's belly or fins can be a heater burn, a scrape, ammonia or a bacterial infection. Check the belly on the glass and the heater first.",
+ "intro": "Because a bristlenose spends so much time stuck to the glass, its belly is easy to inspect. A healthy belly is pale and smooth. Redness there, or red streaks in the fins, means inflamed skin or blood vessels. In bristlenoses the cause is often physical, a burn or a scrape, as well as the usual water and bacterial causes.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where is the red?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Location",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Patch on the belly, fish rests on the heater",
+     "Heater burn"
+    ],
+    [
+     "Scratches on the belly, sharp gravel",
+     "Abrasion"
+    ],
+    [
+     "Streaks in the fins after a water problem",
+     "Ammonia or nitrite"
+    ],
+    [
+     "Red patches with lethargy, no appetite",
+     "Bacterial infection"
+    ],
+    [
+     "Red around the mouth after a fight",
+     "Injury"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Heater burns"
+  },
+  {
+   "type": "p",
+   "text": "Plecos like warm surfaces, and one that clings to an unguarded heater can burn its belly, leaving a red or white patch. Fit a guard, or move the heater where the pleco cannot rest on it. Burns usually heal in a couple of weeks in clean water."
+  },
+  {
+   "type": "h2",
+   "text": "Water and infection"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite.** If either reads above zero, change 50% of the water, matched for temperature.",
+    "**Repeat daily** until both read zero.",
+    "**If redness spreads** or the fish stops eating, use an antibacterial at half dose, with carbon removed and strong aeration.",
+    "**Keep nitrate under 20 ppm** while it heals."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Bristlenoses produce a lot of waste for their size. A dead fish or uneaten vegetables left for days can push ammonia up quickly. Remove vegetables after 24 hours."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Burns and scrapes heal over one to three weeks. Red streaks from ammonia fade within days of clean water. If redness keeps returning, look for a hidden source of waste or an unguarded heater, and check the belly on the glass each evening until it is pale and smooth again."
+  },
+  {
+   "type": "h2",
+   "text": "Red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my bristlenose have a red belly?",
+     "a": "Often a heater burn or scrape; check the heater."
+    },
+    {
+     "q": "Can plecos get burned by heaters?",
+     "a": "Yes. Use a heater guard."
+    },
+    {
+     "q": "What causes red streaks in pleco fins?",
+     "a": "Ammonia, nitrite or bacterial infection."
+    },
+    {
+     "q": "Can I use antibiotics on a bristlenose?",
+     "a": "Yes, at half dose with strong aeration."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

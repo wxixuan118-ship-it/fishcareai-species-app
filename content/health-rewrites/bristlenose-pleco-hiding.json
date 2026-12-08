@@ -1,0 +1,134 @@
+{
+ "slug": "bristlenose-pleco-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Hiding All Day: Normal, Guarding or Unwell",
+ "meta_description": "Bristlenose plecos are nocturnal and spend the day in caves, so hiding is normal. A male may be guarding eggs. When hiding means trouble, and how to check.",
+ "intro": "Most bristlenose plecos are hardly seen in daylight. They spend the day wedged under driftwood or inside a cave, and come out after the lights go off to graze. So a hidden bristlenose is usually a healthy one. What matters is whether it comes out at night to eat, and whether its belly stays rounded.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal hiding"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Daytime rest:** bristlenoses are active mainly at dusk and at night.",
+    "**A male in his cave:** males claim a cave as territory and spend long periods inside.",
+    "**A male guarding eggs or fry:** he stays in the cave, fanning the clutch, often for one to two weeks.",
+    "**New fish:** a newly added pleco may not be seen for days."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A guarding male"
+  },
+  {
+   "type": "p",
+   "text": "If you keep a male and a female, check the cave with a torch. A male with his head at the entrance and his tail fanning inside is guarding eggs, usually 50 to 150 yellow-orange eggs that hatch in 4 to 7 days. He stays with the young for several more days after they hatch. Leave the cave alone and drop a wafer near the entrance at night."
+  },
+  {
+   "type": "h2",
+   "text": "When hiding means trouble"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Think about"
+   ],
+   "rows": [
+    [
+     "Belly hollow when it clings to the glass",
+     "Not getting enough food"
+    ],
+    [
+     "Never seen at night either",
+     "Stress, illness or a bully"
+    ],
+    [
+     "Fast gills, resting high on the glass at night",
+     "Low oxygen"
+    ],
+    [
+     "Flashing, excess slime",
+     "Skin flukes"
+    ],
+    [
+     "After a medicine was added",
+     "Medicine sensitivity"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to check a hidden pleco"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look an hour after lights out** with a dim torch or the room light.",
+    "**Drop a wafer** and watch whether it comes to eat.",
+    "**Check the belly** when it clings to the glass: rounded is good, hollow is a warning.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**, **72–80 °F**.",
+    "**Make sure each male has his own cave.**"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A bristlenose that hides but eats every night and has a full belly needs nothing changed. The website's health baseline lists staying hidden at feeding time and a sunken belly as the early warning signs."
+  },
+  {
+   "type": "h2",
+   "text": "Hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it normal for a bristlenose pleco to hide all day?",
+     "a": "Yes. They are mostly nocturnal."
+    },
+    {
+     "q": "How do I know my hiding pleco is eating?",
+     "a": "Watch after lights out and check its belly on the glass."
+    },
+    {
+     "q": "Why has my male bristlenose not come out for a week?",
+     "a": "He may be guarding eggs in his cave."
+    },
+    {
+     "q": "How many caves does a bristlenose need?",
+     "a": "At least one per male."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Bristlenose pleco not eating",
+     "url": "/fish-health/bristlenose-pleco-not-eating"
+    },
+    {
+     "label": "Bristlenose pleco tank size calculator",
+     "url": "/calculators/bristlenose-pleco-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

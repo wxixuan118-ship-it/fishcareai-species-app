@@ -1,0 +1,113 @@
+{
+ "slug": "bristlenose-pleco-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Bulging Eyes: Injury, Gas or Infection",
+ "meta_description": "Bristlenose eyes sit high on the head and are easily knocked in caves and on décor. One swollen eye is usually injury; both point to water or infection.",
+ "intro": "A bristlenose's eyes sit high on the sides of its flat head and stand slightly proud of it, which is normal. Pop eye looks different: the eyeball itself pushes outward, sometimes with a cloudy or bloodshot look, and the fish may rub that side of its head. Bristlenoses squeeze into caves, wedge under roots and fight over territory, so a knock is the most common starting point.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Reading the clues"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Only one eye swollen,** often after you moved décor or added a second male: almost always an injury, and it usually settles within two to four weeks.",
+    "**Both eyes swelling over a few days,** with nitrate high or the filter overdue for cleaning: the water is the problem.",
+    "**Swelling with a hollow belly, lethargy or red patches:** a body-wide bacterial infection is more likely.",
+    "**Tiny bubbles visible in the eye of several fish:** gas supersaturation, described below."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Caves and eyes"
+  },
+  {
+   "type": "p",
+   "text": "Bristlenoses choose caves just wide enough to enter, and a fish forcing its way into a pipe or gap that is too narrow can knock an eye. Check caves for sharp edges and offer a choice of sizes. Male fights over caves are the other common source of eye injuries."
+  },
+  {
+   "type": "h2",
+   "text": "Helping the eye settle"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate,** and change about a third of the water.",
+    "**Set up a hospital tank** with a cave and dissolve Epsom salt in it at roughly **1 tablespoon per 5 gallons** to draw fluid out of the swelling.",
+    "**Keep that tank dim and quiet** for the first few days.",
+    "**Bring in a half-dose antibacterial** only if both eyes are involved or the swollen eye turns milky.",
+    "**Check the gills after every dose;** speeding gills mean a water change, not another dose."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gas bubble disease"
+  },
+  {
+   "type": "p",
+   "text": "Rarely, eyes bulge because of tiny gas bubbles behind them, from water supersaturated with gas after a large cold-water change or a leaking pump intake. If you see small bubbles in the eye or under the skin of several fish, aerate strongly to release the excess gas and find the source."
+  },
+  {
+   "type": "h2",
+   "text": "After the swelling"
+  },
+  {
+   "type": "p",
+   "text": "An injured eye may stay slightly cloudy or enlarged. Bristlenoses rely on smell and touch as much as sight to find food, and most cope well even with one damaged eye."
+  },
+  {
+   "type": "h2",
+   "text": "Bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What makes a pleco's eye pop out?",
+     "a": "Usually a knock in a cave or a fight; both eyes point to the water."
+    },
+    {
+     "q": "Does Epsom salt help a pleco with pop eye?",
+     "a": "Yes, at about 1 tablespoon per 5 gallons in a hospital tank."
+    },
+    {
+     "q": "How long does pop eye take to go down?",
+     "a": "Injury swelling usually settles in two to four weeks."
+    },
+    {
+     "q": "Can a bristlenose manage with one bad eye?",
+     "a": "Yes. It finds food by smell and touch as well."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

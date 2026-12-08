@@ -1,0 +1,137 @@
+{
+ "slug": "bristlenose-pleco-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Gasping or Gulping Air: Low Oxygen Alert",
+ "meta_description": "A bristlenose resting high on the glass with fast gills, or dashing to the surface, is short of oxygen. Why plecos are sensitive, and what to do now.",
+ "intro": "Bristlenoses come from fast-flowing, oxygen-rich rivers. The website's bristlenose profile says low oxygen and dirty water are what they tolerate worst, and that a warm, heavily stocked tank with no surface movement is where these catfish are most often found dead. Gasping in a bristlenose is therefore an emergency, even if the other fish look fine.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Signs of low oxygen in a bristlenose"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Resting high on the glass,** near the surface, especially at night.",
+    "**Fast gill movement** while still.",
+    "**Repeated dashes to the surface** to gulp air.",
+    "**Lying flat** and not clinging."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why it happens"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Why oxygen drops"
+   ],
+   "rows": [
+    [
+     "Summer heat or a heater stuck on",
+     "Warm water holds less oxygen"
+    ],
+    [
+     "Filter clogged or switched off",
+     "Less flow and surface movement"
+    ],
+    [
+     "Heavily stocked tank",
+     "More fish using oxygen"
+    ],
+    [
+     "Uneaten vegetables rotting",
+     "Decay uses oxygen"
+    ],
+    [
+     "Night, in a heavily planted tank",
+     "Plants use oxygen in the dark"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emergency steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add an air stone** or point the filter outlet at the surface now.",
+    "**Test ammonia and nitrite;** change 50% of the water if either is above zero.",
+    "**Check the temperature;** above about **80 °F**, cool it slowly.",
+    "**Remove uneaten food and vegetables.**",
+    "**Clean the filter** in tank water if flow has dropped."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bristlenoses can gulp air into their gut for short periods, which is why they dash to the surface. It is a survival trick, not a normal way of breathing."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Run the filter around the clock with the outlet rippling the surface, keep an air stone running through summer and during any medicine treatment, and do not overstock. The website's calculator adds 15 gallons for each extra bristlenose, partly because of how much waste and oxygen demand they add. A battery air pump is worth keeping for power cuts."
+  },
+  {
+   "type": "h2",
+   "text": "Gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pleco going to the top of the tank?",
+     "a": "Usually low oxygen. Add surface movement now."
+    },
+    {
+     "q": "Do bristlenose plecos need an air stone?",
+     "a": "Good surface movement is essential; an air stone helps."
+    },
+    {
+     "q": "Can plecos breathe air?",
+     "a": "They can gulp air for short periods to survive."
+    },
+    {
+     "q": "Why is my pleco on the glass at night?",
+     "a": "If gills are fast, oxygen is likely low."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Bristlenose pleco tank size calculator",
+     "url": "/calculators/bristlenose-pleco-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

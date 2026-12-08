@@ -1,0 +1,145 @@
+{
+ "slug": "bristlenose-pleco-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco White Spots: Pattern, Ich or Bristles?",
+ "meta_description": "Pale spots are part of a bristlenose's normal pattern. Ich spots are raised, chalky and spread. How to tell, and how to treat ich at a pleco-safe dose.",
+ "intro": "A wild-type bristlenose is covered in small pale spots on a dark body, and males have white-tipped bristles on the snout. Owners sometimes mistake both for disease. Ich spots are different: raised, chalky white grains that appear over a few days, often on the fins first, with the fish rubbing against surfaces.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal pattern or ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Pattern",
+    "Ich"
+   ],
+   "rows": [
+    [
+     "Look",
+     "Flat, cream or yellowish spots in the skin",
+     "Raised, chalky white grains on the skin"
+    ],
+    [
+     "Change",
+     "Same for months",
+     "More each day"
+    ],
+    [
+     "Where",
+     "Evenly spread",
+     "Fins and head first"
+    ],
+    [
+     "Behaviour",
+     "Normal",
+     "Flashing, hiding, fast breathing"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich in a bristlenose"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Raise the temperature slowly,** about **1 °F a day**, to around **83 °F (28 °C)**, with strong aeration.",
+    "**Use an ich medicine at half dose,** as the website's bristlenose pages advise; plecos are sensitive to full doses.",
+    "**Remove activated carbon** before dosing.",
+    "**Keep treating** for several days after the last spot falls off.",
+    "**Vacuum the gravel** to remove parasite cysts."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Avoid copper and full doses of malachite green or formalin with plecos. If a bristlenose breathes fast or lies on the bottom after dosing, change 50% of the water and add carbon."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Salt"
+  },
+  {
+   "type": "p",
+   "text": "If you add salt, keep it light: at most **0.5 g/L**, about 1 level teaspoon per 3 US gallons, dissolved first and added over 24 hours, for up to 10 days. Higher doses suit many fish but not plecos."
+  },
+  {
+   "type": "h2",
+   "text": "Where ich comes from"
+  },
+  {
+   "type": "p",
+   "text": "Ich almost always arrives with new fish or plants, or breaks out after the tank gets cold. The website's quarantine plan for bristlenoses is a 15 gallon tank with a cycled sponge filter at **76 °F**, a cave and a piece of wood, with daily checks for four weeks. That catches ich before it reaches the main tank, where treating every fish at pleco-safe doses takes longer."
+  },
+  {
+   "type": "h2",
+   "text": "Other white marks"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Cottony tufts:** [fungus](/fish-health/bristlenose-pleco-fuzzy-growth).",
+    "**White, scraped patches:** abrasion from rough décor or a net.",
+    "**Greyish film:** [mucus coating](/fish-health/bristlenose-pleco-mucus-coating), often flukes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are white spots on my bristlenose ich?",
+     "a": "Not always. Pale spots are its normal pattern."
+    },
+    {
+     "q": "Can I use ich medicine on plecos?",
+     "a": "Yes, at half dose, with carbon removed."
+    },
+    {
+     "q": "What temperature for ich with a pleco?",
+     "a": "Raise slowly to about 83 °F."
+    },
+    {
+     "q": "How much salt can a bristlenose take?",
+     "a": "At most 0.5 g/L for up to 10 days."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

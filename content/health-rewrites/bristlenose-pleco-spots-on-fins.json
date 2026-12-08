@@ -1,0 +1,129 @@
+{
+ "slug": "bristlenose-pleco-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Spots on Fins: Pattern, Ich or Damage?",
+ "meta_description": "The fins of a bristlenose are naturally spotted and banded. New white grains mean ich; white edges mean fin damage or rot. How to tell and what to do.",
+ "intro": "Bristlenose fins carry the same pale spots as the body, sometimes lined up into bands across the tail and dorsal fin. On longfin forms the extended fins show the pattern even more. New spots that look different from that pattern are the ones to watch, and the fins are often where ich and fin damage show first.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which kind of spot?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Pale spots or bands matching the body",
+     "Normal pattern"
+    ],
+    [
+     "Raised, chalky white grains, more each day",
+     "[Ich](/fish-health/bristlenose-pleco-white-spots)"
+    ],
+    [
+     "White, frayed fin edges",
+     "[Fin rot](/fish-health/bristlenose-pleco-fin-rot)"
+    ],
+    [
+     "Red spots or streaks in the fins",
+     "Ammonia or bacterial infection"
+    ],
+    [
+     "Spiny bristles on the pectoral fin of a male",
+     "Normal odontodes"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bristles on the fins"
+  },
+  {
+   "type": "p",
+   "text": "Adult male bristlenoses grow short spines, called odontodes, along the leading ray of the pectoral fins and on the gill covers, as well as the tentacles on the snout. They can look like white or pale points on the fin edge. They are a sign of a mature male, not disease."
+  },
+  {
+   "type": "h2",
+   "text": "Longfin bristlenoses"
+  },
+  {
+   "type": "p",
+   "text": "Longfin, or butterfly, bristlenoses have greatly extended fins. The website's profile notes these fins tear on sharp rocks and attract barbs and other nippers. Torn edges can then pick up infection. Keep décor smooth and tank mates peaceful; see [torn fins](/fish-health/bristlenose-pleco-torn-fins)."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with the body pattern.** Matching spots are normal.",
+    "**Watch for spread** over a day or two.",
+    "**Test the water** if you see red or white edges.",
+    "**Treat ich at half dose** with heat to about **83 °F**.",
+    "**Keep the water clean** for any fin damage to heal."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Taking a photo of the fins every few days makes it much easier to tell whether spots are new or spreading. Bristlenoses hold still on the glass long enough for a clear picture."
+  },
+  {
+   "type": "h2",
+   "text": "Spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are spots on my bristlenose's fins normal?",
+     "a": "Pale spots and bands matching the body are normal."
+    },
+    {
+     "q": "What are the spines on my pleco's fins?",
+     "a": "Odontodes, normal bristles on adult males."
+    },
+    {
+     "q": "Do longfin bristlenoses need special care?",
+     "a": "Smooth décor and no fin-nipping tank mates."
+    },
+    {
+     "q": "How do I treat ich on a pleco?",
+     "a": "Heat to about 83 °F and half-dose medicine."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Bristlenose varieties: longfin, albino and super red",
+     "url": "/species/bristlenose-pleco"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

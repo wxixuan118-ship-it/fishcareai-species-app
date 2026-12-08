@@ -1,0 +1,133 @@
+{
+ "slug": "bristlenose-pleco-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Fuzzy Growth: Fungus, Eggs or Driftwood?",
+ "meta_description": "White fuzz on a bristlenose is usually fungus on a wound. White fuzz on new driftwood is harmless, and fuzzy eggs in a cave are infertile. How to tell.",
+ "intro": "White fuzz turns up in bristlenose tanks in three different places. On the fish itself, it is usually fungus or columnaris on a wound. On new driftwood, it is a harmless bloom of fungi and bacteria that bristlenoses happily graze. In a breeding cave, fuzzy white eggs are infertile or dead. Only the first needs treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where is the fuzz?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Location",
+    "What it is",
+    "Action"
+   ],
+   "rows": [
+    [
+     "On the fish, cotton-like tufts",
+     "Fungus on a wound",
+     "Treat"
+    ],
+    [
+     "On the fish, flat grey patches",
+     "Columnaris",
+     "Treat with antibacterial"
+    ],
+    [
+     "On new driftwood",
+     "Harmless bloom",
+     "None; plecos eat it"
+    ],
+    [
+     "On eggs in a cave",
+     "Infertile or dead eggs",
+     "None; the male removes them"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating fungus on a bristlenose"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the fish to a hospital tank** with a sponge filter, a cave and a piece of wood.",
+    "**Add salt lightly,** at most **0.5 g/L**, dissolved first and added over 24 hours, for up to 10 days.",
+    "**Use an antifungal at half dose,** with carbon removed and strong aeration.",
+    "**For columnaris,** use an antibacterial at half dose instead.",
+    "**Fix the cause:** rough décor, fights over caves, poor water."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Plecos are sensitive to many medicines. Half doses with daily observation are safer than full doses."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Driftwood bloom"
+  },
+  {
+   "type": "p",
+   "text": "New driftwood often grows a white, slimy or fuzzy coating in the first weeks. It is not harmful to fish, and bristlenoses and snails clear it quickly. It fades on its own as the wood ages."
+  },
+  {
+   "type": "h2",
+   "text": "Eggs"
+  },
+  {
+   "type": "p",
+   "text": "A guarding male fans his eggs and removes bad ones. A few white, fuzzy eggs among healthy yellow-orange ones are normal. If the whole clutch turns white, it was probably infertile; the pair will usually try again. Young males often lose their first clutches, and do better with practice."
+  },
+  {
+   "type": "p",
+   "text": "Do not add antifungal medicine to the main tank to save eggs. It will harm the adults more than it helps the clutch."
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white fuzz on my driftwood?",
+     "a": "A harmless bloom; plecos eat it."
+    },
+    {
+     "q": "How do I treat fungus on a pleco?",
+     "a": "Hospital tank, light salt and half-dose antifungal."
+    },
+    {
+     "q": "Why are my bristlenose eggs fuzzy?",
+     "a": "Those eggs are infertile or dead."
+    },
+    {
+     "q": "Is columnaris dangerous for plecos?",
+     "a": "Yes. Treat promptly with an antibacterial."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

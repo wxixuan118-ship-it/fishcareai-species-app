@@ -1,0 +1,136 @@
+{
+ "slug": "bristlenose-pleco-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Bristlenose Pleco: Resting, Hungry or Short of Air",
+ "meta_description": "A bristlenose that sits still all day is normal. One that stops grazing at night, loses weight or rests high on the glass is not. What to check.",
+ "intro": "Judging whether a bristlenose pleco is lethargic is harder than with most fish, because a healthy one spends much of the day motionless, stuck to wood or glass. The real test is what it does at night. A healthy bristlenose comes out at dusk and works its way over every surface, rasping at algae and biofilm. A lethargic one stays put even then.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting or lethargic?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Normal resting",
+    "Lethargic"
+   ],
+   "rows": [
+    [
+     "Still in the day, active at night",
+     "Still day and night"
+    ],
+    [
+     "Clings firmly to wood or glass",
+     "Slips off, lies on the substrate"
+    ],
+    [
+     "Rounded belly",
+     "Hollow, pinched belly"
+    ],
+    [
+     "Gills move slowly",
+     "Gills move fast"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Hunger:** algae alone does not feed a bristlenose. A clean tank can starve one slowly.",
+    "**Low oxygen:** bristlenoses come from moving, well-oxygenated water. Warm tanks with little surface movement are where they most often die.",
+    "**Poor water:** ammonia, nitrite or nitrate above about **20 ppm**.",
+    "**Medicine:** plecos are sensitive to copper and full doses of several treatments.",
+    "**Cold:** below about **72 °F (22 °C)**.",
+    "**Age:** bristlenoses live about 10–12 years."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add surface movement** or an air stone straight away.",
+    "**Test the water** and change 30% if anything is off.",
+    "**Feed after lights out:** an algae wafer and a slice of blanched courgette or cucumber.",
+    "**Make sure there is driftwood** for the fish to rasp.",
+    "**Remove any medicine** with a water change and carbon if one was dosed recently."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a weak pleco"
+  },
+  {
+   "type": "p",
+   "text": "Place food right beside where it rests, after the lights are off, so it does not have to compete with corydoras or loaches. Weigh vegetables down with a plant weight or fork and remove them after 24 hours. Watch the belly over the next week; it should fill out."
+  },
+  {
+   "type": "h2",
+   "text": "When to worry"
+  },
+  {
+   "type": "p",
+   "text": "A bristlenose that stays still with fast gills, or slides off surfaces and lies flat, needs help the same day. Most recover once oxygen and water are fixed and they are eating again."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bristlenose pleco not moving?",
+     "a": "Often just resting. Check it at night and look at its belly."
+    },
+    {
+     "q": "Do bristlenose plecos need an air stone?",
+     "a": "Good surface movement matters; an air stone helps."
+    },
+    {
+     "q": "Can a bristlenose live on algae alone?",
+     "a": "No. Feed wafers and vegetables too."
+    },
+    {
+     "q": "How long do bristlenose plecos live?",
+     "a": "About 10–12 years."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

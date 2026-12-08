@@ -1,0 +1,138 @@
+{
+ "slug": "bristlenose-pleco-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Losing Colour: Stress, Strain or Substrate",
+ "meta_description": "Bristlenose plecos lighten when stressed, on pale sand or under bright light, and albino and super red forms fade in poor conditions. What helps.",
+ "intro": "Bristlenoses are colour-changers. A fish on dark wood looks almost black; the same fish on pale sand or in a bright quarantine tank looks washed-out grey. So colour loss is only meaningful when you compare like with like: the same fish, in the same place, at the same time of day. If a pleco has faded and also hides at feeding time, something is wrong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal fading"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Pale sand or a bare tank:** the fish lightens to match.",
+    "**Bright light:** shading lightens in the day.",
+    "**After a move:** fish are often pale for a week.",
+    "**Young super red fish:** colour can shift as they grow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Colour loss that matters"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Hollow belly",
+     "Not enough food"
+    ],
+    [
+     "Blotchy pale patches, hiding",
+     "Stress, poor water"
+    ],
+    [
+     "Fast gills, high on the glass at night",
+     "Low oxygen"
+    ],
+    [
+     "Excess slime, flashing",
+     "Skin flukes"
+    ],
+    [
+     "Faded after a medicine dose",
+     "Medicine sensitivity"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Albino and super red forms"
+  },
+  {
+   "type": "p",
+   "text": "Albino bristlenoses are pink-white with red eyes and do best with shaded caves. Gold and super red forms are yellow to orange-red. All of these show stress as a dull, patchy or greyish look rather than the darkening a brown fish shows. A super red that is fading needs the same checks as any other bristlenose: food, oxygen and water."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the belly** when it clings to the glass.",
+    "**Test the water:** nitrate under **20 ppm**, **72–80 °F**.",
+    "**Add surface movement.**",
+    "**Offer caves and driftwood** and dim the light a little.",
+    "**Feed vegetables and wafers** every evening."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Colour usually returns within a week or two once the fish is fed, the water is clean and it has somewhere dark to rest. A bristlenose kept on dark substrate with plenty of wood usually shows richer colour than one in a bright, bare tank."
+  },
+  {
+   "type": "p",
+   "text": "See also [pale bristlenose pleco](/fish-health/bristlenose-pleco-pale-color) for a fish that has turned pale rather than faded over time."
+  },
+  {
+   "type": "h2",
+   "text": "Losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bristlenose pleco turning pale?",
+     "a": "Pale surroundings, bright light, stress or poor condition."
+    },
+    {
+     "q": "Do bristlenose plecos change colour?",
+     "a": "Yes, to match their surroundings."
+    },
+    {
+     "q": "Why is my super red bristlenose fading?",
+     "a": "Stress, poor water or not enough food."
+    },
+    {
+     "q": "Do albino plecos need special care?",
+     "a": "The same care, with shaded caves."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pale bristlenose pleco",
+     "url": "/fish-health/bristlenose-pleco-pale-color"
+    },
+    {
+     "label": "Bristlenose varieties: longfin, albino and super red",
+     "url": "/species/bristlenose-pleco"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

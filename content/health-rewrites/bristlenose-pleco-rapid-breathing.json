@@ -1,0 +1,133 @@
+{
+ "slug": "bristlenose-pleco-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Breathing Fast: Oxygen, Flukes or Medicine",
+ "meta_description": "Fast gill movement in a bristlenose means low oxygen, gill flukes, ammonia or a medicine reaction. Count the gill beats and check these causes in order.",
+ "intro": "A resting bristlenose breathes slowly; you can watch its gill openings pulse gently behind the head when it sits on the glass. When those beats speed up, and stay fast while the fish is still, something is affecting its breathing. In bristlenoses, the cause is very often oxygen or a medicine, because they are sensitive to both.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What to check, in order"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Check",
+    "Sign of a problem"
+   ],
+   "rows": [
+    [
+     "Surface movement and temperature",
+     "Still surface, water above 80 °F"
+    ],
+    [
+     "Recent medicine",
+     "Copper or a full dose added in the last day or two"
+    ],
+    [
+     "Ammonia and nitrite",
+     "Any reading above zero"
+    ],
+    [
+     "Flashing and slime",
+     "Gill or skin flukes"
+    ],
+    [
+     "Fish resting high on the glass",
+     "Low oxygen"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Medicine reactions"
+  },
+  {
+   "type": "p",
+   "text": "Plecos are sensitive to copper and to full doses of malachite green, formalin and some dewormers. A bristlenose that starts breathing fast after a dose needs a 50% water change and fresh carbon straight away. The website's pages advise half doses, daily testing and having a large water change ready if breathing speeds up."
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes"
+  },
+  {
+   "type": "p",
+   "text": "If oxygen and water are fine and no medicine was added, gill flukes are likely, especially after new fish arrived. Look for flashing and extra slime. Praziquantel at the label dose is well tolerated by plecos."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add surface movement** first; it helps whatever the cause.",
+    "**Test ammonia and nitrite,** and change water if needed.",
+    "**Remove any recent medicine** with water changes and carbon.",
+    "**Treat flukes** with praziquantel if flashing continues.",
+    "**Watch the gill beats** over the next day; they should slow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Keeping breathing calm"
+  },
+  {
+   "type": "p",
+   "text": "Keep the temperature at **72–80 °F**, never clean the whole filter at once, remove vegetables after 24 hours and quarantine new fish for four weeks. Those habits prevent most breathing problems in bristlenose tanks, and they cost far less effort than treating a sick pleco."
+  },
+  {
+   "type": "h2",
+   "text": "Rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bristlenose breathing so fast?",
+     "a": "Low oxygen, ammonia, flukes or a medicine."
+    },
+    {
+     "q": "Is copper safe for bristlenose plecos?",
+     "a": "Only at half dose at most, tested daily."
+    },
+    {
+     "q": "How do I treat gill flukes in a pleco?",
+     "a": "Praziquantel at the label dose."
+    },
+    {
+     "q": "Should I add an air stone?",
+     "a": "Yes, while you find the cause."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

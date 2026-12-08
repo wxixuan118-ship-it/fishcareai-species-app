@@ -1,0 +1,129 @@
+{
+ "slug": "bristlenose-pleco-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Missing Scales? Plates, Scrapes, Bristles",
+ "meta_description": "Bristlenose plecos have bony plates, not scales. What looks like missing scales is usually scraped skin, damaged plates or broken bristles. How to help it heal.",
+ "intro": "Bristlenose plecos do not have scales. Like other armoured catfish, they are covered in rows of bony plates under a tough skin, with a soft belly underneath. So when owners search for \"missing scales\", they have usually seen something else: a pale scraped patch, a dent in the plates, or broken bristles on a male's snout.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you might be seeing"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Pale, rough patch on the side",
+     "Abrasion on rough rock or a net"
+    ],
+    [
+     "White or pink patch on the belly",
+     "Scrape on gravel, or heater burn"
+    ],
+    [
+     "Broken or missing snout tentacles",
+     "Fights between males"
+    ],
+    [
+     "Dent or crack in the head plates",
+     "Knock from décor or a fall"
+    ],
+    [
+     "Ragged patch with fuzz",
+     "[Fungus](/fish-health/bristlenose-pleco-fuzzy-growth) on a wound"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bristles"
+  },
+  {
+   "type": "p",
+   "text": "The website's health baseline notes that males' bristles break in fights and on rough décor, and regrow if the water stays clean. Give each male his own cave out of sight of the others to stop the fights that cause it."
+  },
+  {
+   "type": "h2",
+   "text": "Heaters and gravel"
+  },
+  {
+   "type": "p",
+   "text": "Bristlenoses like to rest on warm surfaces, and a pleco that clings to an unguarded heater can burn its belly. Fit a heater guard. Sharp gravel can scrape the soft belly too; sand or smooth gravel is gentler."
+  },
+  {
+   "type": "h2",
+   "text": "Care for the wound"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove the cause:** heater guard, smooth décor, a cave per male.",
+    "**Keep the water very clean** for two weeks, nitrate under **20 ppm**.",
+    "**Watch for white fuzz** on the wound.",
+    "**If needed, add salt lightly,** at most **0.5 g/L**, added over 24 hours.",
+    "**Net carefully:** bristles and fin spines catch in mesh; guide the fish into a container instead."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Scrapes heal in one to three weeks. Bristles regrow over several weeks. A dented plate stays as it is but does not bother the fish, which grows and moves normally around it."
+  },
+  {
+   "type": "h2",
+   "text": "Missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do bristlenose plecos have scales?",
+     "a": "No. They have bony plates under tough skin."
+    },
+    {
+     "q": "Why does my pleco have a white patch on its belly?",
+     "a": "Often a scrape or a heater burn."
+    },
+    {
+     "q": "Do bristlenose bristles grow back?",
+     "a": "Yes, in clean water."
+    },
+    {
+     "q": "How do I net a bristlenose safely?",
+     "a": "Guide it into a container; its spines catch in nets."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

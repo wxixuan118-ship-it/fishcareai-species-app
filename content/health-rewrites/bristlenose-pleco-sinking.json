@@ -1,0 +1,135 @@
+{
+ "slug": "bristlenose-pleco-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Lying on the Bottom, Not Clinging On",
+ "meta_description": "A bristlenose that lies on the substrate instead of holding onto wood or glass is weak. Hunger, low oxygen, poor water and medicine reactions are the causes.",
+ "intro": "For a bottom-dweller, \"sinking\" means something different. A healthy bristlenose does rest on the bottom, but it holds itself on its sucker mouth and fins and moves to wood or glass easily. A bristlenose that lies flat on the substrate, sometimes on its side or back, and slides off when it tries to cling, has lost its strength. That needs attention the same day.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting or weak?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Resting",
+    "Weak"
+   ],
+   "rows": [
+    [
+     "Mouth fixed to a surface",
+     "Mouth not holding"
+    ],
+    [
+     "Body level, fins spread",
+     "On its side or back, out in the open"
+    ],
+    [
+     "Moves off when disturbed",
+     "Barely reacts"
+    ],
+    [
+     "Rounded belly",
+     "Hollow belly"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Starvation:** the most common cause in clean tanks with little algae.",
+    "**Low oxygen:** warm water, heavy stocking, little surface movement.",
+    "**Ammonia or nitrite.**",
+    "**Medicine reaction,** especially copper or full doses of formalin or malachite green.",
+    "**Old age** in fish past about 10 years."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emergency steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add an air stone** or raise the filter outlet to break the surface.",
+    "**Test ammonia and nitrite;** change 50% of the water if either reads above zero.",
+    "**Remove any medicine** with a water change and fresh carbon.",
+    "**Place food next to it** after lights out: a wafer and a piece of blanched courgette.",
+    "**Keep the temperature at 74–78 °F,** not higher, since warm water holds less oxygen."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "A starved bristlenose can recover well once it eats regularly. Check the belly each night; it should start to round out within a week. If the fish was weakened by medicine or ammonia, it usually clings again within a day or two of clean water and strong aeration."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Feed every evening rather than relying on algae, give it driftwood to rasp, keep the water moving, and use half doses of any medicine. The website's health baseline calls algae-only feeding the most common keeping mistake with bristlenoses."
+  },
+  {
+   "type": "h2",
+   "text": "Sinking pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bristlenose lying on its side?",
+     "a": "It is weak: hunger, low oxygen, poor water or medicine."
+    },
+    {
+     "q": "Is it normal for a pleco to lie on the bottom?",
+     "a": "Resting is normal; not being able to cling is not."
+    },
+    {
+     "q": "Can a starving pleco recover?",
+     "a": "Often, with regular feeding after lights out."
+    },
+    {
+     "q": "Are plecos sensitive to medicine?",
+     "a": "Yes. Use half doses and strong aeration."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Bristlenose pleco not eating",
+     "url": "/fish-health/bristlenose-pleco-not-eating"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}

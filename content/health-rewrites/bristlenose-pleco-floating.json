@@ -1,0 +1,137 @@
+{
+ "slug": "bristlenose-pleco-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Bristlenose Pleco Floating: Swallowed Air, Bloat or Illness",
+ "meta_description": "A bottom-dwelling bristlenose that floats or cannot stay down has a problem. Swallowed air, a protein-heavy diet and infection are the usual causes.",
+ "intro": "Bristlenose plecos are built to stay down: flat belly, heavy armour, a sucker mouth for clinging to rock and wood. So a bristlenose drifting at the surface or struggling to stay on the bottom stands out. Before worrying, though, make sure it really is floating. Bristlenoses often rest upside down under wood or on the underside of a leaf, which is normal.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal positions that look odd"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Upside down under driftwood or a cave roof:** normal resting.",
+    "**Stuck high on the glass near the surface:** normal, unless the gills are racing.",
+    "**A quick dash to the surface and back:** usually normal; repeated dashes suggest low oxygen."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Real floating"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Belly swollen, mostly meaty foods",
+     "Gas from a protein-heavy diet"
+    ],
+    [
+     "After a dash to the surface, drifts up",
+     "Swallowed air"
+    ],
+    [
+     "Swollen with lethargy and no appetite",
+     "Bacterial infection"
+    ],
+    [
+     "Swollen belly in a ripe female",
+     "Eggs, not floating"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop meaty foods** and fast the fish for two days.",
+    "**Offer blanched courgette, cucumber or peas** afterwards; the website's pages suggest more vegetables for bloat.",
+    "**Make sure there is driftwood** to rasp for fibre.",
+    "**Test the water** and keep nitrate under **20 ppm**.",
+    "**Move it to a hospital tank** if it stays afloat for more than a day or two, or the belly keeps swelling."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "See [bloated bristlenose pleco](/fish-health/bristlenose-pleco-bloated) for a swollen belly without floating."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Bristlenoses are mainly plant and detritus eaters. A diet of bloodworms and shrimp pellets causes gas and gut problems. Feed algae wafers and vegetables most nights, and keep frozen bloodworm or prawn to once a week."
+  },
+  {
+   "type": "h2",
+   "text": "Medicine caution"
+  },
+  {
+   "type": "p",
+   "text": "If antibacterial treatment is needed, plecos are sensitive to many medicines. Use half doses, keep aeration strong and remove carbon before dosing. A 15 gallon hospital tank with a cycled sponge filter, a cave and a piece of wood, as the website's quarantine plan describes, makes treatment far easier to control."
+  },
+  {
+   "type": "h2",
+   "text": "Floating pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bristlenose pleco upside down?",
+     "a": "Resting under wood upside down is normal."
+    },
+    {
+     "q": "Why is my pleco floating?",
+     "a": "Swallowed air or gas from too much protein."
+    },
+    {
+     "q": "What should a bristlenose eat?",
+     "a": "Mostly wafers and vegetables, some meaty food weekly."
+    },
+    {
+     "q": "Do plecos need driftwood?",
+     "a": "Yes, for rasping and fibre."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Bloated bristlenose pleco",
+     "url": "/fish-health/bristlenose-pleco-bloated"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bristlenose-pleco"
+    }
+   ]
+  }
+ ]
+}
