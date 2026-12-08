@@ -1,0 +1,129 @@
+{
+ "slug": "flowerhorn-cichlid-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Spots on Fins: Female Markings, Pearls or Ich?",
+ "meta_description": "Black spots on a young flowerhorn's dorsal fin often mean a female. White dots can be pearl markings, ich or lymphocystis. How to tell them apart.",
+ "intro": "Spots on a flowerhorn's fins are often markings rather than disease. The most talked-about are the black spots on the dorsal fin of juvenile flowerhorns, which many owners use to sex young fish. Shiny pearl dots on the body and fins are also normal in many strains. White spots that appear suddenly and multiply are a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which kind of spot?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Black spots on the dorsal fin of a young fish",
+     "Often a female marking"
+    ],
+    [
+     "Shiny white or blue dots, evenly spread, present for months",
+     "Pearl markings"
+    ],
+    [
+     "Small white grains that multiply over days, with flashing",
+     "[Ich](/fish-health/flowerhorn-cichlid-white-spots)"
+    ],
+    [
+     "White lumps like tiny cauliflowers on a fin",
+     "Lymphocystis, a virus"
+    ],
+    [
+     "Red spots or streaks in the fins",
+     "[Red streaks](/fish-health/flowerhorn-cichlid-red-streaks): water or infection"
+    ],
+    [
+     "White edges and fraying",
+     "[Fin rot](/fish-health/flowerhorn-cichlid-fin-rot)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sexing young flowerhorns by fin spots"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers look for black spots on the dorsal fin, and sometimes the anal fin, to pick out females when fish are small. Males tend to grow faster, develop a larger kok and show stronger colour. Fin spots are only a guide, though; some males show them when young and some females lose them. Venting, looking at the shape of the breeding tube, is more reliable in adults."
+  },
+  {
+   "type": "h2",
+   "text": "Lymphocystis"
+  },
+  {
+   "type": "p",
+   "text": "Lymphocystis is a common virus in cichlids. It shows as white or pinkish clusters on the fins or skin, like small cauliflowers. It is usually triggered by stress and poor water and is not normally fatal. There is no direct treatment; clean water, good food and less stress usually see it shrink and drop off over several weeks."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide whether the spots are new.** Markings present for weeks are rarely a problem.",
+    "**Look for flashing** and spots multiplying, which point to ich.",
+    "**Test the water** if spots are white lumps or red.",
+    "**Keep nitrate under 20 ppm** and the temperature at **80–86 °F**.",
+    "**Treat only what you identify;** markings and lymphocystis do not need medicine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How can I tell if my flowerhorn is male or female?",
+     "a": "Young females often have black dorsal fin spots; males grow faster with a bigger kok."
+    },
+    {
+     "q": "What are the white cauliflower lumps on my flowerhorn's fin?",
+     "a": "Likely lymphocystis, a virus that usually clears with good water."
+    },
+    {
+     "q": "Are pearl spots on a flowerhorn normal?",
+     "a": "Yes. Many strains are bred for them."
+    },
+    {
+     "q": "Do flowerhorn fin spots disappear?",
+     "a": "They often fade as the fish grows."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

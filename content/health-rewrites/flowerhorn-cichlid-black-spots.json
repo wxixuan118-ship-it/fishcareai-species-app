@@ -1,0 +1,134 @@
+{
+ "slug": "flowerhorn-cichlid-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Black Spots: Flower Line, Markings or Disease?",
+ "meta_description": "Black blotches along a flowerhorn's side are the prized flower line, and they change with mood. How to tell normal markings from ammonia burns and black spot.",
+ "intro": "Black markings are part of what makes a flowerhorn a flowerhorn. The row of dark blotches running along the side, the \"flower line\" that gives the fish its name, is one of the features breeders select for. These markings grow, fade, join up and split as the fish matures and as its mood changes. Most black spots on a flowerhorn are markings, not illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal black markings"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Marking",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Row of blotches along the side",
+     "The flower line, a strain feature"
+    ],
+    [
+     "Marks that darken when the fish is excited or stressed",
+     "Mood colouring"
+    ],
+    [
+     "Black spots on the dorsal fin of a young fish",
+     "Often a sign of a female"
+    ],
+    [
+     "Marks fading as the fish grows",
+     "Normal in many strains, especially some Kamfa and Zhen Zhu lines"
+    ],
+    [
+     "Dark bars appearing at night or after a fright",
+     "Stress pattern that fades again"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Owners often worry when a flower line breaks up or disappears. This happens as many flowerhorns mature and is not a health problem. Breeders and sellers sometimes show young fish at their most marked, and the adult may look quite different."
+  },
+  {
+   "type": "h2",
+   "text": "Black spots that are not markings"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia burns:** dark, smudged patches that appear after a water problem, often on the head and fins, and fade as the skin heals.",
+    "**Healing wounds:** scrapes from decor or glass ramming can darken as they heal.",
+    "**Black spot disease:** tiny raised black dots like pepper grains, caused by a fluke larva. It needs snails and birds to complete its life cycle, so it is rare in indoor tanks unless fish came from ponds.",
+    "**Hole in the head:** pits on the kok can look dark before they look white."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with photos** of your fish from a few weeks ago. Gradual change is usually normal.",
+    "**Test ammonia, nitrite and nitrate.** New dark smudges after a water problem point to burns.",
+    "**Look closely** for raised pepper-grain dots or pits on the head.",
+    "**Keep the water clean** with nitrate under **20 ppm** and wait for burns to fade.",
+    "**Treat black spot disease** only if you see raised dots; praziquantel is the usual choice."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Getting markings to show"
+  },
+  {
+   "type": "p",
+   "text": "Flower line and colour show best in a fish that is relaxed, well fed and kept at **80–86 °F** in clean water. A dark background, moderate lighting and a varied diet with quality pellets and some krill or shrimp help. Markings are set mainly by genetics, though; no food will create a flower line on a fish that does not carry it."
+  },
+  {
+   "type": "h2",
+   "text": "Flowerhorn black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flowerhorn getting black spots?",
+     "a": "Usually its flower line markings changing with age or mood."
+    },
+    {
+     "q": "Why did my flowerhorn's flower line disappear?",
+     "a": "It often fades or breaks up as the fish matures."
+    },
+    {
+     "q": "Are black spots on a flowerhorn's dorsal fin a sign of a female?",
+     "a": "Often, in young fish, though not a sure sign."
+    },
+    {
+     "q": "Can ammonia cause black spots on a flowerhorn?",
+     "a": "Yes. Burns can heal dark and fade later."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

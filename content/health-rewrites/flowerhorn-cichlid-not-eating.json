@@ -1,0 +1,136 @@
+{
+ "slug": "flowerhorn-cichlid-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Not Eating: Sulking, New Tank, Cold or Hexamita",
+ "meta_description": "Flowerhorns sulk after a move or a tank change and may skip food for days. Longer hunger strikes point to cold water, high nitrate or Hexamita. What to do.",
+ "intro": "A healthy flowerhorn meets its owner at the glass and attacks food the moment it lands. So when one ignores dinner, owners notice quickly. Flowerhorns are known for sulking: a move, a rearranged tank or a big water change can put them off food for several days. A refusal that lasts longer than a week usually has a cause you can find.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common reasons"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Just moved or decor rearranged",
+     "Sulking from stress",
+     "Lights low, small offers once a day"
+    ],
+    [
+     "Tank below 80 °F (27 °C)",
+     "Too cold for a big cichlid",
+     "Bring it to 80–86 °F"
+    ],
+    [
+     "Takes food, spits it out, white stringy droppings",
+     "Hexamita",
+     "Metronidazole"
+    ],
+    [
+     "Pits on the head, dull colour",
+     "Hole in the head, high nitrate",
+     "Water changes, remove carbon"
+    ],
+    [
+     "Hard, round belly, no droppings",
+     "Constipation",
+     "Fast, then varied food"
+    ],
+    [
+     "Male cleaning a flat stone, fins flared",
+     "Breeding mood",
+     "Usually passes in days"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water first"
+  },
+  {
+   "type": "p",
+   "text": "Flowerhorns want **80–86 °F (27–30 °C)**, **pH 7–8**, ammonia and nitrite at 0 and nitrate under **20 ppm**. A single adult of about 14 inches produces a lot of waste, which is why the website's flowerhorn pages recommend at least **75 gallons** and filtration that turns the tank over **3–5 times an hour**. High nitrate is the most common hidden reason for poor appetite and dull colour."
+  },
+  {
+   "type": "h2",
+   "text": "Getting a flowerhorn to eat"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fix the water** and set the heater to about **82 °F (28 °C)**.",
+    "**Offer a favourite:** frozen krill, shrimp or earthworms usually tempt a sulking flowerhorn.",
+    "**Feed small amounts once a day** and remove leftovers after a few minutes.",
+    "**Do not add feeder fish** to tempt it. They bring parasites and bacteria into the tank.",
+    "**Check the droppings** over the next days for white, stringy strands."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hexamita"
+  },
+  {
+   "type": "p",
+   "text": "Intestinal flagellates are common in big cichlids. The website's flowerhorn guide lists white, stringy faeces, loss of appetite and darker colour as the signs. Metronidazole is the usual treatment, ideally mixed into food while the fish still eats. A flowerhorn that has stopped eating altogether can be treated in a hospital tank with metronidazole in the water, following the label."
+  },
+  {
+   "type": "h2",
+   "text": "Flowerhorn not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How long can a flowerhorn go without eating?",
+     "a": "A healthy adult can go a week or two, but find the cause well before then."
+    },
+    {
+     "q": "Why won't my flowerhorn eat after I moved it?",
+     "a": "It is sulking. Most start eating within a few days in clean, warm water."
+    },
+    {
+     "q": "Should I feed my flowerhorn live fish?",
+     "a": "No. Feeder fish bring parasites and add nothing a good pellet lacks."
+    },
+    {
+     "q": "What are white stringy droppings in flowerhorns?",
+     "a": "A common sign of Hexamita; metronidazole is the usual treatment."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Hole in the head disease (oscar guide, same cause in flowerhorns)",
+     "url": "/guides/oscar-fish-care/hole-in-the-head/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

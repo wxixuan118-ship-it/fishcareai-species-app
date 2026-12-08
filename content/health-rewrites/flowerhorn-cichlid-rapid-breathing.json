@@ -1,0 +1,139 @@
+{
+ "slug": "flowerhorn-cichlid-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Breathing Fast: Gills, Water or Just Excited?",
+ "meta_description": "Fast gill movement in a flowerhorn can be excitement, warmth, ammonia, low oxygen or gill parasites. How to tell normal from a problem and what to check.",
+ "intro": "Flowerhorns breathe faster when they are excited: at feeding time, when flaring at their reflection or when a person comes close. That is normal and settles within minutes. Fast breathing that continues when the fish is resting, or that comes with hanging still, gasping or clamped fins, is a warning sign that needs checking.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or not?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely meaning"
+   ],
+   "rows": [
+    [
+     "Fast breathing while flaring or feeding, settles in minutes",
+     "Normal excitement"
+    ],
+    [
+     "Fast breathing all the time, fish sitting low",
+     "Water problem or illness"
+    ],
+    [
+     "Fast breathing at the surface",
+     "Low oxygen"
+    ],
+    [
+     "One gill not moving, or gills held open",
+     "Gill parasites or damage"
+    ],
+    [
+     "Fast breathing with red gills",
+     "Ammonia or nitrite burn"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Checks"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish at rest** for 10 minutes with no one near the tank.",
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Check the temperature** is **80–86 °F**, not higher.",
+    "**Check surface movement** and filter flow.",
+    "**Look at the gills:** pale, red or swollen gills suggest damage or parasites."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes in flowerhorns"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia after overfeeding:** flowerhorns beg constantly, and leftovers rot quickly at 84 °F.",
+    "**Filter cleaned too thoroughly:** losing the bacteria lets ammonia rise.",
+    "**Warm water:** at the top of the range, oxygen is lower.",
+    "**Gill flukes:** often brought in by feeder fish.",
+    "**Hexamita or other internal illness:** fast breathing with poor appetite and white droppings."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "p",
+   "text": "Fix the water first: large, temperature-matched water changes until ammonia and nitrite read zero, and an air stone for extra oxygen. If breathing stays fast once the water is clean, treat the most likely cause you find, such as praziquantel for gill flukes or metronidazole for Hexamita, in a hospital tank if possible."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping breathing steady"
+  },
+  {
+   "type": "p",
+   "text": "Feed once or twice a day only what the fish clears in a couple of minutes, clean only part of the filter media at a time in tank water, and keep an air stone running through summer. Those three habits prevent most episodes of fast breathing in flowerhorn tanks."
+  },
+  {
+   "type": "h2",
+   "text": "Rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it normal for a flowerhorn to breathe fast?",
+     "a": "When excited, yes. At rest, it is a warning."
+    },
+    {
+     "q": "What causes fast breathing in flowerhorns?",
+     "a": "Ammonia, low oxygen, warm water or gill parasites."
+    },
+    {
+     "q": "How do I know if my flowerhorn has gill flukes?",
+     "a": "Fast breathing, gills held open and flashing."
+    },
+    {
+     "q": "Should I add an air stone?",
+     "a": "Yes, while you find the cause."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

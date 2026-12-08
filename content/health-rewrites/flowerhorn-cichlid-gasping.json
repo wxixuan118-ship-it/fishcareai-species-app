@@ -1,0 +1,129 @@
+{
+ "slug": "flowerhorn-cichlid-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Gasping at the Surface: Oxygen, Ammonia or Gills",
+ "meta_description": "A flowerhorn gulping air at the surface is short of oxygen. Warm water, weak surface movement, ammonia and gill parasites are the usual causes. Act fast.",
+ "intro": "A flowerhorn that hangs at the top of the tank with its mouth at the surface, gulping, is in trouble. Flowerhorns are large, warm-water fish, and warm water holds less oxygen than cool water. A single adult of around 14 inches uses a lot of it, especially after a big meal. When oxygen runs short, or the gills cannot take it in, the fish heads for the surface.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Gasping in the morning, better later",
+     "Oxygen low overnight"
+    ],
+    [
+     "After the filter stopped or was cleaned",
+     "Low flow, ammonia spike"
+    ],
+    [
+     "After a heat wave or heater stuck on",
+     "Water too warm, oxygen low"
+    ],
+    [
+     "After overfeeding",
+     "Ammonia and oxygen use from decay"
+    ],
+    [
+     "Gasping with flashing, gills held open",
+     "Gill flukes or other parasites"
+    ],
+    [
+     "Only after medicine was added",
+     "Medicine lowering oxygen"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emergency steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Increase surface movement now:** add an air stone or point the filter outlet at the surface.",
+    "**Test ammonia and nitrite.** If either is above zero, change 50% of the water, matched for temperature.",
+    "**Check the temperature.** Above about **88 °F (31 °C)**, cool it slowly.",
+    "**Check the filter is running** at full flow.",
+    "**Stop feeding** for a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Filtration and flow"
+  },
+  {
+   "type": "p",
+   "text": "The website's flowerhorn pages recommend filtration that turns the tank over **3–5 times an hour**. For a 75 gallon tank that means 225–375 gallons per hour of real flow, usually from a large canister or sump. Flow falls as filters clog, so clean them regularly in tank water. An air stone adds a safety margin, especially in summer and during treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "If oxygen and water are fine but the fish still gasps, with gills held wide or one gill not moving, gill flukes are likely, especially after new fish or feeders arrived. They are invisible to the eye. Praziquantel is the usual treatment, following the label, with extra aeration."
+  },
+  {
+   "type": "h2",
+   "text": "Gasping flowerhorn FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flowerhorn gasping at the surface?",
+     "a": "Low oxygen, ammonia or gill parasites."
+    },
+    {
+     "q": "Do flowerhorns need an air stone?",
+     "a": "Not always, but it is a good safety margin."
+    },
+    {
+     "q": "How much filtration does a flowerhorn need?",
+     "a": "About 3–5 times the tank volume per hour."
+    },
+    {
+     "q": "Can medicine make my flowerhorn gasp?",
+     "a": "Some lower oxygen; add aeration while treating."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Canister filter guide",
+     "url": "/guides/canister-filter/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

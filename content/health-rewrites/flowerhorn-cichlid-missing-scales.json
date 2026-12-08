@@ -1,0 +1,129 @@
+{
+ "slug": "flowerhorn-cichlid-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Missing Scales: Injury, Fights and Regrowth",
+ "meta_description": "Flowerhorns lose scales to decor, jumping, nets, fights and ramming the glass. Missing scales regrow in weeks if the wound stays clean.",
+ "intro": "Flowerhorns are powerful and enthusiastic. They dig, push rocks around, ram the glass and sometimes jump. Missing scales are a common result, and on a pearl strain or a fish with a strong flower line, the gap can be very visible. Scales do grow back, but the wound underneath needs clean water to stay free of infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where missing scales come from"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Scales gone on the front of the body or head",
+     "Ramming the glass or its reflection"
+    ],
+    [
+     "Scrapes on one side",
+     "Rocks, wood or the heater"
+    ],
+    [
+     "Several scales gone after a night",
+     "A jump attempt or a fright"
+    ],
+    [
+     "Patches on a female after pairing",
+     "Attacks by the male"
+    ],
+    [
+     "Scales lifting all over",
+     "[Dropsy](/fish-health/flowerhorn-cichlid-bloated), not injury"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Care for the wound"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove the cause:** smooth decor, add backgrounds, secure the lid, separate fish.",
+    "**Keep the water very clean** for the next two weeks, nitrate under **20 ppm**.",
+    "**Watch for fungus:** white, cottony growth on the wound.",
+    "**Add salt** at **1–2 g/L** in a hospital tank if the wound is large or looks inflamed.",
+    "**Do not handle the fish** more than you must."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Lost scales usually regrow in two to four weeks. The new scales can look different: paler, without the pearl sheen, or breaking a flower line. On many fish the pattern fills in over the following months, but some changes stay. That is cosmetic."
+  },
+  {
+   "type": "h2",
+   "text": "Decor for flowerhorns"
+  },
+  {
+   "type": "p",
+   "text": "Flowerhorns move things, so decor needs to be heavy, smooth and fixed. Many owners keep a few large river stones, a heater behind a guard and a sand or fine gravel bed. Anything with sharp edges or that can topple will eventually hurt the fish or crack the glass. Silicone large rocks in place or set them on the tank floor before adding sand."
+  },
+  {
+   "type": "h2",
+   "text": "Netting a big fish"
+  },
+  {
+   "type": "p",
+   "text": "A large flowerhorn can lose scales thrashing in a net. Guide it into a clean plastic container or a large, soft net, keep it low over the water, and move it quickly. Lowering the water level first makes it easier."
+  },
+  {
+   "type": "h2",
+   "text": "Missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my flowerhorn's scales grow back?",
+     "a": "Yes, usually in two to four weeks."
+    },
+    {
+     "q": "Why does my flowerhorn have missing scales on its head?",
+     "a": "Often from ramming the glass or its reflection."
+    },
+    {
+     "q": "Do flowerhorn pearl scales come back?",
+     "a": "Sometimes, but new scales can look different."
+    },
+    {
+     "q": "What decor is safe for flowerhorns?",
+     "a": "Large, smooth, fixed stones and a guarded heater."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "slug": "flowerhorn-cichlid-mucus-coating",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Mucus Coating: Cloudy Skin, Parasites or pH?",
+ "meta_description": "A grey film or excess slime on a flowerhorn means irritated skin: poor water, a pH swing or skin parasites. What to test and how to treat.",
+ "intro": "A healthy flowerhorn has glossy skin and bright colour. When the skin looks dull, greyish or covered in a fine film, and colour seems muted underneath, the fish is producing extra mucus. That is its defence against something irritating the skin, and the cause is almost always in the water or on the skin itself.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Film after a water problem or neglected tank",
+     "Ammonia or high nitrate"
+    ],
+    [
+     "After adding tap water with a different pH",
+     "pH swing"
+    ],
+    [
+     "Patchy film with flashing and fast breathing",
+     "Skin parasites such as costia or chilodonella"
+    ],
+    [
+     "After a medicine overdose",
+     "Chemical irritation"
+    ],
+    [
+     "With white, stringy faeces",
+     "Hexamita, often with general stress"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Flowerhorns do best at **pH 7–8**, GH 6–20 and nitrate under **20 ppm**. They tolerate a wide range, but not sudden swings. A large water change with water of a very different pH or temperature can bring on a mucus coat within hours. Match the new water to the tank as closely as you can."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate and pH,** and fix anything off.",
+    "**Change 30% of the water,** matched for temperature and pH.",
+    "**Add salt** at **1–2 g/L**, raised over two days, in a hospital tank. Salt helps the slime coat and works against many skin parasites.",
+    "**If flashing and fast breathing continue,** use a broad-spectrum parasite treatment following the label.",
+    "**Keep the lights low** while the skin recovers."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hospital tank for a big cichlid"
+  },
+  {
+   "type": "p",
+   "text": "Treating a 14 inch fish in its main tank means dosing a lot of water and risking the filter bacteria. A 35 gallon hospital tank at about **83 °F**, the setup the website's flowerhorn pages suggest for quarantine, is easier to dose correctly and easier to keep clean during treatment."
+  },
+  {
+   "type": "h2",
+   "text": "When it clears"
+  },
+  {
+   "type": "p",
+   "text": "A mucus coat caused by water usually clears within a few days of fixing the problem. One caused by parasites clears after treatment. If the film keeps returning, look at the maintenance routine: big cichlids need large, regular water changes."
+  },
+  {
+   "type": "h2",
+   "text": "Mucus coating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my flowerhorn look cloudy or slimy?",
+     "a": "Excess mucus from poor water, a pH swing or skin parasites."
+    },
+    {
+     "q": "What pH do flowerhorns need?",
+     "a": "About 7–8, kept steady."
+    },
+    {
+     "q": "Does salt help a flowerhorn's slime coat?",
+     "a": "Yes, 1–2 g/L in a hospital tank."
+    },
+    {
+     "q": "Can a water change cause a slime coat?",
+     "a": "Yes, if the new water differs a lot in pH or temperature."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

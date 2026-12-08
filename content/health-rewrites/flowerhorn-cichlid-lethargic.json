@@ -1,0 +1,129 @@
+{
+ "slug": "flowerhorn-cichlid-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Flowerhorn: Sulking, Cold Water or Illness?",
+ "meta_description": "A flowerhorn that stops patrolling and greeting you is stressed or unwell. Cold water, high nitrate, Hexamita and hole in the head are the usual causes.",
+ "intro": "An active flowerhorn is never still for long. It patrols, digs, rearranges its tank and meets you at the glass. When one sits in a corner, ignores you and barely moves, something has changed. Sometimes it is a temporary sulk; often it is the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "After a move, a big water change or a rearrangement",
+     "Sulking"
+    ],
+    [
+     "Heater set low or failed",
+     "Cold water"
+    ],
+    [
+     "Dull colour, pits on the head, nitrate high",
+     "Hole in the head"
+    ],
+    [
+     "White, stringy droppings, darker colour",
+     "Hexamita"
+    ],
+    [
+     "Fast breathing, sitting low",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "After spawning or a fight",
+     "Exhaustion or injury"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Kok and condition"
+  },
+  {
+   "type": "p",
+   "text": "Many owners watch the kok, the hump on a male flowerhorn's head, as a sign of condition. It often shrinks when the fish is stressed, ill or after spawning, and grows back as it recovers. A shrinking kok together with lethargy is a reason to test the water rather than a problem in itself. Pits or sores on the kok point to hole in the head."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature:** flowerhorns need **80–86 °F (27–30 °C)**.",
+    "**Test ammonia, nitrite and nitrate.** Nitrate should be under **20 ppm**.",
+    "**Change 30–50% of the water** if anything is off, and remove activated carbon if the head shows pits.",
+    "**Check the droppings** for white, stringy strands.",
+    "**Feed lightly** with a quality cichlid pellet and some frozen krill or shrimp."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Enrichment"
+  },
+  {
+   "type": "p",
+   "text": "Flowerhorns are intelligent and need something to do. A few large, smooth rocks they can move, a varied diet and daily interaction with their owner keep them active. A fish in a bare tank with nothing changing can become dull, but that is rarely the whole story; rule out water and illness first."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic flowerhorn FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flowerhorn not active?",
+     "a": "Often stress, cold water, high nitrate or illness such as Hexamita."
+    },
+    {
+     "q": "Why is my flowerhorn's kok shrinking?",
+     "a": "Stress, illness or recent spawning. It usually grows back when the fish recovers."
+    },
+    {
+     "q": "Do flowerhorns get bored?",
+     "a": "They are intelligent and benefit from interaction and things to move."
+    },
+    {
+     "q": "What temperature should a flowerhorn tank be?",
+     "a": "About 80–86 °F."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Hole in the head disease (oscar guide, same cause in flowerhorns)",
+     "url": "/guides/oscar-fish-care/hole-in-the-head/"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

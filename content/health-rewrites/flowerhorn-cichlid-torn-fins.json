@@ -1,0 +1,125 @@
+{
+ "slug": "flowerhorn-cichlid-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Torn Fins: Mate Attacks, Decor and Glass Ramming",
+ "meta_description": "Torn fins on a flowerhorn usually come from a breeding attempt, a tank mate or ramming the glass. How to stop the damage and help the fins heal.",
+ "intro": "Flowerhorns are kept alone for good reason. Torn fins most often appear after an owner adds a tank mate or tries to pair a male with a female. A male flowerhorn that is not ready, or a female that is not, can do serious damage in hours. Decor and reflection fighting cause the rest.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "After adding a mate or tank mate",
+     "Separate them now"
+    ],
+    [
+     "Splits near rocks or the heater",
+     "Smooth decor, heater guard"
+    ],
+    [
+     "Ragged fins, worse at night",
+     "Reflection fighting; add backgrounds"
+    ],
+    [
+     "After a jump or netting",
+     "Secure lid, use a soft net or container"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Breeding attempts"
+  },
+  {
+   "type": "p",
+   "text": "Flowerhorns can be bred, but pairing is risky. Breeders often keep the pair on either side of a clear divider until the female is clearly ready and cleaning a flat stone, then remove the divider and watch closely. Even then, the male may turn on her. If you see torn fins and missing scales on a female, put the divider back."
+  },
+  {
+   "type": "h2",
+   "text": "Helping torn fins heal"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove the cause:** separate fish, smooth decor, add backgrounds.",
+    "**Keep the water very clean,** with nitrate under **20 ppm**.",
+    "**Keep the temperature at 82–84 °F (28–29 °C)** to support healing.",
+    "**Add salt** at **1–2 g/L** in a hospital tank if the damage is extensive.",
+    "**Watch the edges:** clean tears heal; white, ragged edges that spread point to [fin rot](/fish-health/flowerhorn-cichlid-fin-rot)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "The website's flowerhorn care page recommends one fish per tank. Some owners keep large, robust fish alongside in very big tanks, but most flowerhorns become more aggressive with age and many end up alone anyway. If you want a community tank, a flowerhorn is not the right fish."
+  },
+  {
+   "type": "h2",
+   "text": "How long fins take to regrow"
+  },
+  {
+   "type": "p",
+   "text": "Small tears heal in a week or two; larger losses take several weeks. Regrown fin is often a slightly different colour or shape at first. As long as the edges look clean and the fish is eating and active, healing is going normally."
+  },
+  {
+   "type": "h2",
+   "text": "Torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my flowerhorn's fins torn?",
+     "a": "Usually a mate or tank mate, decor, or reflection fighting."
+    },
+    {
+     "q": "Can flowerhorns live with other fish?",
+     "a": "Generally no. One per tank is the safest rule."
+    },
+    {
+     "q": "Will torn fins grow back?",
+     "a": "Yes, usually within a few weeks in clean water."
+    },
+    {
+     "q": "Why did my male flowerhorn attack the female?",
+     "a": "She was not ready, or he was not. Use a divider."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "slug": "flowerhorn-cichlid-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Fuzzy Growth: Fungus, Columnaris or Mouth Rot?",
+ "meta_description": "Cotton-like growth on a flowerhorn is usually fungus on a wound, often on the lips after glass ramming. Columnaris looks similar but spreads faster.",
+ "intro": "White or grey cotton-like growth on a flowerhorn almost always starts on damaged skin. Because flowerhorns ram glass, dig and rearrange rocks, the lips and the front of the head are common places to find it. Fungus grows slowly on a wound; columnaris, a bacterial infection, spreads faster and needs different treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fungus or columnaris?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Fungus",
+    "Columnaris"
+   ],
+   "rows": [
+    [
+     "Look",
+     "Fluffy, cotton-like tufts",
+     "Flat white or grey patches, sometimes saddle-shaped"
+    ],
+    [
+     "Speed",
+     "Slow, over days",
+     "Fast, can spread in a day"
+    ],
+    [
+     "Where",
+     "On wounds",
+     "Mouth, gills, back, fins"
+    ],
+    [
+     "Treatment",
+     "Antifungal, salt",
+     "Antibacterial, salt; lower temperature slightly"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mouth fungus"
+  },
+  {
+   "type": "p",
+   "text": "Lips scraped from ramming the glass or chewing on rocks are a common starting point. Many owners call any white growth on the lips \"mouth fungus\", but it is often columnaris. If the lips look eaten away, or the fish stops eating, treat it as bacterial."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the fish to a hospital tank** with a cycled sponge filter.",
+    "**Add salt** at **1–2 g/L**, raised over two days.",
+    "**For fluffy fungus,** use an antifungal medicine following the label.",
+    "**For flat, fast-spreading patches,** use an antibacterial instead, and keep the temperature near the low end, about **80 °F (27 °C)**, since warmth speeds columnaris.",
+    "**Keep the water very clean** and remove the cause of the wound."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Columnaris can kill within days. If patches spread overnight or the gills are affected, start antibacterial treatment straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Smooth, fixed decor and a heater guard.",
+    "Backgrounds or a room light to cut reflection ramming.",
+    "Nitrate under **20 ppm** with weekly water changes.",
+    "No feeder fish, which can carry columnaris.",
+    "Quarantine new fish for four weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "After treatment"
+  },
+  {
+   "type": "p",
+   "text": "Damaged lips and skin usually heal within two to three weeks once the infection is stopped. Lips that were badly eaten away may stay slightly misshapen, which does not stop a flowerhorn eating normally. Keep the hospital tank running until the fish has eaten well for several days, then return it to a main tank you have just cleaned and tested."
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white fuzz on my flowerhorn's mouth?",
+     "a": "Fungus or columnaris, usually after an injury."
+    },
+    {
+     "q": "How do I treat fungus on a flowerhorn?",
+     "a": "Hospital tank, salt and an antifungal medicine."
+    },
+    {
+     "q": "Is columnaris dangerous for flowerhorns?",
+     "a": "Yes. It spreads fast; treat with an antibacterial."
+    },
+    {
+     "q": "Why does my flowerhorn keep getting mouth injuries?",
+     "a": "Often ramming the glass at its reflection."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "slug": "flowerhorn-cichlid-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Red Streaks: Ammonia Burns or Bacterial Infection",
+ "meta_description": "Red streaks in a flowerhorn's fins or body point to ammonia, nitrite or a bacterial infection. Test the water first, then treat in a hospital tank.",
+ "intro": "Red lines in the fins, red blotches on the body or redness around the gills mean blood vessels are inflamed. On a fish already coloured red and orange, it can be easy to miss, so look at the clear parts of the fins and the belly. In a flowerhorn, the usual causes are water quality and bacterial infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Red fins after a filter problem or overfeeding",
+     "Ammonia or nitrite"
+    ],
+    [
+     "Red patches with lethargy and loss of appetite",
+     "Bacterial septicaemia"
+    ],
+    [
+     "Red around a wound",
+     "Local infection"
+    ],
+    [
+     "Red sores that do not heal over weeks",
+     "Possible fish TB"
+    ],
+    [
+     "Red with ragged fin edges",
+     "[Fin rot](/fish-health/flowerhorn-cichlid-fin-rot)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water first"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite burn the fine blood vessels in the fins and gills. In a big flowerhorn tank this often follows overfeeding, a dead feeder hidden behind rocks, or a filter cleaned too thoroughly. Test straight away. If ammonia or nitrite reads above zero, change 50% of the water, matched for temperature, and repeat daily until both read zero."
+  },
+  {
+   "type": "h2",
+   "text": "Bacterial infection"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the fish to a hospital tank** with clean water at **82–84 °F**.",
+    "**Add salt** at **1–2 g/L**, raised over two days.",
+    "**Use a broad-spectrum antibacterial** following the label.",
+    "**Keep the water very clean** during treatment.",
+    "**Watch appetite:** a flowerhorn that starts eating again is usually on the mend."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If red sores keep coming back despite good water and treatment, ask an aquatic vet about fish TB. Wear gloves when working in the tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Feed only what the fish eats in a couple of minutes.",
+    "No feeder fish.",
+    "Clean the filter in tank water, never all of it at once.",
+    "Test the water weekly.",
+    "Remove uneaten food and anything dead from behind rocks straight away."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A flowerhorn kept in a large, well-filtered tank with weekly water changes rarely shows red streaks at all, so a first episode is a good moment to review the maintenance routine."
+  },
+  {
+   "type": "h2",
+   "text": "Red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What causes red streaks in a flowerhorn's fins?",
+     "a": "Usually ammonia, nitrite or a bacterial infection."
+    },
+    {
+     "q": "How do I treat red streaks?",
+     "a": "Fix the water, then use a hospital tank, salt and an antibacterial if needed."
+    },
+    {
+     "q": "Can overfeeding cause red streaks?",
+     "a": "Yes, by raising ammonia."
+    },
+    {
+     "q": "Is a red flowerhorn just its colour?",
+     "a": "Body colour is normal; streaks in clear fin areas are not."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

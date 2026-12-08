@@ -1,0 +1,134 @@
+{
+ "slug": "flowerhorn-cichlid-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Clamped Fins: A Sign of Stress, Cold or Parasites",
+ "meta_description": "A flowerhorn holding its fins tight against the body is stressed or unwell. Cold water, ammonia, parasites and fights are the usual causes. What to check.",
+ "intro": "Flowerhorns show their mood with their fins. An excited or territorial fish flares every fin wide; a relaxed one holds them open and moving. A flowerhorn that keeps its dorsal and tail fins folded flat, often while hanging still near the bottom or in a corner, is telling you it feels unwell. Clamped fins are a symptom, not a disease.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fish still and dark, heater off or set low",
+     "Cold water"
+    ],
+    [
+     "Fast breathing, after overfeeding or filter cleaning",
+     "Ammonia or nitrite"
+    ],
+    [
+     "Flashing, white spots or fast gills",
+     "Skin or gill parasites"
+    ],
+    [
+     "White, stringy droppings",
+     "Hexamita"
+    ],
+    [
+     "After pairing or a new tank mate",
+     "Beaten in a fight"
+    ],
+    [
+     "Right after a move",
+     "Transport stress"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "Flowerhorns need **80–86 °F (27–30 °C)**. A heater that is too small for a large tank, or one that has quietly failed, is a common cause in winter. For a 75 gallon tank, many keepers use two smaller heaters at either end rather than one large one, so a single failure does not chill the tank."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the thermometer** and the heater.",
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Change 30–50% of the water** if anything reads high.",
+    "**Look closely** for white spots, flashing and white droppings.",
+    "**Separate the fish** if it has been fighting.",
+    "**Keep the lights low** and give it a day or two to see if the fins open again."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When to treat"
+  },
+  {
+   "type": "p",
+   "text": "Clamped fins with nothing else wrong often clear once the water is right. If they stay clamped after the water is fixed, or you see flashing, spots or fast breathing, treat the cause you find: heat and salt for ich, a parasite treatment for flukes, metronidazole for Hexamita."
+  },
+  {
+   "type": "p",
+   "text": "Keep a note of what changed in the days before the fins clamped: a new heater, a different food, a water change with untreated tap water, a new ornament. With a fish kept alone, the trigger is usually something in its surroundings rather than another fish."
+  },
+  {
+   "type": "h2",
+   "text": "Clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flowerhorn clamping its fins?",
+     "a": "Usually cold, poor water, parasites or stress."
+    },
+    {
+     "q": "What temperature does a flowerhorn need?",
+     "a": "About 80–86 °F."
+    },
+    {
+     "q": "Do clamped fins mean my flowerhorn is dying?",
+     "a": "Not on its own. Find and fix the cause."
+    },
+    {
+     "q": "How long until a flowerhorn's fins open again?",
+     "a": "Often a day or two after the problem is fixed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

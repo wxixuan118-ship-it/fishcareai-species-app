@@ -1,0 +1,128 @@
+{
+ "slug": "flowerhorn-cichlid-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Hiding: Unusual for a Bold Fish, What It Means",
+ "meta_description": "A flowerhorn that hides is stressed or unwell. New tanks, rearranged decor, poor water, illness and sometimes a too-bright tank are the usual causes.",
+ "intro": "Flowerhorns are among the boldest fish in the hobby. A healthy one patrols the front of the tank, follows its owner and inspects anything that moves. So a flowerhorn that wedges itself behind the filter or into a corner and stays there is telling you something more clearly than most fish would.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why a flowerhorn hides"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**A new tank or a move:** most settle within a few days.",
+    "**Decor rearranged or added:** the fish treats it as a new territory to check.",
+    "**Poor water:** ammonia, nitrite or nitrate above about **20 ppm**.",
+    "**Cold:** below about **80 °F (27 °C)** big cichlids slow down and sulk.",
+    "**Illness:** hiding often comes before visible signs such as head pits or white droppings.",
+    "**A female after spawning,** or a fish beaten by a mate in a breeding attempt."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Signs that it is more than a sulk"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Think about"
+   ],
+   "rows": [
+    [
+     "Pits on the head or kok",
+     "Hole in the head"
+    ],
+    [
+     "White, stringy droppings",
+     "Hexamita"
+    ],
+    [
+     "Fast breathing",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "White spots, flashing",
+     "[Ich](/fish-health/flowerhorn-cichlid-white-spots)"
+    ],
+    [
+     "Torn fins, missing scales",
+     "A fight, or injury on decor"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate and pH,** and check the thermometer.",
+    "**Change 30–50% of the water** if nitrate is high, matched for temperature.",
+    "**Give it a day or two** after any move or rearrangement.",
+    "**Turn the lights down** and keep the room calm.",
+    "**Look closely** at the head, fins and droppings."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Too much decor, or too little?"
+  },
+  {
+   "type": "p",
+   "text": "Flowerhorns like a fairly open tank they can patrol, with a few large, smooth rocks or pieces of wood fixed in place. Many owners keep almost no decor at all. A tank crowded with ornaments gives the fish places to hide and things to rearrange; a completely bare tank under bright lights can make some fish nervous. A middle ground and a dark background usually work best."
+  },
+  {
+   "type": "h2",
+   "text": "Flowerhorn hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flowerhorn hiding?",
+     "a": "Most often stress from a move or rearranged tank, poor water or illness."
+    },
+    {
+     "q": "Is it normal for a flowerhorn to hide?",
+     "a": "Not for long. They are bold fish; hiding for days is a warning."
+    },
+    {
+     "q": "Do flowerhorns get depressed?",
+     "a": "They sulk after changes, but long-term hiding has a cause worth finding."
+    },
+    {
+     "q": "Should I rearrange my flowerhorn's tank?",
+     "a": "Only when needed. Changes can make them sulk for days."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "slug": "flowerhorn-cichlid-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn White Spots: Ich or Pearl Scales? How to Tell",
+ "meta_description": "Zhen Zhu and other pearl flowerhorns have shiny white dots by design. Ich spots are dull, raised and spread fast. How to tell, and how to treat ich safely.",
+ "intro": "Many flowerhorn strains, Zhen Zhu above all, are covered in shiny pearl dots that owners pay extra for. So white spots on a flowerhorn are not automatically ich. The difference is in how they look and how they behave: pearl markings are glossy, evenly spread and stable; ich grains are dull, raised, and multiply over a few days.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Pearl scales or ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "Pearl markings",
+    "Ich"
+   ],
+   "rows": [
+    [
+     "Look",
+     "Shiny, reflective, often blue or white",
+     "Dull white, like salt grains"
+    ],
+    [
+     "Where",
+     "Evenly over body and fins",
+     "Scattered, often fins and gills first"
+    ],
+    [
+     "Change",
+     "Stable for weeks or months",
+     "More each day"
+    ],
+    [
+     "Behaviour",
+     "Normal",
+     "Flashing, clamped fins, fast breathing"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why flowerhorns get ich"
+  },
+  {
+   "type": "p",
+   "text": "Ich usually arrives with new fish, plants or feeders, or breaks out after a temperature drop. Flowerhorns kept alone still catch it from feeder fish, which is one more reason the website's flowerhorn pages advise against feeders. A heater that fails overnight in winter is another common trigger."
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Raise the temperature slowly,** about **1 °F a day**, to around **86 °F (30 °C)**, with extra aeration.",
+    "**Add aquarium salt** at **1–2 g/L**, raised over two days, ideally in a hospital tank.",
+    "**Or use an ich medicine** at the full label dose. Flowerhorns tolerate copper at standard doses, but use it in a hospital tank only.",
+    "**Keep treating for several days after the last spot falls off,** usually 10–14 days in total.",
+    "**Vacuum the gravel** during treatment to remove parasites in their free-living stage."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Before treating, look at your fish under room light and tank light. Pearl dots catch the light and sparkle; ich spots look flat and chalky."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Other white marks"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**White, cottony tufts:** [fungus](/fish-health/flowerhorn-cichlid-fuzzy-growth).",
+    "**White pits on the head:** hole in the head.",
+    "**White cauliflower lumps:** lymphocystis.",
+    "**White fin edges:** [fin rot](/fish-health/flowerhorn-cichlid-fin-rot)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are white spots on my flowerhorn ich?",
+     "a": "Not always. Pearl strains have shiny white dots by design."
+    },
+    {
+     "q": "What temperature kills ich in a flowerhorn tank?",
+     "a": "About 86 °F, raised slowly, with salt or medicine."
+    },
+    {
+     "q": "Can I use copper on a flowerhorn?",
+     "a": "At a standard dose, in a hospital tank only."
+    },
+    {
+     "q": "How did my flowerhorn get ich if it lives alone?",
+     "a": "Often from feeder fish, plants or a temperature drop."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

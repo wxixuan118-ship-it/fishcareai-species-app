@@ -1,0 +1,132 @@
+{
+ "slug": "flowerhorn-cichlid-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn With a Sunken Belly: Hexamita, Worms or Feeders",
+ "meta_description": "A flowerhorn losing weight with a hollow belly usually has Hexamita or worms, often brought in by feeder fish. How to treat and feed it back up.",
+ "intro": "A healthy flowerhorn is thick-bodied with a full, rounded belly. When the belly line flattens and curves inwards, and the head starts to look too big for the body, the fish is losing condition. Because flowerhorns are usually kept alone and fed generously, the cause is rarely hunger. It is usually something stopping the fish using its food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why flowerhorns waste"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "White, stringy droppings, darker colour, poor appetite",
+     "Hexamita"
+    ],
+    [
+     "Eats but thin, worms in droppings or red threads at the vent",
+     "Intestinal worms"
+    ],
+    [
+     "Wasting after feeder fish were added to the diet",
+     "Parasites or bacteria from feeders"
+    ],
+    [
+     "Pits on the head as well",
+     "Hexamita with hole in the head"
+    ],
+    [
+     "Slow decline over months with sores",
+     "Fish TB"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeder fish"
+  },
+  {
+   "type": "p",
+   "text": "The website's flowerhorn page calls feeding live feeder fish a common keeping mistake. Feeders are often kept in crowded tanks and carry parasites, worms and bacteria straight into the flowerhorn. They add nothing that a quality cichlid pellet does not already provide. If your flowerhorn has been fed feeders and is now thin, treat for internal parasites."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fix the water:** nitrate under **20 ppm**, temperature **80–86 °F**.",
+    "**Treat Hexamita with metronidazole,** ideally in food while the fish still eats, or in a hospital tank by the label.",
+    "**Treat worms** with praziquantel for flatworms and tapeworms, or levamisole or flubendazole for roundworms.",
+    "**Feed a varied, quality diet:** cichlid pellets, frozen krill and shrimp.",
+    "**Check the belly line** weekly; it should fill out over a few weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If a flowerhorn keeps wasting after parasite treatment, fish TB is possible. Wear gloves when working in the tank and ask an aquatic vet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine"
+  },
+  {
+   "type": "p",
+   "text": "A 35 gallon quarantine tank with a cycled sponge filter at about **83 °F**, four weeks of watching, and daily checks of the droppings catch most gut parasites before a new fish joins your main tank."
+  },
+  {
+   "type": "h2",
+   "text": "Sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flowerhorn getting thin?",
+     "a": "Usually Hexamita or worms, often from feeder fish."
+    },
+    {
+     "q": "Should I feed my flowerhorn feeder fish?",
+     "a": "No. They bring in parasites and bacteria."
+    },
+    {
+     "q": "How do I treat Hexamita in a flowerhorn?",
+     "a": "Metronidazole, ideally mixed into food."
+    },
+    {
+     "q": "How long until a thin flowerhorn recovers?",
+     "a": "A few weeks after treatment, with good food."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Hole in the head disease (oscar guide, same cause in flowerhorns)",
+     "url": "/guides/oscar-fish-care/hole-in-the-head/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

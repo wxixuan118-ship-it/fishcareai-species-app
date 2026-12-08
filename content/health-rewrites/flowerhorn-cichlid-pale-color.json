@@ -1,0 +1,137 @@
+{
+ "slug": "flowerhorn-cichlid-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Flowerhorn: Why Colour Fades and How to Bring It Back",
+ "meta_description": "Flowerhorns go pale from stress, poor water, old age or a change of food. Females and some strains are paler by nature. How to tell and what helps.",
+ "intro": "A flowerhorn in good condition is intensely coloured: reds, oranges, pearl dots and black markings. Colour is also one of the first things to go when something is wrong. A flowerhorn that has turned pale or washed out over days is usually stressed or unwell; one that has faded slowly over months may be ageing or simply showing its adult colours.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes of pale colour"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Pale within hours of a move or fright",
+     "Stress; usually recovers in days"
+    ],
+    [
+     "Pale with high nitrate or ammonia",
+     "Water quality"
+    ],
+    [
+     "Pale with pits on the head",
+     "Hole in the head"
+    ],
+    [
+     "Pale with white, stringy droppings",
+     "Hexamita"
+    ],
+    [
+     "Faded after changing food",
+     "Loss of colour-enhancing food"
+    ],
+    [
+     "Young fish that was very bright when bought",
+     "Colour enhanced for sale"
+    ],
+    [
+     "Slow fading in an old fish",
+     "Age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Colour-enhanced fish"
+  },
+  {
+   "type": "p",
+   "text": "Young flowerhorns are sometimes fed strongly colour-enhancing foods before sale so they look their best in the shop. When they move to an ordinary diet, the colour fades back to the fish's natural level. That is not illness. Quality cichlid pellets with natural carotenoids, plus krill and shrimp, will keep a healthy fish well coloured without pushing it."
+  },
+  {
+   "type": "h2",
+   "text": "Females and strains"
+  },
+  {
+   "type": "p",
+   "text": "Female flowerhorns are usually less colourful than males and carry a smaller kok or none. Strains also differ: Kamfa and Thai Silk lines can change colour a lot as they mature, and some fish go through a dull, patchy stage before their adult colours settle."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Nitrate should be under **20 ppm**, ammonia and nitrite at 0.",
+    "**Check the temperature:** **80–86 °F**.",
+    "**Look for other signs:** head pits, white droppings, fast breathing.",
+    "**Use a dark background** and moderate lighting.",
+    "**Feed a varied, quality diet** and give it a few weeks."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "See also [losing colour](/fish-health/flowerhorn-cichlid-losing-color) for flowerhorns that are fading slowly."
+  },
+  {
+   "type": "h2",
+   "text": "Pale flowerhorn FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flowerhorn losing colour?",
+     "a": "Stress, water quality, illness or a change from colour-enhancing food."
+    },
+    {
+     "q": "Do flowerhorns change colour?",
+     "a": "Yes, often a lot as they mature."
+    },
+    {
+     "q": "Are female flowerhorns less colourful?",
+     "a": "Usually, yes."
+    },
+    {
+     "q": "What food makes a flowerhorn more colourful?",
+     "a": "Quality pellets with natural carotenoids, plus krill and shrimp."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Flowerhorn losing color",
+     "url": "/fish-health/flowerhorn-cichlid-losing-color"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

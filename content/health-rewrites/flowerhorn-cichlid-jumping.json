@@ -1,0 +1,126 @@
+{
+ "slug": "flowerhorn-cichlid-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Jumping Out of the Tank: How to Prevent It",
+ "meta_description": "Flowerhorns can jump or push a lid aside when startled, during water changes or in poor water. How to secure the tank and help a fish found out.",
+ "intro": "A 12 to 16 inch flowerhorn is a strong fish, and it can leave the tank in one movement. Most jumps happen when the fish is startled, when the lid is off for a water change or feeding, or when something about the water makes it want to escape. A heavy, secure lid prevents nearly all of them.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why flowerhorns jump"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Trigger",
+    "Clue"
+   ],
+   "rows": [
+    [
+     "Startled",
+     "Lights on suddenly, a loud noise, a hand in the tank"
+    ],
+    [
+     "Lid open",
+     "During water changes and feeding"
+    ],
+    [
+     "Poor water",
+     "Fast breathing, darting, dull colour"
+    ],
+    [
+     "Chasing food at the surface",
+     "Very eager feeders, especially when hand-fed"
+    ],
+    [
+     "Fights with a mate",
+     "Breeding attempts that go wrong"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If you find a flowerhorn out of the tank"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Put it back straight away,** gently, even if it looks lifeless.",
+    "**Turn the lights off** and keep the room quiet.",
+    "**Check for injuries** over the next days: scrapes, missing scales, damage to the eyes or lips.",
+    "**Watch for fungus** on dried patches and treat in a hospital tank with salt at **1–2 g/L** if it appears."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Securing the tank"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A heavy, tight-fitting lid with no gaps around the filter and heater.",
+    "Clips or weights on lightweight lids; a flowerhorn can push them up.",
+    "Keep the lid on during feeding, opening only a small hatch.",
+    "Lower the water level a little during water changes.",
+    "Turn on a room light before the tank light, so the fish is not startled in the dark."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "A flowerhorn that keeps trying to jump may be living in water that irritates it. Test ammonia, nitrite and nitrate, and check the temperature is **80–86 °F**. In a **75 gallon** tank or larger, with filtration that turns the water over 3–5 times an hour and regular water changes, most flowerhorns stay put."
+  },
+  {
+   "type": "h2",
+   "text": "Jumping flowerhorn FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do flowerhorns jump?",
+     "a": "Yes. They are strong and can jump when startled or during water changes."
+    },
+    {
+     "q": "Does a flowerhorn tank need a lid?",
+     "a": "Yes, a heavy and secure one."
+    },
+    {
+     "q": "Why did my flowerhorn jump out?",
+     "a": "Most often a sudden fright or an open lid."
+    },
+    {
+     "q": "Can a flowerhorn survive jumping out?",
+     "a": "If found quickly. Watch for injuries and fungus afterwards."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

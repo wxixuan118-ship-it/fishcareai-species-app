@@ -1,0 +1,137 @@
+{
+ "slug": "flowerhorn-cichlid-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Fin Rot: Signs, Causes and Hospital Treatment",
+ "meta_description": "Fin rot in flowerhorns follows poor water, injury or a fight with a mate. Spot ragged or white edges early and treat with salt or an antibacterial.",
+ "intro": "Fin rot is a bacterial infection that eats into the fins from the edges. In flowerhorns it usually follows an injury, from decor, a failed breeding pairing or reflection ramming, combined with water that has let nitrate creep up. A big cichlid produces a lot of waste, so a tank that looked fine for a small juvenile can fall behind as the fish grows.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Signs of fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fin edges that look ragged, white or milky.",
+    "Red at the base of the fins or along the rays.",
+    "Fins getting shorter over days.",
+    "In bad cases, rot reaching the body."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A clean split from an injury is not fin rot. It is sharp-edged and heals on its own in good water. Rot spreads and looks frayed and discoloured."
+  },
+  {
+   "type": "h2",
+   "text": "Why flowerhorns get fin rot"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "High nitrate in an undersized tank",
+     "75 gal or more, filtration 3–5× tank volume per hour"
+    ],
+    [
+     "Injury from rocks or a heater",
+     "Smooth decor, heater guard"
+    ],
+    [
+     "Bites from a mate or tank mate",
+     "Separate the fish"
+    ],
+    [
+     "Cold water",
+     "Keep it at 80–86 °F"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Change 30–50% of the water** and keep nitrate under **20 ppm** with regular changes.",
+    "**Move the fish to a hospital tank** if rot is spreading.",
+    "**Add salt** at **1–2 g/L**, raised over two days, for 10–14 days.",
+    "**Use an antibacterial** following the label if rot reaches the body or keeps spreading.",
+    "**Watch for regrowth:** fins usually grow back in a few weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Big fish need big hospital tanks. A 35 gallon tank with a cycled sponge filter, the size the website's flowerhorn pages suggest for quarantine, works for most adults."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Most fin rot in flowerhorns comes back to water and space. A single adult needs at least **75 gallons**, a strong filter, and weekly water changes. Avoid sharp decor, and keep a breeding pair separated by a divider until you are sure the female is ready."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What does fin rot look like in a flowerhorn?",
+     "a": "Ragged, white or red fin edges that get shorter."
+    },
+    {
+     "q": "Will my flowerhorn's fins grow back?",
+     "a": "Usually, in a few weeks, once the rot is stopped."
+    },
+    {
+     "q": "Can I use salt for fin rot in a flowerhorn?",
+     "a": "Yes, 1–2 g/L in a hospital tank for 10–14 days."
+    },
+    {
+     "q": "What causes fin rot in flowerhorns?",
+     "a": "Mostly poor water, injuries and fights."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

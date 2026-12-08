@@ -1,0 +1,133 @@
+{
+ "slug": "flowerhorn-cichlid-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Bulging Eyes: One Eye Injured or Both From Water?",
+ "meta_description": "One swollen eye on a flowerhorn usually means an injury from ramming glass or decor. Both eyes bulging points to water quality or infection. What to do.",
+ "intro": "Pop eye, where one or both eyes swell and push outwards, is common in flowerhorns because of how they behave. A fish that charges its reflection, digs among rocks and thrashes when netted can easily knock an eye. The single most useful clue is whether one eye is affected or both.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye or both?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "One eye",
+    "Both eyes"
+   ],
+   "rows": [
+    [
+     "Usual cause",
+     "Injury",
+     "Water quality or internal infection"
+    ],
+    [
+     "Typical history",
+     "Glass ramming, decor, a jump, netting",
+     "High nitrate, ammonia, a long-neglected tank"
+    ],
+    [
+     "Outlook",
+     "Usually heals in 2–4 weeks",
+     "Depends on catching the cause early"
+    ],
+    [
+     "Treatment",
+     "Clean water, Epsom salt",
+     "Water changes, Epsom salt, antibacterial if no improvement"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why flowerhorns hurt their eyes"
+  },
+  {
+   "type": "p",
+   "text": "Reflection fighting is the classic cause. A flowerhorn that rams one panel every evening can strike the glass hard enough to bruise an eye. Rocks with edges, an unguarded heater and a lid it hits when jumping cause the rest. Look at what the fish does at night with the room dark, and at what it can collide with."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove the cause:** add backgrounds, smooth or remove sharp decor, guard the heater.",
+    "**Change 30–50% of the water** and keep nitrate under **20 ppm**.",
+    "**Add Epsom salt** at about **1 tablespoon per 5 gallons**, dissolved first, in a hospital tank, to help draw out fluid.",
+    "**Keep the lights low** for a few days.",
+    "**If both eyes are swollen or the eye clouds over,** add a broad-spectrum antibacterial following the label."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "An eye that turns white, bleeds or ruptures needs prompt antibacterial treatment. Flowerhorns usually cope well with sight in one eye if the other is lost."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cloudy or swollen?"
+  },
+  {
+   "type": "p",
+   "text": "Bulging and clouding often come together after an injury. If the main problem is a white, milky film over the eye rather than swelling, see [cloudy eyes](/fish-health/flowerhorn-cichlid-cloudy-eyes)."
+  },
+  {
+   "type": "h2",
+   "text": "Bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is one of my flowerhorn's eyes swollen?",
+     "a": "Usually an injury, often from ramming the glass or decor."
+    },
+    {
+     "q": "Will pop eye in a flowerhorn go away?",
+     "a": "Injury-related pop eye usually heals in two to four weeks."
+    },
+    {
+     "q": "How much Epsom salt for pop eye?",
+     "a": "About 1 tablespoon per 5 gallons, dissolved first."
+    },
+    {
+     "q": "Can a flowerhorn live with one eye?",
+     "a": "Yes. Most adapt well."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Flowerhorn cloudy eyes",
+     "url": "/fish-health/flowerhorn-cichlid-cloudy-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

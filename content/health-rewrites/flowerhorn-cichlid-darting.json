@@ -1,0 +1,121 @@
+{
+ "slug": "flowerhorn-cichlid-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Darting and Ramming Glass: Reflection or Itch?",
+ "meta_description": "A flowerhorn that darts and rams the glass is often fighting its own reflection. Darting with flashing or gasping points to parasites or water problems.",
+ "intro": "Flowerhorns attack anything they see as a rival, and the most common rival is their own reflection. A flowerhorn that charges the glass, flares and darts back and forth, especially in the evening when the room is dark and the tank light is on, is usually fighting itself. That is normal for the species, but it can cause injuries.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What sets off darting"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Flaring and ramming one side of the tank, worse at night",
+     "Its own reflection"
+    ],
+    [
+     "Darting, then rubbing on rocks or gravel",
+     "Skin parasites such as ich or flukes"
+    ],
+    [
+     "Sudden dashes after a water change",
+     "Temperature or chemistry shock"
+    ],
+    [
+     "Darting with gasping",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "Charging at people or hands",
+     "Normal territorial behaviour"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Reflection fighting"
+  },
+  {
+   "type": "p",
+   "text": "Reflections are worst when the room is darker than the tank. Turning on a room light, adding a background to the sides and back, or covering one side often stops it. Some owners use a mirror for a few minutes a day as enrichment, but constant reflection fighting can lead to [bulging eyes](/fish-health/flowerhorn-cichlid-bulging-eyes), split lips and [missing scales](/fish-health/flowerhorn-cichlid-missing-scales)."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites and water"
+  },
+  {
+   "type": "p",
+   "text": "Darting that comes with flashing, clamped fins or fast breathing points to the skin or gills. Test ammonia, nitrite and nitrate, then look closely for white spots. Gill flukes are invisible to the eye and are treated with praziquantel following the label. Flowerhorns tolerate standard doses of most common medicines, but treat in a hospital tank where you can, so the main filter is not harmed."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch when it happens.** Darting only at night at one panel is reflection.",
+    "**Add a background** or turn on a room light in the evening.",
+    "**Test the water** if darting happens at other times.",
+    "**Look for flashing** and white spots.",
+    "**Check for injuries** on the lips, eyes and scales."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Darting flowerhorn FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flowerhorn attacking the glass?",
+     "a": "Usually it sees its own reflection as a rival."
+    },
+    {
+     "q": "Can reflection fighting hurt a flowerhorn?",
+     "a": "Yes. It can injure its lips, eyes and scales."
+    },
+    {
+     "q": "Is darting a sign of parasites?",
+     "a": "It can be, especially with flashing or fast breathing."
+    },
+    {
+     "q": "How do I stop reflection fighting?",
+     "a": "Add backgrounds, keep a room light on and reduce glare."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -44,6 +44,7 @@ database row (body, intro, title, description, updated date).
 | 10 | 23 | common pleco: every live template symptom (hiding, losing color, not eating and torn fins are nginx static) |
 | 11 | 28 | discus: every live template symptom |
 | 12 | 26 | koi: every live template symptom (not eating is nginx static) |
+| 13 | 22 | flowerhorn cichlid: every live template symptom (aggressive, cloudy eyes and losing color are nginx static) |
 
 Batch 7 finished the six core species (betta fish, goldfish, guppy, neon
 tetra, angelfish, molly): every remaining symptom slug for them is now

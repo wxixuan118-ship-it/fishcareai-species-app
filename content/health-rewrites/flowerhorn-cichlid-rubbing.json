@@ -1,0 +1,139 @@
+{
+ "slug": "flowerhorn-cichlid-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Flowerhorn Rubbing on Rocks: Flashing, Itch or Digging?",
+ "meta_description": "A flowerhorn scraping its sides on rocks or gravel is usually itching from ich, flukes or poor water. Digging and rock moving are normal. How to tell.",
+ "intro": "Flowerhorns spend a lot of time with their bodies against rocks and sand, digging, pushing stones and rearranging their tank. That is normal territorial behaviour. Rubbing is different: a quick sideways flick where the fish scrapes its flank or gill cover against a surface and darts off, repeated several times an hour. That flashing means the skin or gills itch.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or itching?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Pushing stones with the head, digging pits",
+     "Normal territory work"
+    ],
+    [
+     "Cleaning a flat stone with the mouth",
+     "Breeding behaviour"
+    ],
+    [
+     "Quick sideways scrape and dart, repeated",
+     "Itching: flashing"
+    ],
+    [
+     "Flashing with white spots",
+     "[Ich](/fish-health/flowerhorn-cichlid-white-spots)"
+    ],
+    [
+     "Flashing with fast breathing, no spots",
+     "Gill flukes or poor water"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes of flashing"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ich:** white grains appear within a few days.",
+    "**Gill or skin flukes:** invisible; flashing with fast breathing.",
+    "**Ammonia, nitrite or high nitrate:** irritates skin and gills.",
+    "**Sudden pH or temperature change** after a water change.",
+    "**Other skin parasites** such as costia, often with a grey [mucus coating](/fish-health/flowerhorn-cichlid-mucus-coating)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and fix anything off.",
+    "**Watch for spots** over the next few days.",
+    "**If spots appear,** raise the temperature by about **1 °F a day** to **86 °F** and add salt at **1–2 g/L**, or use an ich medicine.",
+    "**If no spots appear** and flashing continues, treat for flukes with praziquantel following the label.",
+    "**Quarantine new fish** for four weeks, and stop feeding feeder fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Injuries from rubbing"
+  },
+  {
+   "type": "p",
+   "text": "A large flowerhorn flashing hard against rough rocks can tear scales and scrape skin, which then risks fungus. Smooth stones and a sand bed reduce the damage. See [missing scales](/fish-health/flowerhorn-cichlid-missing-scales) if you notice gaps after a bout of flashing."
+  },
+  {
+   "type": "h2",
+   "text": "How long flashing lasts"
+  },
+  {
+   "type": "p",
+   "text": "Flashing from a water problem usually eases within a day or two of a large water change. Flashing from ich stops a few days into treatment, as the parasites leave the skin. If a flowerhorn is still scraping after a week of clean water and treatment, look again at the gills and consider a different parasite, or ask an aquatic vet to take a skin scrape."
+  },
+  {
+   "type": "h2",
+   "text": "Rubbing flowerhorn FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flowerhorn rubbing against rocks?",
+     "a": "Itching from ich, flukes or poor water, unless it is digging."
+    },
+    {
+     "q": "Is it normal for a flowerhorn to move rocks?",
+     "a": "Yes. They rearrange their tanks constantly."
+    },
+    {
+     "q": "How do I treat flashing with no spots?",
+     "a": "Fix the water, then treat for flukes."
+    },
+    {
+     "q": "Can rubbing hurt my flowerhorn?",
+     "a": "Yes, on rough decor. Use smooth stones."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aggressive flowerhorn",
+     "url": "/fish-health/flowerhorn-cichlid-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}

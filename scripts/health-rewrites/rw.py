@@ -42,6 +42,7 @@ SPECIES_NAMES = {
     'common-pleco': ['common plecos', 'common pleco', 'plecos', 'pleco'],
     'discus': ['discus fish', 'discus'],
     'koi': ['koi fish', 'koi'],
+    'flowerhorn-cichlid': ['flowerhorn cichlids', 'flowerhorn cichlid', 'flowerhorns', 'flowerhorn'],
 }
 
 

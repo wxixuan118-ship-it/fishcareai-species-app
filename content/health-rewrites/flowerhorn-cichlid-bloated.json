@@ -1,0 +1,126 @@
+{
+ "slug": "flowerhorn-cichlid-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Flowerhorn: Overfeeding, Constipation or Dropsy?",
+ "meta_description": "Flowerhorns beg constantly and are often overfed. A swollen belly is usually constipation; raised scales mean dropsy and white droppings mean Hexamita.",
+ "intro": "Flowerhorns are expert beggars. They rush the glass every time someone walks past, and many owners feed them far more than they need. A flowerhorn with a permanently round belly is usually overfed or constipated. The swellings to worry about are those with raised scales, white droppings or a fish that has stopped eating.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which kind of swelling?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Round belly, still begging, few droppings",
+     "Overfeeding or constipation",
+     "Fast 2–3 days, then fibre"
+    ],
+    [
+     "Swollen with white, stringy droppings",
+     "Hexamita",
+     "Metronidazole"
+    ],
+    [
+     "Scales lifting like a pinecone",
+     "Dropsy",
+     "Hospital tank, antibacterial"
+    ],
+    [
+     "Female rounded near the vent, cleaning a stone",
+     "Eggs",
+     "None"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How much to feed"
+  },
+  {
+   "type": "p",
+   "text": "An adult flowerhorn needs one or two meals a day of quality cichlid pellets, sized to what it eats in a couple of minutes, with frozen krill, shrimp or earthworms as extras. One fasting day a week helps. Avoid feeder fish and fatty foods such as beef heart as staples. Overfeeding also drives up nitrate, which the website's flowerhorn pages link to hole in the head."
+  },
+  {
+   "type": "h2",
+   "text": "Treating constipation"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two or three days.**",
+    "**Add Epsom salt** at about **1 tablespoon per 5 gallons**, dissolved first, in a hospital tank if the swelling stays.",
+    "**Keep the water at about 84 °F (29 °C)** to keep digestion moving.",
+    "**Offer a shelled pea or soaked pellets** when feeding resumes.",
+    "**Watch for normal droppings** within a few days."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "When scales stand out from the body, fluid is building up inside. It usually follows organ failure or a body-wide infection, often after long exposure to poor water. Move the fish to a hospital tank, add Epsom salt and use a broad-spectrum antibacterial following the label. Many fish with clear dropsy do not recover, so act early."
+  },
+  {
+   "type": "h2",
+   "text": "Bloated flowerhorn FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flowerhorn's belly so big?",
+     "a": "Most often overfeeding or constipation."
+    },
+    {
+     "q": "How often should I feed a flowerhorn?",
+     "a": "Once or twice a day, with one fasting day a week."
+    },
+    {
+     "q": "Can a flowerhorn get dropsy?",
+     "a": "Yes. Raised scales are the sign; treat early."
+    },
+    {
+     "q": "Is Epsom salt safe for flowerhorns?",
+     "a": "Yes, at a short course in a hospital tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates in an aquarium",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flowerhorn-cichlid"
+    }
+   ]
+  }
+ ]
+}
