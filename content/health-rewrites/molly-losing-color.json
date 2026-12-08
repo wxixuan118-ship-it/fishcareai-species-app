@@ -1,0 +1,171 @@
+{
+ "slug": "molly-losing-color",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Losing Color: Black Mollies Turning Grey or White",
+ "meta_description": "Black mollies can fade to grey or develop white patches in soft or cold water, or with age. How to tell what is causing it and when it means illness.",
+ "intro": "Black mollies are the most common mollies, and owners often notice them fading to grey, or developing white or silver patches. In mollies, fading usually comes from water that is too soft or cold, stress, or age. Some black mollies also carry genes that let lighter patches appear over time. White patches that look fuzzy or slimy are different and may be columnaris.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Black molly fading to grey, shimmying",
+     "**Soft or cold water**"
+    ],
+    [
+     "Silver or white patches appearing slowly on a healthy molly",
+     "**Genetics**"
+    ],
+    [
+     "White patches that are fuzzy or slimy",
+     "**Columnaris or parasites**"
+    ],
+    [
+     "Fading in an older molly",
+     "**Age**"
+    ],
+    [
+     "Pale and hiding after being moved",
+     "**Stress**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black mollies and water"
+  },
+  {
+   "type": "p",
+   "text": "Black mollies are bred for deep black, and that black fades when the fish is stressed. The most common stress for mollies is water that does not suit them: too soft, too acidic or too cold. Mollies need **pH 7.5–8.5**, **GH 15–30** and **25–27 °C**. In those conditions black mollies usually stay deep black."
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies fade"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft or acidic water.**",
+    "**Cold water.**",
+    "**Stress** from moving or bullying.",
+    "**Genetics.** Some black mollies develop lighter patches with age.",
+    "**Infection.** Columnaris causes pale or white patches."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test pH, hardness and temperature.**",
+    "**Raise hardness gradually** if needed, with crushed coral or a mineral supplement.",
+    "**Test ammonia and nitrite;** both should be 0.",
+    "**Look closely at any white patches.** Fuzzy or slimy patches need treatment. See [molly fuzzy growth](/fish-health/molly-fuzzy-growth).",
+    "**Feed a varied diet** with vegetable foods."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bringing color back"
+  },
+  {
+   "type": "p",
+   "text": "Black mollies kept in hard, warm water with a varied diet usually regain deep black within a few weeks. Patches caused by genetics or age usually stay."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** white patches look fuzzy, several mollies are affected, or mollies stop eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Mollies graze on algae and plant matter all day. A diet of protein flakes alone leaves them in poor condition. Add spirulina flakes, algae wafers and blanched vegetables such as spinach or zucchini. Well-fed mollies in hard water show their deepest colors."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the water hard and alkaline.",
+    "Use a heater to keep **25–27 °C**.",
+    "Quarantine new mollies.",
+    "Do not overcrowd."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly losing color FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my black molly turning grey?",
+     "a": "Usually soft or cold water, or stress."
+    },
+    {
+     "q": "Why is my black molly getting white patches?",
+     "a": "Genetics or age, or columnaris if the patches look fuzzy."
+    },
+    {
+     "q": "Can mollies get their color back?",
+     "a": "Yes, often, once the water suits them."
+    },
+    {
+     "q": "Do mollies need hard water?",
+     "a": "Yes."
+    },
+    {
+     "q": "Does salt help molly color?",
+     "a": "A little salt can reduce stress, but hardness and temperature matter more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

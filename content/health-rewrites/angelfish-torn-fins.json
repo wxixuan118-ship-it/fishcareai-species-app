@@ -1,0 +1,165 @@
+{
+ "slug": "angelfish-torn-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Torn Fins: Fin Nippers, Fights or Fin Rot",
+ "meta_description": "Torn angelfish fins usually come from fin-nipping tank mates or fights between angels. How to tell a tear from fin rot and help long angel fins grow back.",
+ "intro": "Angelfish have long, trailing fins, especially the thin ventral fins under the body, and they make an easy target. Torn angel fins usually come from fin-nipping tank mates, from fights between angels as pairs form, or from fin rot. A clean split or a missing ventral tip is usually a nipper; ragged, discolored edges point to fin rot.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Ventral fins shortened, bites missing",
+     "**Fin nippers**"
+    ],
+    [
+     "Split fins, angels locking jaws",
+     "**Fighting**"
+    ],
+    [
+     "Edges white, red or black, receding",
+     "**Fin rot**"
+    ],
+    [
+     "Torn fins after netting or moving",
+     "**Handling injury**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fin nippers and angels"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs, serpae tetras, some danios and many other active fish nip angelfish fins, especially the long ventrals. Angels are slow and cannot escape. Choose calm tank mates. The [angelfish tank mates guide](/guides/angelfish-tank-mates/) lists good and bad choices."
+  },
+  {
+   "type": "h2",
+   "text": "Angels fighting"
+  },
+  {
+   "type": "p",
+   "text": "As angels mature, they pair off, and the pair defends a territory. Other angels get chased and nipped, and fins get torn. Rearranging the decor, adding plants to break lines of sight, or moving the pair to its own tank calms things down."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find the nipper or bully** and separate it.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Keep the temperature at 26–28 °C** to support regrowth.",
+    "**Watch the edges.** Discolored, receding edges mean [angelfish fin rot](/fish-health/angelfish-fin-rot).",
+    "**Do not medicate a clean tear.** Clean water is enough."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Healing time"
+  },
+  {
+   "type": "p",
+   "text": "Small tears heal in one to two weeks. Lost ventral fins can take one to two months to regrow and may come back shorter. Keep the water clean and the angel calm."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the edges discolor, fins keep shrinking, or the angel stops eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Give angels a tall tank, at least **45 cm** deep, with plants and wood.",
+    "Avoid fin-nipping tank mates.",
+    "Move a breeding pair if it is attacking the others.",
+    "Catch angels with a container rather than a net when possible."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ventral fins"
+  },
+  {
+   "type": "p",
+   "text": "The long, thread-like ventral fins under an angel's body are the most commonly damaged. They are easy to nip and easy to snag. They do regrow, but often shorter than before. An angel with short ventral fins is perfectly healthy."
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my angelfish's fins grow back?",
+     "a": "Yes, usually within weeks to two months."
+    },
+    {
+     "q": "What fish nip angelfish fins?",
+     "a": "Tiger barbs, serpae tetras and other active fish."
+    },
+    {
+     "q": "Why are my angelfish fighting?",
+     "a": "Usually because a pair has formed and is defending territory."
+    },
+    {
+     "q": "Can angelfish live with tetras?",
+     "a": "Calm tetras, yes. Nippy ones, no."
+    },
+    {
+     "q": "Is it fin rot?",
+     "a": "If the edges are discolored and receding, yes."
+    },
+    {
+     "q": "Do angelfish fins grow back the same?",
+     "a": "Often close to the original, but long ventral fins may grow back shorter."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

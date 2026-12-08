@@ -1,0 +1,163 @@
+{
+ "slug": "guppy-losing-color",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Losing Color: Stress, Age, Diet or Water",
+ "meta_description": "Guppies lose color from stress, old age, poor diet, cold or soft water. Males fade when outranked. How to tell what is behind it and bring color back.",
+ "intro": "Male guppies are bred for bright color, so fading is easy to notice. Guppies lose color for several reasons: stress, poor water, cold or soft water, a plain diet, and old age. Males also fade when they are outranked by a dominant male or kept without females. A faded guppy that is active and eating is usually fine; one that is pale, clamped and hiding needs attention.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Male fading, another male dominating",
+     "**Social stress**"
+    ],
+    [
+     "Several guppies pale and clamped",
+     "**Water problem**"
+    ],
+    [
+     "Old guppy, slow fading",
+     "**Age**"
+    ],
+    [
+     "Pale, shimmying, soft water",
+     "**Water too soft**"
+    ],
+    [
+     "Pale with white patches",
+     "**Infection**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies fade"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Stress.** New tanks, bullying and moving all dull color.",
+    "**Poor water.** Ammonia and nitrite in crowded tanks.",
+    "**Soft or cold water.** Guppies need **pH 7.0–8.0** and **24–26 °C**.",
+    "**Diet.** Flakes alone give dull color; varied foods help.",
+    "**Age.** Guppies live about two years and fade as they age."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Male guppies and color"
+  },
+  {
+   "type": "p",
+   "text": "Male guppies show their brightest colors when they are healthy, settled and displaying to females. Males kept alone, or kept in a group without females, often show less color. A male that loses a contest with a dominant male may stay dull until the situation changes. That is normal social behaviour, not illness."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Check pH and hardness.**",
+    "**Keep the temperature at 24–26 °C.**",
+    "**Feed a varied diet:** flakes, micro pellets, daphnia, brine shrimp and spirulina.",
+    "**Reduce crowding.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bringing color back"
+  },
+  {
+   "type": "p",
+   "text": "Most guppies regain color within one to two weeks once stress and water problems are fixed. A varied diet with live or frozen foods makes the biggest difference. Old guppies will not regain their color, but they can live comfortably."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several guppies fade, look clamped and stop eating, or white patches appear."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the water hard, clean and at **24–26 °C**.",
+    "Feed a varied diet.",
+    "Keep males with females.",
+    "Avoid crowding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy losing color FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my guppy losing color?",
+     "a": "Stress, poor water, diet, soft water or age."
+    },
+    {
+     "q": "Do male guppies lose color without females?",
+     "a": "They often show less color without females to display to."
+    },
+    {
+     "q": "What food improves guppy color?",
+     "a": "Daphnia, brine shrimp and spirulina, alongside good flakes."
+    },
+    {
+     "q": "Will my guppy's color come back?",
+     "a": "Usually, if the cause is stress or water."
+    },
+    {
+     "q": "How long do guppies live?",
+     "a": "About two years."
+    },
+    {
+     "q": "Do female guppies lose color?",
+     "a": "Females are naturally less colorful than males. Fancy strain females may have colored tails."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

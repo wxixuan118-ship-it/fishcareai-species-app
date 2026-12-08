@@ -1,0 +1,148 @@
+{
+ "slug": "goldfish-black-spots",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Black Spots: Ammonia Burns, Color Change or Parasites",
+ "meta_description": "Black spots on a goldfish are usually healing ammonia burns or a normal color change. Sometimes they are black spot disease. How to tell which and what to do.",
+ "intro": "Black spots or patches appearing on a goldfish are one of the most common questions goldfish keepers ask, and in most cases the answer is reassuring. The two usual causes are skin healing after ammonia burns, and the ordinary color changes many goldfish go through. Black spot disease, a parasite, is a third possibility, mostly in pond fish. What matters is what happened in the weeks before the spots appeared.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Three common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Black patches appearing a week or two after an ammonia spike or a new tank",
+     "**Healing ammonia burn**",
+     "The skin is repairing; spots fade over weeks"
+    ],
+    [
+     "Black areas spreading or fading slowly, goldfish healthy, water fine",
+     "**Natural color change**",
+     "Normal, especially in young goldfish"
+    ],
+    [
+     "Small raised black dots like pepper, pond fish",
+     "**Black spot disease** (parasite cysts)",
+     "Harmless to other aquarium fish"
+    ],
+    [
+     "Black patches with red edges or open sores",
+     "**Ongoing injury or infection**",
+     "Check the water and treat"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Healing ammonia burns"
+  },
+  {
+   "type": "p",
+   "text": "When ammonia burns a goldfish's skin, the damaged areas often heal with dark pigment. The black usually appears after the water has been fixed, which confuses many keepers: the fish looks worse just as things improve. The patches normally fade over several weeks to a few months. If new black patches keep appearing, the water is still not right. Test for ammonia and nitrite, and read [how to lower ammonia](/guides/how-to-lower-ammonia-in-aquarium/)."
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish change color"
+  },
+  {
+   "type": "p",
+   "text": "Many goldfish change color during their lives. Young goldfish are often bronze or dark and turn orange as they grow, passing through a patchy black-and-orange stage. Black moors can turn orange or gold, especially in warm water. Calico and shubunkin goldfish shift their patterns. These changes happen slowly, over weeks or months, on a healthy, active fish. The [goldfish spots and color guide](/guides/goldfish-care/spots-colour/) covers what is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Black spot disease"
+  },
+  {
+   "type": "p",
+   "text": "Black spot disease is caused by the larvae of a fluke that lives in birds. The larvae burrow into the fish's skin, and the fish walls them off with black pigment, producing small, raised dots. It needs snails and fish-eating birds to complete its life cycle, so it appears in pond fish, not in indoor tanks, and it cannot spread from fish to fish in an aquarium. See the [black spot disease guide](/guides/black-spot-disease/)."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Think back.** Was there a new tank, a filter problem or a missed water change in the last month?",
+    "**Watch the spots for two weeks.** Healing burns fade; color changes progress slowly; parasite cysts stay the same.",
+    "**Treat only if needed.** Red edges, sores or a sick goldfish need water changes and possibly an antibacterial."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** black patches come with red sores, raised scales, clamped fins or loss of appetite."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my goldfish getting black spots?",
+     "a": "Usually healing ammonia burns or a normal color change."
+    },
+    {
+     "q": "Will the black spots go away?",
+     "a": "Spots from healing burns usually fade over weeks to months. Color changes may be permanent."
+    },
+    {
+     "q": "Is black spot disease contagious?",
+     "a": "Not in an aquarium. It needs snails and birds to spread."
+    },
+    {
+     "q": "Why is my orange goldfish turning black?",
+     "a": "Often healing skin after poor water, or a normal pattern change."
+    },
+    {
+     "q": "Why is my black moor turning orange?",
+     "a": "Black moors often lose black pigment as they age, especially in warm water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish spots and color",
+     "url": "/guides/goldfish-care/spots-colour/"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

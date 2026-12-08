@@ -1,0 +1,162 @@
+{
+ "slug": "neon-tetra-torn-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Torn Fins: Bigger Tank Mates, Nipping or Fin Rot",
+ "meta_description": "Torn fins on neon tetras usually come from larger tank mates or squabbles in a small school. How to tell a tear from fin rot and protect the school.",
+ "intro": "Neon tetras are small, and their fins are tiny, so torn fins are easy to miss. When you do see them, the cause is usually a larger tank mate, squabbles within a school that is too small, or fin rot. Large angelfish, for example, often chase neons, and may eat them once they are big enough.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Bites out of the tail, neons hiding",
+     "**Larger tank mates**"
+    ],
+    [
+     "Several neons with ragged fins, small school",
+     "**Squabbling**"
+    ],
+    [
+     "Edges white or frayed, receding",
+     "**Fin rot or columnaris**"
+    ],
+    [
+     "A neon missing, others with damaged fins",
+     "**Predation**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates that threaten neons"
+  },
+  {
+   "type": "p",
+   "text": "Neons do well with other small, peaceful fish. Angelfish, larger cichlids, some gouramis and any fish with a mouth large enough to swallow a neon are risky. Angelfish are a common mistake: small angels live peacefully with neons, but once they grow, neons start disappearing. Fin-nipping fish such as tiger barbs also damage neon fins."
+  },
+  {
+   "type": "h2",
+   "text": "Why neons damage their fins"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Larger or nippy tank mates.**",
+    "**Small schools.** In groups of fewer than six, neons squabble.",
+    "**Fin rot,** usually after poor water.",
+    "**Columnaris,** which frays fins quickly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the tank mates** and separate any that chase or nip.",
+    "**Increase the school** to eight to ten or more.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Watch the edges.** White or receding edges mean [neon tetra fin rot](/fish-health/neon-tetra-fin-rot).",
+    "**Do not medicate a clean tear.** Clean water is enough."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Healing time"
+  },
+  {
+   "type": "p",
+   "text": "Small neon fins regrow quickly, usually within one to two weeks in clean water. If the fins keep tearing, look again at the tank mates and the size of the school."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** edges fray quickly, several neons are affected, or neons are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep neons with small, peaceful tank mates only.",
+    "Keep a school of eight to ten or more.",
+    "Add plants so neons can escape.",
+    "Keep the water clean and stable."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my neon tetra's fins grow back?",
+     "a": "Yes, usually within a couple of weeks."
+    },
+    {
+     "q": "Can angelfish live with neon tetras?",
+     "a": "Only while the angels are small. Adult angels often eat neons."
+    },
+    {
+     "q": "Do neon tetras nip each other?",
+     "a": "In small groups they squabble. Keep eight to ten or more."
+    },
+    {
+     "q": "Is it fin rot?",
+     "a": "If the edges are white or receding, yes."
+    },
+    {
+     "q": "What fish are safe with neons?",
+     "a": "Small, peaceful fish such as rasboras, corydoras and other small tetras."
+    },
+    {
+     "q": "Why are my neons' fins ragged?",
+     "a": "Usually nipping by tank mates or squabbles in a small school. If the edges are white, it may be fin rot."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Neon tetra tank size calculator",
+     "url": "/calculators/neon-tetra-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

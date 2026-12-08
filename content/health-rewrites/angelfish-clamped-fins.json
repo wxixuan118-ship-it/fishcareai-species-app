@@ -1,0 +1,175 @@
+{
+ "slug": "angelfish-clamped-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Clamped Fins: Flukes, Parasites or Bullying",
+ "meta_description": "An angelfish with fins folded down is stressed or ill. Gill flukes, internal parasites and bullying are the usual causes. What to check first.",
+ "intro": "A healthy angelfish holds its tall dorsal and anal fins upright and its ventral fins trailing. When an angel is stressed or ill, the fins fold down and back, and the angel may hang at an angle in a corner. In angelfish, the usual causes are gill flukes, internal parasites, bullying and poor water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Clamped fins, fast breathing, rubbing",
+     "**Gill flukes**"
+    ],
+    [
+     "Clamped fins, thin, white stringy waste",
+     "**Internal parasites**"
+    ],
+    [
+     "Clamped fins, hiding, torn fins",
+     "**Bullying**"
+    ],
+    [
+     "Several angels clamped, nitrate high",
+     "**Poor water**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish clamp their fins"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Gill flukes.** Common in angelfish.",
+    "**Internal flagellates.**",
+    "**Bullying** by other angels.",
+    "**Poor water.**",
+    "**Cold water.** Angels need **26–28 °C**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hanging in a corner"
+  },
+  {
+   "type": "p",
+   "text": "A stressed angel often hangs in a corner near the surface or behind decor, fins clamped, sometimes tilted. If it is being bullied, separating it usually brings the fins up within days. If it is not being bullied, look for parasites and test the water."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Watch for bullying.**",
+    "**Watch the breathing.** Fast breathing suggests flukes. See [angelfish rubbing](/fish-health/angelfish-rubbing).",
+    "**Check the waste.** White, stringy waste suggests internal parasites.",
+    "**Keep the temperature at 26–28 °C.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Bullying: a few days after separation.",
+    "Flukes: one to two weeks.",
+    "Internal parasites: one to two weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the angel stops eating, breathes fast, or several fish are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "An angel that clamps its fins, eats less, loses weight behind the head and passes white, stringy waste probably has internal flagellates. They live in the gut of many angelfish without causing harm until stress lets them multiply. Metronidazole is the usual treatment, mixed into food while the angel still eats, or dosed in the water of a hospital tank if it does not. Treat early: once an angel stops eating, recovery is much harder."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new angels for two to four weeks and watch them eat.",
+    "Feed a varied diet, not just bloodworms.",
+    "Keep nitrate under **20 ppm** with weekly water changes.",
+    "Give each angel enough space; crowded angels fight and stress each other."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my angelfish's fins clamped?",
+     "a": "Usually flukes, internal parasites, bullying or poor water."
+    },
+    {
+     "q": "Why is my angelfish hanging in a corner?",
+     "a": "Stress or illness. Check for bullying and parasites."
+    },
+    {
+     "q": "What temperature do angelfish need?",
+     "a": "26–28 °C."
+    },
+    {
+     "q": "Can angelfish recover from clamped fins?",
+     "a": "Yes, once the cause is fixed."
+    },
+    {
+     "q": "How long until the fins open again?",
+     "a": "Often a few days."
+    },
+    {
+     "q": "Why does my new angelfish have clamped fins?",
+     "a": "New angels are often stressed for a few days. If the fins stay clamped after a week, look for parasites."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "slug": "goldfish-torn-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Torn Fins: Spawning Chases, Decor or Fin Rot",
+ "meta_description": "Torn goldfish fins come from spawning chases, rough decor, nippy tank mates or fin rot. How to tell a tear from rot and help fancy goldfish fins heal.",
+ "intro": "Fancy goldfish have long, delicate fins that tear more easily than you might expect. Splits and ragged edges usually come from three things: males chasing females during spawning, rough decor, or tank mates that nip. Fin rot can look similar at first, but the edges look different and keep receding. Most torn goldfish fins heal on their own once the cause is removed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Tear or fin rot?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Splits between the rays, clean edges",
+     "**Tear** from decor or chasing"
+    ],
+    [
+     "Several goldfish with torn fins in spring",
+     "**Spawning chases**"
+    ],
+    [
+     "Small bites missing, tropical fish in the tank",
+     "**Nipping**"
+    ],
+    [
+     "Edges white, red or black, receding",
+     "**Fin rot**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spawning chases"
+  },
+  {
+   "type": "p",
+   "text": "In spring, or after a large water change, male goldfish chase females relentlessly, pushing them against plants, decor and the glass. Females can end up with torn fins and missing scales. Males have white breeding tubercles, small white dots on the gill covers and the front edge of the pectoral fins, which are normal and not ich. If a female is being battered, separate her for a few days."
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish fins tear"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Rough decor.** Sharp rocks, plastic plants and ornaments with edges.",
+    "**Nippy tank mates.** Tropical fish such as barbs should not live with goldfish.",
+    "**Fancy fins.** Long-tailed fancy goldfish fins tear easily.",
+    "**Poor water.** Weakens fins so they split more easily."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove rough decor** and anything that snags.",
+    "**Separate nippers or a harassed female.**",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Add aquarium salt** at about **1 g per litre** to help healing, if you like.",
+    "**Watch the edges.** If they turn white, red or black and recede, treat as [goldfish fin rot](/fish-health/goldfish-fin-rot)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Healing time"
+  },
+  {
+   "type": "p",
+   "text": "Small splits heal in one to two weeks. Larger missing sections take one to two months. New tissue is clear at first. Fancy goldfish fins sometimes grow back with a slight curl. Keep the water clean, feed a varied diet, and avoid moving the goldfish while it heals. The [goldfish injuries guide](/guides/goldfish-care/injuries/) covers other damage."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the edges turn red or black, the fin keeps shrinking, or the goldfish stops eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my goldfish's torn fins grow back?",
+     "a": "Yes, usually within weeks."
+    },
+    {
+     "q": "Why are my goldfish chasing each other?",
+     "a": "Usually spawning, especially in spring."
+    },
+    {
+     "q": "What are the white dots on my male goldfish?",
+     "a": "Breeding tubercles, a normal sign of a mature male."
+    },
+    {
+     "q": "Can goldfish live with tropical fish?",
+     "a": "It is not a good idea. Many tropical fish nip, and their temperature needs differ."
+    },
+    {
+     "q": "Should I add salt for torn fins?",
+     "a": "A little salt can help, but clean water matters most."
+    },
+    {
+     "q": "How long do goldfish fins take to heal?",
+     "a": "Small splits close in one to two weeks; larger losses take one to two months."
+    },
+    {
+     "q": "Can goldfish fins split by themselves?",
+     "a": "Long fancy fins can split on decor or when the goldfish swims fast. Clean, smooth decor helps."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish injuries",
+     "url": "/guides/goldfish-care/injuries/"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Goldfish behaviour",
+     "url": "/guides/goldfish-care/behaviour/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

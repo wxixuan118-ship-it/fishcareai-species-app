@@ -1,0 +1,166 @@
+{
+ "slug": "betta-fish-clamped-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Clamped Fins: Cold Water, Velvet or Poor Water",
+ "meta_description": "A betta with fins folded tight against its body is stressed or ill. In bettas the usual causes are cold water, velvet and ammonia. What to check, in order.",
+ "intro": "A healthy betta holds its fins spread, especially when it swims or notices you. Clamped fins, folded tight against the body like a closed fan, are one of the earliest signs that something is wrong. In bettas, three causes come up again and again: water that is too cold, velvet, and ammonia. All three are fixable if you catch them early.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting or clamped?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Fins folded while resting on a leaf, spread again when swimming",
+     "**Resting**: normal"
+    ],
+    [
+     "Fins folded all the time, betta sluggish",
+     "**Clamped**: stress or illness"
+    ],
+    [
+     "Clamped and rubbing, gold dust under a flashlight",
+     "**Velvet**"
+    ],
+    [
+     "Clamped and pale in an unheated tank",
+     "**Cold water**"
+    ],
+    [
+     "Clamped, gasping, tank unfiltered",
+     "**Ammonia**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "Bettas are tropical fish that need **25–28 °C**. In an unheated tank, especially in winter, the water often sits at room temperature, and a cold betta clamps its fins, loses color and stops eating. A small adjustable heater fixes the problem. Raise the temperature by no more than a degree or two per hour. The [betta temperature guide](/guides/betta-fish-care/temperature/) covers heater choice."
+  },
+  {
+   "type": "h2",
+   "text": "Other causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Velvet.** A fine gold or rust dust, best seen with a flashlight. See [betta rubbing](/fish-health/betta-fish-rubbing).",
+    "**Ammonia** in a small or unfiltered tank.",
+    "**Ich**: white grains like salt.",
+    "**Stress** from a new tank, strong current or tank mates."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature.** Below 24 °C, add a heater.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Look for velvet and ich** with a flashlight.",
+    "**Slow the filter** if the betta is being pushed around.",
+    "**Treat parasites** if you find them, following the label."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Cold water: fins open within a day or two of warming.",
+    "Ammonia: a few days after the water is fixed.",
+    "Velvet or ich: about one to two weeks of treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the betta is clamped and not eating for several days, or you see gold dust."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Use an adjustable heater and check a separate thermometer daily.",
+    "Keep the betta in at least **20 L** with a gentle filter.",
+    "Change 25–30% of the water weekly with dechlorinated water at the same temperature.",
+    "Avoid strong currents; long-finned bettas tire quickly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my betta's fins clamped?",
+     "a": "Usually cold water, velvet or ammonia."
+    },
+    {
+     "q": "What temperature does a betta need?",
+     "a": "25–28 °C, ideally 26–27 °C."
+    },
+    {
+     "q": "How do I check for velvet?",
+     "a": "Shine a flashlight across the betta in a dark room and look for gold dust."
+    },
+    {
+     "q": "Is it normal for a betta to rest with fins down?",
+     "a": "Yes, while resting. Clamped all the time is not normal."
+    },
+    {
+     "q": "How long until the fins open again?",
+     "a": "Often a day or two once the cause is fixed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Betta water temperature",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "molly-torn-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Torn Fins: Male Fights, Nipping or Fin Rot",
+ "meta_description": "Torn molly fins usually come from males fighting, nippy tank mates or fin rot. Sailfin males are most at risk. How to tell a tear from rot and help fins heal.",
+ "intro": "Mollies, especially sailfin males with their large dorsal fins, can end up with torn fins. Usually the cause is males fighting over females, fin-nipping tank mates, or fin rot. A clean split or a bite is physical damage; ragged, discolored edges that keep receding point to fin rot.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Sailfin dorsal split, males chasing each other",
+     "**Male rivalry**"
+    ],
+    [
+     "Bites missing, other fish chasing",
+     "**Fin nipping**"
+    ],
+    [
+     "Edges white, red or black, receding",
+     "**Fin rot**"
+    ],
+    [
+     "Female's fins torn, males chasing her constantly",
+     "**Harassment**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Male mollies"
+  },
+  {
+   "type": "p",
+   "text": "Male mollies compete hard for females. Two or three males in a small tank will chase each other, nip, and tear fins, especially sailfins. They also chase females constantly. Keep at least two or three females per male, and give the tank plenty of plants so fish can get out of sight."
+  },
+  {
+   "type": "h2",
+   "text": "Why molly fins tear"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Male rivalry.**",
+    "**Nippy tank mates** such as tiger barbs.",
+    "**Fin rot,** often after soft water or poor water.",
+    "**Harassment of females** by males."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Balance the sexes:** two or three females per male.",
+    "**Separate a bully** or rehome extra males.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **25 ppm**, pH **7.5–8.5**.",
+    "**Add aquarium salt** at about **2 g per litre** to help healing; mollies tolerate it well.",
+    "**Watch the edges.** Discolored, receding edges mean [molly fin rot](/fish-health/molly-fin-rot)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Healing time"
+  },
+  {
+   "type": "p",
+   "text": "Small tears heal in one to two weeks. A torn sailfin can take a month or two to regrow and may come back slightly uneven. Keep the water hard, clean and stable."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the edges discolor, fins keep shrinking, or the molly stops eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth or fin rot?"
+  },
+  {
+   "type": "p",
+   "text": "As a torn fin heals, a thin, clear or white margin appears along the damaged edge. That is new tissue and a good sign. Fin rot looks different: the edge is ragged and uneven, often with a white, red or black rim, and the fin gets shorter rather than longer. If you are unsure, photograph the fin and compare it a week later."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep two or three females per male molly.",
+    "Add plenty of plants so fish can get out of sight.",
+    "Avoid nippy tank mates.",
+    "Keep the water hard and clean."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my molly's fins grow back?",
+     "a": "Yes, usually within weeks."
+    },
+    {
+     "q": "Why are my male mollies fighting?",
+     "a": "They compete for females. Keep more females than males."
+    },
+    {
+     "q": "How many females per male molly?",
+     "a": "At least two or three."
+    },
+    {
+     "q": "Can salt help torn molly fins?",
+     "a": "Yes, mollies tolerate it, and it can help healing."
+    },
+    {
+     "q": "Is it fin rot?",
+     "a": "If the edges are discolored and receding, yes."
+    },
+    {
+     "q": "Do sailfin molly fins grow back?",
+     "a": "Yes, but a torn sailfin may grow back uneven."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

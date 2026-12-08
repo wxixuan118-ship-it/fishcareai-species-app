@@ -1,0 +1,171 @@
+{
+ "slug": "angelfish-losing-color",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Losing Color: Stress, Mood, Water or Illness",
+ "meta_description": "Angelfish change color with mood, and they fade when stressed, ill or in poor water. How to tell normal color shifts from a problem, and what to check first.",
+ "intro": "Angelfish use color to signal. They darken when frightened, dominant or breeding, and fade when stressed or unwell. Marble and koi patterns also shift over time. So an angel that looks paler than usual is not always ill. A pale angel that hides, clamps its fins and stops eating has a real problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Darker or paler for a day, then normal",
+     "**Mood**"
+    ],
+    [
+     "Faded bars, angel hiding, bullied",
+     "**Social stress**"
+    ],
+    [
+     "Pale, thin, white stringy waste",
+     "**Internal parasites**"
+    ],
+    [
+     "Several angels pale, breathing fast",
+     "**Poor water or gill flukes**"
+    ],
+    [
+     "Marble pattern shifting over months",
+     "**Normal pattern change**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mood and color"
+  },
+  {
+   "type": "p",
+   "text": "Silver angels show four vertical bars, and how dark they are tells you a lot. Bold, dark bars usually mean a confident or excited angel. Faded bars and a washed-out body usually mean stress or fear. A newly added angel often stays pale for days until it settles in."
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish fade"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Bullying** by other angels or tank mates.",
+    "**Poor water,** especially high nitrate.",
+    "**Internal parasites,** common in angelfish.",
+    "**Gill flukes.**",
+    "**New tank or move.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Watch for bullying** and separate if needed.",
+    "**Check the waste.** White, stringy waste suggests internal parasites. See [angelfish sinking](/fish-health/angelfish-sinking).",
+    "**Watch the breathing.** Fast breathing suggests gill flukes. See [angelfish gasping](/fish-health/angelfish-gasping).",
+    "**Give the angel cover** and time to settle."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bringing color back"
+  },
+  {
+   "type": "p",
+   "text": "Angels regain color quickly once they feel safe. Tall plants, driftwood, calm tank mates and stable water at **26–28 °C** all help. A varied diet with frozen foods supports color too."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the angel is pale, thin and not eating, or several angels are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Diet and color"
+  },
+  {
+   "type": "p",
+   "text": "Angels kept on one type of flake often look dull. A varied diet with a good pellet, frozen mysis and brine shrimp, and occasional bloodworms keeps them in condition. Koi and gold angels show their orange more strongly with foods containing natural pigments such as astaxanthin. Do not overfeed to chase color: leftover food raises nitrate, which dulls color."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the water stable at **26–28 °C**.",
+    "Provide tall plants and cover.",
+    "Choose calm tank mates.",
+    "Change 25–30% of the water weekly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish losing color FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish losing color?",
+     "a": "Stress, bullying, poor water or illness."
+    },
+    {
+     "q": "Do angelfish change color with mood?",
+     "a": "Yes. They darken or pale depending on stress and excitement."
+    },
+    {
+     "q": "Why is my new angelfish pale?",
+     "a": "New angels are often pale for a few days."
+    },
+    {
+     "q": "Do marble angelfish change color?",
+     "a": "Yes, throughout their lives."
+    },
+    {
+     "q": "Will the color come back?",
+     "a": "Usually, once the angel feels safe."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

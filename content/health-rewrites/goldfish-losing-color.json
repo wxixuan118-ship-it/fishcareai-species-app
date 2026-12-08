@@ -1,0 +1,153 @@
+{
+ "slug": "goldfish-losing-color",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Losing Color or Turning White: Normal or a Problem?",
+ "meta_description": "Goldfish often change color with age or light: orange fish turn white, black moors turn gold. When fading is normal, and when it points to stress or poor water.",
+ "intro": "Goldfish change color more than almost any other pet fish. Young goldfish turn from bronze to orange, orange goldfish slowly turn white or patchy with age, and black moors can turn gold. Light matters too: goldfish kept in dim rooms often fade. So a goldfish losing color is usually not ill. Fading together with clamped fins, sitting on the bottom or not eating is a different story.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal change or a problem?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Orange fading to white slowly, goldfish healthy",
+     "**Age or genetics**"
+    ],
+    [
+     "Black moor turning orange or gold",
+     "**Normal pigment change**"
+    ],
+    [
+     "Goldfish in a dim room turning pale",
+     "**Lack of light**"
+    ],
+    [
+     "Pale and sitting on the bottom, fins clamped",
+     "**Stress or poor water**"
+    ],
+    [
+     "Pale patches with fuzz or a slimy film",
+     "**Infection or parasites**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish change color"
+  },
+  {
+   "type": "p",
+   "text": "Goldfish color depends on pigment cells that change over time. Young goldfish are often dark and turn orange as they grow. Many orange goldfish fade to white or patchy white over years, because some pigment cells disappear. Black moors often lose black pigment as they age or in warm water. Diet and light affect color too: goldfish produce less pigment without enough light, and foods with carotenoids, such as spirulina and some pellets, intensify red and orange. The [goldfish spots and color guide](/guides/goldfish-care/spots-colour/) covers this in more detail."
+  },
+  {
+   "type": "h2",
+   "text": "When fading is a problem"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Poor water.** Ammonia, nitrite and high nitrate dull colors.",
+    "**Skin parasites.** Flukes and protozoa cause a dull, slimy look.",
+    "**Illness.** A goldfish fighting infection often loses color.",
+    "**Cold.** Goldfish in very cold water fade and slow down, which is normal in winter ponds."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Watch the goldfish's behaviour.** An active, eating goldfish is not ill.",
+    "**Give the tank light.** Ten to twelve hours a day.",
+    "**Feed a varied diet** with color-enhancing foods if you want stronger color.",
+    "**Look for parasites** if the goldfish rubs or looks slimy. See [goldfish rubbing](/fish-health/goldfish-rubbing)."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** fading comes with clamped fins, sitting on the bottom or loss of appetite."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pond goldfish and sunlight"
+  },
+  {
+   "type": "p",
+   "text": "Goldfish kept outdoors in ponds often show stronger colors than indoor fish. Natural sunlight and natural foods such as algae and insect larvae both help. Indoor goldfish benefit from a good aquarium light on a timer, ten to twelve hours a day."
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish losing color FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my goldfish turning white?",
+     "a": "Usually age or genetics. Check the water if the fish is also unwell."
+    },
+    {
+     "q": "Why is my black moor turning orange?",
+     "a": "Black moors often lose black pigment with age or in warm water."
+    },
+    {
+     "q": "Can goldfish get their color back?",
+     "a": "Sometimes, with better light and diet. Age-related changes usually stay."
+    },
+    {
+     "q": "Does light affect goldfish color?",
+     "a": "Yes. Goldfish fade in dim conditions."
+    },
+    {
+     "q": "Is a white goldfish sick?",
+     "a": "Not necessarily. Many goldfish turn white with age."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish spots and color",
+     "url": "/guides/goldfish-care/spots-colour/"
+    },
+    {
+     "label": "Telescope goldfish color change",
+     "url": "/guides/telescope-goldfish-care/color-change/"
+    },
+    {
+     "label": "Goldfish types",
+     "url": "/guides/goldfish-care/types/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

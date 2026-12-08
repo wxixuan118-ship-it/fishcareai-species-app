@@ -1,0 +1,175 @@
+{
+ "slug": "goldfish-clamped-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Clamped Dorsal Fin: Stress, Water or Parasites",
+ "meta_description": "A goldfish holding its dorsal fin down is stressed, usually by poor water or skin parasites such as flukes. What to check first and how to treat it.",
+ "intro": "A healthy goldfish swims with its dorsal fin raised. When the dorsal fin drops and the other fins fold against the body, the goldfish is stressed or ill. Goldfish keepers learn to watch the dorsal fin as an early warning sign. In goldfish, the usual causes are poor water and skin or gill parasites.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Dorsal fin down, goldfish sitting on the bottom",
+     "**Poor water**"
+    ],
+    [
+     "Clamped fins and rubbing against gravel",
+     "**Flukes or other parasites**"
+    ],
+    [
+     "Clamped fins, white grains like salt",
+     "**Ich**"
+    ],
+    [
+     "Clamped fins in a cold winter pond",
+     "**Cold**: normal in winter"
+    ],
+    [
+     "Clamped fins, slimy grey film",
+     "**Protozoa** such as costia"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish clamp their fins"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia and nitrite.** Goldfish produce a lot of waste.",
+    "**Flukes.** Very common in goldfish.",
+    "**Ich**, especially after temperature changes.",
+    "**Overcrowding.**",
+    "**Cold.** Pond goldfish slow down and clamp in winter, which is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Watching the dorsal fin"
+  },
+  {
+   "type": "p",
+   "text": "Fancy goldfish especially show stress through the dorsal fin. A dorsal fin that is up most of the day means a comfortable goldfish. A dorsal that has been down for a day or more means something is wrong, even if the goldfish is still eating. It is often the first sign of a water problem or parasites, before rubbing or spots appear."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Change 30–50%** if anything is off.",
+    "**Look closely** for spots, rubbing and fast breathing.",
+    "**Add aquarium salt** at about **1–3 g per litre** for protozoa.",
+    "**Treat flukes with praziquantel** if the goldfish rubs and breathes fast. See [goldfish rubbing](/fish-health/goldfish-rubbing)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: a few days.",
+    "Flukes: one to two weeks.",
+    "Ich: one to two weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the goldfish breathes fast, sits on the bottom, or several fish are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Give goldfish plenty of water: at least **75 L** for one fancy goldfish, more for each additional fish.",
+    "Use strong filtration and change 30% of the water weekly.",
+    "Quarantine new goldfish for two to four weeks; many carry flukes.",
+    "Avoid sudden temperature changes when refilling."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my goldfish's dorsal fin down?",
+     "a": "Usually stress from poor water or parasites."
+    },
+    {
+     "q": "Is it normal for goldfish to clamp in winter?",
+     "a": "In a cold pond, yes."
+    },
+    {
+     "q": "Can salt help clamped fins?",
+     "a": "Salt helps with some parasites and stress."
+    },
+    {
+     "q": "Are clamped fins serious?",
+     "a": "They are an early warning sign. Act on them."
+    },
+    {
+     "q": "How long until the fins open again?",
+     "a": "Often a few days after the cause is fixed."
+    },
+    {
+     "q": "Do goldfish clamp their fins when they are cold?",
+     "a": "Pond goldfish slow down and clamp in cold winter water, which is normal. Indoors, look for another cause."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish water parameters",
+     "url": "/guides/goldfish-care/water-parameters/"
+    },
+    {
+     "label": "Goldfish behaviour",
+     "url": "/guides/goldfish-care/behaviour/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

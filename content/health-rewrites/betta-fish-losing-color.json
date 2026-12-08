@@ -1,0 +1,158 @@
+{
+ "slug": "betta-fish-losing-color",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Losing Color: Stress, Marble Genes, Age or Illness",
+ "meta_description": "A betta can lose color from stress, cold water, illness or age, and marble bettas change color throughout life. How to tell normal change from a problem.",
+ "intro": "A betta fading from deep red or blue to a dull, washed-out shade is a common worry. Sometimes it means stress or illness. Sometimes it is completely normal: marble bettas are known for changing color throughout their lives, and older bettas fade slowly. The key is what else is happening. A faded betta that is active and eating is very different from one that is pale, clamped and hiding.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of color loss?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Patches of color appearing and disappearing over months",
+     "**Marble gene**: normal"
+    ],
+    [
+     "Whole betta dull and pale, fins clamped",
+     "**Stress, cold or poor water**"
+    ],
+    [
+     "Slow fading over a year or more in a betta over two years old",
+     "**Age**"
+    ],
+    [
+     "Pale with a gold or rusty dust",
+     "**Velvet**"
+    ],
+    [
+     "Pale patches or white areas spreading quickly",
+     "**Columnaris or other infection**"
+    ],
+    [
+     "Horizontal stripes on a female",
+     "**Stress stripes**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Marble bettas"
+  },
+  {
+   "type": "p",
+   "text": "Marble bettas carry a gene that moves pigment around throughout life. A white betta may turn blue, a blue one may develop red patches, and a koi betta may change pattern completely. This is normal and harmless. If your betta was sold as a marble or koi, or its color has shifted gradually while it stays active and eating, the gene is the likely reason."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and illness"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New tank or move.** Bettas often fade for a few days after a move and recover once settled.",
+    "**Cold water.** Below **24 °C** bettas become pale and slow.",
+    "**Poor water.** Ammonia and nitrite dull the colors.",
+    "**Velvet.** A pale betta with clamped fins and a fine gold dust needs treatment.",
+    "**Bullying tank mates** or constant flaring at a reflection."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Check the temperature:** **26–27 °C** is ideal.",
+    "**Look for velvet** with a flashlight in a dark room. See [betta rubbing](/fish-health/betta-fish-rubbing).",
+    "**Reduce stress:** add plants, slow the filter, cover reflective glass.",
+    "**Feed a varied diet** with frozen or live food a few times a week."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bringing color back"
+  },
+  {
+   "type": "p",
+   "text": "Most bettas regain color within a week or two once stress and water problems are fixed. Warm, stable water, a planted tank with dim areas, and a varied diet with frozen foods all help. Color that was lost to age or the marble gene does not come back, but the betta remains healthy."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the betta is pale and clamped, has a gold dust, or stops eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta losing color FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my betta losing its color?",
+     "a": "Stress, cold water, poor water, illness, age or the marble gene."
+    },
+    {
+     "q": "Do marble bettas change color?",
+     "a": "Yes, throughout their lives."
+    },
+    {
+     "q": "Will my betta's color come back?",
+     "a": "If the cause is stress or water, usually within a week or two."
+    },
+    {
+     "q": "Why is my betta turning white?",
+     "a": "Marble gene, age, or stress. White patches that spread fast may be infection."
+    },
+    {
+     "q": "What are stress stripes?",
+     "a": "Horizontal stripes on females, shown when stressed. Vertical bars on females show readiness to breed."
+    },
+    {
+     "q": "Does food affect betta color?",
+     "a": "Yes, a varied diet helps keep colors bright."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Betta types and colors",
+     "url": "/guides/betta-fish-care/types/"
+    },
+    {
+     "label": "Betta water temperature",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

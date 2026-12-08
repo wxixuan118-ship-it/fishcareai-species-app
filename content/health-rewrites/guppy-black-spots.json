@@ -1,0 +1,159 @@
+{
+ "slug": "guppy-black-spots",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Black Spots: Gravid Spot, Color Pattern or Disease",
+ "meta_description": "Black spots on a guppy are often normal: the gravid spot of a pregnant female or part of the color pattern. When they are new and spreading, check the water.",
+ "intro": "Guppies come in hundreds of color strains, and many have black in their pattern: the tuxedo strains with a black rear half, cobra and snakeskin patterns, black spots on the tail. Females also have a dark gravid spot near the vent that grows during pregnancy. So black on a guppy is usually normal. New black patches on a guppy that was plain, especially after a water problem, are worth a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or not?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Dark spot just behind the belly of a female, growing larger",
+     "**Gravid spot**: pregnancy"
+    ],
+    [
+     "Black in a regular pattern, matched on both sides",
+     "**Color strain**"
+    ],
+    [
+     "Black patches appearing after an ammonia spike",
+     "**Healing skin**"
+    ],
+    [
+     "Black, raised dots like pepper",
+     "**Black spot disease** (rare indoors)"
+    ],
+    [
+     "Darkening body, guppy thin and lethargic",
+     "**Illness or old age**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The gravid spot"
+  },
+  {
+   "type": "p",
+   "text": "Every female guppy has a dark area just behind the belly, near the vent. As her pregnancy progresses, it darkens and grows, and in pale females you can sometimes see the eyes of the fry through the skin just before birth. A large, very dark gravid spot with a squared-off belly means birth is close. The [guppy bloated or pregnant guide](/fish-health/guppy-bloated) explains how to tell pregnancy from illness."
+  },
+  {
+   "type": "h2",
+   "text": "Color patterns that change"
+  },
+  {
+   "type": "p",
+   "text": "Young guppies, especially males, develop their colors as they mature, so black patterns may appear or spread over the first few months. Some strains, such as tuxedos, show more black as they age. Older guppies may darken or fade. These changes are slow and happen on a healthy, active fish."
+  },
+  {
+   "type": "h2",
+   "text": "When black spots mean a problem"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Healing burns.** Ammonia and nitrite damage can heal with dark pigment.",
+    "**Black spot disease.** Rare in indoor tanks; it needs snails and birds.",
+    "**Old age.** Old guppies often darken in patches."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Check whether the guppy is female** and the spot is in the gravid position.",
+    "**Compare both sides** of the fish; patterns are usually symmetrical.",
+    "**Watch for two weeks.** Healing spots fade; patterns stay; problems spread."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** black patches come with clamped fins, weight loss, or other guppies are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the black spot on my female guppy?",
+     "a": "The gravid spot. It darkens and grows during pregnancy."
+    },
+    {
+     "q": "Why is my guppy getting black spots?",
+     "a": "Usually its color pattern developing, or healing skin after poor water."
+    },
+    {
+     "q": "Is black spot disease common in guppies?",
+     "a": "No, not in indoor tanks."
+    },
+    {
+     "q": "Do male guppies have a gravid spot?",
+     "a": "No. Males do not get pregnant."
+    },
+    {
+     "q": "Why is my old guppy turning dark?",
+     "a": "Old guppies often darken or fade as they age."
+    },
+    {
+     "q": "Can a guppy's gravid spot change color?",
+     "a": "Yes, it darkens as pregnancy progresses."
+    },
+    {
+     "q": "Why does my young guppy have black spots?",
+     "a": "Young guppies develop their color pattern as they mature."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

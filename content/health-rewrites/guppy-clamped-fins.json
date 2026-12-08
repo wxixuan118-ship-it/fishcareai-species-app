@@ -1,0 +1,175 @@
+{
+ "slug": "guppy-clamped-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Clamped Tail: Flukes, Soft Water or Stress",
+ "meta_description": "A guppy with a clamped tail is stressed or ill. Skin flukes, soft water and cold are the usual causes. What to check first and how to get the tail open again.",
+ "intro": "A healthy male guppy spreads its tail wide, especially when displaying. A guppy with a clamped tail, folded tight like a closed fan, is stressed or ill. In guppies, the usual causes are skin flukes, water that is too soft or cold, and poor water. Clamped tails often come with shimmying, a side-to-side rocking in place.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Clamped tail, rubbing, ragged tail edges",
+     "**Gyrodactylus flukes**"
+    ],
+    [
+     "Clamped tail, shimmying, soft water",
+     "**Water too soft**"
+    ],
+    [
+     "Clamped tail, several guppies, crowded tank",
+     "**Poor water**"
+    ],
+    [
+     "Clamped tail, white spots",
+     "**Ich**"
+    ],
+    [
+     "Clamped tail, thin, red threads from the vent",
+     "**Camallanus worms**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies clamp their tails"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Skin flukes,** very common in farmed guppies.",
+    "**Soft or acidic water.** Guppies need **pH 7.0–8.0**.",
+    "**Cold water.** Below 22 °C.",
+    "**Overcrowding.**",
+    "**Worms.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Shimmying"
+  },
+  {
+   "type": "p",
+   "text": "Shimmying is a side-to-side rocking motion, with the guppy staying in one place. It usually means the water is wrong: too soft, too cold or too acidic. Clamped fins and shimmying together are a strong sign that the water chemistry needs attention."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water,** including pH and hardness.",
+    "**Keep the temperature at 24–26 °C.**",
+    "**Raise hardness gradually** if the water is soft.",
+    "**Treat flukes with praziquantel** if guppies rub. See [guppy rubbing](/fish-health/guppy-rubbing).",
+    "**Check for worms** if guppies are thin."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: a few days.",
+    "Flukes: one to two weeks.",
+    "Worms: one to two weeks after treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several guppies are clamped, thin, or dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Camallanus worms"
+  },
+  {
+   "type": "p",
+   "text": "Camallanus worms are common in shop guppies. An infected guppy clamps its tail, loses weight and becomes lethargic, and you may see tiny red threads hanging from the vent, especially after a meal. The whole tank needs treatment, usually with levamisole or flubendazole, and a second round two to three weeks later to catch worms that hatch after the first dose. Vacuum the substrate after each treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new guppies for two to four weeks.",
+    "Keep the water hard and the temperature steady at **24–26 °C**.",
+    "Keep two or three females per male to spread out harassment.",
+    "Do not let the tank become crowded with fry."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy clamped tail FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my guppy's tail clamped?",
+     "a": "Usually flukes, soft water or cold."
+    },
+    {
+     "q": "What is shimmying?",
+     "a": "A side-to-side rocking, usually from water that is too soft or cold."
+    },
+    {
+     "q": "Can flukes cause clamped fins?",
+     "a": "Yes, very commonly in guppies."
+    },
+    {
+     "q": "What water do guppies need?",
+     "a": "pH 7.0–8.0, hard water, 24–26 °C."
+    },
+    {
+     "q": "How long until the tail opens again?",
+     "a": "Often a few days after the cause is fixed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

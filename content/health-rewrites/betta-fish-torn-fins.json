@@ -1,0 +1,149 @@
+{
+ "slug": "betta-fish-torn-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Torn Fins: Tail Biting, Snags or Fin Rot?",
+ "meta_description": "Torn betta fins come from snagging on decor, tail biting or fin rot. How to tell a clean tear from rot, stop the cause, and help long fins grow back healthy.",
+ "intro": "Long, flowing fins are what make a betta, and they tear easily. A torn betta fin usually has one of three causes: a snag on decor, the betta biting its own tail, or fin rot eating the edges. Tears and bites look different from rot, and the fix is different too. Most torn fins grow back within weeks in clean, warm water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Tear, bite or rot?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "A clean split or hole, edges otherwise healthy",
+     "**Snag** on decor or the filter intake"
+    ],
+    [
+     "Chunks missing overnight, crescent-shaped bites, tail edge ragged",
+     "**Tail biting**"
+    ],
+    [
+     "Edges black, white or red, getting shorter week by week",
+     "**Fin rot**"
+    ],
+    [
+     "Clear or white thin edge after damage",
+     "**Regrowth**, a good sign"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas tear their fins"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Plastic plants and rough ornaments.** If a plant snags a pair of tights, it will snag betta fins.",
+    "**Strong filter flow.** Bettas pushed into the intake or the glass tear their fins.",
+    "**Tail biting.** Some bettas, often halfmoons and other heavy-finned types, bite their own tails, usually from stress or boredom.",
+    "**Fin-nipping tank mates.** Barbs, some tetras and even other bettas."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tail biting"
+  },
+  {
+   "type": "p",
+   "text": "A betta that bites its own tail usually does it because the fins are heavy and the betta is frustrated or stressed. Strong current, a tank that is too bright or bare, constant flaring at its reflection, and water that is too warm can all trigger it. Add plants and resting places, slow the filter, and cover reflective glass. Some bettas never fully stop, but most bite less in a calm, well-planted tank."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find the cause.** Run a pair of tights over the decor; slow down the filter.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Keep the temperature at 26–27 °C** to support regrowth.",
+    "**Watch the edges for a week.** If they darken, whiten or recede, treat as [betta fin rot](/fish-health/betta-fish-fin-rot).",
+    "**Do not medicate a clean tear.** Clean water is enough."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How fins grow back"
+  },
+  {
+   "type": "p",
+   "text": "New fin tissue grows from the damaged edge. It is clear or white at first and fills with color over weeks. Small tears close in one to two weeks; lost fin sections take one to three months. Regrown fins may be slightly curled or uneven, especially after repeated damage. Clean water and good food matter more than any product."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the edges turn black or red, the fin keeps shrinking, or the betta stops eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my betta's torn fin grow back?",
+     "a": "Yes, usually within weeks to a few months."
+    },
+    {
+     "q": "How do I know if it is fin rot or a tear?",
+     "a": "A tear has clean edges. Fin rot has dark, white or red edges that keep receding."
+    },
+    {
+     "q": "Why is my betta biting its tail?",
+     "a": "Usually stress, boredom or heavy fins. Calm the tank."
+    },
+    {
+     "q": "Are silk plants safe for bettas?",
+     "a": "Yes, and live plants are even better."
+    },
+    {
+     "q": "What is the clear edge on my betta's fin?",
+     "a": "New growth. It fills with color over time."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Betta tank setup",
+     "url": "/guides/betta-fish-care/tank-setup/"
+    },
+    {
+     "label": "Betta tank mates",
+     "url": "/guides/betta-fish-care/tank-mates/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

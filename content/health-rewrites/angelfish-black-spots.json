@@ -1,0 +1,163 @@
+{
+ "slug": "angelfish-black-spots",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Black Spots: Marble Patterns, Stress or Healing Skin",
+ "meta_description": "Black spots on an angelfish are often natural, as marble and koi patterns shift with age. Stress and healing skin can also darken angels. What is normal.",
+ "intro": "Angelfish come in many color forms, and several of them change throughout life. Marble, koi and half-black angels can gain or lose black patches over months. Angels also darken when stressed, frightened or guarding eggs, and fade again when they settle. So black spots on an angel are often normal. New patches on a plain silver angel, or patches with red edges, deserve a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Black patches shifting slowly on a marble or koi angel",
+     "**Natural pattern change**"
+    ],
+    [
+     "Vertical bars darkening, angel hiding",
+     "**Stress or fear**"
+    ],
+    [
+     "Darker overall while guarding eggs",
+     "**Breeding coloration**"
+    ],
+    [
+     "Black patch where a wound was",
+     "**Healing skin**"
+    ],
+    [
+     "Small raised black dots",
+     "**Black spot disease** (rare indoors)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Patterns that change"
+  },
+  {
+   "type": "p",
+   "text": "Marble angels are known for patterns that never settle: the black can spread over most of the body in a young fish and recede later, or the reverse. Koi angels develop orange and black patches as they mature. Half-black angels can darken further, especially in cooler water. These changes are slow and happen in healthy fish."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and mood"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish use color to signal. A frightened or bullied angel darkens its bars and may show dark patches. A dominant angel or a breeding pair may darken too. When the stress passes, the colors return to normal within hours or days. If an angel stays dark and hides, look for bullying or water problems."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Watch the angel's behaviour.** A healthy, eating angel with shifting patches is fine.",
+    "**Check for bullying** if the angel stays dark and hides.",
+    "**Treat only if needed.** Red edges or sores need clean water and possibly an antibacterial."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing stress"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Give angels a tall tank and plants for cover.",
+    "Avoid fast, nippy tank mates. See [angelfish tank mates](/guides/angelfish-tank-mates/).",
+    "Keep the water stable at **26–28 °C**."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** black patches come with red edges, sores, or loss of appetite."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black angelfish"
+  },
+  {
+   "type": "p",
+   "text": "Black and half-black angels are bred for dark color, and that color shifts with mood and water. A stressed black angel can look grey or patchy. Cooler water tends to darken half-blacks. These shifts are normal, but a black angel that stays grey, hides and stops eating needs the same checks as any stressed angel."
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish getting black spots?",
+     "a": "Often a natural pattern change, especially in marble and koi angels."
+    },
+    {
+     "q": "Why is my angelfish turning dark?",
+     "a": "Stress, fear or breeding."
+    },
+    {
+     "q": "Do marble angelfish change color?",
+     "a": "Yes, throughout life."
+    },
+    {
+     "q": "Is black spot disease common in angelfish?",
+     "a": "No, not in indoor tanks."
+    },
+    {
+     "q": "Will the dark color fade?",
+     "a": "If it is stress, usually within days."
+    },
+    {
+     "q": "Why is my black angelfish turning grey?",
+     "a": "Usually stress or poor water. Check the water and watch for bullying."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "neon-tetra-clamped-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Clamped Fins: New Tank, pH Swings or Ich",
+ "meta_description": "Clamped fins are hard to see on tiny neons, but they are an early warning. New tanks, pH swings and ich are the usual causes. What to check first.",
+ "intro": "Neon fins are small and nearly clear, so clamping is easy to miss. Look at the dorsal fin and the tail: on a healthy neon they are spread, and on a stressed neon they fold flat against the body. Clamped fins in neons usually mean a new or unstable tank, a pH swing, or ich.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Whole school clamped, new tank",
+     "**Ammonia or nitrite**"
+    ],
+    [
+     "Clamped after a large water change",
+     "**pH or temperature swing**"
+    ],
+    [
+     "Clamped and rubbing, white spots",
+     "**Ich**"
+    ],
+    [
+     "One neon clamped, pale, alone",
+     "**Illness**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neons clamp their fins"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New tanks.**",
+    "**pH swings.** Neons prefer soft, slightly acidic water.",
+    "**Ich.**",
+    "**Small school.**",
+    "**Illness,** such as neon tetra disease or columnaris."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spotting clamped fins on neons"
+  },
+  {
+   "type": "p",
+   "text": "Watch the school for a minute. Healthy neons swim with the dorsal fin raised and the tail spread. Clamped neons look slimmer, swim stiffly and often hang in place. Compare one neon with its neighbours: a single clamped fish stands out."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Change small amounts** to avoid pH swings.",
+    "**Look for white spots.** See [neon tetra rubbing](/fish-health/neon-tetra-rubbing).",
+    "**Keep the temperature at 22–24 °C.**",
+    "**Increase the school** to eight to ten or more."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: a day or two.",
+    "Ich: one to two weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several neons are clamped and pale, or neons are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water chemistry for neons"
+  },
+  {
+   "type": "p",
+   "text": "Neons do best in soft, slightly acidic water, around **pH 6.0–7.0**, but farmed neons adapt to a wider range. What they handle badly is change. A stable pH of 7.5 is safer than one that swings between 6.5 and 7.5 because of chemicals or large water changes. Avoid pH-adjusting products; if your water is hard, mixing in some reverse-osmosis or rain water is a gentler way to soften it."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Add neons only to a fully cycled tank.",
+    "Change no more than **25%** of the water at a time.",
+    "Keep a school of eight to ten or more, with plants for cover.",
+    "Quarantine new neons for two weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my neon tetras' fins clamped?",
+     "a": "Usually new tank, pH swings or ich."
+    },
+    {
+     "q": "How do I tell if a neon's fins are clamped?",
+     "a": "Look at the dorsal fin and tail; they fold flat."
+    },
+    {
+     "q": "What water do neons need?",
+     "a": "Soft, slightly acidic water at 22–24 °C."
+    },
+    {
+     "q": "How many neons should I keep?",
+     "a": "Eight to ten or more."
+    },
+    {
+     "q": "How long until the fins open again?",
+     "a": "Often a day or two after the cause is fixed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

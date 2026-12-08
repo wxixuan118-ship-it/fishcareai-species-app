@@ -1,0 +1,173 @@
+{
+ "slug": "molly-clamped-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Clamped Fins and Shimmying: Soft Water or Cold",
+ "meta_description": "Mollies with clamped fins that shimmy in place are usually in water that is too soft or cold. What to check, how to fix it, and when it means illness.",
+ "intro": "Clamped fins and shimmying are among the most common molly problems. A molly that folds its fins tight and rocks from side to side in one place is telling you that the water is wrong, usually too soft, too acidic or too cold. Fix the water, and most mollies open their fins again within days.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Clamped fins, shimmying, soft water",
+     "**Water too soft**"
+    ],
+    [
+     "Clamped fins, shimmying, cold room",
+     "**Cold water**"
+    ],
+    [
+     "Clamped fins, white spots",
+     "**Ich**"
+    ],
+    [
+     "Clamped fins, several mollies, crowded tank",
+     "**Poor water**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies clamp their fins"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft or acidic water.** Mollies need **pH 7.5–8.5** and **GH 15–30**.",
+    "**Cold water.** Mollies need **25–27 °C**.",
+    "**Ich.**",
+    "**Overcrowding.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mollies and hard water"
+  },
+  {
+   "type": "p",
+   "text": "Mollies come from hard, alkaline and sometimes brackish water. In soft water they lose minerals and struggle to keep their body chemistry in balance, which shows as clamped fins and shimmying. Crushed coral or aragonite in the filter, or a mineral supplement, raises hardness gradually. A little aquarium salt also helps."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test pH, hardness and temperature.**",
+    "**Raise hardness gradually.**",
+    "**Keep the temperature at 25–27 °C.**",
+    "**Look for white spots.** See [molly rubbing](/fish-health/molly-rubbing).",
+    "**Reduce crowding.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Soft or cold water: a few days after correction.",
+    "Ich: one to two weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** mollies stop eating, white patches appear, or mollies are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Brackish water and mollies"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, many mollies live in coastal water that is slightly salty. They do not need salt in the aquarium if the water is hard, but a small amount, around **1–3 g per litre**, often helps mollies that keep clamping in soft tap water. Add it gradually and replace only the salt removed with water changes, not with top-ups for evaporation. Check tank mates first: corydoras, many tetras and live plants tolerate little or no salt."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Use a heater with a thermostat and check a separate thermometer daily.",
+    "Test GH and pH once a month; tap water can change with the seasons.",
+    "Match new water for temperature and hardness at every water change.",
+    "Rehome fry before the tank becomes crowded."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my molly's fins clamped?",
+     "a": "Usually soft or cold water."
+    },
+    {
+     "q": "Why is my molly shimmying?",
+     "a": "The water is usually too soft or cold."
+    },
+    {
+     "q": "Can salt help mollies?",
+     "a": "Yes, a little salt helps."
+    },
+    {
+     "q": "What water do mollies need?",
+     "a": "pH 7.5–8.5, GH 15–30, 25–27 °C."
+    },
+    {
+     "q": "How long until the fins open again?",
+     "a": "Often a few days after the water is fixed."
+    },
+    {
+     "q": "Do mollies need a heater?",
+     "a": "In most homes, yes. Mollies are tropical fish and clamp their fins when the water drops below about 24 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

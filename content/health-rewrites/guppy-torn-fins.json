@@ -1,0 +1,162 @@
+{
+ "slug": "guppy-torn-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Torn Tail: Nipping, Chasing, Flukes or Fin Rot",
+ "meta_description": "A torn guppy tail usually means nippy tank mates, males fighting, or skin flukes. How to tell nipping from fin rot and help a fancy guppy tail grow back.",
+ "intro": "Male guppies have large, heavy tails, and they are an easy target. A torn or ragged guppy tail usually has one of four causes: fin-nipping tank mates, other males, skin flukes, or fin rot. Nipping leaves bites and splits; flukes leave the tail clamped and greyish; fin rot leaves discolored edges that keep receding.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Bites missing, chunks gone, other fish chasing",
+     "**Fin nipping**"
+    ],
+    [
+     "Splits, males displaying at each other",
+     "**Male rivalry**"
+    ],
+    [
+     "Tail clamped, ragged, greyish, guppy rubbing",
+     "**Gyrodactylus flukes**"
+    ],
+    [
+     "Edges white, red or black, receding",
+     "**Fin rot**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fin nippers"
+  },
+  {
+   "type": "p",
+   "text": "Guppies should not share a tank with tiger barbs, serpae tetras, some danios or other fish known for nipping. Even fish that are peaceful with each other will chase and nip a slow guppy with a big tail. If you see bites missing, watch the tank for a while at feeding time and in the morning: the culprit often shows itself."
+  },
+  {
+   "type": "h2",
+   "text": "Why guppy tails tear"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Nippy tank mates.**",
+    "**Male rivalry.** Males display and sometimes nip each other.",
+    "**Skin flukes.** Gyrodactylus is common in farmed guppies and damages tails.",
+    "**Heavy fancy tails.** Some strains have tails so large they tear on plants."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find the nipper** and rehome it, or move the guppies.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Look for rubbing and clamped tails**; if present, treat for flukes with praziquantel.",
+    "**Watch the edges.** Receding, discolored edges mean [guppy fin rot](/fish-health/guppy-fin-rot).",
+    "**Keep the temperature at 24–26 °C** to support regrowth."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Healing time"
+  },
+  {
+   "type": "p",
+   "text": "Guppy tails regrow surprisingly well: small tears close within one to two weeks, and larger losses regrow over a month or two. The new tail may be a slightly different shape or color. Keep the water clean and avoid medicating a clean tear."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several guppies have ragged tails, the edges are discolored, or guppies are rubbing and thin."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep two or three females per male.",
+    "Avoid nippy tank mates.",
+    "Quarantine new guppies to keep flukes out.",
+    "Keep the water clean and the temperature steady."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy torn tail FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my guppy's tail grow back?",
+     "a": "Yes, usually within weeks."
+    },
+    {
+     "q": "What fish nip guppy tails?",
+     "a": "Tiger barbs, serpae tetras and some other active fish."
+    },
+    {
+     "q": "Do male guppies fight?",
+     "a": "They display and sometimes nip, especially in small groups with few females."
+    },
+    {
+     "q": "Can flukes damage guppy tails?",
+     "a": "Yes, Gyrodactylus flukes cause clamped, ragged tails."
+    },
+    {
+     "q": "Is it fin rot?",
+     "a": "If the edges are discolored and receding, yes."
+    },
+    {
+     "q": "Do female guppies get torn fins?",
+     "a": "Less often, because their tails are smaller, but harassment by males can damage them."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

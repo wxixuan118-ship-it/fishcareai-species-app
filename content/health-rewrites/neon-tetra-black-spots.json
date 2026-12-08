@@ -1,0 +1,151 @@
+{
+ "slug": "neon-tetra-black-spots",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Black Spots: Healing Skin, Cysts or Disease",
+ "meta_description": "Black spots are unusual on neon tetras. They can be healing skin, harmless parasite cysts from farm ponds, or a sign of dying tissue. What to check and do.",
+ "intro": "Black spots are not common on neon tetras, so they stand out against the blue and red. Most are harmless: skin healing after an injury or a water problem, or small cysts left by a parasite picked up in the outdoor ponds where many neons are farmed. Less often, dark patches mean damaged or dying tissue. Before you worry, also check that the fish is actually a neon: black neon tetras are a different species with a black stripe.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Small black dots, neon active and eating, bought recently",
+     "**Parasite cysts** from the farm"
+    ],
+    [
+     "Dark patch where the neon was injured or the skin was damaged",
+     "**Healing skin**"
+    ],
+    [
+     "Dark patch spreading, neon pale and alone",
+     "**Dying tissue**"
+    ],
+    [
+     "Black stripe along the body, no blue stripe",
+     "**Black neon tetra**, a different species"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Parasite cysts from farm ponds"
+  },
+  {
+   "type": "p",
+   "text": "Many neons are bred in outdoor ponds in Asia, where they can pick up the larvae of black spot flukes from snails. The fish walls each larva off with pigment, leaving a small black dot. The parasite cannot complete its life cycle in an aquarium, so it does not spread. The dots usually fade over months. No treatment is needed. See the [black spot disease guide](/guides/black-spot-disease/)."
+  },
+  {
+   "type": "h2",
+   "text": "When dark patches are serious"
+  },
+  {
+   "type": "p",
+   "text": "A neon that turns dark in patches, loses its stripe, swims alone and stops eating may be very ill. Neon tetra disease and bacterial infections can cause tissue to die and darken. If several neons show it, test the water and look for other signs: pale patches, a bent spine or frayed fins."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Look closely** at the spots: small and raised, or flat and spreading?",
+    "**Watch the neon's behaviour.** An active, eating neon with a few dots needs nothing.",
+    "**Remove neons** that are dark, pale and alone, to protect the school."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing problems"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new neons for two weeks.",
+    "Keep the water stable at **22–24 °C**.",
+    "Keep a school of eight to ten or more."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** dark patches spread, or several neons are pale and dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my neon tetra have black spots?",
+     "a": "Usually harmless parasite cysts or healing skin."
+    },
+    {
+     "q": "Is black spot disease contagious in a tank?",
+     "a": "No. It needs snails and birds."
+    },
+    {
+     "q": "Is my neon tetra actually a black neon?",
+     "a": "Black neons have a black stripe and no blue. They are a different species."
+    },
+    {
+     "q": "Will the black spots go away?",
+     "a": "Often, over months."
+    },
+    {
+     "q": "Should I treat black spots on neons?",
+     "a": "Not usually, unless the fish is ill."
+    },
+    {
+     "q": "Do neon tetras change color?",
+     "a": "They fade at night and when stressed, but they do not usually develop black spots."
+    },
+    {
+     "q": "Can healing skin turn black?",
+     "a": "Yes, damaged skin sometimes heals with dark pigment."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

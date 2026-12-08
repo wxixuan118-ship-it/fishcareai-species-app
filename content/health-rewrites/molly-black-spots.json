@@ -1,0 +1,168 @@
+{
+ "slug": "molly-black-spots",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Black Spots: Dalmatian Patterns, Gravid Spot or Illness",
+ "meta_description": "Black spots on a molly are usually its color pattern or a female's gravid spot. Dalmatian mollies change pattern with age. When black spots mean a problem.",
+ "intro": "Black is everywhere in mollies: black mollies, dalmatian mollies with black spots on white, and gold or silver mollies with black speckles. Females also have a dark gravid spot near the vent. So most black spots on a molly are normal. What deserves attention is a black patch that is new, raised and growing, or black patches on a molly that is also unwell.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Black spots on a white body, shifting over time",
+     "**Dalmatian pattern**"
+    ],
+    [
+     "Dark spot behind the belly of a female",
+     "**Gravid spot**"
+    ],
+    [
+     "Black speckles spreading on a gold or silver molly",
+     "**Genetic coloring**"
+    ],
+    [
+     "Black patch after an ammonia problem",
+     "**Healing skin**"
+    ],
+    [
+     "Raised, growing black lump",
+     "**Growth**; watch it closely"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dalmatian mollies"
+  },
+  {
+   "type": "p",
+   "text": "Dalmatian mollies are white with black spots, and the pattern rarely stays fixed. Spots spread, merge and fade throughout the fish's life, and some dalmatians become mostly black with age. This is normal and not a sign of disease."
+  },
+  {
+   "type": "h2",
+   "text": "The gravid spot"
+  },
+  {
+   "type": "p",
+   "text": "Female mollies have a dark area near the vent that grows during pregnancy, just like guppies. Molly pregnancy lasts about **60 days**, and near the end the gravid spot is large and dark. It is normal."
+  },
+  {
+   "type": "h2",
+   "text": "When black spots mean a problem"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Healing burns** after ammonia, which is more toxic in the high-pH water mollies need.",
+    "**Raised lumps** that grow over weeks; most are harmless, but they should be watched.",
+    "**Black patches with sores or red edges,** which point to infection."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **25 ppm**, pH **7.5–8.5**.",
+    "**Check whether the spot is in the gravid position** on a female.",
+    "**Watch the spot for a few weeks.** Patterns shift slowly; lumps grow; healing spots fade.",
+    "**Treat only if needed.** Sores need clean water and possibly an antibacterial."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** a black lump grows quickly, bleeds, or the molly is unwell."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing problems"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the water hard and alkaline.",
+    "Test ammonia regularly; it is more toxic at high pH.",
+    "Quarantine new mollies.",
+    "Avoid overcrowding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my molly getting black spots?",
+     "a": "Usually its color pattern or a gravid spot."
+    },
+    {
+     "q": "Do dalmatian mollies change pattern?",
+     "a": "Yes, throughout life."
+    },
+    {
+     "q": "What is the black spot on my female molly?",
+     "a": "The gravid spot. It grows during pregnancy."
+    },
+    {
+     "q": "Is a black lump on my molly dangerous?",
+     "a": "Most are harmless, but watch it, and get advice if it grows quickly."
+    },
+    {
+     "q": "Why is my white molly turning black?",
+     "a": "Often genetics; some mollies darken with age."
+    },
+    {
+     "q": "Can black spots on a molly be a disease?",
+     "a": "Rarely. Most are color patterns or a gravid spot."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}
