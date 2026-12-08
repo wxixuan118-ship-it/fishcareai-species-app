@@ -163,7 +163,7 @@ export function speciesDataFaq(sp: Row): { q: string; a: string }[] {
   }
   if (x.tank) {
     out.push({ q: `What size tank does ${an(name)} ${name} need?`,
-      a: `Allow at least ${x.tank.l} litres (about ${x.tank.gal} US gallons)${x.schooling ? ' for a small group, more as the group grows' : ' for one adult'}. Treat that as a minimum, not a target.` })
+      a: `The minimum usually quoted is ${x.tank.l} litres (about ${x.tank.gal} US gallons) for one adult. ${x.schooling ? 'It is a schooling fish, so plan well above that for the group it should live in.' : 'Treat that as a floor, not a target.'}` })
   }
   if (x.temp || x.ph) {
     const bits: string[] = [
