@@ -1,0 +1,138 @@
+{
+ "slug": "koi-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Cloudy Eyes on Koi: Scratches, Water or Infection",
+ "meta_description": "A milky film over a koi's eye usually comes from a scratch or poor water. When both eyes cloud over with other signs, look for infection. How to clear it.",
+ "intro": "A cloudy eye on a koi is a grey or milky layer over the surface of the eye. Koi press against pond walls, plants and nets, and a scratched eye is common. When both eyes cloud over, look at the water and the rest of the fish instead.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is behind it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One eye, after handling or a heron visit",
+     "Scratch"
+    ],
+    [
+     "Both eyes, several fish",
+     "Water quality: ammonia, nitrite or a pH swing"
+    ],
+    [
+     "Cloudy eye with redness or fuzz around it",
+     "Bacterial or fungal infection"
+    ],
+    [
+     "Cloudy and bulging",
+     "See [koi pop-eye](/fish-health/koi-bulging-eyes)"
+    ],
+    [
+     "Older koi, deep cloudiness that never changes",
+     "Cataract"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, pH and KH.**",
+    "**Change 10–20% of the water** with dechlorinated, temperature-matched water if anything is off.",
+    "**Net and examine** an affected koi for other injuries.",
+    "**Move it to a holding tank with salt at 0.3%** if the eye looks red, fuzzy or is getting worse.",
+    "**Use an antibacterial** if it has not improved after a week of clean water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Handling koi safely"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Guide koi into a floating bowl with a soft net rather than lifting them in the net.",
+    "Use a large, fine-mesh net with no knots.",
+    "Keep handling to a minimum in cold water, when healing is slow.",
+    "Never chase a koi round the pond; it will hit the walls."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Predator damage"
+  },
+  {
+   "type": "p",
+   "text": "A heron that misses its strike often catches the koi's head or eye. If a cloudy eye appears together with scrapes or punctures on the back, or several koi start hiding, check the pond edges for signs of a predator and cover the pond until the fish settle."
+  },
+  {
+   "type": "h2",
+   "text": "Cataracts"
+  },
+  {
+   "type": "p",
+   "text": "Long-lived koi can develop cataracts with age. A cataract sits inside the eye, looks deep and milky, and does not respond to water changes. Koi find food mostly by smell and touch, so a koi with a cataract usually feeds well."
+  },
+  {
+   "type": "h2",
+   "text": "Cloudy eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my koi's cloudy eye clear?",
+     "a": "Usually, within one to three weeks of clean water."
+    },
+    {
+     "q": "Why are both my koi's eyes cloudy?",
+     "a": "Most often water quality. Test the water."
+    },
+    {
+     "q": "Should I add salt for cloudy eyes?",
+     "a": "Salt at 0.3% in a holding tank can help an injured eye heal."
+    },
+    {
+     "q": "Can koi get cataracts?",
+     "a": "Yes, especially as they get older."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi water parameters and temperature",
+     "url": "/guides/koi-fish-care/water-parameters/"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "slug": "koi-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Darting and Splashing: Parasites, Predators or Spawning",
+ "meta_description": "Koi that dart and splash are irritated, frightened or spawning. Flukes and other parasites, a heron visit or untreated top-up water are the usual causes.",
+ "intro": "Koi usually cruise slowly. Sudden darting, bursts across the pond, splashing at the edges or leaping half out of the water all mean something has changed. Most often it is one of three things: skin parasites, a predator visit, or the start of spawning.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What sets koi off"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Darting with flashing on the pond floor",
+     "Skin or gill parasites such as flukes or costia"
+    ],
+    [
+     "Whole pond skittish, hiding under ledges, a fish with puncture wounds",
+     "A heron or other predator"
+    ],
+    [
+     "Chasing one fish into plants, early morning, late spring",
+     "Spawning"
+    ],
+    [
+     "Starts after topping up from the hose",
+     "Chlorine or chloramine"
+    ],
+    [
+     "Darting and gasping, warm night",
+     "Low oxygen"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "The website's koi guide calls flukes the most common koi parasite. They cause flashing, extra slime, clamped fins and gill irritation, and they need a specific flukicide: salt does not clear them. Costia, *Chilodonella* and *Trichodina* cause similar signs, often in crowded or cool water. Most are invisible without a microscope, so a skin scrape is the reliable way to know what you are treating."
+  },
+  {
+   "type": "h2",
+   "text": "Predators"
+  },
+  {
+   "type": "p",
+   "text": "A heron can stand at the edge of a pond at dawn and take or injure several fish. Koi that have been attacked dart and hide for days. Look for puncture wounds or missing scales on the back, and for fish that are suddenly missing. Netting, a steep pond edge, deeper water of **3–4 feet** and caves or ledges to hide under all help."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, pH and temperature.**",
+    "**Check the top-up routine:** always dechlorinate tap water before it reaches the pond.",
+    "**Watch for flashing** and examine any fish that rubs repeatedly.",
+    "**Walk the edges** for signs of predators.",
+    "**Treat parasites** with the correct product once identified."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Darting koi FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my koi darting around?",
+     "a": "Usually parasites, a predator or spawning. Test the water first."
+    },
+    {
+     "q": "Can a heron scare koi?",
+     "a": "Yes. Koi stay skittish for days after an attack."
+    },
+    {
+     "q": "Does salt kill flukes on koi?",
+     "a": "No. Flukes need a specific flukicide."
+    },
+    {
+     "q": "Can tap water make koi dart?",
+     "a": "Yes, if it is not dechlorinated before it reaches the pond."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Koi pond size, depth and setup",
+     "url": "/guides/koi-fish-care/pond-setup/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

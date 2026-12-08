@@ -1,0 +1,137 @@
+{
+ "slug": "koi-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Clamped Fins on Koi: Parasites, Cold Water or Ammonia",
+ "meta_description": "Koi with fins held tight to the body are stressed. Flukes and other skin parasites are the most common cause, followed by ammonia, cold and pH swings.",
+ "intro": "A healthy koi swims with its pectoral fins open and its dorsal fin raised. Clamped fins, held tight against the body, are one of the signs the website's koi guide links to flukes, the most common koi parasite. They also follow water problems and sudden cold.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Flashing, extra slime",
+     "Skin or gill flukes"
+    ],
+    [
+     "Grey-blue film, cool water",
+     "Costia"
+    ],
+    [
+     "Several fish, ammonia or nitrite above 0",
+     "Water quality"
+    ],
+    [
+     "After a cold snap or a big, cold water change",
+     "Temperature shock"
+    ],
+    [
+     "After heavy rain",
+     "pH drop"
+    ],
+    [
+     "One fish, thin, hanging back",
+     "Illness in that fish"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "Koi slow down in cold water, and fins held closer to the body in winter are normal. What matters is change. The website's guide says a change of more than about **2 °F per hour** is stressful, and recommends matching top-up water to the pond temperature. A large water change straight from a cold tap in summer can clamp every fin in the pond."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, pH and KH,** and check the thermometer.",
+    "**Change 10–20% of the water** with dechlorinated, matched water if anything is off.",
+    "**Watch for flashing** and slime.",
+    "**Get a skin scrape** checked if fins stay clamped with clean water.",
+    "**Treat flukes with a flukicide;** salt does not clear them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "pH and KH"
+  },
+  {
+   "type": "p",
+   "text": "A pond with low carbonate hardness can swing in pH between morning and evening, or crash after heavy rain. Koi respond by clamping their fins and sulking near the bottom. Keep KH above **5 dKH**, which the website's koi water guide recommends, and test pH at the same time each day so you spot a trend."
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine"
+  },
+  {
+   "type": "p",
+   "text": "Most koi parasites come in on new fish. The website's guide recommends three to four weeks in a separate, filtered and aerated tank at **65–75 °F** before any new koi joins the pond, and never sharing nets or bowls without disinfecting them."
+  },
+  {
+   "type": "h2",
+   "text": "Clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my koi's fins clamped?",
+     "a": "Usually flukes or other parasites, or a water problem."
+    },
+    {
+     "q": "Is it normal for koi to clamp fins in winter?",
+     "a": "Some clamping in cold water is normal. Clamping in warm water is not."
+    },
+    {
+     "q": "Does salt help clamped fins?",
+     "a": "It can help with some parasites, but not flukes."
+    },
+    {
+     "q": "Can a water change clamp koi fins?",
+     "a": "Yes, if the new water is a different temperature or not dechlorinated."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Koi water parameters and temperature",
+     "url": "/guides/koi-fish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

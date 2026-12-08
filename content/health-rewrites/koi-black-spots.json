@@ -1,0 +1,119 @@
+{
+ "slug": "koi-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Koi: Sumi Coming Through, Shimi or Healing?",
+ "meta_description": "Black on koi is usually sumi, which comes and goes with age, temperature and pH. Unwanted shimi spots, healing wounds and flukes explain the rest.",
+ "intro": "Black pigment in koi, called sumi, is one of the least predictable things about them. In Sanke and Showa it is part of the pattern; in other varieties it can appear as small black spots, called shimi, that many keepers would rather not see. Sumi also comes and goes with water temperature and chemistry, so a koi's black can change noticeably over a season.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where black comes from"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Black patches in a Sanke or Showa that grow over months",
+     "Sumi developing; normal"
+    ],
+    [
+     "Small black dots appearing on a Kohaku or Ogon",
+     "Shimi: scattered sumi, cosmetic"
+    ],
+    [
+     "Black that fades in summer and returns in cooler water",
+     "Temperature effect on sumi"
+    ],
+    [
+     "Black patches where a wound or ulcer was",
+     "Healing tissue"
+    ],
+    [
+     "Tiny raised black dots, sudden, with snails in the pond",
+     "Black spot disease (fluke larvae), occasional in ponds"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sumi and water"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers notice that sumi looks deeper in cooler water and in water with a higher pH and harder chemistry, and lighter in warm, soft water. Whatever the exact cause, it is a reason not to panic at black that appears or fades with the seasons. Keep the pond at a stable **pH 7.0–8.6** with KH above **5 dKH**, and judge sumi over a year rather than a week."
+  },
+  {
+   "type": "h2",
+   "text": "Healing marks"
+  },
+  {
+   "type": "p",
+   "text": "A wound, ulcer or burn often heals with dark pigment. The black area may fade over months. Check that the original wound has closed and the edges are not red or white."
+  },
+  {
+   "type": "h2",
+   "text": "Black spot disease"
+  },
+  {
+   "type": "p",
+   "text": "In outdoor ponds with snails and visiting birds, fluke larvae can cause raised black spots the size of a pinhead. They are usually harmless and disappear once the larvae die, but a flukicide by the label clears them if they are heavy."
+  },
+  {
+   "type": "h2",
+   "text": "Black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my koi getting black spots?",
+     "a": "Usually sumi pigment coming through. It changes with age and water."
+    },
+    {
+     "q": "Can sumi disappear?",
+     "a": "It can fade, especially in warm water, and often returns."
+    },
+    {
+     "q": "What is shimi on a koi?",
+     "a": "Small, scattered black spots that are usually seen as a cosmetic fault."
+    },
+    {
+     "q": "Are black spots on koi a disease?",
+     "a": "Rarely. Most are pigment or healing tissue."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi varieties and patterns",
+     "url": "/guides/koi-fish-care/types/"
+    },
+    {
+     "label": "Koi water parameters and temperature",
+     "url": "/guides/koi-fish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

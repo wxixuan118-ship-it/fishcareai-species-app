@@ -1,0 +1,125 @@
+{
+ "slug": "koi-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Turning Pale or Washed Out: Stress, Water or Winter",
+ "meta_description": "Koi that pale suddenly are stressed by transport, a water change, low oxygen or a pH drop. Winter paleness is normal. When pale skin means illness.",
+ "intro": "Koi colour changes more slowly than in many fish, so a koi that looks washed out over a day or two is reacting to something. Sometimes it is the season. Sometimes it is a water problem that needs fixing today.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What makes koi pale"
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "After being bagged, moved or netted",
+     "Handling stress"
+    ],
+    [
+     "In winter, in cold water",
+     "Low metabolism; colour returns in spring"
+    ],
+    [
+     "After heavy rain",
+     "pH drop as KH is used up"
+    ],
+    [
+     "On hot nights, with gasping",
+     "Low oxygen"
+    ],
+    [
+     "With a grey film on the skin",
+     "Parasites such as costia, or irritation"
+    ],
+    [
+     "With sunken eyes and deaths in summer",
+     "Possible koi herpes virus"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "pH and KH after rain"
+  },
+  {
+   "type": "p",
+   "text": "Rainwater is soft and slightly acidic, and runoff can carry soil and fertiliser into the pond. In a pond with low carbonate hardness, a downpour can drop the pH quickly, and koi pale and sulk. The website's koi water guide suggests raising KH with baking soda at roughly **1 teaspoon per 100 gallons** for each 1 dKH, then retesting, and aiming to keep KH above **5 dKH**."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test pH, KH, ammonia and nitrite.**",
+    "**Add aeration** if the water is warm or the koi are breathing fast.",
+    "**Change 10–20% of the water** with dechlorinated, temperature-matched water if anything is off.",
+    "**Watch for flashing or slime,** which point to parasites.",
+    "**Give new or moved koi** a few days in calm, clean water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "New koi"
+  },
+  {
+   "type": "p",
+   "text": "Koi bought from a dealer are often pale for the first days. They should colour up within a week or two. Pale skin that stays, with clamped fins or a reluctance to feed, is a sign to look for parasites while they are still in quarantine."
+  },
+  {
+   "type": "h2",
+   "text": "Pale koi FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my koi turn pale?",
+     "a": "Usually stress: a move, a water change, low oxygen or a pH drop."
+    },
+    {
+     "q": "Do koi lose colour in winter?",
+     "a": "They often look duller in cold water and brighten in spring."
+    },
+    {
+     "q": "Can rain make koi pale?",
+     "a": "Yes, by lowering pH in ponds with low KH."
+    },
+    {
+     "q": "How do I raise KH in a koi pond?",
+     "a": "Baking soda at about 1 teaspoon per 100 gallons per 1 dKH, then retest."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi water parameters and temperature",
+     "url": "/guides/koi-fish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

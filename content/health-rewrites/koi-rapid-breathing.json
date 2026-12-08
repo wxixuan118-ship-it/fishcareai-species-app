@@ -1,0 +1,132 @@
+{
+ "slug": "koi-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Breathing Fast or With One Gill: Flukes, Ammonia, Oxygen",
+ "meta_description": "Rapid or one-sided gill movement in koi usually means gill flukes, ammonia damage or low oxygen. How to tell which and what to treat first.",
+ "intro": "Watch a resting koi and its gill covers open and close at a slow, steady pace. Fast breathing, or one gill working harder than the other, means the gills are struggling. The website's koi guide lists three main causes: gill flukes, gill damage from ammonia, and low oxygen.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which cause?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "All koi breathing fast, worse at night or in heat",
+     "Low oxygen"
+    ],
+    [
+     "All koi breathing fast, ammonia or nitrite above 0",
+     "Gill damage from water quality"
+    ],
+    [
+     "One or a few koi, one gill held open, flashing",
+     "Gill flukes"
+    ],
+    [
+     "Fast breathing with a grey film on the skin",
+     "Costia or other skin and gill parasites"
+    ],
+    [
+     "Fast breathing, sunken eyes, patchy gills, deaths",
+     "Possible koi herpes virus"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration** straight away.",
+    "**Test ammonia, nitrite, pH and temperature.** Ammonia above 0.02 ppm or nitrite above 0.1 ppm needs action now.",
+    "**Change 10–20% of the water** with dechlorinated, temperature-matched water if anything is off.",
+    "**Net a fast-breathing fish** and look at its gills if you can. Pale, swollen or patchy gills point to parasites or disease.",
+    "**Treat flukes** with a flukicide by the label. Salt does not clear flukes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Getting a diagnosis"
+  },
+  {
+   "type": "p",
+   "text": "Most gill parasites are invisible without a microscope. Experienced keepers and vets take a gill sample and skin scrape and look at them at 40–100× magnification. It is the only way to be sure what you are treating, and it saves dosing a whole pond with the wrong product."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature and breathing"
+  },
+  {
+   "type": "p",
+   "text": "Koi breathe faster in warm water because they burn more energy and the water holds less oxygen. Some increase in summer is normal. Breathing that is fast even in cool water, or that comes with flashing or clamped fins, is not."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Koi herpes virus is active at 64–81 °F, has no cure and is notifiable in several countries. Rapid breathing with patchy gills and fast deaths across the pond needs a vet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fast breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my koi breathing so fast?",
+     "a": "Usually low oxygen, ammonia or gill flukes."
+    },
+    {
+     "q": "Why is my koi breathing with one gill?",
+     "a": "Gill flukes or gill damage on one side are likely."
+    },
+    {
+     "q": "Does salt cure gill flukes?",
+     "a": "No. Use a flukicide."
+    },
+    {
+     "q": "Do koi breathe faster in summer?",
+     "a": "Somewhat, yes. Very fast breathing is still a warning sign."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Koi water parameters and temperature",
+     "url": "/guides/koi-fish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

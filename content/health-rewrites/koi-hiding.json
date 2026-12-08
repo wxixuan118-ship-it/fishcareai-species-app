@@ -1,0 +1,127 @@
+{
+ "slug": "koi-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Hiding Under Ledges: Herons, New Pond or Illness?",
+ "meta_description": "Koi that hide and refuse to come up for food have often been frightened by a predator. New fish, cold water and illness also make koi hide. What to check.",
+ "intro": "Healthy koi come to the surface when someone walks up to the pond, especially at feeding time. Koi that stay deep, hide under ledges, lily pads or the waterfall, and ignore food have a reason. The commonest one is a predator.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why koi hide"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**A predator.** Herons, raccoons, otters and cats all hunt koi. After an attack, koi can hide for days or weeks.",
+    "**New fish or a new pond.** Most koi settle within a week or two.",
+    "**Cold water.** Below about **50 °F (10 °C)** koi slow down and stay deep; this is normal.",
+    "**Water quality.** Ammonia, nitrite or low oxygen make koi sit low and still.",
+    "**Illness.** Parasites, ulcers or viral disease often show first as a fish that stays away from the group."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Signs of a predator"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "What it suggests"
+   ],
+   "rows": [
+    [
+     "Puncture wounds or scrapes on the back",
+     "Heron"
+    ],
+    [
+     "Fish missing, plants and edges disturbed at night",
+     "Raccoon or otter"
+    ],
+    [
+     "Koi hide whenever a shadow passes",
+     "Recent attack"
+    ],
+    [
+     "Scales missing in a line",
+     "Grabbed and dropped"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Making the pond safer"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Netting over the pond, at least until the koi settle.",
+    "Steep sides and a depth of **3–4 feet**, as the website's pond guide recommends.",
+    "Caves, ledges or pipes on the bottom for koi to hide in.",
+    "A fishing line or low fence around the edge to stop herons wading in.",
+    "Motion-activated sprinklers for persistent visitors."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is not predators"
+  },
+  {
+   "type": "p",
+   "text": "Test the water: ammonia and nitrite at 0, pH **7.0–8.6**, oxygen above **6 mg/L**. If one fish hides alone while the others behave normally, catch it and look for ulcers, parasites or a swollen belly. A pond where several fish hide, stop eating and die within days in **64–81 °F** water needs urgent advice, because koi herpes virus is possible."
+  },
+  {
+   "type": "h2",
+   "text": "Koi hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my koi hiding all of a sudden?",
+     "a": "Most often a predator has visited. Check for wounds and missing fish."
+    },
+    {
+     "q": "How long do koi hide after a heron attack?",
+     "a": "Days to a few weeks. Cover and netting help them settle."
+    },
+    {
+     "q": "Is it normal for koi to stay deep in winter?",
+     "a": "Yes. Below about 50 °F koi rest near the bottom."
+    },
+    {
+     "q": "Do new koi hide?",
+     "a": "Often for the first week or two."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi pond size, depth and setup",
+     "url": "/guides/koi-fish-care/pond-setup/"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

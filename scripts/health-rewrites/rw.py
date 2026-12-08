@@ -41,6 +41,7 @@ SPECIES_NAMES = {
     'platy': ['platies', 'platy', 'platys'],
     'common-pleco': ['common plecos', 'common pleco', 'plecos', 'pleco'],
     'discus': ['discus fish', 'discus'],
+    'koi': ['koi fish', 'koi'],
 }
 
 

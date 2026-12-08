@@ -1,0 +1,135 @@
+{
+ "slug": "koi-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Growth on Koi: Fungus After Injury or Winter",
+ "meta_description": "Cotton-wool tufts on koi are fungus, which always follows an injury or skin damage and is common in cold spring water. How to treat the wound and the fungus.",
+ "intro": "Fluffy, cotton-like tufts on a koi are almost always fungus, usually *Saprolegnia*. The website's koi guide is clear that fungus is always secondary: something damaged the skin first. The fungus grows on dead or damaged tissue, so treating it means treating the wound underneath and fixing what caused it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What causes the damage"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Spawning:** females are scraped on rocks and edges in late spring.",
+    "**Predators:** heron strikes leave punctures and scrapes.",
+    "**Handling:** rough nets and bowls remove scales and slime.",
+    "**Parasites:** fish that flash hard damage their own skin.",
+    "**Cold water:** in early spring, koi heal slowly while fungus grows easily."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fungus or something else?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it looks",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fluffy white or brown tufts, often on a wound",
+     "Fungus"
+    ],
+    [
+     "Waxy, smooth, raised patches",
+     "Carp pox; see [white spots on koi](/fish-health/koi-white-spots)"
+    ],
+    [
+     "Flat white patches spreading quickly, mouth or back",
+     "Columnaris"
+    ],
+    [
+     "Grey film over large areas",
+     "Excess slime from parasites"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Net the koi gently** and look at the area underneath the fungus.",
+    "**Treat the wound topically:** many koi keepers swab it with a pond-safe antiseptic, following the product's directions.",
+    "**Add salt to a holding tank** at **0.3%**, raised over 24 hours.",
+    "**Treat the pond with an antifungal** if several fish are affected, by the label.",
+    "**Fix the cause:** sharp rocks, rough nets, a predator or parasites."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spring fungus"
+  },
+  {
+   "type": "p",
+   "text": "Fungus is most common in spring, when the water is cool and the koi's immune system has not caught up. Avoid handling koi until the water is above about **59 °F** unless it is necessary, and keep the pond very clean through the change of season."
+  },
+  {
+   "type": "h2",
+   "text": "After treatment"
+  },
+  {
+   "type": "p",
+   "text": "Once the fungus is gone, the skin underneath may look pale or pink for a week or two and then darken as it heals. Scales lost under the fungus regrow over weeks. Keep the koi in clean water until the wound has closed, and return it to the pond when it is feeding normally."
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white fuzz on my koi?",
+     "a": "Usually fungus growing on a wound or damaged skin."
+    },
+    {
+     "q": "Is koi fungus contagious?",
+     "a": "Fungus spores are everywhere. It grows on damaged fish, so injuries are the real problem."
+    },
+    {
+     "q": "Does salt help fungus on koi?",
+     "a": "Yes, as support, at about 0.3% in a holding tank."
+    },
+    {
+     "q": "Why does my koi get fungus in spring?",
+     "a": "Cold water slows healing while fungus still grows."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Koi pond salt calculator",
+     "url": "/tools/koi-pond-salt-calculator/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

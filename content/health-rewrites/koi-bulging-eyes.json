@@ -1,0 +1,126 @@
+{
+ "slug": "koi-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Pop-Eye: Injury, Gas Bubbles or Infection?",
+ "meta_description": "A koi with one bulging eye has usually been hurt by a net, a jump or a predator. Both eyes bulging points to infection or gas bubble disease. How to treat.",
+ "intro": "Pop-eye in koi is swelling behind the eye that pushes it out of its socket. Like in other fish, the first thing to check is whether one eye or both are affected. In ponds there are two extra suspects that aquarium keepers rarely meet: predators and gas supersaturation.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye or both?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "",
+    "One eye",
+    "Both eyes"
+   ],
+   "rows": [
+    [
+     "Usual cause",
+     "Net, jump, heron strike or collision",
+     "Bacterial infection, poor water, gas bubble disease"
+    ],
+    [
+     "Other signs",
+     "Bloodshot eye, scrape nearby",
+     "Lethargy, sometimes bubbles in the fins or eyes"
+    ],
+    [
+     "Outlook",
+     "Usually heals in weeks",
+     "Depends on the cause"
+    ],
+    [
+     "First step",
+     "Clean water and salt",
+     "Test water, look for bubbles, isolate"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gas bubble disease"
+  },
+  {
+   "type": "p",
+   "text": "When water is supersaturated with gas, tiny bubbles form in the koi's tissues, especially behind the eyes and in the fins. It can happen when cold, pressurised water such as well water or mains water warms in the pond, or when a leaking pump intake draws air into the pipework. Look closely for pinhead bubbles. Let new water stand or run it through a spray bar before it reaches the pond, fix any leaking pump seals, and the bubbles usually reabsorb."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Net the koi gently** and examine both eyes.",
+    "**Move it to a holding tank** with pond water and an air stone.",
+    "**Add salt** at **0.3%**, raised over 24 hours.",
+    "**For both eyes, or one eye that worsens,** use an antibacterial by the label or ask a vet.",
+    "**Keep it out of the pond** until the swelling goes down and it is feeding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sunken eyes are different"
+  },
+  {
+   "type": "p",
+   "text": "Eyes that sink into the head are not pop-eye. Sunken eyes with patchy gills and fast deaths in **64–81 °F** water are a warning sign of koi herpes virus, which the website's koi guide describes as the disease that ends ponds. Seek a vet's advice straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Pop-eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my koi's eye bulging?",
+     "a": "One eye: usually an injury. Both eyes: infection, poor water or gas bubbles."
+    },
+    {
+     "q": "Can pop-eye in koi heal?",
+     "a": "Yes, most one-eyed cases heal in clean water over a few weeks."
+    },
+    {
+     "q": "What is gas bubble disease in koi?",
+     "a": "Bubbles forming in the tissues from supersaturated water."
+    },
+    {
+     "q": "Are sunken eyes in koi serious?",
+     "a": "Yes. With gill damage and deaths, they can mean koi herpes virus."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

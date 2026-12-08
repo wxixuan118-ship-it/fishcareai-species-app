@@ -1,0 +1,138 @@
+{
+ "slug": "koi-mucus-coating",
+ "updated": "2026-12-09",
+ "meta_title": "Koi With a Grey or Slimy Coat: Costia, Flukes or Water",
+ "meta_description": "A grey-blue or white film on koi is excess slime. Costia, flukes, Chilodonella and Trichodina are the usual causes, along with chlorine or a pH crash.",
+ "intro": "A healthy koi has a thin, clear slime layer that protects its skin. When something irritates the skin, the koi produces far more, and the fish looks grey, hazy or blue-white, sometimes with strands hanging off. The website's koi guide links this mainly to parasites and to chemical irritation from the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Grey-blue film, lethargy, flashing, cool water",
+     "Costia (*Ichthyobodo*): a fast killer"
+    ],
+    [
+     "Excess slime, flashing, clamped fins",
+     "Skin flukes"
+    ],
+    [
+     "Slime in a crowded or dirty pond",
+     "*Chilodonella* or *Trichodina*"
+    ],
+    [
+     "After topping up from the hose",
+     "Chlorine or chloramine"
+    ],
+    [
+     "After heavy rain or a KH crash",
+     "pH swing"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Act quickly on costia"
+  },
+  {
+   "type": "p",
+   "text": "Costia multiplies quickly in cool water and can kill koi within days. The film often looks blue-grey in daylight. A skin scrape under a microscope is the reliable way to confirm it, and treatment uses a pond parasiticide by the label. Salt helps against several of these parasites but, as the website's guide notes, does not clear flukes."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, pH and KH,** and check that top-up water is dechlorinated.",
+    "**Change 10–20% of the water** if anything is off.",
+    "**Get a skin scrape** checked if you can: a vet, a koi club or a keeper with a microscope.",
+    "**Treat the identified parasite** with the correct product.",
+    "**Add aeration;** slime on the gills reduces oxygen uptake."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new koi for three to four weeks at **65–75 °F**.",
+    "Never share nets or bowls between ponds without disinfecting them.",
+    "Keep stocking near **500 gallons per koi**.",
+    "Dechlorinate every top-up, however small."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gills and slime"
+  },
+  {
+   "type": "p",
+   "text": "Parasites that cause a slime coat on the skin usually affect the gills too, and gills clogged with mucus take up oxygen poorly. Koi with a heavy slime coat often breathe fast and hang near the waterfall or air stones. Keep the aeration high throughout treatment and for a week afterwards."
+  },
+  {
+   "type": "h2",
+   "text": "Mucus coating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my koi covered in slime?",
+     "a": "Its skin is irritated, usually by parasites, chlorine or a pH swing."
+    },
+    {
+     "q": "What does costia look like on koi?",
+     "a": "A grey-blue film on the skin with lethargy and flashing."
+    },
+    {
+     "q": "Will salt clear slime coat on koi?",
+     "a": "It helps with some parasites, but not flukes."
+    },
+    {
+     "q": "Can tap water cause slime on koi?",
+     "a": "Yes, if chlorine or chloramine is not removed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Koi water parameters and temperature",
+     "url": "/guides/koi-fish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

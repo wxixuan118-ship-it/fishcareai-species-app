@@ -1,0 +1,131 @@
+{
+ "slug": "koi-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Gasping at the Surface: Low Oxygen Emergency Steps",
+ "meta_description": "Koi gasping at the top or crowding the waterfall are short of oxygen. Hot nights, pump failures, algae crashes, ammonia and gill flukes are the usual causes.",
+ "intro": "Koi gasping at the surface, or crowding around the waterfall and air stones, is an emergency. It means the water does not hold enough usable oxygen, either because there is too little of it or because the gills cannot take it up. Act first and investigate second.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Emergency steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add air immediately:** an air pump, turning the waterfall up or a hose spraying the surface (dechlorinated if mains water goes in).",
+    "**Stop feeding** until the koi are breathing normally.",
+    "**Test ammonia and nitrite.** If either is up, change **10–20%** of the water with dechlorinated, temperature-matched water.",
+    "**Shade the pond** on hot days.",
+    "**Check the pump and filter** are running."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why ponds run out of oxygen"
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Early morning, after a hot night",
+     "Plants and algae used oxygen overnight"
+    ],
+    [
+     "After a green-water bloom suddenly clears",
+     "Dying algae use up oxygen"
+    ],
+    [
+     "After a power cut or pump failure",
+     "No circulation"
+    ],
+    [
+     "Summer, water above 82 °F (28 °C)",
+     "Warm water holds less oxygen"
+    ],
+    [
+     "One or two fish only, flashing",
+     "Gill flukes"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gill problems"
+  },
+  {
+   "type": "p",
+   "text": "If the oxygen is fine and only some koi gasp, look at the gills. Flukes cause rapid or one-sided breathing and gill covers held open, and need a specific flukicide. Ammonia damages gills too. In summer, gasping with patchy or pale gills, sunken eyes and deaths across the pond can be a sign of koi herpes virus, which needs urgent advice."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Run an air pump around the clock in summer.",
+    "Keep stocking near the website's target of **500 gallons per koi**.",
+    "Turn the pond over every **1–2 hours** through the filter.",
+    "Feed less on hot days and stop when the water passes about 82 °F.",
+    "Keep a battery air pump for power cuts."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gasping koi FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my koi gasping at the top?",
+     "a": "Almost always low oxygen. Add aeration straight away."
+    },
+    {
+     "q": "What oxygen level do koi need?",
+     "a": "Above about 6 mg/L. Below 5 mg/L, act at once."
+    },
+    {
+     "q": "Why are my koi at the waterfall?",
+     "a": "The water there carries more oxygen."
+    },
+    {
+     "q": "Can algae make koi gasp?",
+     "a": "Yes. Algae use oxygen at night, and a dying bloom uses even more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi water parameters and temperature",
+     "url": "/guides/koi-fish-care/water-parameters/"
+    },
+    {
+     "label": "Koi pond filter guide",
+     "url": "/guides/koi-pond-filter/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

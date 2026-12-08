@@ -1,0 +1,126 @@
+{
+ "slug": "koi-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Koi: Ich, Breeding Tubercles or Carp Pox?",
+ "meta_description": "Not every white spot on a koi is ich. Breeding tubercles on males in spring and waxy carp pox in cool weather are common. How to tell them apart and treat ich.",
+ "intro": "White spots on a koi can be a parasite that needs treating, a normal sign of a male ready to spawn, or a harmless seasonal virus. The website's koi disease guide sorts them by where they are and what time of year it is, and that is the fastest way to know which you are looking at.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sort the spots"
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it looks",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fine white grains over body and fins; fish flashing",
+     "**Ich** (white spot disease)"
+    ],
+    [
+     "White bumps only on gill covers and pectoral fin rays, spring, mature males",
+     "**Breeding tubercles**: normal"
+    ],
+    [
+     "Waxy white or grey raised patches, cooler months, fish otherwise fine",
+     "**Carp pox**: a herpesvirus growth, usually harmless"
+    ],
+    [
+     "Fluffy white tufts on a wound",
+     "Fungus; see [fuzzy growth](/fish-health/koi-fuzzy-growth)"
+    ],
+    [
+     "Grey-white film over large areas",
+     "Excess slime from parasites or irritation"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich in a pond"
+  },
+  {
+   "type": "p",
+   "text": "Only the free-swimming stage of ich can be killed, so treatment has to cover the whole life cycle, which shortens as the water warms. The website's guide recommends salt at **0.3%** (about **2.5 lb per 100 gallons**, or 3 kg per 1,000 litres), added gradually over 24 hours, together with temperature management: keep the water steady rather than letting it swing. A pond ich treatment by the label can be used alongside. Continue until no new spots have appeared for at least a week."
+  },
+  {
+   "type": "h2",
+   "text": "Carp pox"
+  },
+  {
+   "type": "p",
+   "text": "Carp pox looks like drops of candle wax on the skin and fins. It appears in cool water, usually in autumn and spring, and fades as the water warms. It rarely harms adult koi and does not need treatment. Good water and steady temperatures help it clear."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding tubercles"
+  },
+  {
+   "type": "p",
+   "text": "Mature male koi develop small white bumps on their gill covers and along the leading rays of their pectoral fins as spawning season approaches. They feel rough, like sandpaper, and are a reliable way to tell males from females. They disappear after spawning."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Ich almost always arrives on new fish. The website's guide recommends quarantining every new koi for three to four weeks at 65–75 °F before it joins the pond."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I know if my koi has ich?",
+     "a": "Many fine white grains on the body and fins, often with flashing."
+    },
+    {
+     "q": "What are the white bumps on my koi's gills?",
+     "a": "On a mature male in spring, breeding tubercles. They are normal."
+    },
+    {
+     "q": "What does carp pox look like?",
+     "a": "Waxy, candle-wax-like patches that appear in cool water and fade in summer."
+    },
+    {
+     "q": "How much salt do koi need for ich?",
+     "a": "About 0.3%, or 2.5 lb per 100 gallons, added over 24 hours."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Koi pond salt calculator",
+     "url": "/tools/koi-pond-salt-calculator/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

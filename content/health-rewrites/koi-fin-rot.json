@@ -1,0 +1,133 @@
+{
+ "slug": "koi-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Fin Rot: Water Changes, Salt and When to Use Antibiotics",
+ "meta_description": "Fin rot in koi is bacterial and follows poor water, injuries or spawning damage. A step-by-step plan from water changes and salt to antibacterial treatment.",
+ "intro": "Fin rot is a bacterial infection of fin tissue that was already damaged, whether by poor water, a rough net, a sharp rock or spawning chases. Fins fray from the edge inwards, often with a white or reddened margin. Left alone, it can reach the base of the fin.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Step-by-step plan"
+  },
+  {
+   "type": "p",
+   "text": "The website's koi disease guide sets out this order:"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fix the water.** Test ammonia, nitrite and nitrate, do a **30% water change**, and repeat every other day.",
+    "**Add salt** at **0.3%** (about **2.5 lb per 100 gallons**, or 3 kg per 1,000 litres), added gradually over 24 hours.",
+    "**Find the cause:** a sharp rock, a rough net, or a chasing male during spawning.",
+    "**If erosion continues after a week** of clean water, use a proprietary antibacterial, or a vet-prescribed antibiotic for a single valuable fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Stages"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Stage",
+    "What you see"
+   ],
+   "rows": [
+    [
+     "Early",
+     "Frayed edges, slight white or red margin"
+    ],
+    [
+     "Moderate",
+     "Fins visibly shorter, red streaks into the fin"
+    ],
+    [
+     "Severe",
+     "Erosion reaching the fin base or body"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Healed fins grow back with a clear or slightly deformed edge. Regrowth in koi is slow, taking weeks to months, and slower in cold water. Do not expect much change over winter; the fins will catch up when the water warms."
+  },
+  {
+   "type": "h2",
+   "text": "Common causes in ponds"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "High ammonia or nitrite after overfeeding or a filter problem.",
+    "Spawning chases in late spring.",
+    "Rough handling with knotted nets.",
+    "Sharp rocks and edges.",
+    "Parasites that weaken the skin first."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Fin rot is a sign of what is happening in the pond. If more than one koi has it, test the water before treating individual fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Koi fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I treat fin rot in koi?",
+     "a": "Water changes, salt at 0.3%, find the cause, and an antibacterial if it keeps eroding after a week."
+    },
+    {
+     "q": "How long do koi fins take to grow back?",
+     "a": "Weeks to months, and slower in cold water."
+    },
+    {
+     "q": "Can fin rot kill koi?",
+     "a": "Severe cases that reach the body can lead to wider infection."
+    },
+    {
+     "q": "Is salt safe for koi?",
+     "a": "Yes, at 0.3% added gradually. Use the salt calculator for your pond volume."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Koi pond salt calculator",
+     "url": "/tools/koi-pond-salt-calculator/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

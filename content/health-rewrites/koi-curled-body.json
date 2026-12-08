@@ -1,0 +1,131 @@
+{
+ "slug": "koi-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Koi With a Bent Spine or Curved Body: Causes",
+ "meta_description": "A koi with a bent or curved body may have a genetic deformity, an injury, fish TB or damage from stray electricity in the pond. What to look for.",
+ "intro": "A koi should be straight and torpedo-shaped. A bend in the spine, a curve that stays when it swims, or a twist near the tail can come from the fish's genes, from an injury, from illness, or in ponds from something unusual: stray electrical current.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Possible causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Bent since the koi was small, otherwise healthy",
+     "Genetic or developmental deformity"
+    ],
+    [
+     "Sudden bend after a jump or a fall",
+     "Spinal injury"
+    ],
+    [
+     "Several fish bending at once, twitching",
+     "Electrical fault in a pump, light or cable"
+    ],
+    [
+     "Slow bend with weight loss and sores",
+     "Fish TB (mycobacteria)"
+    ],
+    [
+     "Bend with spasms after a treatment",
+     "Medicine or chemical toxicity"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Electrical faults"
+  },
+  {
+   "type": "p",
+   "text": "A damaged pump cable, a failing submersible light or a faulty transformer can leak current into the water. Koi exposed to it may twitch, swim erratically and, in some cases, develop bent spines. If several fish show signs at once, switch off all pond electrics at the mains and have them checked by an electrician before switching back on. Use an RCD or GFCI on every pond circuit."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch how the koi swims.** A koi that bends but swims and feeds well can live normally.",
+    "**Check the electrics** if more than one fish is affected.",
+    "**Test the water** if the bend came with twitching.",
+    "**Isolate a koi that is bending and wasting,** in case of TB, and wear gloves."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fish TB has no reliable cure and can infect cuts on human skin. Use gloves when handling a thin, bent koi with sores."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Genetic deformities"
+  },
+  {
+   "type": "p",
+   "text": "Koi are bred in huge numbers, and spinal deformities appear in some young fish. Good breeders cull them early. A koi with a mild bend that grows, feeds and swims well is not suffering, but should not be bred from."
+  },
+  {
+   "type": "h2",
+   "text": "Bent spine FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my koi have a bent spine?",
+     "a": "Genes, injury, TB or, occasionally, electricity leaking into the pond."
+    },
+    {
+     "q": "Can a koi with a bent spine live normally?",
+     "a": "Often, if it swims and eats well."
+    },
+    {
+     "q": "Can electricity hurt koi?",
+     "a": "Yes. A faulty pump or light can leak current that injures fish."
+    },
+    {
+     "q": "Is a bent spine contagious?",
+     "a": "Only if fish TB is the cause."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi pond size, depth and setup",
+     "url": "/guides/koi-fish-care/pond-setup/"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

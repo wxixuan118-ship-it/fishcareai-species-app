@@ -1,0 +1,125 @@
+{
+ "slug": "koi-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Koi? Spawning Chases, Feeding Rushes and Fry",
+ "meta_description": "Koi are peaceful, so sudden chasing in late spring is almost always spawning. How to protect females, and what else makes koi seem aggressive.",
+ "intro": "Koi are among the most peaceful pond fish, which is why a pond that suddenly erupts into splashing and chasing worries owners. In late spring and early summer, when the water warms past about 65 °F, the cause is nearly always spawning. Males chase a ripe female relentlessly, push her into plants and the pond edge, and can injure her badly in the process.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What koi \"aggression\" usually is"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "Several koi chasing one fish, splashing at the edges, early morning",
+     "Spawning",
+     "Spawning mops or plants; watch the female"
+    ],
+    [
+     "Koi barging each other at feeding time",
+     "Competition for food",
+     "Spread food across the surface"
+    ],
+    [
+     "Koi eating small fish or fry",
+     "Normal omnivore behaviour",
+     "Keep small fish elsewhere"
+    ],
+    [
+     "One koi picked on outside spawning season",
+     "That fish is weak or sick",
+     "Check it closely; isolate if needed"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Protecting the female"
+  },
+  {
+   "type": "p",
+   "text": "A female chased for hours can lose scales, split her fins and scrape her skin on stones. Bacteria and fungus move into those wounds within days. Give the fish soft places to spawn, such as spawning mops or dense plants, and remove sharp rocks from the edges. If she is exhausted, lying on her side or badly scraped, move her to a quiet holding tank or net-divided section of the pond for a few days, with salt at **0.3%** to support healing."
+  },
+  {
+   "type": "h2",
+   "text": "After spawning"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check every fish** for torn fins, missing scales and red patches.",
+    "**Do a 20–30% water change.** Spawning leaves eggs and milt that foul the water.",
+    "**Test ammonia and nitrite** for the next few days.",
+    "**Treat wounds early;** see [missing scales on koi](/fish-health/koi-missing-scales)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Space and stocking"
+  },
+  {
+   "type": "p",
+   "text": "The website's pond guide uses **500 gallons per adult koi** as the target and 250 as the minimum, with about 1,000 gallons as the floor for any koi pond. Crowded ponds make spawning chases rougher, because the female has nowhere to go, and make every injury more likely to become infected."
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive koi FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are koi aggressive?",
+     "a": "No. Most chasing in koi is spawning behaviour in late spring."
+    },
+    {
+     "q": "Why are my koi chasing one fish?",
+     "a": "She is probably a ripe female and the males are trying to spawn."
+    },
+    {
+     "q": "Can spawning injure koi?",
+     "a": "Yes. Females can lose scales and get scraped; watch them closely afterwards."
+    },
+    {
+     "q": "Do koi eat other fish?",
+     "a": "They will eat fry and very small fish, but rarely chase adult fish of a similar size."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi breeding and spawning",
+     "url": "/guides/koi-fish-care/breeding/"
+    },
+    {
+     "label": "Koi pond size, depth and setup",
+     "url": "/guides/koi-fish-care/pond-setup/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

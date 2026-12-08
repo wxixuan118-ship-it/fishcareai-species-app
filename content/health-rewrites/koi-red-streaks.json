@@ -1,0 +1,124 @@
+{
+ "slug": "koi-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on Koi: Spring Bacteria, Ulcers or Water",
+ "meta_description": "Red streaks in koi fins or skin usually mean bacterial infection, often in spring, or poor water. Bleeding with bloating can mean SVC. What to do first.",
+ "intro": "Red streaks in koi are small blood vessels that have become inflamed or burst. They show up first in the fins and along the belly. Most often they mean bacteria have taken advantage of a stressed fish, and the classic time for it is spring.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why spring is the danger season"
+  },
+  {
+   "type": "p",
+   "text": "As the pond warms from winter, bacteria such as *Aeromonas* and *Pseudomonas* multiply quickly, while the koi's immune system is still slow. Fish that went through winter in a pond with poor filtration or high nitrate are especially vulnerable. Red fins and red streaks on the body are often the first sign, followed by ulcers if nothing changes."
+  },
+  {
+   "type": "h2",
+   "text": "What else causes red streaks"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several fish, ammonia or nitrite above 0",
+     "Water quality"
+    ],
+    [
+     "Red patches turning into open sores",
+     "Ulcer disease (*Aeromonas* or *Pseudomonas*)"
+    ],
+    [
+     "Red streaks after a fish was handled or injured",
+     "Local infection"
+    ],
+    [
+     "Bleeding under the skin, bloated belly, erratic swimming, spring",
+     "Possible spring viraemia of carp (SVC)"
+    ],
+    [
+     "Red marks with a visible thread or disc",
+     "Anchor worm or fish lice"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and pH.** Fix the water before anything else.",
+    "**Change 10–20% of the water** with dechlorinated water, repeated every few days.",
+    "**Add salt** at **0.3%**, raised over 24 hours, as support.",
+    "**Isolate fish with ulcers.** The website's guide recommends topical treatment and a vet consultation.",
+    "**Use an antibacterial** if redness spreads despite clean water; a vet can prescribe antibiotics for a valuable fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Spring viraemia of carp is notifiable in many countries. If koi show bleeding, bloating and erratic swimming in cool spring water, do not move or sell fish and contact a vet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my koi's fins red?",
+     "a": "Usually bacterial infection or poor water, especially in spring."
+    },
+    {
+     "q": "Why do koi get sick in spring?",
+     "a": "Bacteria wake up faster than the koi's immune system."
+    },
+    {
+     "q": "Do red streaks on koi need antibiotics?",
+     "a": "Not always. Clean water and salt clear many cases; spreading redness or ulcers may need them."
+    },
+    {
+     "q": "What is SVC in koi?",
+     "a": "Spring viraemia of carp, a notifiable virus that causes bleeding and bloating in cool water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Koi water parameters and temperature",
+     "url": "/guides/koi-fish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

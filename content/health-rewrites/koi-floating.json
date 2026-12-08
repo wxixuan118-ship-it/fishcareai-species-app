@@ -1,0 +1,124 @@
+{
+ "slug": "koi-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Floating at the Surface: Oxygen, Swim Bladder or Illness",
+ "meta_description": "A koi hanging at the surface may be short of oxygen, basking in warm water or struggling with a swim bladder problem. How to tell which and what to do.",
+ "intro": "Koi visit the surface for food, and on warm, still days they sometimes hang just under it. That is not a problem. A koi that stays at the top, gulps air, tilts or cannot swim down is a different story. The cause is usually either the water or the fish's buoyancy.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is happening?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several koi at the surface or the waterfall, mouths working",
+     "Low oxygen"
+    ],
+    [
+     "One koi near the top on a sunny day, swims normally",
+     "Basking in the warmest layer"
+    ],
+    [
+     "Tilted, head or tail up, cannot swim down",
+     "Swim bladder problem"
+    ],
+    [
+     "Floating with a swollen body",
+     "Dropsy or other internal problem; see [bloated koi](/fish-health/koi-bloated)"
+    ],
+    [
+     "Floating on its side, barely moving",
+     "Seriously ill"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Warm water holds less oxygen, and a pond can run short on hot nights, after an algae bloom dies off or when a pump or air pump fails. The website's koi guide says to act if dissolved oxygen falls below **5 mg/L**. Add an air stone or turn up the waterfall, shade part of the pond and cut back feeding until it cools."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder problems"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the koi** to a shallow holding tank with pond water and an air stone.",
+    "**Stop feeding** for a few days.",
+    "**Add salt** at about **0.3%**, raised over 24 hours.",
+    "**Keep the water at a steady 65–70 °F** if you can, so digestion keeps moving.",
+    "**Ask a vet** about a valuable fish that does not improve; swim bladder problems in koi can have internal causes."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Feeding koi heavily in water below about 59 °F can leave food sitting in the gut, which may press on the swim bladder. Match feeding to the temperature."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Floating koi FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my koi floating at the top?",
+     "a": "Often low oxygen. If it tilts and cannot swim down, it may be a swim bladder problem."
+    },
+    {
+     "q": "Do koi need an air pump?",
+     "a": "Strong aeration is very useful, especially in summer."
+    },
+    {
+     "q": "Can koi recover from swim bladder problems?",
+     "a": "Some do with rest, fasting and clean water; others have internal causes."
+    },
+    {
+     "q": "Why do koi gather at the waterfall?",
+     "a": "Usually because the water there has more oxygen."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi water parameters and temperature",
+     "url": "/guides/koi-fish-care/water-parameters/"
+    },
+    {
+     "label": "Koi feeding by water temperature",
+     "url": "/guides/koi-fish-care/feeding/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

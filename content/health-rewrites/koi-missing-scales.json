@@ -1,0 +1,125 @@
+{
+ "slug": "koi-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Missing Scales: Doitsu, Herons, Spawning or Ulcers",
+ "meta_description": "Some koi have few scales by design. Missing scales on a fully scaled koi come from herons, spawning, rough handling or the start of an ulcer.",
+ "intro": "Before worrying about a koi with bare patches, check its variety. Doitsu koi, a German-bred line, have few or no scales, often just a row along the back and the lateral line. On a fully scaled koi, though, a missing scale is an open wound, and how it got there matters.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it doitsu?"
+  },
+  {
+   "type": "p",
+   "text": "Doitsu koi have large, mirror-like scales in neat rows along the dorsal fin and sometimes the lateral line, with smooth skin elsewhere. Many varieties come in doitsu form, such as doitsu Kohaku or Shusui, which is always doitsu. Their smooth skin is normal. The website's koi varieties guide has more on scale types."
+  },
+  {
+   "type": "h2",
+   "text": "Causes on a fully scaled koi"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Scales missing on the back, puncture marks",
+     "Heron or other predator"
+    ],
+    [
+     "Patches on a female in late spring",
+     "Spawning damage"
+    ],
+    [
+     "Patches after moving or netting",
+     "Handling"
+    ],
+    [
+     "Scales lifting, red skin underneath",
+     "Early ulcer disease"
+    ],
+    [
+     "Several fish, flashing",
+     "Parasites causing rubbing"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ulcers start under the scales"
+  },
+  {
+   "type": "p",
+   "text": "An ulcer often begins as a red patch where one or two scales lift up. Over days the scales fall out and the skin opens into a crater. *Aeromonas* and *Pseudomonas* bacteria are the usual cause, nearly always after poor water or stress. The website's guide recommends isolating the fish, treating the wound topically and talking to a vet."
+  },
+  {
+   "type": "h2",
+   "text": "Caring for a wound"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Net the koi gently** into a bowl and look at the area.",
+    "**Clean the wound** with a pond-safe antiseptic, following the product's directions.",
+    "**Keep it in a holding tank** with salt at **0.3%** if the wound is large.",
+    "**Fix the water** in the pond.",
+    "**Expect scales to regrow** over weeks; they may look different from the originals."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do koi scales grow back?",
+     "a": "Yes, over weeks, though new scales may look different."
+    },
+    {
+     "q": "Why does my koi have no scales?",
+     "a": "It may be a doitsu koi, which naturally has few or none."
+    },
+    {
+     "q": "Can a heron remove koi scales?",
+     "a": "Yes. Heron strikes often leave missing scales and puncture wounds."
+    },
+    {
+     "q": "What does an ulcer look like on koi?",
+     "a": "A red patch with lifting scales that opens into a crater."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi varieties and patterns",
+     "url": "/guides/koi-fish-care/types/"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

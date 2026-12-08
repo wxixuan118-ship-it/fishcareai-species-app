@@ -1,0 +1,129 @@
+{
+ "slug": "koi-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on Koi Fins: Tubercles, Sumi, Carp Pox or Disease",
+ "meta_description": "Spots on koi fins can be breeding tubercles, black sumi, carp pox, ich or bleeding from infection. How to read what you see on the pectoral fins and tail.",
+ "intro": "Koi fins carry a lot of information. The pectoral fins of a male show breeding tubercles in spring, black pigment called sumi appears and fades in the fin joints of many varieties, and the thin membrane shows red bleeding and white parasites earlier than the body does.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What fin spots mean"
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it looks",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rough white bumps along the front rays of the pectoral fins, spring",
+     "Breeding tubercles on a male"
+    ],
+    [
+     "Black stripes or patches in the fin joints (motoguro)",
+     "Sumi, normal in Showa and other varieties"
+    ],
+    [
+     "Waxy grey-white patches",
+     "Carp pox"
+    ],
+    [
+     "Fine white grains, fish flashing",
+     "Ich"
+    ],
+    [
+     "Red blotches or streaks in the fin",
+     "Bacterial infection or poor water"
+    ],
+    [
+     "Fin edges white or red and receding",
+     "Fin rot"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sumi in the fins"
+  },
+  {
+   "type": "p",
+   "text": "In Showa and some other varieties, black pigment at the base of the pectoral fins, called motoguro, is prized. Sumi can also appear as speckles or stripes in the fins of other koi. It changes with age, water temperature and water chemistry, and it is not a disease."
+  },
+  {
+   "type": "h2",
+   "text": "Red fins"
+  },
+  {
+   "type": "p",
+   "text": "Red streaks or blotches in the fins are one of the earliest signs of bacterial trouble in koi, especially in spring, when bacteria multiply faster than the koi's immune system wakes up. Test ammonia, nitrite and pH first, change water, and watch for ulcers. See [red streaks on koi](/fish-health/koi-red-streaks)."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note the season and the sex.** Tubercles appear on males in spring; carp pox in cool water.",
+    "**Compare both fins.** Pattern is usually symmetrical; disease often is not.",
+    "**Test the water** if you see red or fraying.",
+    "**Watch for flashing,** which points to parasites.",
+    "**Treat only what you can name.** Many fin spots need no treatment at all."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my koi have white bumps on its fins?",
+     "a": "If it is a male in spring, these are breeding tubercles."
+    },
+    {
+     "q": "Why are my koi's fins turning black?",
+     "a": "Usually sumi pigment, which is normal in many varieties."
+    },
+    {
+     "q": "Why are my koi's fins red?",
+     "a": "Often bacterial infection or poor water, especially in spring."
+    },
+    {
+     "q": "Is carp pox on the fins dangerous?",
+     "a": "Rarely. It usually fades as the water warms."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi varieties and patterns",
+     "url": "/guides/koi-fish-care/types/"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

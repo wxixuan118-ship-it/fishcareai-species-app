@@ -1,0 +1,124 @@
+{
+ "slug": "koi-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Losing Color: Red Fading, Diet, Sun and Genetics",
+ "meta_description": "Koi red (hi) fades from poor diet, weak bloodlines, age, water quality and stress. How sunlight, colour foods and the pond itself affect koi colour.",
+ "intro": "Koi colour is partly in the genes and partly in the care. The red, called hi, can deepen or fade within a season, white can yellow, and black can come and go. A koi losing colour is not usually ill, but fading that comes with other changes deserves a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why koi fade"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Red slowly fading over a season, fish healthy",
+     "Diet low in carotenoids, or a bloodline with unstable hi"
+    ],
+    [
+     "Fading as the koi gets older",
+     "Age; many koi peak and then fade"
+    ],
+    [
+     "Colour dull, fish sluggish, water tests poor",
+     "Water quality or chronic stress"
+    ],
+    [
+     "Fading with ulcers, red patches or thinning",
+     "Illness"
+    ],
+    [
+     "Colour looks deeper in one pond than another",
+     "Light, water and background"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Food for colour"
+  },
+  {
+   "type": "p",
+   "text": "Red pigment comes largely from food: carotenoids such as astaxanthin and spirulina. Colour-enhancing koi foods contain them, and fed in the warm months when koi digest well, they deepen hi over weeks. Feed by temperature, as the website's feeding guide sets out: nothing below **50 °F**, wheat germ food at **50–59 °F**, and normal or colour food above that."
+  },
+  {
+   "type": "h2",
+   "text": "Water and sunlight"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Stable water: **pH 7.0–8.6**, KH above **5 dKH**, ammonia and nitrite 0, nitrate under 40 ppm.",
+    "Some sun brings out colour, but heavy sun with no shade stresses koi and warms the water too much.",
+    "A dark pond liner or bottom makes colours look stronger.",
+    "Clay or mineral additives are used by many breeders to improve skin quality."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Genetics"
+  },
+  {
+   "type": "p",
+   "text": "Not every koi will hold its colour. Some bloodlines produce bright juveniles that fade as they grow, while others start pale and colour up. Variety matters too. The website's koi varieties guide explains what to expect from common types such as Kohaku, Sanke and Showa."
+  },
+  {
+   "type": "h2",
+   "text": "Losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my koi losing its red?",
+     "a": "Usually diet, age or bloodline. Water quality and stress also play a part."
+    },
+    {
+     "q": "Can koi get their colour back?",
+     "a": "Often, with colour food in warm water and stable conditions."
+    },
+    {
+     "q": "Does sunlight affect koi colour?",
+     "a": "Some light helps, but too much sun stresses the fish."
+    },
+    {
+     "q": "Do koi change colour as they age?",
+     "a": "Yes. Many change over their first years and fade later in life."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi feeding by water temperature",
+     "url": "/guides/koi-fish-care/feeding/"
+    },
+    {
+     "label": "Koi varieties and patterns",
+     "url": "/guides/koi-fish-care/types/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

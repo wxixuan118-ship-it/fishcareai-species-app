@@ -1,0 +1,131 @@
+{
+ "slug": "koi-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Koi: Eggs, Overfeeding, Dropsy or a Tumour?",
+ "meta_description": "A round koi in spring is often a female full of eggs. Swelling with raised scales is dropsy, and slow one-sided swelling in older females can be a tumour.",
+ "intro": "A rounded koi is not automatically a sick one. Mature females fill out with eggs in spring, and well-fed koi are thick-bodied. The swellings to worry about are those that come with scales sticking out, a fish that stops eating, or a slow, lopsided lump that keeps growing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of swelling?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Female, spring, rounded evenly towards the vent",
+     "Eggs"
+    ],
+    [
+     "Swollen after feeding in cool water",
+     "Food sitting in a slow gut"
+    ],
+    [
+     "Scales sticking out like a pinecone",
+     "Dropsy, often terminal"
+    ],
+    [
+     "Slow swelling on one side in an older female",
+     "Ovarian or gonadal tumour"
+    ],
+    [
+     "Swelling with bleeding spots and erratic swimming in spring",
+     "Possible spring viraemia of carp (SVC)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eggs and egg retention"
+  },
+  {
+   "type": "p",
+   "text": "Females carry eggs from late winter. If they do not spawn, most reabsorb the eggs over the summer. Occasionally eggs are retained and harden, leaving a female swollen for months. A vet can confirm this with an ultrasound and sometimes help her release them. Most egg-bound females carry on eating and behaving normally."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "When scales lift away from the body, the koi has fluid building up inside, usually because of organ failure or a body-wide bacterial infection. The website's koi guide calls the outlook poor. Isolate the fish in a holding tank with pond water and salt at **0.3%**, and ask a vet about antibiotics for a valuable fish."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding and temperature"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "No food below **50 °F (10 °C)**.",
+    "Wheat germ food every other day at most between **50 and 59 °F**.",
+    "Normal feeding once the water is above **59 °F**.",
+    "In the website's feeding guide, food matched to temperature is the main way to avoid gut problems."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Spring viraemia of carp appears in cool spring water with bloating, bleeding and erratic swimming, and is notifiable in many countries. Do not move or sell fish from a pond where it is suspected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated koi FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my koi pregnant?",
+     "a": "Koi carry eggs, not live young. A rounded female in spring is usually full of eggs."
+    },
+    {
+     "q": "What does dropsy look like in koi?",
+     "a": "A swollen body with scales sticking out like a pinecone."
+    },
+    {
+     "q": "Do koi get tumours?",
+     "a": "Yes. Older females can develop ovarian tumours that swell one side slowly."
+    },
+    {
+     "q": "Can overfeeding bloat koi?",
+     "a": "Yes, especially in cool water when digestion is slow."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi feeding by water temperature",
+     "url": "/guides/koi-fish-care/feeding/"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

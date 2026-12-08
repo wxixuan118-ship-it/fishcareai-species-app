@@ -1,0 +1,137 @@
+{
+ "slug": "koi-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Koi With a Thin or Sunken Belly: Winter, Food or Illness",
+ "meta_description": "Koi lose some weight over winter and after spawning. A belly that stays hollow in summer means underfeeding, competition, parasites or chronic illness.",
+ "intro": "Koi go through the year in cycles. They eat little or nothing through winter and may come out of it a little lean. Females lose weight after spawning. Neither is a problem. A koi that stays thin through the warm months, or gets thinner while the others fill out, is a different story.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal thinning"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**After winter:** koi do not feed below **50 °F** and draw on reserves.",
+    "**After spawning:** females can lose a lot of body mass in a few days.",
+    "**Older koi:** some lose condition gradually in their later years."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is not normal"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Thin while others are fat, misses meals",
+     "Competition at feeding time"
+    ],
+    [
+     "Thin, flashing, slime, clamped fins",
+     "Skin or gill parasites"
+    ],
+    [
+     "Thin, eating, droppings abnormal",
+     "Intestinal parasites"
+    ],
+    [
+     "Slow wasting, sores, bent spine",
+     "Fish TB"
+    ],
+    [
+     "Swollen on one side, thin elsewhere",
+     "Internal tumour"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding by temperature"
+  },
+  {
+   "type": "p",
+   "text": "The website's koi feeding guide matches food to water temperature: nothing below **50 °F**, wheat germ food every other day at most between **50 and 59 °F**, once or twice a day between **59 and 68 °F**, and two to four times a day between **68 and 77 °F**. Spread food across the surface so slow or shy koi get a share, and watch every fish at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "After spawning"
+  },
+  {
+   "type": "p",
+   "text": "A female that has just spawned can look hollow behind the head and along the belly. Give her clean water, feed small, frequent meals of a high-protein summer food once the water is above 68 °F, and check her for scrapes and missing scales from the chase. Most females regain condition within a few weeks."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch feeding time** to see whether the thin koi eats.",
+    "**Test the water.**",
+    "**Look for flashing, slime and clamped fins.**",
+    "**Net and examine** the fish if it keeps losing weight.",
+    "**Ask a vet** about a valuable koi that thins despite eating; a fecal check can find internal parasites."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my koi thin?",
+     "a": "After winter or spawning it is normal. In summer, look at food competition and parasites."
+    },
+    {
+     "q": "Do koi lose weight in winter?",
+     "a": "A little, because they stop eating in cold water."
+    },
+    {
+     "q": "How often should I feed koi in summer?",
+     "a": "Two to four times a day in water of 68–77 °F."
+    },
+    {
+     "q": "Can parasites make koi thin?",
+     "a": "Yes, both skin and gut parasites."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi feeding by water temperature",
+     "url": "/guides/koi-fish-care/feeding/"
+    },
+    {
+     "label": "Koi feeding calculator",
+     "url": "/tools/koi-feeding-calculator/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

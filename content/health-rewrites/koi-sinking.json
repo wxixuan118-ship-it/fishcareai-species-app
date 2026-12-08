@@ -1,0 +1,125 @@
+{
+ "slug": "koi-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Lying on the Bottom: Winter Rest, Oxygen or Illness",
+ "meta_description": "Koi rest on the bottom in winter, which is normal. In warm water, a koi on the bottom points to low oxygen, ammonia, parasites or viral disease.",
+ "intro": "Few sights worry pond owners more than a koi lying on the bottom. Yet in winter it is exactly what koi are supposed to do. Below about 50 °F they settle near the deepest part of the pond and barely move for months. The same behaviour in summer means something is wrong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Upright or on its side?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Resting upright on the bottom, water below 50 °F",
+     "Normal winter torpor"
+    ],
+    [
+     "Upright on the bottom, warm water, gills fast",
+     "Low oxygen or ammonia"
+    ],
+    [
+     "Upright on the bottom, flashing when it moves",
+     "Parasites"
+    ],
+    [
+     "Lying on its side",
+     "More serious: swim bladder problem or advanced infection"
+    ],
+    [
+     "Several fish down, dying within days in warm water",
+     "Possible koi herpes virus"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Winter"
+  },
+  {
+   "type": "p",
+   "text": "In cold water, leave resting koi alone. Do not feed below 50 °F, keep a hole open in any ice without hitting it, and keep the pond deep enough, about **3–4 feet**, for a stable layer of warmer water at the bottom. Turn waterfalls down so they do not chill the whole pond."
+  },
+  {
+   "type": "h2",
+   "text": "Warm weather"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration** at once; oxygen should be above **6 mg/L**.",
+    "**Test ammonia, nitrite and pH.**",
+    "**Change 10–20% of the water** with dechlorinated water if anything is off.",
+    "**Watch the fish** for flashing, slime, red patches or ulcers.",
+    "**Net and examine** a koi that stays down for more than a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "On its side"
+  },
+  {
+   "type": "p",
+   "text": "A koi lying on its side rather than resting upright is a more serious sign. The website's koi guide points to swim bladder problems or advanced body-wide infection. Move the fish to a shallow, aerated holding tank with water from the pond and salt at **0.3%**, and ask an aquatic vet if it does not improve, especially for a valuable fish."
+  },
+  {
+   "type": "h2",
+   "text": "Koi on the bottom FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my koi lying on the bottom of the pond?",
+     "a": "In winter this is normal. In warm water, check oxygen and ammonia first."
+    },
+    {
+     "q": "Is it bad if my koi is on its side?",
+     "a": "Yes. That points to swim bladder trouble or serious illness."
+    },
+    {
+     "q": "Should I wake up koi in winter?",
+     "a": "No. Leave them resting and do not feed below 50 °F."
+    },
+    {
+     "q": "How deep should a koi pond be for winter?",
+     "a": "About 3–4 feet, so the bottom stays stable."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Koi pond size, depth and setup",
+     "url": "/guides/koi-fish-care/pond-setup/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

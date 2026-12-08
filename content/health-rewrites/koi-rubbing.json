@@ -1,0 +1,133 @@
+{
+ "slug": "koi-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Koi Flashing and Rubbing on the Pond Floor: Causes",
+ "meta_description": "Koi flash when their skin or gills are irritated. Parasites such as flukes, costia and Trichodina, or chlorine and ammonia in the water, are the usual causes.",
+ "intro": "Flashing is when a koi turns on its side and scrapes along the pond floor, a rock or the wall. An occasional flash is normal. Repeated flashing by several koi is not. The website's koi disease guide names two main causes: parasites, and water chemistry.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What makes koi itch"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Excess slime, clamped fins",
+     "Skin or gill flukes"
+    ],
+    [
+     "Grey-blue film, cool water",
+     "Costia"
+    ],
+    [
+     "Crowded or dirty pond, slime",
+     "*Trichodina* or *Chilodonella*"
+    ],
+    [
+     "Fine white grains",
+     "Ich"
+    ],
+    [
+     "Visible threads with two prongs, or flat discs moving on the skin",
+     "Anchor worm or fish lice"
+    ],
+    [
+     "Started after a top-up or new water",
+     "Chlorine, chloramine or a pH swing"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Test first"
+  },
+  {
+   "type": "p",
+   "text": "Test ammonia, nitrite, pH and KH before treating anything. Ammonia above **0.02 ppm** or nitrite above **0.1 ppm** irritates skin and gills, and so does chlorine in top-up water that was not dechlorinated. A large proportion of flashing stops once the water is right."
+  },
+  {
+   "type": "h2",
+   "text": "Then find the parasite"
+  },
+  {
+   "type": "p",
+   "text": "Most koi parasites need a microscope to identify. Experienced keepers take a skin scrape and look at it at 40–100× magnification. Anchor worm and fish lice are large enough to see: remove them with tweezers, treat the wound, and treat the pond to break the life cycle. For flukes, use a flukicide by the label; salt does not clear them."
+  },
+  {
+   "type": "h2",
+   "text": "Treating by cause"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Flukes:** a flukicide such as praziquantel, by the label.",
+    "**Costia, Trichodina, Chilodonella:** a pond parasiticide by the label; salt at **0.3%** helps against several of them.",
+    "**Ich:** salt at 0.3% and a pond ich treatment, continued through the whole life cycle.",
+    "**Anchor worm and lice:** manual removal plus a licensed parasiticide.",
+    "**Chemistry:** dechlorinate all top-ups and keep KH above 5 dKH."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Watch the whole pond for a few minutes at different times of day before deciding. One koi flashing once is not a problem; three or four flashing repeatedly is."
+  },
+  {
+   "type": "h2",
+   "text": "Flashing koi FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my koi rubbing on the bottom of the pond?",
+     "a": "Usually skin parasites or a water problem. Test the water first."
+    },
+    {
+     "q": "Is it normal for koi to flash?",
+     "a": "An occasional flash, yes. Repeated flashing by several fish, no."
+    },
+    {
+     "q": "What parasites make koi flash?",
+     "a": "Mostly flukes, costia and Trichodina."
+    },
+    {
+     "q": "Will salt stop koi flashing?",
+     "a": "It helps against some parasites but not flukes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi diseases, parasites and symptoms",
+     "url": "/guides/koi-fish-care/diseases/"
+    },
+    {
+     "label": "Koi pond salt calculator",
+     "url": "/tools/koi-pond-salt-calculator/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "slug": "koi-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Koi: Winter Torpor or a Real Problem?",
+ "meta_description": "Koi slow right down below 50 °F, which is normal. A sluggish koi in warm water points to low oxygen, ammonia, parasites or, rarely, koi herpes virus.",
+ "intro": "Whether a slow koi is a problem depends almost entirely on the water temperature. Koi are coldwater fish whose metabolism follows the season. In cold water they rest for months. In warm water, a koi that hangs still, stays away from food and does not join the group is unwell.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Check the thermometer first"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Water temperature",
+    "What koi normally do"
+   ],
+   "rows": [
+    [
+     "Below 41 °F (5 °C)",
+     "Torpor: resting on the bottom, barely moving"
+    ],
+    [
+     "41–50 °F (5–10 °C)",
+     "Very low activity; digestion nearly stopped"
+    ],
+    [
+     "50–59 °F (10–15 °C)",
+     "Waking up; light feeding"
+    ],
+    [
+     "59–77 °F (15–25 °C)",
+     "Active, feeding, digesting normally"
+    ],
+    [
+     "Above 82 °F (28 °C)",
+     "Stressed; oxygen falling"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargy in warm water"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Low oxygen:** hot nights, algae die-off, pump failure. Koi need more than **6 mg/L**.",
+    "**Ammonia or nitrite:** any ammonia above 0.02 ppm or nitrite above 0.1 ppm, according to the website's koi water guide.",
+    "**pH crash:** after heavy rain, or when KH falls below about **3 dKH**.",
+    "**Parasites:** flukes and costia cause lethargy, slime and clamped fins.",
+    "**Koi herpes virus:** active at **64–81 °F**, with sunken eyes, patchy gills and rapid deaths across the pond."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature** and remember the season.",
+    "**Add aeration** if the water is warm.",
+    "**Test ammonia, nitrite, pH and KH.**",
+    "**Change 10–20% of the water** with dechlorinated water if anything is off.",
+    "**Watch at feeding time.** A koi that misses meals in warm water is telling you something days before other signs appear."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Spring is the risky season"
+  },
+  {
+   "type": "p",
+   "text": "As water warms through **50–59 °F** in spring, koi wake up slowly while bacteria and parasites multiply quickly. Many outbreaks of ulcers, flukes and costia start in this window. Feed lightly with wheat germ food, test weekly and watch for fish that stay sluggish when the rest of the pond has woken up."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Koi herpes virus is notifiable in several countries and has no cure. If several koi become lethargic and die within days in summer, stop moving fish and speak to an aquatic vet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic koi FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my koi not moving?",
+     "a": "In cold water it is normal torpor. In warm water, check oxygen, ammonia and parasites."
+    },
+    {
+     "q": "At what temperature do koi stop moving?",
+     "a": "They slow below about 50 °F and rest on the bottom below about 41 °F."
+    },
+    {
+     "q": "Can low oxygen make koi sluggish?",
+     "a": "Yes, especially on hot nights."
+    },
+    {
+     "q": "Should I feed lethargic koi?",
+     "a": "Not below 50 °F. In warm water, find the cause first."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi water parameters and temperature",
+     "url": "/guides/koi-fish-care/water-parameters/"
+    },
+    {
+     "label": "Koi feeding by water temperature",
+     "url": "/guides/koi-fish-care/feeding/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}

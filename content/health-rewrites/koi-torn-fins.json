@@ -1,0 +1,133 @@
+{
+ "slug": "koi-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Torn Fins on Koi: Spawning, Predators, Nets or Fin Rot",
+ "meta_description": "Torn koi fins usually come from spawning chases, predators or rough netting. How to tell a tear from fin rot, and how slowly koi fins regrow.",
+ "intro": "Koi fins are large and easily torn, especially the long pectoral fins of butterfly koi. Most tears are injuries and heal on their own in clean water. The trick is to tell an injury from fin rot, and to stop whatever caused it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What tore the fin?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Splits along the rays, late spring, a female",
+     "Spawning chases"
+    ],
+    [
+     "Tears with scrapes or punctures nearby",
+     "Heron or other predator"
+    ],
+    [
+     "Splits after moving or netting",
+     "Net damage"
+    ],
+    [
+     "Ragged edges, white or red, getting shorter",
+     "[Fin rot](/fish-health/koi-fin-rot)"
+    ],
+    [
+     "Torn fins on several fish, pond crowded",
+     "Overcrowding and competition"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Torn koi fins grow back, but slowly: weeks in summer, and very little in cold water. Keep the water clean, with ammonia and nitrite at 0 and nitrate under **40 ppm** (ideally under 20). Salt at **0.3%** in a holding tank helps if the tear looks red or inflamed. Watch for white fuzz, which means fungus has moved in."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing tears"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Use a large, knotless net and guide koi into a floating bowl.",
+    "Remove sharp rocks from shallow edges where koi spawn.",
+    "Add spawning mops or plants before late spring.",
+    "Keep stocking near **500 gallons per koi**, as the website's pond guide recommends.",
+    "Protect the pond from herons with netting or a fence."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Watching it heal"
+  },
+  {
+   "type": "p",
+   "text": "Check the fin every few days. A healthy tear shows a thin, clear edge of new tissue that slowly fills in. Edges that turn white, fuzzy or red, or that get shorter, mean infection has set in and the fin needs treating as fin rot."
+  },
+  {
+   "type": "h2",
+   "text": "Butterfly koi"
+  },
+  {
+   "type": "p",
+   "text": "Butterfly koi, with long, flowing fins, are more prone to tears and to fin rot. They need the same water as other koi, but gentle handling matters even more, and a pond with fewer sharp edges."
+  },
+  {
+   "type": "h2",
+   "text": "Torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my koi's torn fin grow back?",
+     "a": "Yes, slowly, especially in cold water."
+    },
+    {
+     "q": "Why are my koi's fins torn after spawning?",
+     "a": "Males chase females hard and push them into rocks and plants."
+    },
+    {
+     "q": "How do I tell a torn fin from fin rot?",
+     "a": "Tears have clean edges. Rot is ragged, coloured at the edge and gets shorter."
+    },
+    {
+     "q": "Should I use salt for torn fins?",
+     "a": "Only if the tear looks red or infected."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Koi pond size, depth and setup",
+     "url": "/guides/koi-fish-care/pond-setup/"
+    },
+    {
+     "label": "Koi breeding and spawning",
+     "url": "/guides/koi-fish-care/breeding/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/koi"
+    }
+   ]
+  }
+ ]
+}
