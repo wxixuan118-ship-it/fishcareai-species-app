@@ -1,0 +1,149 @@
+{
+ "slug": "neon-tetra-bloated",
+ "updated": "2026-12-08",
+ "meta_title": "Bloated Neon Tetra: Eggs, Overfeeding or Dropsy",
+ "meta_description": "A round neon tetra is often a female carrying eggs. How to tell that from overfeeding, internal parasites or dropsy, and what to do for each.",
+ "intro": "A neon tetra that looks round is often just a mature female: females have a fuller belly, which can make the blue stripe look bent. Overfeeding, internal parasites and dropsy are the other causes, and they are less common.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of bloat is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rounder belly, blue stripe slightly curved, fish normal",
+     "**Female**, possibly carrying eggs"
+    ],
+    [
+     "Round after feeding, flat scales",
+     "**Food bloat**"
+    ],
+    [
+     "Belly swollen, fish thin behind the head, white stringy waste",
+     "**Internal parasites**"
+    ],
+    [
+     "Scales raised like a pine cone",
+     "**Dropsy**, serious"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Male neons are slimmer and their blue stripe is straight. Females are deeper-bodied, and their stripe bends over the belly. That difference alone is often mistaken for bloat."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare it with the school.** If several neons look round in the same way, they are probably females.",
+    "**Fast for a day** if overfeeding is possible.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Watch the waste.** White, stringy waste and weight loss suggest internal parasites, which need a specific treatment.",
+    "**If the scales lift,** move the neon to a separate container with clean water and use an antibacterial for internal infections. Dropsy in such a small fish is often fatal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Food bloat: overnight.",
+    "Females: stay round; it is normal.",
+    "Internal parasites: a week or two after treatment.",
+    "Dropsy: often does not resolve."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the neon is bloated and not eating, the scales lift, or several fish swell at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding neons the right amount"
+  },
+  {
+   "type": "p",
+   "text": "Neon tetras have tiny stomachs. A pinch of crushed flakes or micro pellets, eaten within two minutes, once or twice a day is enough for a school. Food that drifts to the bottom is not eaten by neons and fouls the water instead. Frozen daphnia and baby brine shrimp are good treats and easier to digest than dry food."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites in imported neons"
+  },
+  {
+   "type": "p",
+   "text": "Most neons sold today are farm-bred in large numbers and shipped long distances. Many arrive with internal parasites, which cause swelling, white stringy waste and slow weight loss. A three to four week quarantine lets you spot and treat these before the fish join the main tank."
+  },
+  {
+   "type": "h2",
+   "text": "Neons and breeding"
+  },
+  {
+   "type": "p",
+   "text": "Neons breed in very soft, acidic water in the dark, and females fill with eggs before spawning. In a normal community tank they rarely spawn successfully, so a female may stay round for a while and then slim down without any eggs being seen."
+  },
+  {
+   "type": "h2",
+   "text": "Bloated neon tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How can I tell male and female neon tetras apart?",
+     "a": "Females have a rounder belly and a bent blue stripe; males are slimmer, with a straight stripe."
+    },
+    {
+     "q": "Do neon tetras get pregnant?",
+     "a": "Neons lay eggs rather than giving birth. Females fill with eggs and look round, then scatter the eggs if conditions are right."
+    },
+    {
+     "q": "Can neon tetras get dropsy?",
+     "a": "Yes. Raised scales and swelling are signs of an internal infection. It is hard to treat in such a small fish."
+    },
+    {
+     "q": "How much should I feed neon tetras?",
+     "a": "A small pinch once or twice a day, eaten within a couple of minutes."
+    },
+    {
+     "q": "Is a bloated neon tetra contagious?",
+     "a": "Bloating itself is not. Internal parasites can spread through shared water, so watch the rest of the school and treat the tank if more fish show the same signs."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

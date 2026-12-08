@@ -1,0 +1,153 @@
+{
+ "slug": "guppy-fin-rot",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Fin Rot: Tail Rot, Nipping and Treatment",
+ "meta_description": "Guppy tails fray from fin rot, columnaris or fin-nipping tank mates. How to tell them apart, fix the water, stop nippers, and help a male guppy's tail grow back.",
+ "intro": "Male guppies carry tails almost as long as their bodies, and that makes them easy targets for fin rot and for fin-nipping tank mates. A ragged guppy tail is often a water problem, sometimes columnaris, and quite often another fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is damaging the tail?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Tail edges frayed and whitish, slowly getting shorter",
+     "**Fin rot** from poor water"
+    ],
+    [
+     "Tail melting fast with white or grey edges, several fish affected",
+     "**Columnaris** (bacterial, faster than ordinary fin rot)"
+    ],
+    [
+     "Clean bites, triangular chunks missing; seen after feeding or at night",
+     "**Nipping** by tank mates"
+    ],
+    [
+     "Tail clamped and thin, male struggling to swim",
+     "**Heavy tail** in show strains, often combined with poor water"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies get fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Overstocking.** Guppies breed every month. A tank quickly fills, and the water suffers. One adult needs at least **40 L** shared with a small group.",
+    "**Soft or acidic water.** Guppies prefer **pH 6.8–7.8** and hard water. In soft water their skin and fins are weaker.",
+    "**Fin nippers.** Tiger barbs, serpae tetras and some danios nip long fins.",
+    "**Males chasing.** Too many males in a small tank leads to constant fighting and nipping. Keep at least two or three females per male."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Clean the water.** Ammonia and nitrite at 0, nitrate under **20 ppm**. Change 30–50% and repeat every few days.",
+    "**Check pH and hardness.** If the water is soft, add crushed coral or a mineral supplement to bring it into the guppy range gradually.",
+    "**Separate or rehome nippers.** Watch the tank at feeding time to see who chases whom.",
+    "**Use an antibacterial if the rot spreads** after a week of clean water, or immediately if columnaris is suspected. See the [fin rot treatment plan](/guides/fin-rot-treatment/).",
+    "**Thin out the group** if the tank is crowded. Rehome adults or separate the sexes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Early fin rot usually stops within a week of clean water.",
+    "Guppy tails regrow over **3–6 weeks**, often with slightly different color patterns.",
+    "Show males with very long tails may never regain their full length."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** several guppies have fraying tails at once, white patches appear on the body, or fish are dying. That points to columnaris, which spreads fast."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why fancy guppies are more fragile"
+  },
+  {
+   "type": "p",
+   "text": "Show guppies with huge, colorful tails are the product of years of line breeding. That gives the striking fins, but it also gives weaker fish: the tail is heavy, the fish tires easily, and some strains have little resistance to disease. Shop guppies from mass farms are often kept in crowded tanks with antibiotics in the water, and they can break down within weeks of arriving."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Buy from a source whose guppies are active, eating, and not clamped or rubbing.",
+    "Quarantine new guppies for two to four weeks before adding them.",
+    "Keep the long-term temperature around **24–26 °C**. The top of the range is fine for treatment, but guppies live longer slightly cooler."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my guppy's tail grow back?",
+     "a": "Usually, yes. Once the cause is fixed, the tail regrows over a few weeks, sometimes in different colors."
+    },
+    {
+     "q": "Do female guppies get fin rot?",
+     "a": "Yes, but less often, because their fins are shorter and they are not chased as much as males."
+    },
+    {
+     "q": "Can I use salt for guppy fin rot?",
+     "a": "Guppies tolerate salt, which can help healing, but it does not replace clean water and does not kill the bacteria."
+    },
+    {
+     "q": "Why do my male guppies keep getting torn fins?",
+     "a": "Usually from other males or fin-nipping fish. Keep more females than males and avoid nippy species."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment plan",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

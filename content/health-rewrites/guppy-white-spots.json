@@ -1,0 +1,152 @@
+{
+ "slug": "guppy-white-spots",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy White Spots: Ich, Columnaris or Guppy Disease",
+ "meta_description": "White spots on guppies are usually ich, but mass-bred guppies also get columnaris and Tetrahymena. How to tell them apart, treat in hard water, and protect the group.",
+ "intro": "White spots on a guppy are usually ich. Guppies are also prone to two infections that look similar at first: columnaris, which makes white patches rather than dots, and Tetrahymena, a parasite sometimes called \"guppy disease\" that spreads quickly through shop stock. Because guppies live in groups, whatever it is will probably reach the others, so identify it early.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which white spots are they?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Raised dots like salt grains on the body and tail; guppies flick against plants",
+     "**Ich**"
+    ],
+    [
+     "Flat, greyish-white patches on the back, mouth or tail edge; tail looks frayed",
+     "**Columnaris** (bacterial)"
+    ],
+    [
+     "Pale patches under the skin, fish thin and listless; several dying in a few days",
+     "**Tetrahymena** (\"guppy disease\")"
+    ],
+    [
+     "Cotton-like tufts on a torn tail",
+     "**Fungus** on damaged tissue"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Guppies are bred in huge numbers, and many shop fish carry parasites that a quarantine tank would catch. Spots that appear within two weeks of new guppies arriving are very often ich or Tetrahymena brought in with them."
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies get white spots"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New fish without quarantine,** the single most common cause.",
+    "**Soft or acidic water.** Guppies come from hard, alkaline water (**pH 6.8–7.8, GH 8–30**). Kept in soft water, they are stressed and more vulnerable.",
+    "**Temperature swings.** Guppies tolerate **22–28 °C**, but sudden drops trigger ich.",
+    "**Crowding.** Guppies breed constantly. A tank that started with six can hold thirty within months, and the water suffers."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test and change water.** Ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**For ich:** raise the temperature slowly to **28 °C**, add aeration, and treat the whole tank with an ich medication at the label dose. Continue for a week after the last spot is gone. See the [ich treatment schedule](/guides/ich-treatment/).",
+    "**For columnaris:** keep the water at 24–25 °C instead (heat speeds it up), change water often, and use an antibacterial treatment.",
+    "**For Tetrahymena:** the parasite lives under the skin, where many ich medicines do not reach. Remove badly affected fish quickly to protect the rest, and ask a vet or experienced shop about a treatment that targets it.",
+    "**Add salt if you have no salt-sensitive tank mates.** Guppies tolerate aquarium salt well, and it can help with ich and with the skin's mucus coat."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What it probably is not"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**The gravid spot.** Female guppies have a dark patch near the vent that grows before birth. It is dark, not white.",
+    "**Metallic scales.** Some guppy strains have white or silver scales that shine under light; they are smooth and do not spread."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ich: spots fall within 3–5 days at 28 °C; treat for about two weeks in total.",
+    "Columnaris: 5–10 days if caught early.",
+    "Tetrahymena: often poor; prevention through quarantine works better than treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act fast if:** several guppies are dying within a few days, white patches spread on the mouth or body, or fish are gasping. Separate healthy fish if you can."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can guppies survive ich?",
+     "a": "Yes, if it is treated early. Guppies tolerate warm water and salt well, which helps."
+    },
+    {
+     "q": "Should I quarantine new guppies?",
+     "a": "Yes. Two to four weeks in a separate tank prevents most outbreaks, because shop guppies often carry ich, Tetrahymena or worms."
+    },
+    {
+     "q": "Can I use salt for guppy ich?",
+     "a": "Guppies handle salt better than most tropical fish. But check tank mates: corydoras and other catfish are much more sensitive."
+    },
+    {
+     "q": "Why are my guppies dying with white patches?",
+     "a": "Spreading white patches and rapid deaths point to columnaris or Tetrahymena rather than ich. Separate sick fish and treat quickly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment schedule",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

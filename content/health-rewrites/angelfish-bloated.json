@@ -1,0 +1,160 @@
+{
+ "slug": "angelfish-bloated",
+ "updated": "2026-12-08",
+ "meta_title": "Bloated Angelfish: Eggs, Overfeeding or Dropsy",
+ "meta_description": "A bloated angelfish may be a female full of eggs, overfed, or ill with internal parasites or dropsy. How to tell the difference and what to do in each case.",
+ "intro": "A bloated angelfish is often a female ready to spawn: angelfish fill with eggs every few weeks once they are mature, and the belly rounds out beforehand. If the swelling does not go down, or the scales lift, look for overfeeding, internal parasites or dropsy.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of bloat is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Round belly, a short breeding tube under the body, pair cleaning a surface",
+     "**Eggs**, normal before spawning"
+    ],
+    [
+     "Round after a meal, flat scales, active",
+     "**Food bloat**"
+    ],
+    [
+     "Round belly, few droppings, still active",
+     "**Constipation**, usually from dry food"
+    ],
+    [
+     "Swollen belly with a thin back, white stringy waste",
+     "**Internal parasites**"
+    ],
+    [
+     "Scales raised like a pine cone, eyes may bulge",
+     "**Dropsy**, serious"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If she is carrying eggs"
+  },
+  {
+   "type": "p",
+   "text": "Mature female angelfish, usually over a year old, carry eggs regularly. You often see a pair cleaning a leaf, a slate or the glass. The female's breeding tube, a short, blunt tube under the belly, becomes visible before spawning. She will release the eggs, with or without a male, and slim down again. No treatment is needed."
+  },
+  {
+   "type": "h2",
+   "text": "If it is food or constipation"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two days.** Adult angelfish handle this easily.",
+    "**Keep the temperature at 26–27 °C** to keep digestion moving.",
+    "**Then feed soft food:** frozen daphnia or brine shrimp, in small amounts.",
+    "**Cut back for the future.** Angelfish are greedy; feed what they eat in about two minutes, once or twice a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is parasites or dropsy"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**White, stringy waste and weight loss** suggest internal flagellates. These are usually treated with metronidazole, given as advised by a vet or experienced keeper.",
+    "**Pine-coned scales** mean dropsy: fluid building inside because of internal infection or organ failure. Move the angel to a separate tank with clean, warm water, stop feeding, and use an antibacterial meant for internal infections. Many fish with advanced dropsy do not recover."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Food bloat: overnight.",
+    "Constipation: 2–3 days.",
+    "Eggs: until she spawns, usually within a week or two.",
+    "Internal parasites: one to two weeks after treatment.",
+    "Dropsy: often fatal."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the scales lift, the angel stops eating and hides, or the swelling keeps growing over several days."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding angelfish without overdoing it"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish are built to eat when food appears, and they will keep eating long after they need to. Rich frozen foods such as bloodworms are the usual cause of food bloat. Make a good pellet or flake the staple, use frozen bloodworms, brine shrimp and mysis as treats a few times a week, and skip feeding one day a week. Adults do well on one or two small meals a day; young angels need two or three."
+  },
+  {
+   "type": "p",
+   "text": "Large angels also eat fast and gulp air at the surface. Sinking pellets, soaked for a minute before feeding, reduce that."
+  },
+  {
+   "type": "h2",
+   "text": "Bloated angelfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How can I tell if my angelfish is full of eggs?",
+     "a": "Look for a rounded belly, a short breeding tube under the body, and a pair cleaning a flat surface. She will release the eggs within days."
+    },
+    {
+     "q": "Can a female angelfish lay eggs without a male?",
+     "a": "Yes. Unfertilised eggs turn white within a day or two, and the angels often eat them."
+    },
+    {
+     "q": "Why is my angelfish swollen on one side?",
+     "a": "Lopsided swelling can be eggs, but if it lasts more than a couple of weeks it may be a tumour or cyst."
+    },
+    {
+     "q": "Can angelfish recover from dropsy?",
+     "a": "Some do if it is caught early, but many do not once the scales have lifted."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "How big do angelfish get",
+     "url": "/guides/how-big-do-angelfish-get/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

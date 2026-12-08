@@ -1,0 +1,137 @@
+{
+ "slug": "neon-tetra-white-spots",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra White Spots: Ich or Neon Tetra Disease?",
+ "meta_description": "Neon tetras with white spots usually have ich, but a pale patch under the skin can be neon tetra disease, which has no cure. How to tell them apart and treat.",
+ "intro": "White spots on neon tetras are usually ich, especially in a newly bought school. But neons have a disease of their own, neon tetra disease, which shows as a pale or white patch under the skin rather than as spots on it. Ich is treatable; neon tetra disease is not, so the difference matters for the rest of the school.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spots on the skin or a patch under it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Tiny raised white grains on the body and fins; fish flick against plants",
+     "**Ich**"
+    ],
+    [
+     "A whitish area inside the body, usually near the blue stripe or the back, which fades the colors",
+     "**Neon tetra disease** (*Pleistophora*), a parasite in the muscle"
+    ],
+    [
+     "White, slightly fuzzy patches on the mouth or back; fish dying quickly",
+     "**Columnaris**, sometimes called \"false neon disease\""
+    ],
+    [
+     "One neon looks pale at night but colored by day",
+     "**Normal.** Neons fade their colors at night to rest."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A neon with neon tetra disease also tends to swim restlessly away from the school, may develop a bent spine, and gets thinner. The pale area spreads over weeks. There is no reliable treatment, and the parasite spreads when other fish eat a dead or dying one, so remove affected fish quickly."
+  },
+  {
+   "type": "h2",
+   "text": "Why neon tetras get ich"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New fish.** Neons are imported in huge numbers, and many shop batches carry ich.",
+    "**A tank that is not ready.** Neons need a mature, stable tank. Most die in new tanks with fluctuating water.",
+    "**Temperature drops.** Neons are kept at **20–26 °C**. A heater fault or cold water change can trigger ich.",
+    "**Small groups.** Neons kept in groups of fewer than six are stressed. A school of ten or more is calmer and healthier."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat ich in neon tetras"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the water.** Ammonia and nitrite at 0, nitrate under **15 ppm**; neons are sensitive to nitrate.",
+    "**Raise the temperature gently to about 27 °C,** no higher, with extra aeration. Neons come from cool, oxygen-rich streams and do not do well in very warm water for long.",
+    "**Use an ich treatment suitable for tetras.** Tetras are more sensitive than livebearers to some medicines, especially copper. Read the label for tetra warnings.",
+    "**Vacuum the gravel** every couple of days to remove the parasites as they drop off.",
+    "**Keep treating for a week after the last spot falls.** See the [ich treatment schedule](/guides/ich-treatment/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do about neon tetra disease"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Remove the affected fish as soon as you are sure. Do not leave dead neons in the tank.",
+    "Watch the rest of the school for weeks. More cases may appear.",
+    "Buy new neons only from a supplier with healthy, active stock, and quarantine them."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act today if:** several neons have white patches and are dying, or fish are gasping at the surface. That points to columnaris or heavy gill parasites."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is neon tetra disease contagious?",
+     "a": "Yes. It spreads when healthy fish eat parts of sick or dead fish, so remove affected neons quickly."
+    },
+    {
+     "q": "Can neon tetras survive ich?",
+     "a": "Yes, if it is treated early in clean water. Raise the temperature moderately and use a medication safe for tetras."
+    },
+    {
+     "q": "Why does my neon tetra look pale?",
+     "a": "Neons lose color at night and when stressed. If one stays pale during the day and has a whitish patch, consider neon tetra disease."
+    },
+    {
+     "q": "Can I use salt for neon tetras?",
+     "a": "Neons come from soft water and do not tolerate salt as well as livebearers. Avoid long salt treatments."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment schedule",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "slug": "guppy-not-eating",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Not Eating: Pregnancy, Stress or Parasites",
+ "meta_description": "A guppy that stops eating may be about to give birth, stressed by males, or carrying internal worms. What to check first and how to get it eating again.",
+ "intro": "Guppies are greedy eaters, so a guppy that ignores food stands out. For females, the most common reason is that birth is near. For any guppy, the next things to check are the water, harassment from males and internal parasites such as Camallanus worms.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is she about to give birth?"
+  },
+  {
+   "type": "p",
+   "text": "Pregnant guppies often eat less in the last day or two before giving birth. Signs: a large, squared-off belly, a dark gravid spot near the vent, and a female who hides near plants or the heater. Pregnancy lasts about **21–30 days**. Leave her in peace, add floating plants for the fry, and she will start eating again soon after."
+  },
+  {
+   "type": "h2",
+   "text": "Other common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Harassment by males",
+     "Female hides, torn fins, always chased",
+     "Keep 2–3 females per male, add plants."
+    ],
+    [
+     "Poor water",
+     "Clamped fins, gasping, several fish quiet",
+     "Test; change water."
+    ],
+    [
+     "Internal worms (Camallanus)",
+     "Thin despite eating earlier; tiny red threads from the vent",
+     "Treat the whole tank with a dewormer."
+    ],
+    [
+     "Soft water",
+     "Shaking or \"shimmying\", dull color",
+     "Raise hardness slowly."
+    ],
+    [
+     "Cold water",
+     "Slow, sitting low",
+     "Keep **22–28 °C**."
+    ],
+    [
+     "New tank",
+     "Hiding for the first few days",
+     "Wait and keep the water clean."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Camallanus worms are especially common in mass-bred guppies. Look closely at the vent after the guppy has been still for a while: thin, red threads hanging out are the worms. They are treatable with a dewormer such as levamisole or fenbendazole, used on the whole tank."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for pregnancy first.** If she is near term, leave her alone.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**, pH **6.8–7.8**.",
+    "**Watch at feeding time** to see if the guppy is being chased away from food.",
+    "**Offer something tempting:** frozen brine shrimp or daphnia, crushed small.",
+    "**Look for worms** at the vent and for white, stringy waste, which can mean internal parasites."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** a guppy is losing weight and refusing food for several days, red worms are visible, or several fish stop eating at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding guppies well"
+  },
+  {
+   "type": "p",
+   "text": "Guppies have small, upturned mouths made for picking food from the surface. Large flakes are hard for them, especially females near birth and small males. Crush flakes, use micro pellets, and add frozen or live daphnia, baby brine shrimp or bloodworms a few times a week. Spirulina flakes add the plant matter guppies also need."
+  },
+  {
+   "type": "p",
+   "text": "Feed small amounts two or three times a day rather than one big meal. Watch that every fish gets a share: bold males often take most of it."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing worms in the first place"
+  },
+  {
+   "type": "p",
+   "text": "Most guppies that lose weight and stop eating months after purchase are carrying worms that came from the shop. A two to four week quarantine, with a preventive dewormer if the fish come from a mass farm, saves the main tank."
+  },
+  {
+   "type": "h2",
+   "text": "Guppy not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do pregnant guppies stop eating?",
+     "a": "Often, in the last day or two before giving birth. They usually start eating again shortly after."
+    },
+    {
+     "q": "What are the red threads coming out of my guppy?",
+     "a": "Most likely Camallanus worms, an internal parasite common in guppies. Treat the whole tank with a dewormer."
+    },
+    {
+     "q": "How long can a guppy go without food?",
+     "a": "A healthy adult can go several days without harm, but guppies are small, so a guppy that refuses food for more than a few days needs attention."
+    },
+    {
+     "q": "Why is my male guppy not eating?",
+     "a": "Check the water, look for worms, and watch for bullying from other males. Males that spend all day chasing females can also lose condition."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

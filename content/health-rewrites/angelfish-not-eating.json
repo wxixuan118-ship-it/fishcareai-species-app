@@ -1,0 +1,163 @@
+{
+ "slug": "angelfish-not-eating",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Not Eating: Stress, Spawning or Parasites",
+ "meta_description": "An angelfish that stops eating is often new, stressed by a tank mate, guarding eggs, or has internal parasites. What to check first and how to get it eating again.",
+ "intro": "Angelfish are usually eager feeders, so an angel that ignores food is telling you something. In a new tank, or after a move, it can simply be stress. In an established tank, look at three things: who is bullying whom, whether a pair is guarding eggs, and whether the angel has white, stringy waste, which suggests internal parasites.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "New tank or recent move",
+     "Hiding, dark bars, first week",
+     "Keep the lights low; offer small meals."
+    ],
+    [
+     "Bullying",
+     "One angel hangs in a corner, torn fins",
+     "Rearrange decor, add cover, or separate."
+    ],
+    [
+     "Spawning",
+     "Pair cleaning a leaf or the glass, guarding eggs",
+     "Normal; they eat less while guarding."
+    ],
+    [
+     "Internal flagellates",
+     "White, stringy waste; thin; refuses food",
+     "Treat with a medication for internal parasites."
+    ],
+    [
+     "Poor water",
+     "Clamped fins, fast breathing, dull color",
+     "Test and change water."
+    ],
+    [
+     "Cold water",
+     "Slow, sitting low",
+     "Keep **24–28 °C**."
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Internal flagellates (often *Hexamita* or *Spironucleus*) are common in cichlids, including angelfish. They live in the gut and cause a slow decline: the angel spits food out, produces white, stringy waste and gets thinner. They are usually treated with metronidazole, which your aquatic vet or fish shop can advise on."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**, pH **6–7.5**.",
+    "**Watch for bullying,** especially if a pair has formed.",
+    "**Check the waste.** White, stringy waste that hangs from the fish is a sign of internal parasites.",
+    "**Offer something tempting:** frozen bloodworms, brine shrimp or mysis are favourites.",
+    "**Feed small portions** and remove leftovers after a few minutes."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The [angelfish diet guide](/guides/what-do-angelfish-eat/) covers what to feed and how often."
+  },
+  {
+   "type": "h2",
+   "text": "What it probably is not"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Pickiness.** Angels may prefer frozen food, but a healthy angel will usually still take pellets or flakes.",
+    "**Normal after spawning.** A pair guarding eggs eats less for a few days. They should start eating normally once the fry are free-swimming or the eggs are gone."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the angelfish has not eaten for over a week, is losing weight behind the head, has white stringy waste, or has developed holes on the head."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Make the tank comfortable for a reluctant angel"
+  },
+  {
+   "type": "p",
+   "text": "Wild angelfish live in slow, warm, heavily planted water. In the aquarium, strong filter flow, bright light and an open tank all make them nervous. A new angel added to an established group is often chased and hides near the back, missing meals."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Point the filter outlet at the glass or use a spray bar so the current is gentle.",
+    "Add tall plants or driftwood so a stressed angel can rest out of sight.",
+    "Introduce new angels to a group with the decor rearranged, so no one already owns the space.",
+    "Keep the tank at **26–27 °C**, in the middle of the angelfish range."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How long can an angelfish go without food?",
+     "a": "A healthy adult can go a week or more without harm. If it refuses food for longer, look for parasites or bullying."
+    },
+    {
+     "q": "Why does my angelfish spit out its food?",
+     "a": "It may be too large or the angel may be unwell. Spitting out food along with white, stringy waste often points to internal parasites."
+    },
+    {
+     "q": "Do angelfish stop eating when they spawn?",
+     "a": "They often eat less while guarding eggs. Feed small amounts and they will return to normal."
+    },
+    {
+     "q": "What is the best food for angelfish?",
+     "a": "A good pellet or flake as the staple, plus frozen bloodworms, brine shrimp and mysis a few times a week."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish diet guide",
+     "url": "/guides/what-do-angelfish-eat/"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

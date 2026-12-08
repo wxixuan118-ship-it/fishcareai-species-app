@@ -1,0 +1,157 @@
+{
+ "slug": "angelfish-fin-rot",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Fin Rot: Nipped Fins, Rot and Regrowth",
+ "meta_description": "Ragged angelfish fins come from fin-nipping tank mates, fights between angels or fin rot. How to tell which, treat it, and help long fins and feelers grow back.",
+ "intro": "Angelfish have long, trailing fins and thin ventral feelers, which makes them a target. When an angel's fins look ragged, the cause is often another fish: a fin nipper, or another angelfish defending its territory. Fin rot from poor water is the other main cause, and it often follows an injury.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Nipping, fighting or rot?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Feelers and fin tips shortened, clean edges, damage after feeding",
+     "**Fin nipping** by tank mates"
+    ],
+    [
+     "Torn fins and missing scales on one angel, others fine",
+     "**Fighting**, often a pair claiming territory"
+    ],
+    [
+     "Edges white, grey or red and receding a little every day",
+     "**Fin rot** from bacteria"
+    ],
+    [
+     "White, fuzzy tufts on torn edges",
+     "**Fungus** on damaged fins"
+    ],
+    [
+     "Fins clamped tight, angel hanging in a corner",
+     "**Stress**, poor water or illness"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish fins get damaged"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fin nippers.** Tiger barbs, serpae tetras and some other tetras nip long fins. They are among the worst tank mates for angelfish.",
+    "**Pecking order.** Angelfish sort out a hierarchy, and once a pair forms they may chase the others away. In a tank under **150 L**, the losers have nowhere to go.",
+    "**Water quality.** Angelfish are large and messy eaters. Nitrate should stay under **20 ppm**; above it, damaged fins become infected.",
+    "**Sharp decor.** Their tall fins brush against rough rocks and artificial plants."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find and remove the cause.** Watch the tank for ten minutes with the lights on: who chases whom, and who picks at the fins.",
+    "**Clean the water.** Ammonia and nitrite at 0, nitrate under **20 ppm**. Change 30% and repeat every few days.",
+    "**Keep the temperature at 26–27 °C** to support healing.",
+    "**Add tall cover.** Plants and vertical decor break sight lines and reduce chasing.",
+    "**Treat infection if needed.** If the edges keep receding after a week, or turn red, use an antibacterial. See the [fin rot treatment plan](/guides/fin-rot-treatment/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fins and feelers growing back"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fin rot stops within about a week of clean water.",
+    "Fins regrow over **4–8 weeks**; long fins take longest.",
+    "Ventral feelers usually regrow, but sometimes shorter or bent."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Good tank mates for angelfish"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish do best with calm, mid-sized fish that do not nip: corydoras, larger rasboras, peaceful gouramis and bristlenose plecos are common choices. Avoid fin nippers and very small fish such as neon tetras, which adult angels may eat. The [angelfish tank mates guide](/guides/angelfish-tank-mates/) has more detail."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act today if:** the rot reaches the body, the fin bases are red, the angel stops eating, or white fuzz spreads."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Check the water before blaming tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Nipped fins heal on their own in clean water. If the edges turn white or red and keep receding after the nipper is gone, the water is the problem. Angelfish are large, messy eaters, and leftover frozen food breaks down quickly in a warm tank. Vacuum the substrate weekly and test nitrate before each water change."
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my angelfish's fins grow back?",
+     "a": "Yes, in most cases, once the cause is removed and the water is clean. Long fins can take two months to regrow fully."
+    },
+    {
+     "q": "Why does my angelfish have short feelers?",
+     "a": "Usually because another fish nipped them. They often regrow once the nipper is gone."
+    },
+    {
+     "q": "Do angelfish nip each other's fins?",
+     "a": "Yes, during territorial fights, especially when a pair is spawning."
+    },
+    {
+     "q": "Can I use salt for angelfish fin rot?",
+     "a": "Angelfish tolerate a little salt, but it does not treat the bacteria. Clean water and a proper antibacterial work better."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment plan",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

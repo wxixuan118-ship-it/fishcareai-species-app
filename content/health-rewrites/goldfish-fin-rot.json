@@ -1,0 +1,152 @@
+{
+ "slug": "goldfish-fin-rot",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Fin Rot: Causes, Treatment and Regrowth",
+ "meta_description": "Goldfish fin rot almost always follows poor water in a tank that is too small. How to stop it, when red streaks mean infection, and how fancy goldfish fins regrow.",
+ "intro": "Fin rot in goldfish is almost always a water problem first. Goldfish produce far more waste than tropical fish of the same length, and in a tank smaller than they need, ammonia and nitrate rise faster than water changes take them out. The fins are the first place the damage shows.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "How to read the fins"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Frayed, whitish edges; fins slightly shorter than last week",
+     "**Early fin rot.** Water changes alone often stop it."
+    ],
+    [
+     "Edges black, brown or red and receding toward the body",
+     "**Advanced fin rot.** Needs clean water and an antibacterial."
+    ],
+    [
+     "Red streaks or blood lines running through the tail",
+     "**Ammonia burn or bacterial infection.** Test the water today."
+    ],
+    [
+     "Splits or holes in long, fancy tails; edges clean",
+     "**Tears** from decor or from other goldfish during spawning chases."
+    ],
+    [
+     "White, cottony fuzz on the edges",
+     "**Fungus** on top of fin rot or an injury."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish get fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Too little water.** One goldfish needs at least **150 L**; each extra fish needs more. Bowls and small starter tanks are the most common cause of fin rot in goldfish.",
+    "**Overfeeding.** Uneaten food and heavy feeding push ammonia up faster than the filter can process it.",
+    "**An uncycled filter.** New tanks without established bacteria produce ammonia and nitrite spikes; see [how to cycle a tank](/guides/how-to-cycle-a-fish-tank/).",
+    "**Long, delicate fins.** Fancy varieties such as orandas and ryukins carry long fins that tear easily and heal more slowly than the short fins of a common goldfish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat goldfish fin rot"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test, then change water.** Aim for ammonia and nitrite at 0 and nitrate under **20 ppm**. Change 30–50% and repeat every few days until the readings hold.",
+    "**Feed less.** Feed once a day, only what is eaten in a minute, for the next two weeks.",
+    "**Keep the temperature steady** in the **18–22 °C** range. Goldfish heal slowly in very cold water.",
+    "**Remove sharp decor,** especially for fancy goldfish.",
+    "**Use an antibacterial if the rot keeps going** after a week of clean water, or if there are red streaks. The [fin rot treatment plan](/guides/fin-rot-treatment/) lists the options."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What it probably is not"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Natural fin shape.** Some fancy goldfish have split or forked tails by design; healthy fins have clean, even edges.",
+    "**Color loss.** Goldfish fins often fade to white or clear as the fish matures. That is pigment, not damage."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth and recovery"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Early rot stops within a week once the water is right.",
+    "Regrowth appears as a clear edge and takes **4–8 weeks**; long fancy fins take longer.",
+    "Badly damaged fins may regrow shorter or slightly misshapen."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act today if:** the rot reaches the body, there are red streaks in the fins or body, or the goldfish sits on the bottom and stops eating. These can be signs of an infection spreading internally. The [goldfish injury guide](/guides/goldfish-care/injuries/) covers wounds as well."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my goldfish's fins grow back?",
+     "a": "Usually, yes, as long as the rot has not reached the base of the fin. Keep the water clean and regrowth starts within a couple of weeks."
+    },
+    {
+     "q": "Is fin rot caused by a dirty tank?",
+     "a": "Almost always. The bacteria are always present, but they only attack fins weakened by ammonia, nitrite or high nitrate."
+    },
+    {
+     "q": "Can I use salt for goldfish fin rot?",
+     "a": "Goldfish tolerate salt better than most fish, and it can support healing, but it does not fix the water problem that caused the rot."
+    },
+    {
+     "q": "Why are there red streaks in my goldfish's tail?",
+     "a": "Red streaks usually mean ammonia burns or a bacterial infection in the blood vessels. Test the water immediately and do a large water change."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment plan",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Goldfish water parameters",
+     "url": "/guides/goldfish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

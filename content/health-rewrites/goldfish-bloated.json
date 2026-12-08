@@ -1,0 +1,149 @@
+{
+ "slug": "goldfish-bloated",
+ "updated": "2026-12-08",
+ "meta_title": "Bloated Goldfish: Swim Bladder, Eggs or Dropsy",
+ "meta_description": "A bloated goldfish is usually constipated or has swim bladder trouble from dry food. How to tell it from eggs or dropsy, what to feed, and when to worry.",
+ "intro": "Fancy goldfish bloat more than almost any other aquarium fish. Their round bodies squash the gut and swim bladder together, so a meal of dry flakes can leave them floating or tilted. Most cases clear with a fast and softer food; a few are females full of eggs, and some are dropsy, which is serious.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of bloat is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Round belly, floating or tilting after meals, few droppings",
+     "**Constipation and swim bladder pressure.** Common in fancy goldfish."
+    ],
+    [
+     "Belly swollen on one side, fish otherwise normal, in spring",
+     "**Eggs.** Females fill with eggs and may look lopsided."
+    ],
+    [
+     "Scales lifted all over like a pine cone, sitting on the bottom",
+     "**Dropsy.** Fluid from an internal infection; serious."
+    ],
+    [
+     "Gradual swelling over weeks, fish still eating",
+     "**Tumour or cyst,** more common in older goldfish."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish bloat so easily"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Body shape.** Fancy varieties such as orandas, ryukins and pearlscales have compressed bodies. Common and comet goldfish bloat far less.",
+    "**Floating dry food.** Goldfish gulp air at the surface along with flakes and pellets, and dry food swells once inside.",
+    "**Overfeeding.** Goldfish always act hungry. One small meal or two a day is plenty."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two to three days.** Keep the temperature steady at **18–22 °C** so the gut keeps working.",
+    "**Then feed sinking, soaked food**, gel food, or a peeled, cooked pea. Peas add fibre that helps clear the gut.",
+    "**Change how you feed:** soak dry food for a minute and let it sink, so the goldfish does not gulp air.",
+    "**Check the water.** Ammonia and nitrite at 0, nitrate under **20 ppm**. Poor water makes swim bladder problems more frequent.",
+    "**For floating fish,** lower the water level a little until they can stay upright."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "For more on floating and tilting, see the [goldfish swim bladder guide](/guides/goldfish-care/swim-bladder/)."
+  },
+  {
+   "type": "h2",
+   "text": "If the scales are raised"
+  },
+  {
+   "type": "p",
+   "text": "Pine-coned scales mean dropsy: fluid building inside the body because of organ failure, often from a bacterial infection. Move the goldfish to a separate tank with clean water, stop feeding, and use an antibacterial meant for internal infections. Dropsy is hard to reverse, so the priority is also to find out why the fish became ill. The [goldfish bloating and dropsy guide](/guides/goldfish-care/bloating-dropsy/) covers the signs in more detail."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Constipation: usually clears within 2–3 days.",
+    "Swim bladder pressure from food: often within a week of changing how you feed.",
+    "Eggs: the female releases them during spawning or reabsorbs them over a few weeks.",
+    "Dropsy: often fatal even with treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the scales are lifting, the goldfish is lying on its side at the bottom, or the swelling keeps growing over several weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated goldfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do peas really help a bloated goldfish?",
+     "a": "Yes, for constipation. A peeled, cooked pea adds fibre and often clears a blocked gut within a day or two."
+    },
+    {
+     "q": "Why is my goldfish floating upside down after eating?",
+     "a": "Usually a swim bladder problem caused by gulping air with floating food or by constipation. Fast for a day and switch to sinking food."
+    },
+    {
+     "q": "How can I tell if my goldfish is full of eggs?",
+     "a": "Females carrying eggs are round, often lopsided, and still eat and swim normally. Males nearby may chase them."
+    },
+    {
+     "q": "Can goldfish recover from dropsy?",
+     "a": "Some do if it is caught early and treated, but many do not once the scales have lifted."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish bloating and dropsy",
+     "url": "/guides/goldfish-care/bloating-dropsy/"
+    },
+    {
+     "label": "Goldfish swim bladder guide",
+     "url": "/guides/goldfish-care/swim-bladder/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "slug": "neon-tetra-not-eating",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Not Eating: Small Mouths, Big Competition",
+ "meta_description": "Neon tetras often miss food because it is too big or faster fish take it first. How to check, what to feed, and when not eating signals illness.",
+ "intro": "Neon tetras are small, timid fish with small mouths. A neon that seems not to be eating has often just lost the race to faster tank mates, or is being offered flakes too large to swallow. Before assuming illness, watch feeding time closely.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it really not eating?"
+  },
+  {
+   "type": "p",
+   "text": "Watch at feeding time. Neons pick food from midwater and are easily outcompeted by guppies, barbs, danios and larger tetras. If the neons dart up but the food is gone before they reach it, the problem is competition, not appetite."
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Food too large",
+     "Neons nibble and spit flakes",
+     "Crush flakes; use micro pellets or baby brine shrimp."
+    ],
+    [
+     "Competition",
+     "Food gone before neons reach it",
+     "Feed in two places, or feed neons first."
+    ],
+    [
+     "New tank or new fish",
+     "Hiding, pale, first week",
+     "Keep lights low and the water clean."
+    ],
+    [
+     "Poor water",
+     "Clamped fins, pale color, lethargy",
+     "Test and change water."
+    ],
+    [
+     "Illness",
+     "Pale patch, bent spine, wandering alone",
+     "Consider neon tetra disease or parasites."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Crush flakes** or switch to micro pellets small enough for a 3–4 cm fish.",
+    "**Feed small amounts several times,** rather than one large meal, so the neons get a share.",
+    "**Offer live or frozen food:** baby brine shrimp, daphnia or cyclops are favourites.",
+    "**Dim the lights** for a few days if the school is new or stressed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What it probably is not"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Pale color at night.** Neons fade at night; it is not a sign of illness.",
+    "**One shy neon.** Some individuals feed less boldly than others."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** a neon is visibly thin, swims apart from the school, has a pale patch under the skin, or several neons stop eating at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding neons alongside faster fish"
+  },
+  {
+   "type": "p",
+   "text": "In a community tank, neons are often the last to reach the food. Faster fish such as guppies, danios and barbs eat most of it, and neons are left with crumbs. A few simple changes help:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Feed at both ends of the tank at the same time, so the faster fish split up.",
+    "Use slow-sinking food that drifts through midwater, where neons feed.",
+    "Feed a little extra after the faster fish have had their fill.",
+    "Keep neons with calm fish of a similar size."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The first week after buying"
+  },
+  {
+   "type": "p",
+   "text": "New neons are stressed by shipping and a new tank. Acclimatise them slowly, keep the lights low for a couple of days, and offer small amounts of food once a day. Many new neons do not eat for the first day or two, which is normal. If they still refuse food after a week, check the water and look closely for disease."
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How long can neon tetras go without food?",
+     "a": "Healthy adults can go several days without harm, but they are small and lose condition quickly. Do not rely on long fasts."
+    },
+    {
+     "q": "What is the best food for neon tetras?",
+     "a": "Small flakes or micro pellets, plus frozen or live baby brine shrimp, daphnia and cyclops."
+    },
+    {
+     "q": "Why are my new neon tetras not eating?",
+     "a": "New neons are stressed and may hide for a few days. Keep the lights low, the water clean and offer small food."
+    },
+    {
+     "q": "Do neon tetras eat at night?",
+     "a": "Neons feed mainly during the day. At night they rest and lose some color."
+    },
+    {
+     "q": "Do neon tetras eat algae or plants?",
+     "a": "Very little. Neons are micro-predators that mostly eat tiny invertebrates. Give them small, protein-rich foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

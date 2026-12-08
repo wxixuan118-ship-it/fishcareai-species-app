@@ -1,0 +1,154 @@
+{
+ "slug": "goldfish-not-eating",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Not Eating: Cold Water, Water Quality or Illness",
+ "meta_description": "A goldfish that refuses food is unusual and worth taking seriously. Check temperature and ammonia first; then look for constipation, illness or a new tank.",
+ "intro": "Goldfish are famous for begging, so a goldfish that ignores food is worth noticing. In cold water a slow appetite is normal. In a warm indoor tank, refusing food usually means something in the water or the fish is wrong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "First, check the temperature"
+  },
+  {
+   "type": "p",
+   "text": "Goldfish are kept at **10–22 °C**. Their appetite follows the temperature: below about 10 °C, goldfish in ponds eat very little and should be fed sparingly or not at all. Indoors at 18–22 °C, a healthy goldfish should eat eagerly every day."
+  },
+  {
+   "type": "h2",
+   "text": "Common reasons a goldfish stops eating"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Ammonia or nitrite",
+     "Gasping at the surface, red gills, clamped fins",
+     "Test; change 30–50% of the water."
+    ],
+    [
+     "Cold water",
+     "Slow, sitting low; pond in autumn",
+     "Normal in ponds. Indoors, check the room temperature."
+    ],
+    [
+     "Constipation or swim bladder trouble",
+     "Floating or tilting after meals, few droppings",
+     "Fast 2–3 days, then feed soaked food or peas."
+    ],
+    [
+     "New tank or new fish",
+     "Hiding, pale, first week",
+     "Wait, keep the water clean, offer small amounts."
+    ],
+    [
+     "Illness",
+     "Spots, frayed fins, white stringy poop, bloating",
+     "Treat the illness; appetite returns after."
+    ],
+    [
+     "Bullying",
+     "One fish chased away at feeding time",
+     "Feed in two places; check the group."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water first.** Ammonia and nitrite must be 0; nitrate under **20 ppm**. Goldfish produce so much waste that this is the most common cause.",
+    "**Do a water change** of 30–50% with water at the same temperature.",
+    "**Stop feeding for a day or two.** A healthy goldfish handles this easily, and it gives the gut time to clear.",
+    "**Offer something easy:** soaked pellets that sink, gel food, or a peeled, cooked pea.",
+    "**Watch how it eats.** A goldfish that takes food and spits it out may have a mouth problem or food that is too large."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Goldfish that both refuse food and float or tilt usually have a swim bladder problem caused by gulping air with dry floating food. See the [goldfish swim bladder guide](/guides/goldfish-care/swim-bladder/) and the [goldfish not eating guide](/guides/goldfish-care/not-eating/) for more detail."
+  },
+  {
+   "type": "h2",
+   "text": "What it probably is not"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fussy eating.** Goldfish are not picky. A goldfish that refuses food is usually unwell or uncomfortable, not choosy.",
+    "**Normal winter behaviour indoors.** In a heated room, a goldfish should not slow down as it would in a pond."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the goldfish has not eaten for several days in clean water at 18–22 °C, sits on the bottom with clamped fins, or shows bloating with raised scales."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How long can a goldfish go without food?",
+     "a": "A healthy adult goldfish can go a week or more without food, longer in cool water. Short fasts are safe, but a goldfish that keeps refusing food needs attention."
+    },
+    {
+     "q": "Why is my goldfish not eating and sitting at the bottom?",
+     "a": "This usually means poor water, especially ammonia or nitrite, or an illness. Test the water and do a large water change. The [goldfish bottom-sitting guide](/guides/goldfish-care/bottom-sitting/) covers the other causes."
+    },
+    {
+     "q": "Should I stop feeding my pond goldfish in winter?",
+     "a": "Yes, when the water is below about 10 °C. Their digestion slows, and uneaten food fouls the pond."
+    },
+    {
+     "q": "My goldfish spits out its food. Why?",
+     "a": "The food may be too large or too hard. Soak pellets before feeding, or break them up."
+    },
+    {
+     "q": "Do older goldfish eat less?",
+     "a": "A little. Goldfish can live 10–15 years, and older fish are slower. But an old goldfish should still eat every day; complete refusal is still a warning sign."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish not eating guide",
+     "url": "/guides/goldfish-care/not-eating/"
+    },
+    {
+     "label": "Goldfish feeding guide",
+     "url": "/guides/goldfish-care/feeding/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

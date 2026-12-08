@@ -1,0 +1,172 @@
+{
+ "slug": "angelfish-white-spots",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish White Spots: Ich, Columnaris or Fungus",
+ "meta_description": "White spots on angelfish are usually ich, but flat white patches point to columnaris and fuzz to fungus. How to tell them apart and treat them safely.",
+ "intro": "White spots on a freshwater angelfish are most often ich, which shows up clearly on the silver body and long fins. Flat white patches, especially around the mouth, are more likely columnaris, and cotton-like tufts on a damaged fin are fungus. Angelfish are slow to recover from stress, so identify the problem before you start treating.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which white marks are they?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "Urgency"
+   ],
+   "rows": [
+    [
+     "Raised grains like salt on the body, fins and feelers; the angel rubs against decor",
+     "**Ich**",
+     "Treat within a day or two"
+    ],
+    [
+     "Flat, greyish-white patches on the lips, back or fin edges; mouth looks eaten away",
+     "**Columnaris** (bacterial)",
+     "Act today"
+    ],
+    [
+     "Cotton-like tufts on a torn fin or wound",
+     "**Fungus** on damaged tissue",
+     "Treat the wound and water"
+    ],
+    [
+     "Small white dots that come and go with mood, on a silver or marble angel",
+     "**Pigment and stress color**",
+     "Not a disease"
+    ],
+    [
+     "White, stringy waste and a thin body",
+     "**Internal flagellates**, not a skin problem",
+     "See the not eating page"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Silver, marble and koi angelfish all show ich spots well. On a black angelfish the spots stand out even more. On a white or platinum angel, look from the side with a torch, because the grains are easy to miss against pale skin."
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish get white spots"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New fish.** Angelfish are often sold young from busy shop tanks. Ich that appears one to two weeks after buying usually came with them.",
+    "**Temperature drops.** Angelfish are kept at **24–28 °C**. A heater fault, a cold room overnight, or a cold water change can trigger ich.",
+    "**A tank that is too small or too short.** Adult angels grow to **12–15 cm** long and about **25 cm** tall, fins included. They need at least **150 L** and a tall tank; crowded, cramped angels are chronically stressed.",
+    "**Fighting.** Pairs become territorial when they spawn, and the bullied fish often gets sick first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat ich in angelfish"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water first.** Ammonia and nitrite at 0, nitrate under **20 ppm**. Change 25–30% with water matched to the tank's temperature and pH (**6–7.5**).",
+    "**Raise the temperature to 28–29 °C** over a day, with extra aeration. Angelfish tolerate this well for a short treatment.",
+    "**Treat the whole tank** with an ich medication at the label dose. If you keep tetras or catfish with them, choose one that is safe for those too.",
+    "**Vacuum the substrate every two days** to remove the parasites that drop off to multiply.",
+    "**Continue for a week after the last spot disappears.** The [ich treatment schedule](/guides/ich-treatment/) gives the timings."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is columnaris"
+  },
+  {
+   "type": "p",
+   "text": "Columnaris moves fast in warm, dirty water, and raising the temperature makes it worse. Keep the tank at **25–26 °C**, change 30% every other day, remove uneaten food, and use an antibacterial treatment. Angelfish with mouth lesions may stop eating, so act early."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it next time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new angelfish for three to four weeks in a separate tank.",
+    "Use a heater with a guard and a thermometer you check daily.",
+    "Keep the group size and tank height right: a tall tank and a small group of young angels that can settle into a pecking order.",
+    "Choose calm tank mates. Fin nippers such as tiger barbs harass angels and weaken them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ich: spots fall in 4–6 days at 28–29 °C; a full course takes about two weeks.",
+    "Columnaris: 5–10 days if caught early.",
+    "Fungus: one to two weeks, once the wound and water are cleaned up."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act today if:** the angelfish is gasping, has white patches on the mouth, has stopped eating, or several fish are affected at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can angelfish survive ich?",
+     "a": "Yes, usually, if treated early with warmth and medication. Angelfish recover well once the spots are gone and the water is stable."
+    },
+    {
+     "q": "Is it safe to raise the temperature for angelfish?",
+     "a": "Yes, up to about 28–29 °C for a treatment, with good aeration. Bring it back down slowly afterwards."
+    },
+    {
+     "q": "Why does my angelfish have white spots on its fins only?",
+     "a": "Ich often appears on the fins first, where the skin is thin. Treat it as ich unless the marks are flat patches."
+    },
+    {
+     "q": "Should I use salt for angelfish ich?",
+     "a": "Angelfish tolerate a low dose of salt, but many of their tank mates and live plants do not. A medication is usually the better choice."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment schedule",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

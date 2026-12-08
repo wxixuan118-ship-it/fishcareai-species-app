@@ -1,0 +1,160 @@
+{
+ "slug": "molly-not-eating",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Not Eating: Shimmies, Pregnancy or Worms",
+ "meta_description": "A molly that stops eating may be about to give birth, stressed by soft water, or carrying worms. What to check first and how to get it eating again.",
+ "intro": "Mollies are greedy grazers, so a molly that ignores food stands out. In females, birth may be close. In any molly, soft water and the resulting \"shimmies\" are a common reason, and internal worms are another.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Near birth",
+     "Very large, squared-off belly; hiding",
+     "Leave her in peace; she eats after giving birth."
+    ],
+    [
+     "Soft water",
+     "Rocking side to side (the shimmies), clamped fins",
+     "Raise hardness and pH."
+    ],
+    [
+     "Cold water",
+     "Sitting low, slow",
+     "Keep **24–28 °C**."
+    ],
+    [
+     "Internal worms",
+     "Thin despite eating; red threads at the vent",
+     "Deworm the whole tank."
+    ],
+    [
+     "Poor water",
+     "Gasping, dull color",
+     "Test and change water."
+    ],
+    [
+     "Bullying",
+     "Female chased constantly",
+     "Keep 2–3 females per male."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for pregnancy.** Molly pregnancy lasts about **4–6 weeks**, and females often stop eating just before giving birth.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **25 ppm**, pH **7–8.5**, GH **15–30**.",
+    "**Look for the shimmies.** If the molly is rocking in place, soft water is the likely cause.",
+    "**Look at the vent** for red, thread-like worms (Camallanus), common in livebearers.",
+    "**Offer vegetable food.** Mollies graze on algae; try spirulina flakes or blanched spinach."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding mollies properly"
+  },
+  {
+   "type": "p",
+   "text": "Mollies are omnivores with a strong taste for plant matter. In the wild they spend the day grazing algae. A molly that gets only protein flakes may lose interest in food. Feed a mix of spirulina flakes, vegetable matter and occasional frozen food, in small amounts two or three times a day."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the molly has not eaten for several days, is losing weight, has visible worms, or several mollies stop eating at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fixing soft water for mollies"
+  },
+  {
+   "type": "p",
+   "text": "Soft water is the most common hidden reason mollies stop eating. Wild mollies live in hard, alkaline rivers and coastal water, and they cannot regulate their body salts properly in soft water. The first sign is often the shimmies, followed by clamped fins and loss of appetite."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "Test **GH** and **KH** as well as pH. Mollies need GH **15–30** and pH **7–8.5**.",
+    "Add crushed coral or aragonite to the filter or substrate to raise and buffer hardness.",
+    "Raise hardness gradually over about a week, not in one go.",
+    "Check again after each water change, especially if you use softened or RO water."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Many keepers also add a little aquarium salt, which mollies tolerate well. Do not use it if you keep corydoras, plecos or other salt-sensitive fish."
+  },
+  {
+   "type": "h2",
+   "text": "Molly not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do pregnant mollies stop eating?",
+     "a": "Often, just before giving birth. They usually start eating again shortly after."
+    },
+    {
+     "q": "What are the shimmies in mollies?",
+     "a": "A side-to-side rocking motion caused by stress, usually from soft water, cold or poor water quality."
+    },
+    {
+     "q": "How long can a molly go without food?",
+     "a": "A healthy adult can go several days without harm, but mollies graze all day, so refusing food is worth investigating."
+    },
+    {
+     "q": "What do mollies like to eat?",
+     "a": "Spirulina flakes, algae, blanched vegetables and some protein such as brine shrimp."
+    },
+    {
+     "q": "Why is my molly not eating after a water change?",
+     "a": "If you used soft or untreated water, the change may have dropped the hardness or pH, or the temperature may have been off. Test GH, pH and temperature, and match new water to the tank next time."
+    },
+    {
+     "q": "Should I separate a molly that is not eating?",
+     "a": "Only if it is being bullied or is clearly ill. A pregnant female near birth is better left in a calm, planted part of the tank or moved gently to a planted tank of her own."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

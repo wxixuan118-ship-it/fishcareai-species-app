@@ -1,0 +1,174 @@
+{
+ "slug": "molly-fin-rot",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Fin Rot: Soft Water, Nipping and Treatment",
+ "meta_description": "Fin rot in mollies usually follows soft water, crowding or nipping by other mollies. How to fix the water, treat the infection, and keep a molly's fins healthy.",
+ "intro": "Mollies have broad fins, and males of the sailfin variety carry a tall dorsal fin that is easily damaged. Fin rot in mollies usually follows soft water, crowded tanks or constant chasing, and it often spreads to several fish at once.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fin rot, nipping or columnaris?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Ragged, whitish edges that slowly recede",
+     "**Fin rot**"
+    ],
+    [
+     "Fast-spreading white patches on the fins and body",
+     "**Columnaris**"
+    ],
+    [
+     "Clean bites, especially on the tall sailfin of males",
+     "**Nipping** or fighting"
+    ],
+    [
+     "Fins clamped tight, molly rocking from side to side",
+     "**The shimmies**, usually soft water"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The \"shimmies\" are a classic molly symptom: the fish rocks side to side in one spot, with its fins clamped. It is not a disease itself, but a sign of stress, usually from soft water, cold, or poor water quality. Fin rot often follows."
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies get fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft water.** Mollies need **GH 15–30** and **pH 7–8.5**. Soft, acidic water weakens their skin and fins.",
+    "**Crowding.** Mollies breed constantly. A group needs at least **75 L**, and crowding raises waste and stress.",
+    "**Males chasing females.** Keep two or three females per male.",
+    "**Fin nippers.** Tiger barbs and some tetras nip molly fins, especially the sailfin."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Ammonia and nitrite at 0, nitrate under **25 ppm**.",
+    "**Check pH and hardness.** If the water is soft, raise hardness gradually with crushed coral or a mineral supplement.",
+    "**Add salt if your tank mates allow it.** Mollies handle aquarium salt well, and it helps their skin heal.",
+    "**Separate nippers** or rehome excess males.",
+    "**Use an antibacterial if the rot keeps spreading.** See the [fin rot treatment plan](/guides/fin-rot-treatment/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Early fin rot stops within a week once the water is right.",
+    "Fins regrow over **3–6 weeks**.",
+    "A damaged sailfin may regrow smaller or uneven."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the water hard and alkaline.",
+    "Keep more females than males.",
+    "Remove fry or thin the group before the tank gets crowded.",
+    "Choose peaceful tank mates."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** several mollies have fraying fins, white patches appear on the body, or fish are dying. That is likely columnaris."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sailfin mollies need extra care"
+  },
+  {
+   "type": "p",
+   "text": "Male sailfin mollies raise a tall dorsal fin to display to females and rivals. That fin is easily torn on decor and by other males, and it heals slowly. Sailfins grow larger than short-fin mollies and need more space. In a crowded tank, the dominant male chases the others constantly, and their fins suffer."
+  },
+  {
+   "type": "h2",
+   "text": "Water changes without softening the water"
+  },
+  {
+   "type": "p",
+   "text": "If you use RO or rainwater, or your tap water is soft, large water changes can drop the hardness and pH that mollies depend on. Test **GH** and **pH** after water changes, and add a mineral supplement or keep crushed coral in the filter so the water stays in the molly range."
+  },
+  {
+   "type": "h2",
+   "text": "Molly fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my molly's fins grow back?",
+     "a": "Yes, usually within a few weeks once the cause is fixed."
+    },
+    {
+     "q": "Why is my molly shaking?",
+     "a": "Rocking side to side, called the shimmies, is a sign of stress, usually from soft water or cold. Check hardness, pH and temperature."
+    },
+    {
+     "q": "Can I use salt for molly fin rot?",
+     "a": "Yes. Mollies tolerate salt well, and it can support healing, but also fix the water."
+    },
+    {
+     "q": "Do mollies nip fins?",
+     "a": "Males sometimes nip each other while competing. Keep more females than males."
+    },
+    {
+     "q": "Can mollies live with guppies?",
+     "a": "Yes. Both prefer hard, alkaline water and similar temperatures, and neither nips fins as a rule."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment plan",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

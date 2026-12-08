@@ -1,0 +1,159 @@
+{
+ "slug": "neon-tetra-fin-rot",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Fin Rot: Causes, Treatment and Prevention",
+ "meta_description": "Fin rot in neon tetras usually means poor water, fin-nipping tank mates or columnaris. What to check, how to treat a small, sensitive fish and protect the school.",
+ "intro": "Neon tetras have short fins, so fin rot in neons is a sign worth taking seriously. It usually means the water has slipped, a tank mate is nipping, or columnaris has reached the school. Because neons are small and sensitive, fix the cause quickly.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Ragged, whitish fin edges on one or two neons",
+     "**Early fin rot** from poor water"
+    ],
+    [
+     "Fins and mouth with white patches, several neons dying",
+     "**Columnaris**"
+    ],
+    [
+     "Chunks missing from tails, after feeding time",
+     "**Nipping** by larger tank mates"
+    ],
+    [
+     "Fins clamped tight to the body",
+     "**Stress** or poor water, not yet rot"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neons get fin rot"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Nitrate.** Neons are listed with a nitrate ceiling of **15 ppm**, lower than many community fish. Regular water changes matter.",
+    "**pH and hardness swings.** Neons prefer soft water (**pH 5.5–7.5, GH 1–10**). Sudden changes after large water changes stress them.",
+    "**Wrong tank mates.** Large tetras, barbs and angelfish can nip at or eat neons. Angelfish in particular see neons as food once they grow.",
+    "**Small school.** A school of fewer than six is stressed and more prone to illness."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Change water gently.** Change 20–30% at a time, with water matched to the tank's temperature and pH, rather than one huge change.",
+    "**Separate nippers** or rehome them.",
+    "**Keep the temperature steady** at **22–25 °C**.",
+    "**Use an antibacterial if it spreads.** Check the label for tetra warnings. See the [fin rot treatment plan](/guides/fin-rot-treatment/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Mild fin rot: stops within a week of clean water.",
+    "Regrowth: neons' small fins regrow in **2–4 weeks**.",
+    "Columnaris: can kill quickly; act within a day."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act today if:** several neons are affected, white patches appear on the mouth or body, or fish are dying. That is likely columnaris."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Setting up a tank neons stay healthy in"
+  },
+  {
+   "type": "p",
+   "text": "Neon tetras are sensitive to change. Most problems, fin rot included, start in tanks that are new or unstable."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Add neons only to a tank that has been running and cycled for at least a month or two, with steady readings.",
+    "Keep a school of at least six, ideally ten or more, in at least **60 L**.",
+    "Use soft, slightly acidic water if possible (**pH 5.5–7.5, GH 1–10**), and keep it stable.",
+    "Plant the tank and keep the light moderate. Neons are calmer and more colorful in dim, planted tanks.",
+    "Change water little and often, rather than in large, sudden amounts."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Neons in a stable tank like this rarely get fin rot. When they do, it is usually a sign that the water has slipped or a tank mate is nipping."
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will neon tetra fins grow back?",
+     "a": "Yes, if the rot has not reached the body. Small fins regrow within a few weeks."
+    },
+    {
+     "q": "Do angelfish eat neon tetras?",
+     "a": "Adult angelfish often do. Keep neons with peaceful fish of a similar size."
+    },
+    {
+     "q": "Why do my neons have clamped fins?",
+     "a": "Usually stress or poor water. Test the water and check the size of the school."
+    },
+    {
+     "q": "Can I use salt for neon tetra fin rot?",
+     "a": "Neons are soft-water fish and do not tolerate salt well. Use clean water and a suitable medication instead."
+    },
+    {
+     "q": "How many neon tetras should be kept together?",
+     "a": "At least six, and ten or more is better. Larger schools are calmer, color up better and get sick less often."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Fin rot treatment plan",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

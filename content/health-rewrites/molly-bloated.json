@@ -1,0 +1,168 @@
+{
+ "slug": "molly-bloated",
+ "updated": "2026-12-08",
+ "meta_title": "Bloated Molly: Pregnant, Constipated or Dropsy?",
+ "meta_description": "Most bloated mollies are pregnant females. How to tell pregnancy from constipation, worms or dropsy, what to feed, and when to worry.",
+ "intro": "Most bloated mollies are pregnant females: mollies breed constantly, and a female can be pregnant almost continuously. If the bloated molly is a male, or the scales are lifting, look at constipation, worms and dropsy instead.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Pregnant or ill?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Female with a large belly, dark gravid spot, belly squares off near birth",
+     "**Pregnancy**"
+    ],
+    [
+     "Round belly, few droppings, still active",
+     "**Constipation**"
+    ],
+    [
+     "Male molly with a swollen belly",
+     "**Not pregnancy**: overfeeding, worms or dropsy"
+    ],
+    [
+     "Swollen belly, thin back, red threads at the vent",
+     "**Camallanus worms**"
+    ],
+    [
+     "Scales lifted like a pine cone",
+     "**Dropsy**, serious"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If she is pregnant"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Molly pregnancy lasts about **4–6 weeks**.",
+    "Give her cover: dense plants or a separate, planted tank. Mollies eat their fry.",
+    "Keep the water warm and stable at **25–27 °C**.",
+    "Feed small amounts of varied food, including vegetables."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is constipation or overfeeding"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two days.**",
+    "**Then feed vegetable matter:** blanched spinach, a peeled, cooked pea, or spirulina flakes. Mollies are natural grazers and need fibre.",
+    "**Feed smaller amounts** more often."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is worms or dropsy"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Worms:** treat the whole tank with a dewormer such as levamisole or fenbendazole, and repeat after two to three weeks.",
+    "**Dropsy:** move the molly to a separate tank with clean water, stop feeding, and use an antibacterial for internal infections. Dropsy is often fatal once the scales lift."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Check the water"
+  },
+  {
+   "type": "p",
+   "text": "Mollies need hard, alkaline water: **pH 7–8.5, GH 15–30**, with ammonia and nitrite at 0 and nitrate under **25 ppm**. In soft water they are stressed and more prone to illness, including bloating from internal infections."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** a male molly is bloated, the scales lift, or a pregnant female is struggling to give birth for more than a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly pregnancy, step by step"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A female can become pregnant from about three months old and can store sperm for several broods.",
+    "The gravid spot near the vent darkens as the fry develop.",
+    "In the last few days the belly looks boxy from the side, and she may hide near the heater or plants.",
+    "Large females can give birth to dozens of fry at once.",
+    "Adult mollies eat fry, so dense plants or a separate, planted tank save more of them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fibre matters for mollies"
+  },
+  {
+   "type": "p",
+   "text": "Wild mollies spend most of the day grazing algae and plant matter. In aquariums they are often fed only protein flakes, which can cause constipation and bloating. Spirulina flakes as the main food, with blanched spinach, zucchini or peas once or twice a week, keep the gut moving. Algae on the glass and decor is food too, so do not clean every surface spotless."
+  },
+  {
+   "type": "h2",
+   "text": "Bloated molly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I know if my molly is pregnant?",
+     "a": "Look for a growing belly and a dark gravid spot near the vent. Just before birth, the belly looks squared off."
+    },
+    {
+     "q": "How long are mollies pregnant?",
+     "a": "About 4–6 weeks, depending on temperature. Females can store sperm and give birth several times from one mating."
+    },
+    {
+     "q": "Can male mollies get bloated?",
+     "a": "Yes, but not from pregnancy. Overfeeding, worms and dropsy are the usual causes."
+    },
+    {
+     "q": "What should I feed a constipated molly?",
+     "a": "Vegetable matter such as blanched spinach, a peeled pea or spirulina flakes."
+    },
+    {
+     "q": "Why is my molly bloated after giving birth?",
+     "a": "Some swelling remains for a day or two. If the belly stays large, she may still be carrying fry, or the bloating has another cause such as constipation."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

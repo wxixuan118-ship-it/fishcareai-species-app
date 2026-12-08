@@ -1,0 +1,166 @@
+{
+ "slug": "molly-white-spots",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Fish White Spots: Ich, Columnaris or Fungus",
+ "meta_description": "White spots on a molly are usually ich, which shows up starkly on black mollies. How to tell ich from columnaris and fungus, and how hard water and salt help treatment.",
+ "intro": "Mollies show white spots more clearly than almost any other fish, especially the popular black molly, where every grain of ich stands out. Most white spots on mollies are ich. Flat white patches are more likely columnaris, and cotton-like tufts on a wound are fungus. Mollies also need hard, alkaline water, and many outbreaks start when that slips.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which white marks are they?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Raised grains like salt across the body and fins; molly flicks and rubs",
+     "**Ich**"
+    ],
+    [
+     "Flat, grey-white patches on the back or mouth; frayed fins",
+     "**Columnaris** (bacterial)"
+    ],
+    [
+     "White cotton tufts on a wound or torn fin",
+     "**Fungus**"
+    ],
+    [
+     "Silver or white scales in a regular pattern on a dalmatian or silver molly",
+     "**Normal coloring**"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "On dalmatian and white mollies, ich is harder to spot. Look at the clear parts of the fins, where the grains show up against the light."
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies get white spots"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft or acidic water.** Mollies need hard, alkaline water: **pH 7–8.5, GH 15–30**. In soft water they are stressed and their skin is weaker.",
+    "**Temperature drops.** Mollies are kept at **24–28 °C** and are sensitive to cold.",
+    "**New fish.** Mollies are bred in large numbers, and shop fish often carry ich.",
+    "**Crowding.** Mollies breed constantly, and an adult female reaches **8–12 cm**. A group needs at least **75 L**, and the tank fills quickly with fry."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat ich in mollies"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Ammonia and nitrite at 0, nitrate under **25 ppm**, pH **7–8.5**.",
+    "**Raise the temperature slowly to 28–29 °C** with extra aeration.",
+    "**Add aquarium salt if your tank mates allow it.** Mollies tolerate salt very well, and many live in brackish water in the wild. Salt helps against ich and supports their skin. Do not add salt if you keep corydoras, plecos or salt-sensitive plants.",
+    "**Use an ich medication** at the label dose for the whole tank.",
+    "**Continue for a week after the last spot disappears.** See the [ich treatment schedule](/guides/ich-treatment/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is columnaris"
+  },
+  {
+   "type": "p",
+   "text": "Keep the temperature at 25–26 °C instead of raising it, change water often, and use an antibacterial treatment. Mollies with columnaris can go downhill fast, especially in soft water."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it next time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the water hard and alkaline. Crushed coral in the filter or substrate helps if your tap water is soft.",
+    "Quarantine new mollies for two to four weeks.",
+    "Keep the temperature stable with a reliable heater.",
+    "Thin out the group as fry grow, so the tank does not become crowded."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ich: spots fall within 3–5 days at 28–29 °C; about two weeks in total.",
+    "Columnaris: 5–10 days if caught early.",
+    "Fungus: one to two weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act today if:** mollies are gasping, have white patches on the mouth, or several are dying. That points to columnaris or heavy gill infection."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can mollies survive ich?",
+     "a": "Yes, if it is treated early. Warmth, salt and hard water all help mollies recover."
+    },
+    {
+     "q": "Can I use salt for molly ich?",
+     "a": "Yes. Mollies tolerate salt better than most freshwater fish. Check that your tank mates and plants can handle it too."
+    },
+    {
+     "q": "Why does my black molly have white spots?",
+     "a": "Almost always ich. Black mollies make the spots very easy to see. Treat promptly."
+    },
+    {
+     "q": "Do mollies need brackish water?",
+     "a": "Not necessarily, but they need hard, alkaline water. A little salt can help if your water is soft."
+    },
+    {
+     "q": "Can I treat ich in a tank with molly fry?",
+     "a": "Yes. Raise the temperature gradually and use a medication that is safe for livebearer fry. Remove fry to a separate tank if you can."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Ich treatment schedule",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

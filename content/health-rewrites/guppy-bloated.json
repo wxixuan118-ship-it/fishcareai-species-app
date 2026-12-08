@@ -1,0 +1,166 @@
+{
+ "slug": "guppy-bloated",
+ "updated": "2026-12-08",
+ "meta_title": "Bloated Guppy: Pregnant, Overfed or Dropsy?",
+ "meta_description": "Most bloated guppies are pregnant females. How to tell pregnancy from overfeeding, worms or dropsy, and what to do in each case before you treat anything.",
+ "intro": "A bloated guppy is usually a pregnant female, because guppies breed almost constantly. Before you treat anything, check the belly shape and the gravid spot. If it is not pregnancy, the usual causes are overfeeding, internal worms or dropsy.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Pregnant or ill?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Female with a large belly and a dark spot near the vent; belly squares off near birth",
+     "**Pregnancy.** Normal; birth in about 21–30 days."
+    ],
+    [
+     "Round belly after a meal, flat scales, guppy active",
+     "**Food bloat.** Clears by the next day."
+    ],
+    [
+     "Male guppy with a swollen belly",
+     "**Not pregnancy.** Overfeeding, worms or dropsy."
+    ],
+    [
+     "Swollen belly, thin body, red threads at the vent",
+     "**Camallanus worms.**"
+    ],
+    [
+     "Scales lifted like a pine cone",
+     "**Dropsy.** Serious."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If she is pregnant"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Give her cover: floating plants or a separate, planted tank. Breeding boxes stress many females.",
+    "Keep the temperature steady at **24–26 °C**.",
+    "Feed small amounts of good food; pregnant females need protein.",
+    "Remove some males if she is being chased constantly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is not pregnancy"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fast for a day or two.** Guppies are greedy and easily overfed.",
+    "**Check the vent for worms.** If you see red threads, treat the whole tank with a dewormer.",
+    "**Test the water.** Ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**If the scales lift,** move the guppy to a separate tank, keep the water very clean and use an antibacterial for internal infections. Dropsy is often fatal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Food bloat: overnight.",
+    "Pregnancy: until birth, about 21–30 days after mating.",
+    "Worms: a dewormer course, usually repeated after 2–3 weeks.",
+    "Dropsy: often does not resolve."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** a guppy is bloated and not eating, the scales are lifting, or several fish are bloated at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Caring for a pregnant guppy"
+  },
+  {
+   "type": "p",
+   "text": "Pregnancy lasts about **21–30 days**, a bit shorter in warmer water. As birth gets closer, the gravid spot near the vent darkens and grows, and the belly takes on a squared-off shape when seen from the side. A female often gives birth to around 20–50 fry, fewer in young females."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Adult guppies eat their fry. Dense floating plants such as hornwort or water sprite give the fry a place to hide.",
+    "Small breeding boxes stress many females and can cause early or difficult births. A separate, planted tank is kinder if you want to save every fry.",
+    "Remove the female from a breeding tank soon after birth so she can recover.",
+    "Females store sperm and can have several broods without a male present."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Telling worms from pregnancy"
+  },
+  {
+   "type": "p",
+   "text": "Camallanus worms are common in shop guppies and are easy to mistake for a pregnancy at first. A wormy guppy swells but loses muscle along the back, and the swelling does not end in a birth. Look at the vent while the fish is resting: red, thread-like worms hanging out mean the whole tank needs deworming."
+  },
+  {
+   "type": "h2",
+   "text": "Bloated guppy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I know if my guppy is pregnant?",
+     "a": "Look for a growing, rounded belly and a dark gravid spot near the vent. Just before birth, the belly looks squared off."
+    },
+    {
+     "q": "How long are guppies pregnant?",
+     "a": "About 21–30 days, depending on temperature. Females can store sperm and give birth several times from one mating."
+    },
+    {
+     "q": "Can male guppies get bloated?",
+     "a": "Yes, but not from pregnancy. Overfeeding, worms and dropsy are the usual causes."
+    },
+    {
+     "q": "What does dropsy look like in guppies?",
+     "a": "The scales stick out like a pine cone, and the fish is swollen and often listless."
+    },
+    {
+     "q": "Can stress make a guppy look bloated?",
+     "a": "Stress alone rarely causes bloating, but it weakens the fish and makes internal infections and dropsy more likely."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}
