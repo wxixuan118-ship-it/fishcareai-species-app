@@ -1,0 +1,156 @@
+{
+ "slug": "betta-fish-cloudy-eyes",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Fish Cloudy Eye: Injury, Water or Infection",
+ "meta_description": "A cloudy eye on a betta usually comes from dirty water in a small tank or an injury from decor. How to tell which, help it clear, and when it means infection.",
+ "intro": "A cloudy eye on a betta usually has one of two causes: water that has been dirty for a while, or a knock against decor. Bettas live in small tanks more often than any other fish, and their eyes sit on the side of a head they push into plants and ornaments. Most cloudy eyes clear once the cause is fixed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of cloudiness is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "Outlook"
+   ],
+   "rows": [
+    [
+     "Grey-white film over the surface of one or both eyes, fish otherwise normal",
+     "**Poor water** irritating the eye surface",
+     "Clears in days to weeks with clean water"
+    ],
+    [
+     "One eye cloudy, sometimes with a scratch or swelling",
+     "**Injury**",
+     "Usually heals in 1–3 weeks"
+    ],
+    [
+     "Cloudy eye plus bulging, or white fuzz around it",
+     "**Bacterial infection**",
+     "Needs clean water and often treatment"
+    ],
+    [
+     "White, hard-looking lens deep inside the eye, older fish",
+     "**Cataract**",
+     "Does not clear; fish usually copes"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "If only **one eye** is cloudy, think injury first: bettas flare, dart and push into tight spaces, and a scratch on the eye clouds over as it heals. If **both eyes** are cloudy, the water is the more likely cause."
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas get cloudy eyes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Small, unfiltered tanks.** Under **19 L (5 US gal)**, ammonia and waste build up between water changes. The eye surface is one of the first places to react.",
+    "**Sharp decor.** Plastic plants, rough rocks and narrow gaps scratch the eyes and fins.",
+    "**Flaring.** A betta that sees its reflection or a neighbour flares and charges at the glass, and can hit its eye.",
+    "**Cold water.** Below **24 °C** healing slows and infections take hold more easily.",
+    "**Age.** Bettas over two to three years old can develop cataracts."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**. Change 30–50% and repeat every few days.",
+    "**Keep the temperature at 26–27 °C** to support healing.",
+    "**Remove sharp decor** and anything the betta could catch its eye on. Silk or live plants are safer.",
+    "**Block reflections** if the betta keeps flaring at the glass.",
+    "**Watch for a week.** If the eye gets worse, bulges, or white fuzz appears, treat for a bacterial infection. The [cloudy eye treatment plan](/guides/cloudy-eye-treatment/) explains the options."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When the eye bulges as well"
+  },
+  {
+   "type": "p",
+   "text": "A cloudy eye that also swells and pushes outward is pop-eye. One bulging eye is usually an injury; both eyes bulging points to the water or an internal infection. See the [pop-eye treatment guide](/guides/pop-eye-treatment/)."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water-related cloudiness: often clears in 1–2 weeks of clean water.",
+    "Injury: 1–3 weeks.",
+    "Bacterial infection: 1–2 weeks with treatment.",
+    "Cataract: permanent, but bettas cope well, especially with a little help finding food."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the eye bulges, turns red, has white fuzz, or the betta stops eating. These suggest an infection that needs treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta cloudy eye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Will my betta's cloudy eye go away?",
+     "a": "Usually, yes, if the cause is water or a minor injury. Keep the water clean and warm, and it often clears within two weeks."
+    },
+    {
+     "q": "Can a betta go blind?",
+     "a": "Yes, from cataracts or a serious injury. Blind bettas can still live well if food is placed where they can find it."
+    },
+    {
+     "q": "Why is only one of my betta's eyes cloudy?",
+     "a": "Usually an injury from decor or flaring at the glass. Both eyes cloudy points more to the water."
+    },
+    {
+     "q": "Should I use salt for a betta with cloudy eye?",
+     "a": "Clean, warm water helps most. Salt is not needed for a simple cloudy eye."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Cloudy eye treatment plan",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

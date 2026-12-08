@@ -1,0 +1,142 @@
+{
+ "slug": "betta-fish-lethargic",
+ "updated": "2026-12-08",
+ "meta_title": "Lethargic Betta: Resting, Cold, Sick or Old?",
+ "meta_description": "Bettas rest a lot, so some lying around is normal. How to tell a resting betta from one that is cold, sick or old, and what to check first.",
+ "intro": "Bettas are not constant swimmers. They rest on leaves, lie on the gravel for a while, and sleep at night in odd positions. A lethargic betta is one that stays down all day, stops flaring, ignores food or does not react when you come close. The most common cause by far is cold water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting or lethargic?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Rests on a leaf or the gravel, swims up when you approach, eats",
+     "**Normal resting.**"
+    ],
+    [
+     "Lies on the bottom most of the day, fins clamped, slow to react",
+     "**Lethargic.** Check temperature and water."
+    ],
+    [
+     "Lies on its side, struggles to swim up",
+     "**Swim bladder trouble** or serious illness."
+    ],
+    [
+     "Slower and thinner over months, betta over 2–3 years old",
+     "**Old age.**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Cold water.** Bettas need **24–28 °C**. In an unheated tank at room temperature they slow down, stop eating and become prone to disease. A heater sized for the tank fixes most lethargic bettas; the [heater guide](/guides/aquarium-heater/) explains sizing.",
+    "**Ammonia in a small tank.** Bowls and tanks under **19 L** build up ammonia quickly. Test ammonia and nitrite; both should be 0.",
+    "**Too much flow.** Long-finned bettas tire in a strong current and hide in corners to rest.",
+    "**Illness.** Lethargy often comes before visible signs such as white spots, fin rot or bloating.",
+    "**Age.** Bettas live **2–4 years**, and most are already about a year old when bought. An older betta rests more and swims less."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the thermometer.** If it is below 24 °C, add a heater and raise the temperature slowly to about 26 °C.",
+    "**Test the water** and change 30% if ammonia or nitrite are above zero.",
+    "**Reduce the flow** with a sponge on the filter outlet or a gentler filter.",
+    "**Look closely for other signs:** spots, gold dust, frayed fins, raised scales, a swollen belly.",
+    "**Offer a favourite food.** A betta that eats is rarely seriously ill."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Helping an older betta"
+  },
+  {
+   "type": "p",
+   "text": "Old bettas often rest on the bottom and swim less, and their fins may look ragged at the edges. Lower the water level a little so they reach the surface more easily, add resting places near the top such as a leaf hammock, and keep the water especially clean. See [how long bettas live](/guides/how-long-do-betta-fish-live/) for more on age."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the betta lies on its side, cannot reach the surface, has stopped eating for several days, or shows spots, fuzz or raised scales."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic betta FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my betta lying at the bottom of the tank?",
+     "a": "Most often because the water is too cold or dirty. Check the temperature and test for ammonia."
+    },
+    {
+     "q": "Do bettas sleep?",
+     "a": "Yes. Bettas rest at night and sometimes during the day, often on leaves or the gravel. A sleeping betta wakes when disturbed."
+    },
+    {
+     "q": "Can a betta be lethargic from a new tank?",
+     "a": "Yes, for a day or two. If it lasts longer, check the temperature and water."
+    },
+    {
+     "q": "How do I know if my betta is dying?",
+     "a": "Signs include lying on its side, no reaction to food or movement, and labored breathing. Act on the water and temperature right away."
+    },
+    {
+     "q": "Why is my betta lethargic after a water change?",
+     "a": "Usually because the new water was colder or different in pH. Match the temperature and change smaller amounts."
+    },
+    {
+     "q": "Can a betta be lethargic from boredom?",
+     "a": "Bettas in bare tanks often become inactive. Plants, caves and leaves to rest on make them more active."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Betta temperature guide",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

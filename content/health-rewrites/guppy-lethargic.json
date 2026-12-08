@@ -1,0 +1,152 @@
+{
+ "slug": "guppy-lethargic",
+ "updated": "2026-12-08",
+ "meta_title": "Lethargic Guppy: Old Age, Pregnancy, Worms or Water",
+ "meta_description": "A guppy that stops swimming may be old, close to giving birth, carrying worms or reacting to the water. What to check first and how to help.",
+ "intro": "Guppies are busy fish, so a guppy that sits still near the bottom or hangs in a corner stands out. In a guppy tank, a few causes come up again and again: pregnant females near birth, worn-out males, internal worms in shop fish, and water that is too soft or too dirty.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs"
+   ],
+   "rows": [
+    [
+     "Near birth",
+     "Female with a squared-off belly, hiding near plants or the heater"
+    ],
+    [
+     "Old age",
+     "Guppies live **2–3 years**; older males lose color and fin"
+    ],
+    [
+     "Worms (Camallanus)",
+     "Thin, red threads at the vent, slow decline"
+    ],
+    [
+     "Soft water",
+     "Shimmying, clamped fins, several guppies slow"
+    ],
+    [
+     "Poor water",
+     "Gasping, clamped fins, cloudy water"
+    ],
+    [
+     "Harassment",
+     "Female constantly chased by males, hiding"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether she is pregnant.** A female near birth often rests and hides. Leave her in peace with plenty of plants.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**, pH **6.8–7.8**, and hard water (GH 8–30).",
+    "**Check the temperature:** **22–28 °C**, ideally about 24–26 °C.",
+    "**Look at the vent** for red worms, and at the body for white spots or patches.",
+    "**Watch for bullying.** Keep two or three females per male."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Worn-out males"
+  },
+  {
+   "type": "p",
+   "text": "Male guppies spend their lives chasing females and displaying, and the large tails of fancy strains are heavy to carry. Older males, and males in tanks with too few females, often become slow and ragged. More females, more plants and clean water help them."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** a guppy lies on its side, stops eating for days, has visible worms, or several guppies are affected at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water that suits guppies"
+  },
+  {
+   "type": "p",
+   "text": "Guppies come from hard, alkaline water. In soft or acidic water they slowly lose condition: they sit at the bottom, clamp their fins and shimmy from side to side. Aim for **pH 7.0–8.0** and a general hardness above about **8 dGH**. If your tap water is soft, crushed coral in the filter or a mineral supplement raises hardness gradually. Temperature matters too: **24–26 °C** is comfortable, and guppies below about 22 °C become slow and stop eating."
+  },
+  {
+   "type": "h2",
+   "text": "Checking for worms"
+  },
+  {
+   "type": "p",
+   "text": "Camallanus worms are common in shop guppies. An infected guppy eats but stays thin, becomes lethargic, and may show tiny red threads hanging from the vent, especially after a meal or at night. Levamisole and flubendazole are the usual treatments, and the whole tank should be treated at once, then again after two to three weeks to catch newly hatched worms."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: a few days after the water is corrected.",
+    "Worms: one to two weeks after treatment.",
+    "Old age: guppies live about 2 years, and old guppies slow down for good."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic guppy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my guppy sitting at the bottom?",
+     "a": "Check whether it is a pregnant female near birth. Otherwise, test the water and look for worms."
+    },
+    {
+     "q": "How long do guppies live?",
+     "a": "Usually 2–3 years. Older guppies slow down and lose color."
+    },
+    {
+     "q": "Do pregnant guppies become lethargic?",
+     "a": "Often, just before giving birth. They rest and hide more."
+    },
+    {
+     "q": "Can soft water make guppies lethargic?",
+     "a": "Yes. Guppies prefer hard, alkaline water. In soft water they become stressed and slow."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

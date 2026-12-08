@@ -1,0 +1,153 @@
+{
+ "slug": "molly-gasping",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Gasping at the Surface: Ammonia at High pH",
+ "meta_description": "Mollies gasp when ammonia, nitrite or low oxygen hit, and their high-pH water makes ammonia more toxic. What to check first and how to make the water safe again.",
+ "intro": "Mollies spend time at the surface anyway, grazing on the thin film of algae and microorganisms there. A molly that gasps, mouth working fast and gills flared, is different. In molly tanks there is one detail that matters more than for most fish: mollies live in hard, alkaline water, and at high pH the same amount of ammonia is far more toxic.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Grazing or gasping?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Molly picks at the surface and at the glass, swims normally",
+     "**Normal grazing.**"
+    ],
+    [
+     "Several mollies hang at the surface, gills flaring",
+     "**Ammonia, nitrite or low oxygen.**"
+    ],
+    [
+     "One molly gasps and rocks side to side",
+     "**Stress or soft water**, often the shimmies."
+    ],
+    [
+     "Gasping with white patches",
+     "**Columnaris.**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why high pH matters"
+  },
+  {
+   "type": "p",
+   "text": "Mollies need **pH 7–8.5** and hard water. Ammonia exists in two forms in water, and the toxic form increases sharply as pH rises: at pH 8 or above, far more of it is toxic than at pH 7. A small ammonia reading that would be a minor problem in a neon tank can make mollies gasp. So in a molly tank, any ammonia at all needs action."
+  },
+  {
+   "type": "h2",
+   "text": "Other causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Overcrowding.** Mollies breed constantly, and adult females reach **8–12 cm**. A group needs at least **75 L**, more as fry grow.",
+    "**Warm water.** Mollies are kept at **24–28 °C**; at the top end, oxygen is lower.",
+    "**Nitrite.** In new tanks nitrite stops the blood carrying oxygen properly, and fish gasp even in well-aerated water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do now"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite.** If either is above 0, change 30–50% of the water with water of the same temperature and hardness.",
+    "**Add aeration** with an airstone or by raising the filter outlet.",
+    "**Stop feeding for a day.**",
+    "**Add a little aquarium salt** if your tank mates allow it. Mollies tolerate salt well, and chloride protects fish against nitrite poisoning.",
+    "**Thin out the group** if the tank is crowded with fry and young mollies."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The [ammonia guide](/guides/how-to-lower-ammonia-in-aquarium/) explains how to keep ammonia at zero long term."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act now if:** several mollies are gasping or lying on the bottom, gills look red, or fish are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing a repeat"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Do not overstock: mollies are large livebearers and breed fast.",
+    "Change 25–30% of the water weekly, matched for pH and temperature.",
+    "Add surface movement or an air stone, especially above **27 °C**.",
+    "Never feed more than they eat in two minutes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my mollies at the top of the tank?",
+     "a": "Mollies often graze at the surface. If they are gasping, test for ammonia and nitrite and add aeration."
+    },
+    {
+     "q": "Is ammonia more dangerous for mollies?",
+     "a": "Yes, because mollies are kept at high pH, where more of the ammonia is in its toxic form."
+    },
+    {
+     "q": "Can salt help mollies that are gasping?",
+     "a": "It helps against nitrite poisoning and gill irritation. Mollies tolerate it well."
+    },
+    {
+     "q": "How many mollies can I keep in my tank?",
+     "a": "A small group needs at least 75 L. Mollies breed fast, so plan for the fry."
+    },
+    {
+     "q": "Do mollies need an air pump?",
+     "a": "Not always, but surface movement helps in warm, crowded tanks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

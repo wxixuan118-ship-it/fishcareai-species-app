@@ -1,0 +1,153 @@
+{
+ "slug": "angelfish-gasping",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Gasping: Gill Flukes, Oxygen or Ammonia",
+ "meta_description": "An angelfish breathing hard or gasping at the surface may have gill flukes, low oxygen or ammonia. How to tell which, what to do now, and how to treat flukes.",
+ "intro": "Angelfish usually cruise in the middle of the tank, so an angel hanging at the surface and breathing hard is a clear warning. In angelfish, one cause stands out alongside poor water: gill flukes, which often arrive with new fish and make one or both gill covers stay open.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why angelfish gasp"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Typical signs"
+   ],
+   "rows": [
+    [
+     "Gill flukes",
+     "Fast breathing, one gill held open, flashing, often in new angels"
+    ],
+    [
+     "Low oxygen",
+     "Several fish at the surface, warm tank, still surface"
+    ],
+    [
+     "Ammonia or nitrite",
+     "After heavy feeding or in a new tank; red gills"
+    ],
+    [
+     "Columnaris",
+     "White patches on the mouth or gills"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish are kept at **24–28 °C**. At 28 °C water holds less oxygen than at the cooler end, and a tank of large angels, each **12–15 cm** long, uses a lot of it. Tall tanks of at least **150 L** are right for their body shape, but tall tanks have a small surface for their volume, so surface movement matters."
+  },
+  {
+   "type": "h2",
+   "text": "What to do now"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration** with an airstone or by raising the filter outlet.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**. Change 30% if they are not.",
+    "**Lower the temperature to about 26 °C** if it is higher, unless you are treating ich.",
+    "**Watch the gills.** If one gill cover is held open or the angel breathes fast when the water is clean, suspect gill flukes.",
+    "**Treat flukes with praziquantel** at the label dose; repeat after about a week, because eggs hatch after the first treatment."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "New angelfish often carry gill flukes from the farm or the shop. A three to four week quarantine, with a preventive fluke treatment, saves the main tank."
+  },
+  {
+   "type": "h2",
+   "text": "How quickly it improves"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Low oxygen: within an hour of aeration.",
+    "Ammonia: within hours of a water change.",
+    "Gill flukes: breathing eases a few days after treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act now if:** the angelfish is lying on its side, has white patches on the gills or mouth, or several fish are gasping."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing a repeat"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new angelfish for at least two weeks. Many flukes arrive on new fish.",
+    "Add gentle surface movement for oxygen without a strong current.",
+    "Keep the tank at **26–28 °C** rather than higher, unless you are treating a disease.",
+    "Clean the filter in tank water, not tap water, to protect the bacteria."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish breathing fast?",
+     "a": "Fast breathing in clean water often points to gill flukes. In poor water, ammonia or low oxygen is more likely."
+    },
+    {
+     "q": "Why does my angelfish keep one gill open?",
+     "a": "Usually gill flukes or another gill irritation. Treat for flukes if the water is clean."
+    },
+    {
+     "q": "What temperature do angelfish need?",
+     "a": "24–28 °C. About 26 °C is a good everyday setting."
+    },
+    {
+     "q": "Do angelfish need an air pump?",
+     "a": "Not always, but tall tanks benefit from good surface movement, especially when warm."
+    },
+    {
+     "q": "Can angelfish recover from gill flukes?",
+     "a": "Yes, usually within one to two weeks of treatment, if the gills were not badly damaged."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

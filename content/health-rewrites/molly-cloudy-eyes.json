@@ -1,0 +1,164 @@
+{
+ "slug": "molly-cloudy-eyes",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Cloudy Eyes: Water, Infection or Injury",
+ "meta_description": "Cloudy eyes in mollies usually come from poor or soft water, sometimes from columnaris or an injury. How to check the water, treat it and prevent it.",
+ "intro": "Cloudy eyes in mollies usually point to the water. Mollies need hard, alkaline water, and when it turns soft or dirty their skin, fins and eyes suffer. Columnaris, which is common in livebearers, is the next thing to rule out.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of cloudiness is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "Outlook"
+   ],
+   "rows": [
+    [
+     "Grey-white film over the surface of one or both eyes, fish otherwise normal",
+     "**Poor water** irritating the eye surface",
+     "Clears in days to weeks with clean water"
+    ],
+    [
+     "One eye cloudy, sometimes with a scratch or swelling",
+     "**Injury**",
+     "Usually heals in 1–3 weeks"
+    ],
+    [
+     "Cloudy eye plus bulging, or white fuzz around it",
+     "**Bacterial infection**",
+     "Needs clean water and often treatment"
+    ],
+    [
+     "White, hard-looking lens deep inside the eye, older fish",
+     "**Cataract**",
+     "Does not clear; fish usually copes"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies get cloudy eyes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft water.** Mollies need **pH 7–8.5** and **GH 15–30**. In soft water their skin and eyes are more vulnerable.",
+    "**Overcrowding.** Mollies breed constantly, and a tank full of young fish produces a lot of waste.",
+    "**Columnaris.** Common in livebearers, especially in soft or dirty water.",
+    "**Injury,** from decor or from males fighting."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **25 ppm**, pH and hardness in range.",
+    "**Change 30–50% of the water** and repeat every few days.",
+    "**Raise hardness** if the water is soft, gradually, with crushed coral or a mineral supplement.",
+    "**Add a little aquarium salt** if tank mates allow it; mollies tolerate it well.",
+    "**If several mollies are affected** or white patches appear, treat for columnaris. See the [cloudy eye treatment plan](/guides/cloudy-eye-treatment/)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water-related cloudiness: 1–2 weeks.",
+    "Columnaris: 5–10 days with treatment.",
+    "Injury: 1–3 weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** several mollies have cloudy eyes, white patches appear, or fish are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Columnaris in mollies"
+  },
+  {
+   "type": "p",
+   "text": "Mollies and other livebearers are prone to columnaris, a bacterial infection that spreads quickly in warm water. Early signs include grey or white patches on the body, a frayed mouth, clamped fins and cloudy eyes. It can kill within days, so treat with an antibacterial medication as soon as you see more than one sign, and lower the temperature slightly to slow the bacteria."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the water hard and alkaline: **pH 7.5–8.5**, GH **15–30 dGH**.",
+    "Change 25–30% of the water weekly and test nitrate before each change.",
+    "Do not crowd the tank: mollies produce a lot of waste.",
+    "Quarantine new mollies for two to four weeks.",
+    "Avoid sharp decor that can scratch the eyes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my molly have cloudy eyes?",
+     "a": "Usually soft or dirty water. Test pH, hardness and ammonia."
+    },
+    {
+     "q": "Can mollies recover from cloudy eyes?",
+     "a": "Yes, in most cases, once the water is fixed."
+    },
+    {
+     "q": "Can salt help a molly with cloudy eyes?",
+     "a": "Often, yes. Mollies tolerate salt, and it supports the eye surface while the water is corrected."
+    },
+    {
+     "q": "Is cloudy eye contagious in mollies?",
+     "a": "The cause, such as poor water or columnaris, can affect the whole tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Cloudy eye treatment plan",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

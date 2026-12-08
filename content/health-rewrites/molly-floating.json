@@ -1,0 +1,157 @@
+{
+ "slug": "molly-floating",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Floating at the Top: Swim Bladder, Balloon Body or Water",
+ "meta_description": "Mollies graze at the surface, but a molly that floats without control may have swim bladder trouble. Balloon mollies are especially prone. What to check and do.",
+ "intro": "Mollies often hang near the surface to graze on the film that forms there, so a molly at the top is not automatically ill. A molly that floats tilted, struggles to swim down, or stays stuck at the surface has a problem. Balloon mollies, bred for a short, round body, are especially prone to swim bladder trouble, much like fancy goldfish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Picks at the surface film, swims normally",
+     "**Normal grazing**"
+    ],
+    [
+     "Floats tilted after a meal",
+     "**Overfeeding or constipation**"
+    ],
+    [
+     "Balloon molly floating or tilted often",
+     "**Body shape** pressing on the swim bladder"
+    ],
+    [
+     "Several mollies at the surface, gasping",
+     "**Ammonia or low oxygen**"
+    ],
+    [
+     "Floats with raised scales",
+     "**Dropsy**, serious"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies float"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Balloon body shape.** Balloon mollies have a compressed spine and organs, and their swim bladder is easily pushed out of position.",
+    "**Protein-heavy diet.** Mollies need plenty of plant matter. A diet of protein flakes alone can cause constipation and floating.",
+    "**Poor or soft water.** Mollies need **pH 7–8.5** and **GH 15–30**, and ammonia is more toxic at high pH."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **25 ppm**.",
+    "**Fast for two days.**",
+    "**Then feed vegetable matter:** spirulina flakes, blanched spinach or a peeled, cooked pea.",
+    "**Keep the temperature at 25–27 °C.**",
+    "**For balloon mollies,** feed small amounts more often, and keep plants near the surface where they can rest."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the molly cannot swim at all, has raised scales, or several mollies are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Caring for balloon mollies"
+  },
+  {
+   "type": "p",
+   "text": "Balloon mollies have a shortened spine that squeezes the gut and swim bladder into a small space. Many live normal lives, but they are more likely to float after meals, have trouble giving birth, and tire in a strong current. A few simple changes help:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Feed smaller portions two or three times a day instead of one large meal.",
+    "Make vegetable foods the base of the diet: spirulina flakes, blanched spinach or zucchini, and algae wafers.",
+    "Keep the filter flow gentle and add plants that reach the surface so they can rest.",
+    "Keep the water hard and stable: **pH 7.5–8.5** suits them well."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Overfeeding or constipation: two to three days.",
+    "Balloon mollies: floating may come back after large meals; manage it with diet.",
+    "Infection: one to two weeks, sometimes longer."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my molly floating at the top?",
+     "a": "Check whether it is grazing or stuck. If it is stuck or tilted, suspect a swim bladder problem."
+    },
+    {
+     "q": "Are balloon mollies prone to swim bladder problems?",
+     "a": "Yes. Their round body shape makes it more likely."
+    },
+    {
+     "q": "What should I feed a molly with swim bladder problems?",
+     "a": "Vegetable matter such as spirulina, blanched spinach or a pea."
+    },
+    {
+     "q": "Can mollies recover from swim bladder disease?",
+     "a": "Yes, often, if it is caused by diet."
+    },
+    {
+     "q": "Does salt help a floating molly?",
+     "a": "A small amount of aquarium salt is safe for mollies and can reduce stress, but it does not fix a swim bladder problem on its own. Diet and water quality matter more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "slug": "neon-tetra-cloudy-eyes",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Cloudy Eyes: Water, Infection or Injury",
+ "meta_description": "Cloudy eyes in neon tetras usually signal poor or unstable water, sometimes a bacterial infection. How to check the water, treat the school and prevent it.",
+ "intro": "Neon tetras are small, and their eyes are large for their size, so cloudiness is easy to see. Most cloudy eyes in neons come from water that is dirty or has changed too fast, and the whole school is usually exposed. Bacterial infection is the next most common cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of cloudiness is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "Outlook"
+   ],
+   "rows": [
+    [
+     "Grey-white film over the surface of one or both eyes, fish otherwise normal",
+     "**Poor water** irritating the eye surface",
+     "Clears in days to weeks with clean water"
+    ],
+    [
+     "One eye cloudy, sometimes with a scratch or swelling",
+     "**Injury**",
+     "Usually heals in 1–3 weeks"
+    ],
+    [
+     "Cloudy eye plus bulging, or white fuzz around it",
+     "**Bacterial infection**",
+     "Needs clean water and often treatment"
+    ],
+    [
+     "White, hard-looking lens deep inside the eye, older fish",
+     "**Cataract**",
+     "Does not clear; fish usually copes"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neons get cloudy eyes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Nitrate and ammonia.** Neons are listed with a nitrate ceiling of **15 ppm**, stricter than many community fish.",
+    "**Sudden changes.** Neons prefer soft, stable water (**pH 5.5–7.5, GH 1–10**). Large water changes with different water stress them.",
+    "**Bacterial infection.** Columnaris and other bacteria cause cloudy eyes, often with white patches.",
+    "**Injury.** Neons dart when startled, especially when the lights come on suddenly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Change water gently:** 20–30% at a time, matched to the tank's temperature and pH.",
+    "**Keep the temperature steady** at about **22–24 °C**.",
+    "**If it spreads or white patches appear,** use an antibacterial that is safe for tetras. See the [cloudy eye treatment plan](/guides/cloudy-eye-treatment/).",
+    "**Avoid salt.** Neons are soft-water fish and do not tolerate it as well as livebearers."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Change water little and often, rather than in large amounts.",
+    "Keep the tank planted and the light moderate.",
+    "Turn on a room light before the tank light to avoid startling the school."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** several neons have cloudy eyes, white patches appear on the body, or fish are dying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Poor water: a few days after the water is fixed.",
+    "Injury: one to two weeks.",
+    "Bacterial infection: one to two weeks of treatment.",
+    "Cataract in old neons: does not heal, but neons cope well."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my neon tetras have cloudy eyes?",
+     "a": "Usually poor or unstable water. Test the water and change it gently."
+    },
+    {
+     "q": "Can neon tetras recover from cloudy eyes?",
+     "a": "Yes, if it is caught early and the water is fixed."
+    },
+    {
+     "q": "Should I use salt for neon tetras?",
+     "a": "No. Neons are soft-water fish. Use clean water and, if needed, a medication safe for tetras."
+    },
+    {
+     "q": "Is cloudy eye contagious?",
+     "a": "The cause can affect the whole school, so watch all the neons."
+    },
+    {
+     "q": "Can neon tetras go blind?",
+     "a": "A neon with one cloudy eye can still find food and keep up with the school. Two badly clouded eyes are rarer and usually point to serious infection."
+    },
+    {
+     "q": "Are cloudy eyes a sign of neon tetra disease?",
+     "a": "No. Neon tetra disease causes pale patches under the skin, not cloudy eyes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Cloudy eye treatment plan",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

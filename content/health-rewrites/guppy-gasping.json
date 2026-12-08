@@ -1,0 +1,154 @@
+{
+ "slug": "guppy-gasping",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Gasping at the Surface: Overcrowding, Ammonia or Gills",
+ "meta_description": "Guppies gasp when a tank fills with fry, ammonia rises or gill parasites take hold. How to tell gasping from surface feeding and what to fix first.",
+ "intro": "Guppies spend a lot of time near the surface anyway: their upturned mouths are made for feeding there. Gasping is different. A gasping guppy hangs at the surface with its mouth working fast and its gills flaring, and in guppy tanks the cause is often a tank that has quietly filled up with fry.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Gasping or surface feeding?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Guppies pick at the surface, then swim off",
+     "**Normal.** Guppies feed from the surface."
+    ],
+    [
+     "Several guppies hang at the surface, mouths working fast",
+     "**Low oxygen or ammonia.**"
+    ],
+    [
+     "One guppy gasps, rubs against plants, holds one gill open",
+     "**Gill parasites.**"
+    ],
+    [
+     "Gasping with white patches on the body",
+     "**Columnaris** reaching the gills."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies gasp"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Overcrowding.** Guppies give birth every month. A tank stocked with six adults can hold dozens of fish within a few months, and oxygen and water quality drop with every brood.",
+    "**Ammonia and nitrite.** Guppies are hardy, but not against ammonia. A tank of at least **40 L** for a small group, with regular water changes, keeps it down.",
+    "**Warm water.** Guppies tolerate **22–28 °C**, but at the top of that range the water holds less oxygen.",
+    "**Gill parasites.** Flukes and *Tetrahymena* are common in mass-bred guppies and damage the gills."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do now"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration:** an airstone or a filter outlet that ripples the surface.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**. Change 30–50% if they are not.",
+    "**Count your guppies.** If the tank has filled with fry, rehome some or move them to a second tank.",
+    "**Keep the temperature around 24–25 °C** while the fish recover.",
+    "**If one guppy is affected,** watch for rubbing and flashing. Gill flukes need a fluke treatment."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A little aquarium salt can help guppies with gill irritation and protects against nitrite poisoning, which damages the blood's ability to carry oxygen. Guppies tolerate salt well, but check your other fish and plants first."
+  },
+  {
+   "type": "h2",
+   "text": "How quickly it improves"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Low oxygen: within an hour of aeration.",
+    "Ammonia: within hours of a water change.",
+    "Gill parasites: a few days after treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act now if:** several guppies are gasping, fish are dying, or gills are red. Do a large water change and add aeration immediately."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing a repeat"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Plan for fry: remove or rehome young guppies before the tank becomes crowded.",
+    "Keep more females than males to spread out harassment.",
+    "Change 25–30% of the water weekly.",
+    "Add an air stone or surface movement in warm weather."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my guppies at the top of the tank?",
+     "a": "Guppies often feed at the surface. If they are gasping and staying there, test for ammonia and add aeration."
+    },
+    {
+     "q": "How many guppies can I keep?",
+     "a": "Start with a small group in at least 40 L, with more females than males, and plan for the fry they will produce."
+    },
+    {
+     "q": "Do guppies need an air pump?",
+     "a": "Not if the filter moves the surface well, but an airstone helps in warm or crowded tanks."
+    },
+    {
+     "q": "Can salt help gasping guppies?",
+     "a": "It can ease gill irritation and protects against nitrite. It is not a substitute for clean water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

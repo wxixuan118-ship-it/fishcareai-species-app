@@ -1,0 +1,152 @@
+{
+ "slug": "molly-lethargic",
+ "updated": "2026-12-08",
+ "meta_title": "Lethargic Molly: Soft Water, Cold or Old Age",
+ "meta_description": "A molly that sits still, clamps its fins or rocks in place is often reacting to soft water or cold. How to check, what to fix, and when it is old age.",
+ "intro": "Mollies are active grazers that spend most of the day picking at plants, glass and decor. A lethargic molly sits in one spot, clamps its fins, or rocks gently side to side. That rocking, known as the shimmies, is a classic molly sign of soft water or cold, and it often comes before other illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs"
+   ],
+   "rows": [
+    [
+     "Soft or acidic water",
+     "Shimmies, clamped fins, several mollies affected"
+    ],
+    [
+     "Cold water",
+     "Below **24 °C**, slow and sitting low"
+    ],
+    [
+     "Near birth",
+     "Female with a large, squared-off belly, hiding"
+    ],
+    [
+     "Poor water",
+     "Gasping, dull color"
+    ],
+    [
+     "Worms",
+     "Thin, red threads at the vent"
+    ],
+    [
+     "Old age",
+     "Mollies live **3–5 years**; older fish slow down"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test hardness and pH.** Mollies need **pH 7–8.5** and **GH 15–30**. If your water is softer, raise it gradually with crushed coral or a mineral supplement.",
+    "**Check the temperature:** **24–28 °C**.",
+    "**Test ammonia and nitrite;** both should be 0, with nitrate under **25 ppm**.",
+    "**Check for pregnancy and worms.**",
+    "**Add a little aquarium salt** if your tank mates allow it; mollies tolerate it well and it often helps with the shimmies."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies are so sensitive to soft water"
+  },
+  {
+   "type": "p",
+   "text": "Wild mollies live in hard, alkaline rivers, estuaries and coastal water. Their bodies are adapted to water rich in minerals. In soft water they struggle to keep their internal salt balance, and the first sign is often lethargy and the shimmies. Many common aquarium problems with mollies, including fin rot and loss of appetite, start this way."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the molly lies on its side, stops eating for days, has visible worms, or several mollies are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pregnant mollies slow down"
+  },
+  {
+   "type": "p",
+   "text": "Molly pregnancy lasts about **60 days**, twice as long as in guppies. In the last week, a female grows very large and square at the front of the belly, and many females hide, rest in plants and eat less. That is normal. After birth she should become active again within a day or two. A female that stays lethargic, or still looks heavily swollen after a birth, may have had a difficult delivery and needs clean, warm water and peace."
+  },
+  {
+   "type": "h2",
+   "text": "Space matters"
+  },
+  {
+   "type": "p",
+   "text": "Mollies grow larger than most livebearers: short-fin mollies reach about **10 cm**, sailfins **12–15 cm**. In a small tank they crowd each other, waste builds up quickly, and males harass females constantly. A group of mollies needs at least **110 L**, with more females than males and plenty of plants to graze on."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Soft water or cold: a few days after the water is corrected.",
+    "After giving birth: one to two days.",
+    "Old age: mollies live about 3–5 years, and older fish slow down."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic molly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my molly rocking side to side?",
+     "a": "That is the shimmies, usually caused by soft water, cold or poor water quality."
+    },
+    {
+     "q": "Why is my molly sitting at the bottom?",
+     "a": "Check the water hardness, temperature and ammonia. Also check whether she is pregnant."
+    },
+    {
+     "q": "How long do mollies live?",
+     "a": "Usually 3–5 years. Older mollies become slower."
+    },
+    {
+     "q": "Can salt help a lethargic molly?",
+     "a": "Often, yes, especially with the shimmies. Fix the water hardness as well."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "slug": "betta-fish-gasping",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Gasping at the Surface: Normal Air Breathing or Trouble?",
+ "meta_description": "Bettas breathe air from the surface, so some gulping is normal. How to tell normal air breathing from gasping caused by ammonia, cold water or gill parasites.",
+ "intro": "A betta at the surface is not automatically in trouble. Bettas have a labyrinth organ that lets them breathe air, and a healthy betta rises for a gulp every few minutes. Gasping is different: the betta hangs at the top, gulps again and again, and its gills work hard between breaths. That usually means the water is short of oxygen, full of ammonia, or the gills are damaged.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal air breathing or gasping?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Rises, takes one gulp, swims back down; every few minutes",
+     "**Normal.** This is how bettas breathe."
+    ],
+    [
+     "Rests on a leaf or hammock just under the surface",
+     "**Normal.** Bettas like to rest near the top."
+    ],
+    [
+     "Hangs at the surface, gulping repeatedly, gills flared wide",
+     "**Gasping.** The water or the gills are the problem."
+    ],
+    [
+     "Gulps air and also breathes fast at the bottom, rust-colored sheen on the body",
+     "**Velvet** on the gills; act today."
+    ],
+    [
+     "Gasping right after a water change",
+     "**Chlorine, a temperature shock** or a big pH change."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas gasp"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia in a small tank.** In a bowl or a tank under **19 L (5 US gal)**, ammonia from waste and leftover food builds up within days. Ammonia burns the gills, and the betta compensates by gulping more air.",
+    "**Cold water.** Below about **24 °C** a betta is sluggish, and the labyrinth organ works less well. Many gasping bettas are simply cold.",
+    "**No air gap.** Bettas need to reach the surface and breathe warm, humid air. A lid pressed onto the water, or a surface covered completely by floating plants, can stop them.",
+    "**Gill parasites and velvet.** Gill flukes and velvet damage the gills, so the betta relies on air breathing more and more."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do now"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite.** Both should be 0, and nitrate under **20 ppm**. If ammonia is present, change 50% of the water with dechlorinated water at the same temperature.",
+    "**Check the heater.** The tank should hold **24–28 °C**; 26 °C is a good middle.",
+    "**Leave a gap of a few centimetres** between the water and the lid, and keep part of the surface free of plants.",
+    "**Reduce strong flow.** Bettas struggle in a current, and a tired betta has trouble reaching the surface.",
+    "**Look at the body with a torch.** A golden dust means velvet; see the [betta white spots page](/fish-health/betta-fish-white-spots) for treatment."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Bettas do not need an airstone the way other fish do, because they breathe air. But clean water still matters: the gills do part of the work, and damaged gills make every breath harder."
+  },
+  {
+   "type": "h2",
+   "text": "How quickly it improves"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Ammonia: breathing eases within hours of a large water change.",
+    "Cold: within a day of warming the tank.",
+    "Velvet or flukes: improves after a few days of treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act now if:** the betta is lying on the bottom and no longer rising for air, the gills look red or swollen, or it is gasping right after a water change. A betta that cannot reach the surface can drown."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it normal for a betta to go to the surface for air?",
+     "a": "Yes. Bettas breathe air through their labyrinth organ. One gulp every few minutes is normal; constant gulping is not."
+    },
+    {
+     "q": "Can a betta drown?",
+     "a": "Yes. Bettas depend on air from the surface. A betta that is too weak or cold to reach the top, or is blocked by a lid, can drown."
+    },
+    {
+     "q": "Does a betta need an air pump?",
+     "a": "Not for oxygen, because it breathes air. A gentle filter is still needed to keep ammonia down."
+    },
+    {
+     "q": "Why is my betta gasping after a water change?",
+     "a": "Usually untreated tap water, a temperature difference, or a big change in pH. Always dechlorinate and match the temperature."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Betta temperature guide",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

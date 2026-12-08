@@ -1,0 +1,150 @@
+{
+ "slug": "betta-fish-floating",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Floating at the Top or on Its Side: What It Means",
+ "meta_description": "Bettas rest near the surface, so floating can be normal. How to tell resting from swim bladder trouble after overfeeding, and what to do for a betta stuck at the top.",
+ "intro": "A betta floating near the surface is often just resting: bettas breathe air and like to stay close to the top, lying on leaves or tucked into floating plants. A betta stuck at the surface, tilted or on its side, unable to swim down, is a different situation. That is usually a swim bladder problem, and in bettas it is most often caused by overfeeding or constipation.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting or stuck?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Floats still under the surface or on a leaf, swims down when disturbed",
+     "**Normal resting.**"
+    ],
+    [
+     "Floats tilted, tail up or on its side, struggles to swim down",
+     "**Swim bladder trouble.**"
+    ],
+    [
+     "Floats with a round belly after a big meal",
+     "**Overfeeding or constipation.**"
+    ],
+    [
+     "Floats motionless, no gill movement",
+     "**Dying or dead.** Check closely."
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas float"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Overfeeding.** Bettas eat whatever they are given. A full gut presses on the swim bladder, and the betta floats until it clears.",
+    "**Dry food.** Pellets and freeze-dried bloodworms swell after they are eaten. Soak them for a minute first.",
+    "**Cold water.** Below **24 °C** digestion slows, so food stays in the gut longer.",
+    "**Long fins.** Heavy-finned bettas tire easily and rest at the surface more.",
+    "**Infection.** Less commonly, a bacterial infection affects the swim bladder itself; the betta stays tilted even when its belly is empty."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Stop feeding for two to three days.** A healthy betta handles this easily.",
+    "**Warm the tank to 26–27 °C** to keep digestion moving.",
+    "**Lower the water level** so the betta can reach the bottom and the surface without much effort.",
+    "**Then feed a few daphnia,** which help clear the gut, before returning to small portions of soaked pellets.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "If the betta is still floating on its side after a week of fasting and clean, warm water, the swim bladder itself may be damaged or infected. Some bettas recover with an antibacterial treatment; others live with a permanent tilt and do well with shallow water and resting places near the surface."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Overfeeding: usually within a day or two.",
+    "Constipation: 2–3 days.",
+    "Swim bladder infection: one to two weeks with treatment, sometimes permanent."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the betta cannot swim at all, has raised scales, or has been floating on its side for more than a week."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "p",
+   "text": "Most floating bettas have been fed too much. A betta stomach is about the size of its eye, so two or three pellets twice a day is enough for an adult. Soak dry food first, mix in frozen or live food, and skip feeding one day a week. A steady **26 °C** keeps digestion working."
+  },
+  {
+   "type": "h2",
+   "text": "Betta floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my betta floating at the top of the tank?",
+     "a": "Often because it is resting. If it is tilted or cannot swim down, suspect overfeeding or constipation."
+    },
+    {
+     "q": "Is my betta dead or sleeping?",
+     "a": "A sleeping betta still moves its gills and wakes when disturbed. Look closely at the gills."
+    },
+    {
+     "q": "How long does swim bladder disease last in bettas?",
+     "a": "Overfeeding problems clear within a few days. An infection can take weeks or leave a permanent tilt."
+    },
+    {
+     "q": "Can I give my betta a pea?",
+     "a": "Bettas are carnivores and many refuse peas. Daphnia is a better choice."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Betta feeding guide",
+     "url": "/guides/betta-fish-care/feeding/"
+    },
+    {
+     "label": "Betta tank setup",
+     "url": "/guides/betta-fish-care/tank-setup/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

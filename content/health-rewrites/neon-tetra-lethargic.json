@@ -1,0 +1,148 @@
+{
+ "slug": "neon-tetra-lethargic",
+ "updated": "2026-12-08",
+ "meta_title": "Lethargic Neon Tetra: Pale, Alone and Slow",
+ "meta_description": "A neon tetra that drifts away from the school, loses color and stops moving may be stressed, cold or ill. What is normal at night and what to check first.",
+ "intro": "Neon tetras move as a school, so a neon that hangs alone, stays pale and barely moves is easy to spot. At night, neons fade their colors and rest, which is normal. During the day, a slow neon apart from the school is usually stressed, cold, in poor water, or ill.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is normal"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Pale at night.** Neons dim their blue and red stripes at night and when resting. The colors return when the lights come on.",
+    "**Resting near plants** in the evening is normal.",
+    "**Sudden pausing** in a planted tank, then moving off with the school, is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes of real lethargy"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs"
+   ],
+   "rows": [
+    [
+     "Poor water",
+     "Several neons pale and slow, gasping"
+    ],
+    [
+     "New or unstable tank",
+     "Neons added in the first month; pale and listless"
+    ],
+    [
+     "Cold or too warm",
+     "Outside **20–26 °C**"
+    ],
+    [
+     "Small school",
+     "Fewer than six neons, all hiding"
+    ],
+    [
+     "Neon tetra disease",
+     "One neon pale with a white patch, wandering alone, bent spine"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Check the temperature:** about **22–24 °C** is ideal.",
+    "**Count the school.** A group of ten or more is calmer.",
+    "**Dim the light** and add plants for cover.",
+    "**Look closely at the slow neon.** A pale patch under the skin suggests neon tetra disease; remove that fish to protect the rest."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "If the tank is new, read about [new tank syndrome](/guides/new-tank-syndrome/). Most neon problems in the first two months come from ammonia and nitrite spikes."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several neons are lethargic, fish are dying, or one neon has a white patch under the skin."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why the school matters"
+  },
+  {
+   "type": "p",
+   "text": "A neon tetra on its own, or in a group of three or four, spends its life stressed. It hides, stays pale and rarely moves into open water. Kept in a school of **eight to ten or more**, neons are bolder and brighter, and a sick neon is easier to spot because it falls behind the group. If you only have a few neons and they always seem lethargic, the group size may be the cause."
+  },
+  {
+   "type": "h2",
+   "text": "Neons and sudden changes"
+  },
+  {
+   "type": "p",
+   "text": "Neons cope poorly with sudden changes in temperature, pH or hardness. A large water change with cold tap water, or a move to a new tank, can leave a whole school pale and still for a day or two. Change no more than **25%** at a time, match the temperature, and treat new tap water with a conditioner before adding it."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic neon tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my neon tetra not moving?",
+     "a": "It may be resting, especially at night. During the day, check the water, the temperature and the size of the school."
+    },
+    {
+     "q": "Why is my neon tetra pale?",
+     "a": "Neons fade at night and when stressed. If one stays pale during the day, look for disease."
+    },
+    {
+     "q": "Can neon tetras be kept alone?",
+     "a": "No. Neons need a school of at least six, ideally ten or more."
+    },
+    {
+     "q": "Why is my neon swimming alone?",
+     "a": "It may be stressed or ill. A neon that keeps apart from the school and has a pale patch may have neon tetra disease."
+    },
+    {
+     "q": "Why are my neon tetras lethargic after a water change?",
+     "a": "Usually because the new water was a different temperature or pH. They normally recover within a day if the change was small."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

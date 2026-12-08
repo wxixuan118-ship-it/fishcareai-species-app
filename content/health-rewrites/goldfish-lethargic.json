@@ -1,0 +1,148 @@
+{
+ "slug": "goldfish-lethargic",
+ "updated": "2026-12-08",
+ "meta_title": "Lethargic Goldfish: Cold Water, Bottom Sitting or Illness",
+ "meta_description": "A goldfish sitting on the bottom or barely moving is usually reacting to cold water, ammonia or a small tank. What to check first and when it is illness.",
+ "intro": "Goldfish are active fish that spend the day searching for food. A goldfish that stops moving, sits on the bottom with its fins clamped, or hangs near the surface is telling you something. In ponds in winter, slowing down is normal. Indoors, it usually points to the water, the swim bladder or an illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "When slowing down is normal"
+  },
+  {
+   "type": "p",
+   "text": "Goldfish are cool-water fish kept at **10–22 °C**. Their activity follows temperature: in a pond in autumn and winter, below about 10 °C, goldfish become slow, stay near the bottom and eat very little. That is normal. Indoors at room temperature, a healthy goldfish should be active all day."
+  },
+  {
+   "type": "h2",
+   "text": "Common causes indoors"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs"
+   ],
+   "rows": [
+    [
+     "Ammonia or nitrite",
+     "Clamped fins, red gills, gasping, sitting on the bottom"
+    ],
+    [
+     "Overcrowding",
+     "Several goldfish in a tank under **150 L** for one"
+    ],
+    [
+     "Swim bladder trouble",
+     "Tilting, floating or struggling to rise from the bottom"
+    ],
+    [
+     "Illness",
+     "Spots, frayed fins, red streaks, raised scales"
+    ],
+    [
+     "Warm water",
+     "Over 24 °C; breathing fast"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**. Goldfish produce a lot of waste, so this is the most common cause.",
+    "**Do a water change** of 30–50% with water at the same temperature.",
+    "**Check the temperature.** Aim for **18–22 °C** indoors.",
+    "**Add aeration.** Goldfish need plenty of oxygen.",
+    "**Look for other signs** such as spots, red streaks or bloating."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The [goldfish bottom-sitting guide](/guides/goldfish-care/bottom-sitting/) covers this behaviour in more detail."
+  },
+  {
+   "type": "h2",
+   "text": "Older goldfish"
+  },
+  {
+   "type": "p",
+   "text": "Goldfish can live **10–15 years**. An older goldfish may be less active, but it should still eat and swim normally. Sudden lethargy in an old goldfish is still a sign to check the water and look for illness."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the goldfish lies on its side, has stopped eating, has red streaks or raised scales, or several fish are affected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Small tanks and lethargy"
+  },
+  {
+   "type": "p",
+   "text": "Many lethargic goldfish are living in tanks that are too small. Goldfish produce a lot of waste, and in a small tank ammonia and nitrate build up between water changes. A single fancy goldfish needs at least **75 L**, with about **40 L** more for each extra fish. Common and comet goldfish grow over 25 cm and do best in a pond. Moving a sluggish goldfish to a larger, well-filtered tank often brings it back to life within days."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic goldfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my goldfish sitting at the bottom of the tank?",
+     "a": "Usually poor water, especially ammonia or nitrite, or a swim bladder problem. Test the water first."
+    },
+    {
+     "q": "Is it normal for goldfish to be slow in winter?",
+     "a": "In a pond, yes. Below about 10 °C goldfish slow down and eat little. Indoors they should stay active."
+    },
+    {
+     "q": "Do goldfish sleep?",
+     "a": "Yes. They rest near the bottom at night, often with fins slightly lowered, and wake when the light comes on."
+    },
+    {
+     "q": "Can goldfish be lethargic from a small tank?",
+     "a": "Yes. Small tanks build up waste quickly, and goldfish become sluggish in poor water."
+    },
+    {
+     "q": "Why is my goldfish not moving but still breathing?",
+     "a": "Check the water and the temperature first. A goldfish that is still but eats and swims when disturbed may just be resting."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish bottom sitting",
+     "url": "/guides/goldfish-care/bottom-sitting/"
+    },
+    {
+     "label": "Goldfish water parameters",
+     "url": "/guides/goldfish-care/water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

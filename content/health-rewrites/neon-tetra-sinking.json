@@ -1,0 +1,168 @@
+{
+ "slug": "neon-tetra-sinking",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Sinking to the Bottom: Causes and What to Do",
+ "meta_description": "A neon tetra that sinks or struggles to stay in midwater is usually exhausted, ill or reacting to poor water. What is normal at night and what to check first.",
+ "intro": "Neon tetras swim in midwater, so a neon that sinks to the bottom, rests on the gravel, or struggles to stay level is easy to notice. At night, neons rest lower in the tank, which is normal. During the day, sinking usually means the fish is exhausted from poor water, very ill, or, less often, has a swim bladder problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What is normal"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Resting lower in the tank and losing color at night.",
+    "Pausing near plants and then rejoining the school."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes of sinking"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Signs"
+   ],
+   "rows": [
+    [
+     "Ammonia or nitrite",
+     "Several neons slow, pale, gasping; new tank"
+    ],
+    [
+     "Neon tetra disease (late stage)",
+     "Pale patch, bent spine, wandering alone, then sinking"
+    ],
+    [
+     "Swim bladder trouble",
+     "Fish tilts and struggles to swim up"
+    ],
+    [
+     "Old age",
+     "Neons live **5–8 years**; older fish slow down"
+    ],
+    [
+     "Cold water",
+     "Below **20 °C**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **15 ppm**.",
+    "**Check the temperature:** **22–24 °C** is ideal.",
+    "**Look closely** for a pale patch under the skin or a bent spine.",
+    "**Fast for a day** if overfeeding is possible.",
+    "**Remove a fish with suspected neon tetra disease** to protect the rest."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "New tanks cause most neon problems. If the tank is less than two months old, read about [new tank syndrome](/guides/new-tank-syndrome/)."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** several neons are sinking, fish are dying, or a neon is lying on its side."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra disease or something else?"
+  },
+  {
+   "type": "p",
+   "text": "Neon tetra disease is caused by a microsporidian parasite. It starts as a pale, whitish patch under the skin, usually below the dorsal fin, which spreads as the stripe fades. The neon swims badly, may develop a curved spine, and eventually sinks or swims alone near the bottom. There is no reliable cure, and infected fish should be removed quickly, because others catch it by eating dead tankmates."
+  },
+  {
+   "type": "p",
+   "text": "False neon tetra disease is a bacterial infection, usually columnaris, that looks similar early on: pale patches and frayed fins. It moves faster, often within days, and it can be treated with antibacterial medication. If the pale area looks fuzzy or the fins are fraying, treat it as bacterial."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping a school healthy"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep at least **eight to ten** neons together. Small groups are stressed and hide.",
+    "Change no more than **25%** of the water at a time, matched for temperature, to avoid sudden swings.",
+    "Quarantine new neons for two weeks before adding them to an established school.",
+    "Remove dead or dying fish promptly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: one to three days after the water is fixed.",
+    "Bacterial infection: one to two weeks of treatment.",
+    "Neon tetra disease: no recovery; remove the fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my neon tetra at the bottom of the tank?",
+     "a": "At night it may be resting. During the day, check the water and look for illness."
+    },
+    {
+     "q": "Can neon tetras get swim bladder disease?",
+     "a": "Yes, but it is less common than in goldfish or bettas."
+    },
+    {
+     "q": "Is a sinking neon contagious?",
+     "a": "If the cause is neon tetra disease or poor water, other neons are at risk."
+    },
+    {
+     "q": "How long do neon tetras live?",
+     "a": "Usually 5–8 years in good conditions."
+    },
+    {
+     "q": "Can a neon tetra recover from lying on the bottom?",
+     "a": "Yes, if the cause is the water and it is fixed quickly. A neon with a bent spine or a spreading pale patch rarely recovers."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "slug": "guppy-floating",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Floating at the Top: Swim Bladder, Pregnancy or Stress",
+ "meta_description": "A guppy floating near the surface may have swim bladder trouble, be close to giving birth, or be struggling with the water. What to check and what to do.",
+ "intro": "Guppies spend a lot of time near the surface anyway, so a guppy at the top is not always a problem. A guppy that floats without swimming, tilts, or struggles to dive has something wrong: usually a swim bladder issue from food, sometimes the strain of late pregnancy, and sometimes the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Floats tilted, struggles to swim down",
+     "**Swim bladder trouble**"
+    ],
+    [
+     "Floats with a round belly after feeding",
+     "**Overfeeding or constipation**"
+    ],
+    [
+     "Female with a very large belly, resting near the top",
+     "**Late pregnancy**"
+    ],
+    [
+     "Several guppies at the surface, gasping",
+     "**Low oxygen or ammonia**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies float"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Overfeeding.** Guppies are greedy and quickly overeat.",
+    "**Late pregnancy.** A heavily pregnant female carries a lot of extra weight and may rest near the surface.",
+    "**Poor water.** Ammonia and low oxygen push guppies to the surface.",
+    "**Fancy strains.** Some line-bred guppies have weaker swim bladders and heavier tails."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Fast for a day or two** if overfeeding is likely.",
+    "**Then feed daphnia or a tiny piece of cooked pea** to help clear the gut.",
+    "**Keep the temperature at 24–26 °C.**",
+    "**If she is pregnant,** give her cover and leave her in peace."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the guppy cannot swim at all, has raised scales, or several guppies are floating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pregnancy, birth and floating"
+  },
+  {
+   "type": "p",
+   "text": "A heavily pregnant female guppy is not ill, but she carries a lot of extra weight and may rest just under the surface or among floating plants. She should still swim down easily when disturbed. After giving birth, some females float or rest for a day while they recover. A female that floats tilted for days after birth, or cannot swim down, may have damage inside or a retained fry, and needs quiet, warm, clean water."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding guppies to prevent it"
+  },
+  {
+   "type": "p",
+   "text": "Guppies have small stomachs and eat whatever floats past. Two or three tiny meals a day are better than one large one. Crush large flakes, soak dry food briefly, and add daphnia once or twice a week. A day without food each week does adult guppies no harm."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Overfeeding: within a day or two.",
+    "After giving birth: usually a day.",
+    "Swim bladder infection: one to two weeks, sometimes permanent in fancy strains."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my guppy floating at the top of the tank?",
+     "a": "Check the water first. Then consider overfeeding, pregnancy and swim bladder problems."
+    },
+    {
+     "q": "Do pregnant guppies float?",
+     "a": "They often rest near the surface late in pregnancy, but they should still swim normally when disturbed."
+    },
+    {
+     "q": "Can guppies recover from swim bladder disease?",
+     "a": "Yes, often within a few days if it is caused by food."
+    },
+    {
+     "q": "Should I separate a floating guppy?",
+     "a": "Only if it is being picked on or is clearly ill."
+    },
+    {
+     "q": "Why is my male guppy floating?",
+     "a": "Males are not pregnant, so look at feeding, the water and the tail: very long tails can make a male tire and drift."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Guppy care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

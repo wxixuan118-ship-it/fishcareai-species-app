@@ -1,0 +1,154 @@
+{
+ "slug": "angelfish-lethargic",
+ "updated": "2026-12-08",
+ "meta_title": "Lethargic Angelfish: Hanging Still, Stressed or Sick",
+ "meta_description": "An angelfish that hangs still in a corner or near the surface may be stressed, bullied, cold or ill with internal parasites. What to check and how to help.",
+ "intro": "Angelfish often hang still in midwater, so it is easy to worry over nothing. A healthy angel still reacts to food and movement. A lethargic angelfish stays in one corner with fins clamped, ignores food, or hangs near the surface or the bottom. Stress from tank mates and internal parasites are two causes that matter more for angels than for many other fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal stillness or lethargy?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Hovers in midwater, fins spread, comes to the front at feeding time",
+     "**Normal.**"
+    ],
+    [
+     "Hides in a corner, dark bars, fins clamped",
+     "**Stress**, often bullying"
+    ],
+    [
+     "Hangs near the surface, breathing fast",
+     "**Water or gill problem**"
+    ],
+    [
+     "Stops eating, thin, white stringy waste",
+     "**Internal parasites**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Bullying.** Angelfish form a pecking order, and a pair claiming territory can push the others into corners. A bullied angel stops eating and becomes lethargic.",
+    "**Cold water.** Angels need **24–28 °C**.",
+    "**Poor water.** Angelfish are large, messy eaters; nitrate should stay under **20 ppm**.",
+    "**Internal flagellates.** These gut parasites are common in angelfish and cause a slow decline with white, stringy waste.",
+    "**After spawning.** A pair guarding eggs moves less and may look subdued."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the tank for ten minutes.** See which angel chases which, and where the lethargic one goes.",
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**, pH **6–7.5**.",
+    "**Check the temperature:** about **26 °C** is a good setting.",
+    "**Add tall plants or driftwood** to break up sight lines.",
+    "**Check the waste.** White, stringy waste suggests internal parasites, which are usually treated with metronidazole."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The [angelfish tank mates guide](/guides/angelfish-tank-mates/) covers which fish stress angels and which do not."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the angelfish has stopped eating for more than a few days, is losing weight, has white stringy waste, or lies on the bottom."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Breeding pairs and stillness"
+  },
+  {
+   "type": "p",
+   "text": "A pair of angels that has just spawned may hover in one place for days, guarding eggs on a leaf, a pipe or the glass. They fan the eggs with their fins and chase other fish away. That is not lethargy. Losers in a pairing fight behave differently: a bullied angel hides in a corner or near the surface with clamped fins and torn edges, and it will not recover until it has space or a new tank."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Water problems: a few days after the water is fixed.",
+    "Bullying: improves quickly once the angel is separated or the tank is rearranged.",
+    "Internal parasites: one to two weeks of treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic angelfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish staying in one corner?",
+     "a": "Often because another angel is bullying it. Watch the tank and add cover."
+    },
+    {
+     "q": "Do angelfish sleep?",
+     "a": "Yes. They rest at night, often hanging still near plants, and become active again when the lights come on."
+    },
+    {
+     "q": "Why is my angelfish not moving and not eating?",
+     "a": "Check the water and look for bullying and internal parasites, especially if the waste is white and stringy."
+    },
+    {
+     "q": "Do angelfish get stressed easily?",
+     "a": "Yes. Sudden light changes, bullying and strong flow all stress them."
+    },
+    {
+     "q": "Why is my angelfish hiding after spawning?",
+     "a": "If it is guarding eggs, that is normal. If it is being chased by its partner or other angels, it may need to be separated."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

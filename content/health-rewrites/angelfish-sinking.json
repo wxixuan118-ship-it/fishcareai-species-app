@@ -1,0 +1,161 @@
+{
+ "slug": "angelfish-sinking",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Sinking or Lying on the Bottom: What It Means",
+ "meta_description": "An angelfish that sinks, rests on the bottom or struggles to stay level may have swim bladder trouble, internal parasites or poor water. What to check first.",
+ "intro": "Healthy angelfish hold themselves upright in midwater with little effort. An angel that sinks tail-first, rests on the bottom, or struggles to stay level has a real problem. The usual causes are constipation pressing on the swim bladder, internal parasites, poor water, or advanced illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Sinks after a meal, round belly",
+     "**Constipation or overfeeding**"
+    ],
+    [
+     "Struggles to stay level, tilts head-down or tail-down",
+     "**Swim bladder trouble**"
+    ],
+    [
+     "Thin, white stringy waste, resting on the bottom",
+     "**Internal parasites**"
+    ],
+    [
+     "Several angels low in the tank, breathing fast",
+     "**Poor water**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish sink"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Overfeeding with rich food.** Bloodworms and other rich foods can cause constipation.",
+    "**Internal flagellates.** Common in angelfish; they cause weight loss, white stringy waste and weakness.",
+    "**Poor water.** Ammonia, nitrite or nitrate above **20 ppm** weaken angels.",
+    "**Cold water.** Angels need **24–28 °C**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** ammonia and nitrite at 0, nitrate under **20 ppm**.",
+    "**Fast for two days,** then feed soft food such as daphnia.",
+    "**Keep the temperature at 26–27 °C.**",
+    "**Check the waste.** White, stringy waste suggests internal parasites, usually treated with metronidazole.",
+    "**Lower the water level a little** if the angel is struggling, so it can rest."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help if:** the angelfish lies on its side, stops eating, or has been sinking for more than a few days."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites in angelfish"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish carry internal flagellates more often than most community fish. In small numbers they cause no harm, but stress, poor water or a rich diet can let them multiply. The fish then loses weight along the back and behind the head, passes white, stringy waste, eats less, and eventually rests low in the tank. Some develop small pits on the head."
+  },
+  {
+   "type": "p",
+   "text": "Metronidazole is the usual treatment. It works best mixed into food, because the parasites live in the gut, but a fish that has stopped eating needs it in the water instead. Follow the dosing on the product you buy, and treat the whole tank if several angels are thin."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a recovering angel"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Offer a small amount once a day, and remove what is not eaten after a few minutes.",
+    "Daphnia, mysis and soaked pellets are easier to digest than bloodworms.",
+    "Keep bright lights low and the filter current gentle, so the angel does not have to fight to stay level."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery time"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Constipation: two to four days.",
+    "Internal flagellates: about a week of treatment, longer to regain weight.",
+    "Swim bladder damage: sometimes permanent; many angels adapt."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish lying on the bottom?",
+     "a": "Check the water, then look for constipation and internal parasites."
+    },
+    {
+     "q": "Can angelfish get swim bladder disease?",
+     "a": "Yes, often from constipation or infection."
+    },
+    {
+     "q": "What should I feed an angelfish with swim bladder problems?",
+     "a": "After a short fast, soft foods such as daphnia, then small portions."
+    },
+    {
+     "q": "Is a sinking angelfish dying?",
+     "a": "Not always, but it is a serious sign. Act on the water and diet quickly."
+    },
+    {
+     "q": "Should I move a sinking angelfish to a hospital tank?",
+     "a": "If it is being chased or you need to treat it with medicine, yes. Use water from the main tank and keep the temperature the same."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

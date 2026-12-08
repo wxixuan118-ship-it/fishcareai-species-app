@@ -1,0 +1,144 @@
+{
+ "slug": "neon-tetra-gasping",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetras Gasping at the Surface: What It Means",
+ "meta_description": "Neon tetras rarely go to the surface, so gasping is a warning. How to check for ammonia, nitrite and low oxygen, and what to do for a sensitive school.",
+ "intro": "Neon tetras live in the middle of the tank and almost never go to the surface. A neon gasping at the top is a much stronger warning than the same behaviour in a guppy or a betta. It usually means ammonia or nitrite, a lack of oxygen, or damaged gills.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why neons gasp"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Typical signs"
+   ],
+   "rows": [
+    [
+     "Ammonia or nitrite",
+     "New tank, recent overfeeding, several neons at the surface"
+    ],
+    [
+     "Low oxygen",
+     "Warm water, still surface, many fish"
+    ],
+    [
+     "Gill parasites or columnaris",
+     "One or two neons, rubbing, white patches"
+    ],
+    [
+     "A big water change",
+     "Gasping just after a change in temperature or pH"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neons are so sensitive"
+  },
+  {
+   "type": "p",
+   "text": "Neons come from soft, acidic, cool streams. In the aquarium they are kept at **20–26 °C** and **pH 5.5–7.5**, with nitrate under **15 ppm**. They are small, so a dose of ammonia that a larger fish shrugs off affects them quickly. They also do poorly in new tanks: most neon deaths happen in tanks less than a month or two old, when ammonia and nitrite are still spiking."
+  },
+  {
+   "type": "h2",
+   "text": "What to do now"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite.** Both should be 0. If they are not, change 30% of the water with water at the same temperature and pH, then test again.",
+    "**Add surface movement:** an airstone or a filter outlet pointed slightly upward.",
+    "**Lower the temperature** to the middle of the range (about **23–24 °C**) if it is higher. Warm water holds less oxygen.",
+    "**Stop feeding for a day** while the water recovers.",
+    "**If only one neon is gasping,** look for white patches or rubbing. That points to columnaris or gill parasites, covered on the [neon tetra white spots page](/fish-health/neon-tetra-white-spots)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "If the tank is new, the problem is usually **new tank syndrome**: the filter has not yet grown enough bacteria to handle waste. The [new tank syndrome guide](/guides/new-tank-syndrome/) explains how to get through it without losing the school."
+  },
+  {
+   "type": "h2",
+   "text": "How quickly it improves"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Low oxygen: within an hour of aeration.",
+    "Ammonia or nitrite: within hours of a water change, but the cause must be fixed.",
+    "Gill infection: several days after treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act now if:** several neons are gasping or dying, or they are pale and lying near the bottom between gasps."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing a repeat"
+  },
+  {
+   "type": "p",
+   "text": "Most neon gasping happens in tanks that are new or overstocked. Wait until a tank is fully cycled before adding neons, add them gradually, and keep the stocking light. Test the water weekly, change about 25% at a time, and keep the temperature at **22–24 °C**. Neons also do best with gentle filtration: a sponge filter or a filter outlet aimed at the glass keeps oxygen up without blasting them across the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my neon tetras at the top of the tank?",
+     "a": "Neons rarely go to the surface. If they are gasping there, test for ammonia and nitrite and add aeration."
+    },
+    {
+     "q": "Can neon tetras live in a new tank?",
+     "a": "They do best in a tank that has been running and cycled for at least a month or two."
+    },
+    {
+     "q": "What temperature is best for neon tetras?",
+     "a": "About 22–24 °C, within their 20–26 °C range."
+    },
+    {
+     "q": "Do neon tetras need an air pump?",
+     "a": "Not always, but gentle surface movement keeps oxygen up, especially in warmer tanks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

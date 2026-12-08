@@ -1,0 +1,144 @@
+{
+ "slug": "goldfish-gasping",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Gasping at the Surface: Oxygen, Ammonia or Gills",
+ "meta_description": "Goldfish gasp at the surface when oxygen is low, ammonia is high or gill flukes damage the gills. What to check first, how to add oxygen fast and what to fix next.",
+ "intro": "Goldfish need more oxygen than most aquarium fish, and they produce a lot of waste. A goldfish gasping at the surface, sometimes called piping, is usually telling you the water has too little oxygen or too much ammonia. In goldfish kept outdoors or bought from large ponds, gill flukes are the other common cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why goldfish gasp"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Typical signs"
+   ],
+   "rows": [
+    [
+     "Low oxygen",
+     "Several fish at the surface, worse in the morning or on hot days"
+    ],
+    [
+     "Ammonia or nitrite",
+     "Red or purple gills, clamped fins, cloudy water, new or crowded tank"
+    ],
+    [
+     "Warm water",
+     "Room or pond above about **22 °C**; goldfish breathing fast"
+    ],
+    [
+     "Gill flukes",
+     "One fish gasping, gills held open, flashing and rubbing"
+    ],
+    [
+     "After a water change",
+     "Chlorine or a temperature shock"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Goldfish are cool-water fish kept at **10–22 °C**. Cool water holds more oxygen: around 9 mg/L at 20 °C, but noticeably less as the water warms. Goldfish grow to **15–30 cm**, and a large goldfish in a small tank uses up oxygen fast, especially at night when plants also consume it. One goldfish needs at least **150 L**, and a filter that moves the surface."
+  },
+  {
+   "type": "h2",
+   "text": "What to do now"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add oxygen immediately:** an airstone, a filter outlet pointed at the surface, or a partial water change with cool, dechlorinated water.",
+    "**Test ammonia and nitrite.** Both must be 0, and nitrate under **20 ppm**. If they are not, change 30–50% of the water and repeat over the next few days. The [ammonia guide](/guides/how-to-lower-ammonia-in-aquarium/) explains other steps.",
+    "**Stop feeding for a day.** Less food means less ammonia while you fix the water.",
+    "**Check the temperature.** In summer, a goldfish tank in a sunny room can pass 25 °C. Move it out of the sun and add aeration.",
+    "**If one fish gasps and rubs,** look at the gills. Pale, swollen or mucus-covered gills suggest flukes, which need a fluke treatment such as praziquantel."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Goldfish also gasp when they are hungry and have learned that food comes from the surface. A goldfish that pipes when you approach but swims normally otherwise is begging, not gasping. See the [goldfish gasping guide](/guides/goldfish-care/gasping/) for more."
+  },
+  {
+   "type": "h2",
+   "text": "How quickly it improves"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Low oxygen: breathing eases within an hour of aeration.",
+    "Ammonia: within hours of a large water change, but the cause must be fixed.",
+    "Gill flukes: a few days after treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act now if:** several goldfish are gasping, gills are red or purple, or fish are lying on their sides. This can be fatal within hours."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my goldfish gasping at the top of the tank?",
+     "a": "Usually low oxygen or high ammonia. Add aeration, test the water and do a water change."
+    },
+    {
+     "q": "Do goldfish need an air pump?",
+     "a": "Not always, but they need plenty of oxygen. A filter that moves the surface or an airstone helps, especially in warm weather."
+    },
+    {
+     "q": "Can goldfish get gill flukes?",
+     "a": "Yes. Gill flukes are common in goldfish, especially new or pond fish. They cause gasping, flashing and rubbing."
+    },
+    {
+     "q": "Is my goldfish gasping or begging for food?",
+     "a": "A begging goldfish comes up when you approach and swims normally the rest of the time. A gasping goldfish stays at the surface."
+    },
+    {
+     "q": "Can goldfish gasp because of temperature?",
+     "a": "Yes. Warm water holds less oxygen, and goldfish need a lot of it. Keep them below about **24 °C**."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fishes"
+    },
+    {
+     "label": "Goldfish gasping guide",
+     "url": "/guides/goldfish-care/gasping/"
+    },
+    {
+     "label": "How to lower ammonia",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}
