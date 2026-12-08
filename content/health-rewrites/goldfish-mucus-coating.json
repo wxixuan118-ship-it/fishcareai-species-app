@@ -1,0 +1,145 @@
+{
+ "slug": "goldfish-mucus-coating",
+ "updated": "2026-12-08",
+ "meta_title": "Goldfish Slime Coat: Grey Film, Excess Mucus and Fixes",
+ "meta_description": "A goldfish covered in grey slime is reacting to ammonia, cool-water parasites or flukes. How to find the cause, which water to fix first and how to treat it.",
+ "intro": "Goldfish produce more slime than most aquarium fish, and when something irritates their skin they produce a lot more. A blue-grey film, white strands hanging off the fins, or a fish that looks as if it has been dipped in milk are all signs of excess mucus. The usual causes are a heavy waste load and the parasites that thrive in cool, crowded goldfish tanks.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Reading the film"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where and how it shows",
+    "Most likely cause"
+   ],
+   "rows": [
+    [
+     "Bluish-grey film over the back, fish clamped and sluggish",
+     "***Ichthyobodo* (costia)** or ***Chilodonella***"
+    ],
+    [
+     "Strands of mucus on the fins, rubbing on gravel, flared gills",
+     "**Skin or gill flukes** (*Gyrodactylus*, *Dactylogyrus*)"
+    ],
+    [
+     "Whole body slimy, several fish affected, cloudy water",
+     "**Ammonia** from overstocking or overfeeding"
+    ],
+    [
+     "Patchy white areas that turn into sores",
+     "**Bacterial infection** following irritated skin"
+    ],
+    [
+     "Film after moving fish from a pond or a shop bag",
+     "**Temperature or pH shock**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish are prone to it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Big waste output.** A goldfish produces far more ammonia than a tropical fish of the same length. Goldfish need about **75 L** for one fancy fish and around **40 L** more for each extra one.",
+    "**Cool-water parasites.** *Chilodonella* and costia multiply fastest at **10–20 °C**, the range many unheated goldfish tanks and ponds sit in during spring and autumn.",
+    "**Flukes from new fish.** Goldfish farms carry flukes widely, so a new fish added without quarantine often brings them in.",
+    "**Gravel vacuuming skipped.** Waste trapped in the substrate keeps ammonia and bacteria high even when the water looks clear."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Step-by-step treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Ammonia and nitrite should be zero, pH around **7.0–8.0**. Change **30–50%** if anything is off, with dechlorinated water at the same temperature.",
+    "**Increase aeration.** Slimy gills take in less oxygen. Add an air stone, especially before using any medicine.",
+    "**Treat protozoa with salt or formalin.** Goldfish tolerate aquarium salt well: **3 g per litre** for up to a week clears many costia and *Chilodonella* cases. Remove live plants that dislike salt first. A formalin-based product, used exactly as labelled, is the alternative.",
+    "**Treat flukes with praziquantel.** If fish flash and have flared gills, flukes are likely; salt alone rarely clears them. Repeat after about a week to catch newly hatched flukes.",
+    "**Keep the temperature steady.** Raising a cold tank slowly to around **20–22 °C** speeds recovery, but never more than **2 °C** a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Slime that is normal"
+  },
+  {
+   "type": "p",
+   "text": "A healthy goldfish has a glossy, slightly slippery feel and its colours look crisp. Males in breeding condition also develop small white bumps on the gill covers and the first rays of the pectoral fins; these are breeding tubercles, not slime or disease. See [goldfish white spots](/fish-health/goldfish-white-spots) to tell them apart."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Do not wait if:** the fish is gasping at the surface, the film is peeling to show red skin, or more than one fish has died. Do a large water change at once, add aeration and start treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish slime coat FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my goldfish covered in white slime?",
+     "a": "Its skin is irritated, most often by ammonia, costia, *Chilodonella* or flukes. Test the water first, then treat the parasite."
+    },
+    {
+     "q": "Is salt safe for goldfish?",
+     "a": "Yes, at around 3 g per litre for a short course. Do not combine salt with formalin without checking the product label."
+    },
+    {
+     "q": "Can pond goldfish get excess mucus?",
+     "a": "Yes, especially in spring when the water warms slowly and the fish are still weak. Treat the pond volume, not a guess."
+    },
+    {
+     "q": "Do I need to treat all the goldfish?",
+     "a": "Yes. Protozoa and flukes spread through the water, so treat the whole tank."
+    },
+    {
+     "q": "How long does recovery take?",
+     "a": "The film usually clears in 3–7 days. Damaged skin takes another one to two weeks to look normal."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Goldfish water parameters",
+     "url": "/guides/goldfish-care/water-parameters/"
+    },
+    {
+     "label": "Goldfish pond care",
+     "url": "/guides/goldfish-care/pond/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

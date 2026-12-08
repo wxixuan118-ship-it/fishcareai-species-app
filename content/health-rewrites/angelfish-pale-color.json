@@ -1,0 +1,154 @@
+{
+ "slug": "angelfish-pale-color",
+ "updated": "2026-12-08",
+ "meta_title": "Pale Angelfish: Faded Bars, Stress and When to Worry",
+ "meta_description": "Angelfish switch their bars on and off with mood, but a pale, washed-out fish may be stressed, bullied, cold or sick. How to read it and what to check first.",
+ "intro": "Angelfish change colour all the time. Their black bars can darken or almost disappear within seconds, depending on mood, light and who is nearby. A pale angelfish that is eating and swimming normally is often just relaxed. Paleness becomes a concern when the fish also hides, stops eating or stands still in a corner, or when it lasts for days.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Reading an angelfish's colour"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it usually means"
+   ],
+   "rows": [
+    [
+     "Bars fade and return within minutes",
+     "**Normal mood changes**"
+    ],
+    [
+     "Pale, hiding, tank mate chasing it",
+     "**Bullying** or dominance"
+    ],
+    [
+     "Pale after a move or water change",
+     "**Shock or stress**"
+    ],
+    [
+     "Pale, clamped fins, not eating",
+     "**Illness** or **poor water**"
+    ],
+    [
+     "Platinum, gold or silver angel always pale",
+     "**Colour variety**"
+    ],
+    [
+     "Fading slowly over weeks",
+     "See [angelfish losing color](/fish-health/angelfish-losing-color)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish turn pale"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Hierarchy.** Angelfish form a pecking order. The lowest fish often turns pale and stays at the edges.",
+    "**Cold water.** Angelfish need **26–28 °C**. Below about **24 °C** they become dull and sluggish.",
+    "**Poor water.** High nitrate or a pH drop makes angelfish pale and slimy.",
+    "**Bright, open tanks.** Angelfish like tall plants and some shade.",
+    "**Illness.** Internal parasites and gill flukes often show first as a pale, quiet fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to check and change"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate and pH.** Keep nitrate under **40 ppm** and pH **6.5–7.5**.",
+    "**Watch the group for ten minutes.** Note who chases whom. A pale fish being harassed may need a new home or more space.",
+    "**Add height and cover.** Tall plants, driftwood and a tank at least **50 cm** tall help angelfish feel secure.",
+    "**Check the gills and droppings.** Fast breathing points to flukes; white, stringy droppings point to internal parasites.",
+    "**Feed a varied diet** of quality flakes or pellets and frozen foods."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "A calmer tank brings colour back"
+  },
+  {
+   "type": "p",
+   "text": "Angelfish feel safest when other fish are swimming calmly in the open. A school of peaceful mid-water fish, such as rummy-nose tetras or larger rasboras, tells the angelfish that there is no danger nearby, and pale, nervous angels often colour up within a week of adding them. Avoid fast, nippy fish, and keep the lights on a steady timer so the tank is not plunged into sudden darkness or glare."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding pairs and colour"
+  },
+  {
+   "type": "p",
+   "text": "Breeding pairs often turn darker and more contrasted, while the fish they chase away turn pale. If a pair has formed and is guarding eggs on a leaf or the glass, the pale fish around them are being pushed away. A divider or a larger tank solves most of these cases."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** the angelfish is pale, lying on its side or not eating for several days, or it has red streaks or white patches."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale angelfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish pale?",
+     "a": "Usually stress, cold or poor water. Some colour varieties are naturally pale."
+    },
+    {
+     "q": "Why do my angelfish's bars come and go?",
+     "a": "Bars show mood. They often darken when the fish is excited or stressed."
+    },
+    {
+     "q": "Do angelfish lose colour at night?",
+     "a": "Yes, many look paler when resting."
+    },
+    {
+     "q": "What temperature keeps angelfish colourful?",
+     "a": "About 26–28 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "What angelfish eat",
+     "url": "/guides/what-do-angelfish-eat/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

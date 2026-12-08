@@ -1,0 +1,149 @@
+{
+ "slug": "angelfish-darting",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Darting: Territory, Night Panic or Gill Flukes?",
+ "meta_description": "Angelfish dart when guarding territory or eggs, when the lights change suddenly, or when gill flukes or ich irritate them. How to tell which and what to change.",
+ "intro": "Angelfish usually glide slowly through the water, so darting stands out. Most darting is about territory: an angelfish dashes at a tank mate to push it away, especially when a pair is guarding eggs. Angelfish can also panic when the lights go off or on suddenly and crash into the glass. Frantic darting with fast breathing and scraping points to gill flukes or ich.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the darting means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Angelfish dashing at tank mates near one spot",
+     "**Territory** or **egg guarding**"
+    ],
+    [
+     "Sudden panic when the lights change, crashing into glass",
+     "**Night panic**"
+    ],
+    [
+     "Darting with fast breathing and head scraping",
+     "**Gill flukes**"
+    ],
+    [
+     "Darting with white spots and clamped fins",
+     "**Ich**"
+    ],
+    [
+     "Darting after a water change",
+     "**Shock**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish dart"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Territory.** Angelfish are cichlids. Pairs claim space and chase others away.",
+    "**Night panic.** A sudden switch from light to dark can make angelfish bolt and injure themselves.",
+    "**Gill flukes.** Common in commercially bred angelfish.",
+    "**Water quality.** Angelfish need **26–28 °C**, stable pH and low nitrate."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for ten minutes.** Note where the darting happens and who is chased.",
+    "**Give space.** A tall tank of at least **110 L** with plants breaks up territories. See [angelfish aggressive](/fish-health/angelfish-aggressive).",
+    "**Use a light timer** with a dimming period, or turn on a room light first.",
+    "**Test the water** and change **30%** if nitrate is high.",
+    "**Treat for flukes or ich** if you see scraping, fast breathing or spots."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes in angelfish"
+  },
+  {
+   "type": "p",
+   "text": "Gill flukes are among the most common problems in shop angelfish. Watch the gill covers: an infected angelfish often breathes fast, holds one gill cover wider than the other, scrapes its head on decor and darts in short bursts. Some fish also stop eating. Praziquantel treats flukes; dose the whole tank, keep the aeration up, and repeat after about a week to catch the next generation. Quarantine new angelfish for two to three weeks before they join the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Guarding eggs"
+  },
+  {
+   "type": "p",
+   "text": "A pair guarding eggs on a leaf or the glass will dash at any fish that comes close, sometimes even at your hand. This is normal and stops once the fry are free swimming or the eggs are eaten. If other fish cannot escape, separate the pair with a divider or move them."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** an angelfish is injured from crashing, breathing very fast, or covered in spots."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish darting at other fish?",
+     "a": "Usually territory, especially around eggs."
+    },
+    {
+     "q": "Why does my angelfish panic at night?",
+     "a": "Sudden darkness can frighten them. Use a dimming light."
+    },
+    {
+     "q": "Are gill flukes common in angelfish?",
+     "a": "Yes, especially in farm-bred fish."
+    },
+    {
+     "q": "How tall should an angelfish tank be?",
+     "a": "At least 50 cm, with plants and room to swim."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

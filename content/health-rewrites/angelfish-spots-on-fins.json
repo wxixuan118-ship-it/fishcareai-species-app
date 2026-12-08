@@ -1,0 +1,155 @@
+{
+ "slug": "angelfish-spots-on-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Spots on Angelfish Fins: Ich, Lymphocystis or Nipping?",
+ "meta_description": "Spots on angelfish fins can be ich, velvet, lymphocystis, nipping damage or a colour variety. How to tell them apart and which ones need treatment.",
+ "intro": "Angelfish have long, flowing fins that catch every spot and tear. White dots are usually ich. White, cauliflower-like growths are lymphocystis, a virus that looks alarming but usually clears on its own. Ragged edges often come from nipping tank mates. And some black spots are simply part of the fish's colour variety.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of spot is it?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot on the fins",
+    "Likely cause",
+    "Treatment"
+   ],
+   "rows": [
+    [
+     "Small raised white dots, spreading over days",
+     "**Ich**",
+     "Heat and ich medicine"
+    ],
+    [
+     "Fine gold dust, fish scraping",
+     "**Velvet**",
+     "Velvet treatment"
+    ],
+    [
+     "Lumpy white growths like small cauliflowers",
+     "**Lymphocystis**",
+     "Clean water, time"
+    ],
+    [
+     "Torn edges with white or clear borders",
+     "**Nipping** by tank mates",
+     "Separate nippers"
+    ],
+    [
+     "Black blotches on a marble or koi angelfish",
+     "**Colour variety**",
+     "None"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lymphocystis"
+  },
+  {
+   "type": "p",
+   "text": "Lymphocystis is a viral infection that makes cells in the skin grow huge, forming white or pinkish lumps on the fins or lips. It is not usually fatal. There is no medicine for it; clean water and low stress let the lumps fall off over several weeks. Avoid cutting them off, which opens wounds."
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish fins get spots"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Nippers.** Tiger barbs, serpae tetras and some other fish target long angelfish fins.",
+    "**New fish.** Ich and velvet often arrive with new arrivals.",
+    "**Temperature drops.** Keep angelfish at **26–28 °C**.",
+    "**Poor water.** Angelfish are large eaters; nitrate builds fast without water changes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment steps"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.** Change **30–40%** of the water if needed.",
+    "**For ich:** raise the temperature to **28–29 °C** and use an ich treatment, with extra aeration.",
+    "**For velvet:** use a velvet treatment as labelled and dim the lights.",
+    "**For nipping:** rehome the nippers or move the angelfish. See [angelfish torn fins](/fish-health/angelfish-torn-fins).",
+    "**For lymphocystis:** keep the water clean and wait."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How angelfish fins heal"
+  },
+  {
+   "type": "p",
+   "text": "Once the cause is fixed, torn or spotted angelfish fins regrow from the base outward. New tissue looks clear at first and may lack the stripes or colour of the rest of the fin for a few weeks. Expect the long ventral fins and the tips of the dorsal and anal fins to take longest, often **four to eight weeks**. A tall tank of at least **110 L** with no sharp decor and no nippers gives them the best chance; weekly water changes keep nitrate low while they grow back."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** the fins are rotting, the angelfish stops eating, or spots spread over the body."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish fin spot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my angelfish have white spots on its fins?",
+     "a": "Usually ich. Large lumps are more likely lymphocystis."
+    },
+    {
+     "q": "Is lymphocystis contagious?",
+     "a": "It can spread slowly, mostly to fish that are stressed or injured. Keep the water clean."
+    },
+    {
+     "q": "Are black spots on angelfish normal?",
+     "a": "Yes, on marble, koi and smokey varieties. They can change as the fish grows."
+    },
+    {
+     "q": "Which fish nip angelfish fins?",
+     "a": "Tiger barbs, serpae tetras and some larger tetras are common culprits."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

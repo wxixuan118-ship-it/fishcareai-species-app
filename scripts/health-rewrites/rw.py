@@ -1,0 +1,186 @@
+"""Builders and checks for the hand-written fish-health rewrites.
+
+Each page lives in content/health-rewrites/<slug>.json and is laid over the
+database row by lib/health-rewrites.ts. A batch file (batches/*.py) builds its
+pages with the helpers below and calls write_all(); every page is checked
+first, and nothing is written if any page fails.
+
+Checks (see README.md for why):
+- slug format, and the slug is not one of the 301'd slugs in lib/merged-symptoms.json
+- meta_title <= 60 and 120 <= meta_description <= 160 characters; above the
+  limits lib/fish-health-meta.ts silently falls back to the template text
+- body words (intro + blocks) >= MIN_WORDS; page chrome adds about 270 words,
+  so this keeps the live <main> above the 650-word AdSense gate (the shortest
+  page in batches 1-5, 437 body words, measured 694+ live)
+- block shapes match the SectionBlock union in lib/health-sections.ts
+"""
+import json
+import os
+import re
+import sys
+from datetime import date
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUT = os.path.join(ROOT, 'content', 'health-rewrites')
+MAX_TITLE, MIN_DESC, MAX_DESC = 60, 120, 160
+MIN_WORDS = 420  # offline floor; check.py --live enforces the real 650-word gate
+SLUG = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
+
+MERCK = {'label': 'Merck Veterinary Manual — Aquarium Fishes',
+         'url': 'https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish'}
+
+# Names used for each species slug; similarity.py replaces them with one token.
+SPECIES_NAMES = {
+    'betta-fish': ['betta fish', 'bettas', 'betta'],
+    'goldfish': ['goldfish'],
+    'guppy': ['guppies', 'guppy'],
+    'neon-tetra': ['neon tetras', 'neon tetra', 'neons', 'neon'],
+    'angelfish': ['angelfish', 'angels'],
+    'molly': ['mollies', 'molly'],
+}
+
+
+def H(text):
+    return {'type': 'h2', 'text': text}
+
+
+def P(text):
+    return {'type': 'p', 'text': text}
+
+
+def UL(*items):
+    return {'type': 'ul', 'items': list(items)}
+
+
+def OL(*items):
+    return {'type': 'ol', 'items': list(items)}
+
+
+def TABLE(head, *rows):
+    return {'type': 'table', 'head': list(head), 'rows': [list(r) for r in rows]}
+
+
+def NOTE(variant, *text):
+    assert variant in ('info', 'warn', 'ok'), variant
+    return {'type': 'note', 'variant': variant, 'text': list(text)}
+
+
+def FAQ(*pairs):
+    return {'type': 'faq', 'items': [{'q': q, 'a': a} for q, a in pairs]}
+
+
+def REFS(*items):
+    return {'type': 'refs', 'items': [dict(label=l, url=u) if u else dict(label=l) for l, u in items]}
+
+
+DISCLAIMER = NOTE('info', 'Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). '
+                  'This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse '
+                  'despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe '
+                  'treatment. Spot an error? [Send a correction](/contact/).')
+
+
+def refs(species_slug, *extra):
+    """Merck first, then the page-specific links, then the species profile."""
+    return REFS((MERCK['label'], MERCK['url']), *extra,
+                ('FishCare AI species profile and water ranges', f'/species/{species_slug}'))
+
+
+def block_text(b):
+    t = b['type']
+    if t in ('h2', 'p'):
+        return b['text']
+    if t in ('ul', 'ol'):
+        return ' '.join(b['items'])
+    if t == 'table':
+        return ' '.join(b['head']) + ' ' + ' '.join(' '.join(r) for r in b['rows'])
+    if t == 'note':
+        return ' '.join(b['text'])
+    if t == 'faq':
+        return ' '.join(i['q'] + ' ' + i['a'] for i in b['items'])
+    if t == 'refs':
+        return ' '.join(i['label'] for i in b['items'])
+    return ''
+
+
+def page_text(p):
+    text = (p.get('intro') or '') + ' ' + ' '.join(block_text(b) for b in p['sections'])
+    text = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', text)
+    return text.replace('**', '').replace('*', '')
+
+
+def words(p):
+    return len(page_text(p).split())
+
+
+def links(p):
+    """Every link target in the page: inline markdown links and refs."""
+    raw = json.dumps(p, ensure_ascii=False)
+    out = re.findall(r'\]\(([^)\s]+)\)', raw)
+    for b in p['sections']:
+        if b['type'] == 'refs':
+            out += [i['url'] for i in b['items'] if i.get('url')]
+    return out
+
+
+def merged_slugs():
+    with open(os.path.join(ROOT, 'lib', 'merged-symptoms.json')) as f:
+        data = json.load(f)
+    return set(data if isinstance(data, list) else data)
+
+
+def check(p, merged=None):
+    errs = []
+    slug = p.get('slug', '')
+    if not SLUG.match(slug):
+        errs.append('bad slug')
+    if merged is not None and slug in merged:
+        errs.append('slug is merged (301s to the species hub)')
+    t, d = p.get('meta_title', ''), p.get('meta_description', '')
+    if not t or len(t) > MAX_TITLE:
+        errs.append(f'title {len(t)} chars (max {MAX_TITLE})')
+    if not (MIN_DESC <= len(d) <= MAX_DESC):
+        errs.append(f'description {len(d)} chars (want {MIN_DESC}-{MAX_DESC})')
+    if re.search(r'\?\s*Causes\s*&', t):
+        errs.append('title matches the legacy template pattern')
+    if not p.get('intro'):
+        errs.append('no intro')
+    shapes = {'h2': ('text',), 'p': ('text',), 'ul': ('items',), 'ol': ('items',), 'table': ('head', 'rows'),
+              'note': ('variant', 'text'), 'faq': ('items',), 'refs': ('items',)}
+    for i, b in enumerate(p.get('sections') or []):
+        if b.get('type') not in shapes or any(k not in b for k in shapes[b.get('type', '')]):
+            errs.append(f'block {i} has a bad shape')
+        if b.get('type') == 'table' and any(len(r) != len(b['head']) for r in b['rows']):
+            errs.append(f'block {i}: table row width differs from head')
+    if not p.get('sections'):
+        errs.append('no sections')
+    elif not any(b['type'] == 'faq' for b in p['sections']):
+        errs.append('no faq block')
+    n = words(p)
+    if n < MIN_WORDS:
+        errs.append(f'{n} body words (min {MIN_WORDS})')
+    return errs
+
+
+def page(slug, title, desc, intro, *blocks, updated=None):
+    return {'slug': slug, 'updated': updated or date.today().isoformat(), 'meta_title': title,
+            'meta_description': desc, 'intro': intro, 'sections': list(blocks)}
+
+
+def write_all(pages):
+    dry = '--dry-run' in sys.argv
+    merged = merged_slugs()
+    bad = 0
+    for p in pages:
+        errs = check(p, merged)
+        status = 'FAIL ' + '; '.join(errs) if errs else 'ok'
+        print(f"{p['slug']:36} t{len(p['meta_title']):>3} d{len(p['meta_description']):>4} w{words(p):>5}  {status}")
+        bad += bool(errs)
+    if bad:
+        sys.exit(f'{bad} page(s) failed; nothing written')
+    if dry:
+        print('dry run: nothing written')
+        return
+    for p in pages:
+        with open(os.path.join(OUT, p['slug'] + '.json'), 'w', encoding='utf-8') as f:
+            json.dump(p, f, ensure_ascii=False, indent=1)  # same layout as batches 1-5
+    print(f'wrote {len(pages)} file(s) to content/health-rewrites/')

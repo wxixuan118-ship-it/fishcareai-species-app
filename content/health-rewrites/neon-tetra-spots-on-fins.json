@@ -1,0 +1,149 @@
+{
+ "slug": "neon-tetra-spots-on-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Spots on Neon Tetra Fins: Ich, Velvet or Fin Rot?",
+ "meta_description": "White or gold spots on neon tetra fins are usually ich or velvet; ragged edges mean fin rot. How to spot them on tiny clear fins and treat a school safely.",
+ "intro": "Neon tetra fins are small and almost transparent, so spots on them are easier to see than you might think: a white dot on a clear fin stands out against the dark background. Ich and velvet usually show on the fins first. Ragged or white edges point to fin rot, often after nipping or a period of poor water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Reading spots on clear fins"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What the fins show",
+    "Most likely cause"
+   ],
+   "rows": [
+    [
+     "Separate white dots, clearly visible on the tail and dorsal fin",
+     "**Ich**"
+    ],
+    [
+     "Fine gold or rusty dust, fish flicking",
+     "**Velvet**"
+    ],
+    [
+     "Ragged or white edges, fins shorter than before",
+     "**Fin rot**"
+    ],
+    [
+     "Small cottony tufts on a damaged fin",
+     "**Fungus**"
+    ],
+    [
+     "Fins clamped with no visible spots",
+     "**Water stress** or **early parasites**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neon tetras get fin spots"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New fish.** Imported neons often carry ich or velvet when they arrive.",
+    "**Temperature drops.** Below **21 °C** ich multiplies faster than the fish can fight it.",
+    "**Nipping.** Larger tank mates may nip neons, and fin rot can follow.",
+    "**Water changes.** Big swings in pH or hardness stress neons and weaken their defences."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat a school"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the water.** Zero ammonia and nitrite, **22–24 °C**, pH **5.5–7.5**.",
+    "**For ich:** raise the temperature slowly to **27–28 °C** and use an ich treatment. Neons are sensitive to some medicines, so read the label and add aeration.",
+    "**For velvet:** treat with a velvet medicine as labelled and darken the tank.",
+    "**For fin rot:** clean water usually stops it. Use an antibacterial treatment if the edges keep receding.",
+    "**Treat the whole tank,** not just the fish with spots."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Keeping the school calm during treatment"
+  },
+  {
+   "type": "p",
+   "text": "Neons under stress hide, stop eating and lose colour, which slows recovery. Keep the lights low during treatment, leave plants and cover in place, and avoid netting fish unless you have to. Feed small amounts once a day and remove leftovers, because medicine and warmth both raise oxygen demand. Count the school every morning: a neon that is missing or hanging apart from the group is the first one to check."
+  },
+  {
+   "type": "h2",
+   "text": "Spots that are not on the fins"
+  },
+  {
+   "type": "p",
+   "text": "Neon tetra disease makes pale or white patches under the skin of the body, usually near the dorsal fin, not on the fins themselves. The fish loses colour, swims restlessly and may develop a curved spine. It does not respond to ich or fin-rot treatment. Remove affected fish to protect the school. Read [neon tetra white spots](/fish-health/neon-tetra-white-spots) for more."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** several neons have spots, fish are dying, or gold dust covers the body."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra fin spot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my neon tetras have white spots on their fins?",
+     "a": "Most often ich. It shows clearly on the clear fins."
+    },
+    {
+     "q": "Can neon tetras survive ich?",
+     "a": "Yes, if you treat early and keep the temperature stable."
+    },
+    {
+     "q": "Is it neon tetra disease?",
+     "a": "Not if the spots are on the fins. That disease shows under the skin of the body."
+    },
+    {
+     "q": "Should I quarantine new neons?",
+     "a": "Yes, for two to three weeks. Most ich and velvet arrives with new fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Neon tetra tank size calculator",
+     "url": "/calculators/neon-tetra-tank-size/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "slug": "betta-fish-spots-on-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Spots on Betta Fins: Ich, Velvet, Fin Rot or Marbling?",
+ "meta_description": "Spots on betta fins can be ich, velvet, fin rot, healing tissue or the marble gene changing colour. How to read the spots and which need treatment.",
+ "intro": "A betta's fins are its showpiece, so any new spot on them is worrying. Some spots are disease: ich, velvet and fin rot all show on the fins first. Others are harmless: marble bettas change pattern throughout their lives, and regrowing fin tissue looks clear or white. The colour, size and edges of the spots tell you which is which.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which spots does your betta have?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot on the fins",
+    "What it usually is",
+    "Treat?"
+   ],
+   "rows": [
+    [
+     "Raised white dots like salt grains, on fins and body",
+     "**Ich**",
+     "Yes"
+    ],
+    [
+     "Gold or rusty dust, best seen with a torch",
+     "**Velvet**",
+     "Yes, urgently"
+    ],
+    [
+     "Black, brown or white edges that creep inward",
+     "**Fin rot**",
+     "Yes"
+    ],
+    [
+     "Clear or white tissue along a torn edge, smooth and thin",
+     "**Regrowth** after damage",
+     "No"
+    ],
+    [
+     "Black patches that appear and fade over weeks on a pale betta",
+     "**Marble gene** colour change",
+     "No"
+    ],
+    [
+     "Red streaks or spots in the fin rays",
+     "**Ammonia burn** or infection",
+     "Fix the water"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Use a torch from the side in a dim room and look at both sides of the tail. Ich sits on the surface, velvet looks like a fine coating, and fin rot changes the edge of the fin itself."
+  },
+  {
+   "type": "h2",
+   "text": "Why betta fins show problems first"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Long, thin fins.** Their tissue has little blood supply, so infections and burns show there before the body.",
+    "**Small tanks.** In a bowl under **19 L**, ammonia rises quickly and burns the fin edges red or black.",
+    "**Cold water.** Below **24 °C** bettas pick up ich and velvet easily.",
+    "**Fin biting.** Some bettas bite their own tails when bored or stressed, leaving ragged edges that can become infected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating spots on betta fins"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fix the water first.** Ammonia and nitrite at zero, heater set to **26–27 °C**, and a **30–50%** water change with conditioned water.",
+    "**For ich:** raise the heat slowly to **28 °C** and use an ich treatment; finish the full course even after the spots drop.",
+    "**For velvet:** the same warmth, a velvet treatment as labelled, and darkness, because the parasite relies partly on light.",
+    "**For fin rot:** clean water and time usually stop mild cases; use an antibacterial treatment if the edge keeps receding. See [betta fin rot](/fish-health/betta-fish-fin-rot).",
+    "**For marbling or regrowth:** nothing; take a photo each week to track it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Marble bettas and colour changes"
+  },
+  {
+   "type": "p",
+   "text": "Marble bettas carry a gene that moves pigment around for life. A white betta may gain black blotches on the fins, then lose them months later; a blue one may turn mostly white. The spots are flat, the fin edges stay smooth, and the betta behaves normally. Disease spots are different: they are raised, they spread within days, or they eat away the edge."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help quickly if:** gold dust covers the body, the fin edge is receding by the day, or the betta stops eating and lies on the bottom."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta fin spot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my betta have white spots on its fins?",
+     "a": "Most often ich. Smooth white or clear edges along a tear are usually regrowth instead."
+    },
+    {
+     "q": "Why are my betta's fins turning black?",
+     "a": "Either fin rot, which eats the edge, or the marble gene, which only changes colour."
+    },
+    {
+     "q": "Can betta fin spots go away on their own?",
+     "a": "Marbling and regrowth change naturally. Ich and velvet need warmth and treatment."
+    },
+    {
+     "q": "Do I need to treat a betta with fin spots in a community tank?",
+     "a": "Yes, treat the whole tank for ich or velvet, because the parasites live in the water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Betta fish types and colours",
+     "url": "/guides/betta-fish-care/types/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

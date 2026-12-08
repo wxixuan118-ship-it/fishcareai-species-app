@@ -1,0 +1,150 @@
+{
+ "slug": "betta-fish-pale-color",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Suddenly Pale? Stress Stripes, Shock or Sickness",
+ "meta_description": "A betta that turns pale within hours is reacting to cold, a water change, stress or illness. How to read the pale colour, check the gills and help it recover.",
+ "intro": "A betta that was bright yesterday and looks washed out today has usually had a shock: the heater failed, a water change was the wrong temperature, or something in the tank is stressing it. Sudden paleness is different from slow fading over months, which is often age or the marble gene. The speed of the change and what else you see are the best clues.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "How fast did the colour go?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Most likely reason"
+   ],
+   "rows": [
+    [
+     "Pale within minutes, colour back within an hour",
+     "**Fright or a resting colour** after lights-on"
+    ],
+    [
+     "Pale overnight, fish sitting near the heater or bottom",
+     "**Cold water**: heater failed or set too low"
+    ],
+    [
+     "Pale right after a water change, quick breathing",
+     "**Temperature or chlorine shock**"
+    ],
+    [
+     "Pale with horizontal stripes along the body",
+     "**Stress stripes**"
+    ],
+    [
+     "Pale and dull over two or three days, gold sheen under a torch",
+     "**Velvet**"
+    ],
+    [
+     "Fading slowly over months",
+     "See [betta losing color](/fish-health/betta-fish-losing-color)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Stress stripes"
+  },
+  {
+   "type": "p",
+   "text": "Many bettas, females especially, show two or three pale and dark horizontal bands along the body when they are stressed. The stripes appear within minutes of a fright, a move or a new tank mate, and fade once the betta settles. Vertical bars on a female are different: they are breeding bars and mean she is ready to spawn."
+  },
+  {
+   "type": "h2",
+   "text": "First checks for a pale betta"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Read the thermometer.** Bettas need **24–28 °C**, ideally **26–27 °C**. A pale betta in **22 °C** water is cold, not sick.",
+    "**Test ammonia and nitrite.** Both must be zero. In a small tank, one missed water change is enough to turn a betta pale.",
+    "**Think about the last water change.** Was the new water the same temperature, and was conditioner dosed for the whole tank?",
+    "**Look at the gills.** Lift your eye level to the betta and watch it breathe. Healthy gills show a red edge; very pale gills point to poor water or illness.",
+    "**Look for causes of stress:** a mirror, another betta in view, a bright light right overhead, or tank mates nipping."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Helping colour come back"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Bring the temperature back up slowly, no more than **2 °C** an hour.",
+    "Do a **25–30%** water change if ammonia or nitrite is above zero.",
+    "Add plants or a floating log so the betta can rest out of sight.",
+    "Dim the lights for a day after a shock.",
+    "Feed a small meal of good-quality pellets or frozen food once it starts swimming normally."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Most bettas regain their colour within **one to three days** once the cause is fixed. A betta that stays pale for a week despite good water and warmth should be checked for velvet, internal parasites or other illness."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help today if:** the betta is pale and lying on its side, not rising for air, or covered in gold dust. Read [betta white spots](/fish-health/betta-fish-white-spots) for velvet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale betta FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my betta turn pale overnight?",
+     "a": "Most often the water got cold or the water quality dropped. Check the heater and test ammonia."
+    },
+    {
+     "q": "Do bettas lose colour when they sleep?",
+     "a": "Yes, many look paler at night and brighten within minutes of the lights coming on."
+    },
+    {
+     "q": "Do stress stripes mean my betta is sick?",
+     "a": "Not necessarily. They show stress. Find the cause and they usually fade."
+    },
+    {
+     "q": "Can a pale betta get its colour back?",
+     "a": "Yes. Colour lost to stress or cold usually returns within days."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Betta fish temperature guide",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "Betta tank setup",
+     "url": "/guides/betta-fish-care/tank-setup/"
+    },
+    {
+     "label": "Betta male vs female",
+     "url": "/guides/betta-fish-care/male-vs-female/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

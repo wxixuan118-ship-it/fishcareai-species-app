@@ -1,0 +1,149 @@
+{
+ "slug": "molly-spots-on-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Spots on Molly Fins: Pattern, Ich or Columnaris?",
+ "meta_description": "Spots on molly fins can be dalmatian or sailfin patterns, ich, columnaris or fin rot. How to tell a normal pattern from disease and treat it in hard water.",
+ "intro": "Mollies come in many patterns, from dalmatian spots to speckled sailfins, so not every spot is a problem. On black mollies, white spots show up clearly and are usually ich. Grey or fuzzy edges on the dorsal fin or tail point to columnaris, one of the commonest molly infections.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and what it means"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot on the fins",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Black spots on a white or dalmatian molly, stable over time",
+     "**Normal pattern**"
+    ],
+    [
+     "Raised white dots, especially visible on black mollies",
+     "**Ich**"
+    ],
+    [
+     "Grey or white fuzzy patches on fin edges",
+     "**Columnaris**"
+    ],
+    [
+     "Ragged or shrinking fins",
+     "**Fin rot** or **nipping**"
+    ],
+    [
+     "Red streaks in the fins",
+     "**Poor water** or **infection**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies get fin spots"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft or cold water.** Mollies need **pH 7.5–8.5**, **GH 15–30** and **25–27 °C**. Outside that range they get sick more easily.",
+    "**Columnaris risk.** Mollies are among the fish most often hit by columnaris.",
+    "**Crowding and fry.** Mollies breed often, and crowded tanks get dirty quickly.",
+    "**Sailfin males.** Their large dorsal fins tear and pick up infections."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test pH, hardness, ammonia and nitrite.** Raise hardness slowly if it is low.",
+    "**For ich:** warm the tank to **28 °C** and use an ich treatment. Mollies also tolerate aquarium salt at **2–3 g per litre**.",
+    "**For columnaris:** use an antibacterial treatment as labelled and do not raise the temperature.",
+    "**For fin rot:** clean the water and treat if the edges keep receding.",
+    "**Separate nippers** or sick fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Patterns versus disease"
+  },
+  {
+   "type": "p",
+   "text": "Dalmatian mollies have black spots that may increase as they grow. Gold dust and speckled mollies have fine coloured flecks. These stay flat and do not spread suddenly. Disease spots appear quickly, look raised or fuzzy, and come with clamped fins or rubbing. Read [molly white spots](/fish-health/molly-white-spots)."
+  },
+  {
+   "type": "h2",
+   "text": "Sailfin dorsal fins"
+  },
+  {
+   "type": "p",
+   "text": "A sailfin male's dorsal fin is the first place spots and damage show, because it is large, held upright and often nipped by rival males. Check it from both sides. Small splits that heal within a week are normal wear. A grey or white edge that spreads toward the body, or a fin that stays folded down for days, needs the treatment above. Give sailfins at least **110 L**, keep only one or two males per tank, and leave open swimming space so the fin is not dragged through dense decor."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** fuzzy patches spread within hours, fins are rotting, or mollies stop eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly fin spot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my black molly have white spots?",
+     "a": "Most often ich, which shows clearly on dark fish."
+    },
+    {
+     "q": "Are dalmatian molly spots normal?",
+     "a": "Yes. They are a pattern and can change as the fish grows."
+    },
+    {
+     "q": "Is salt good for mollies with fin spots?",
+     "a": "Yes, mollies tolerate salt well. It helps with ich and some skin infections."
+    },
+    {
+     "q": "What is columnaris?",
+     "a": "A bacterial infection that causes grey or fuzzy patches, often on mollies."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

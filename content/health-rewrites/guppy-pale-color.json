@@ -1,0 +1,146 @@
+{
+ "slug": "guppy-pale-color",
+ "updated": "2026-12-08",
+ "meta_title": "Pale Guppies: Why Guppies Suddenly Look Washed Out",
+ "meta_description": "Guppies that turn pale quickly are reacting to stress, cold, bullying or poor water. How to tell normal pale females from a problem and bring colour back.",
+ "intro": "Male guppies are bred for bright colour, so a sudden washed-out look stands out. Most sudden paleness in guppies comes from stress: a new tank, a water change, a cold spell or a dominant male chasing the others. Females are a different case. Most female guppies are naturally grey or silver, with colour only on the tail, so a pale female is often perfectly normal.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it really a problem?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Grey or silver female with a coloured tail",
+     "**Normal female colouring**"
+    ],
+    [
+     "Young guppies pale, adults bright",
+     "**Juveniles** still colouring up"
+    ],
+    [
+     "One male pale, hiding, others bright",
+     "**Bullying** by a dominant male"
+    ],
+    [
+     "Whole group pale after a water change or a move",
+     "**Water or temperature shock**"
+    ],
+    [
+     "Pale, clamped tails and flicking",
+     "**Parasites** or poor water"
+    ],
+    [
+     "Colour fading over weeks",
+     "See [guppy losing color](/fish-health/guppy-losing-color)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies pale suddenly"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Dominant males.** In a group with several males, one often chases the others away from females. The losers turn pale and hide.",
+    "**Cold.** Guppies need **24–26 °C**. Below about **22 °C** colours dull within a day.",
+    "**Soft or acidic water.** Guppies need **pH 7.0–8.0** and hard water. A sudden drop in pH or hardness pales them.",
+    "**Bright, bare tanks.** Guppies on white sand under strong light often turn paler to blend in.",
+    "**Moves and new tanks.** Shop guppies usually look pale for a few days after arriving."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Ammonia and nitrite at zero, temperature **24–26 °C**, pH **7.0–8.0**.",
+    "**Watch the males.** If one male chases the others constantly, add more females (two or three per male) or more plants.",
+    "**Give cover.** Floating plants and stem plants break up sight lines and calm the group.",
+    "**Use a darker background.** Darker gravel or a back panel often brings colour back within days.",
+    "**Feed a varied diet.** Colour foods with carotenoids, plus live or frozen food, help males stay bright."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale fry and juveniles"
+  },
+  {
+   "type": "p",
+   "text": "Guppy fry are almost colourless. Males start to show colour at about **four to six weeks**, and full colour comes at around **three months**. A group of young guppies that looks pale is usually just young. If adults lose colour at the same time as the fry, look for a water problem."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** pale guppies are also gasping, clamped and dying, or white patches appear on the body. Read [guppy rubbing](/fish-health/guppy-rubbing) for flukes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale guppy FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my male guppy pale?",
+     "a": "Usually stress: another male bullying it, cold water or a recent move."
+    },
+    {
+     "q": "Are female guppies supposed to be pale?",
+     "a": "Yes. Most females are grey or silver, with colour on the tail."
+    },
+    {
+     "q": "How long until a pale guppy gets its colour back?",
+     "a": "Usually a few days once the stress is removed."
+    },
+    {
+     "q": "Do guppies lose colour at night?",
+     "a": "A little. They often look paler when resting and brighten under light."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Guppy fish care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Guppy tank size calculator",
+     "url": "/calculators/guppy-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

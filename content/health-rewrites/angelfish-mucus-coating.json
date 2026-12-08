@@ -1,0 +1,141 @@
+{
+ "slug": "angelfish-mucus-coating",
+ "updated": "2026-12-08",
+ "meta_title": "Angelfish Slime Coat: Cloudy Film and Excess Mucus",
+ "meta_description": "An angelfish with a cloudy film or slime strands is reacting to its water, gill flukes or skin parasites. How to find the cause in tall tanks and treat it.",
+ "intro": "On an angelfish, excess mucus shows as a cloudy, bluish sheen across the flat sides of the body, and sometimes as threads trailing from the long fins. The black bars may look smudged. Angelfish are sensitive to nitrate and to sudden pH changes, and farm-bred fish often arrive with gill flukes, so these are the first things to check.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the film tells you"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign on the angelfish",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Cloudy sheen, bars faded, fish standing still near the bottom",
+     "**Poor water**: high nitrate, ammonia or a pH drop"
+    ],
+    [
+     "Breathing fast through one gill, scraping the head on decor",
+     "**Gill flukes**"
+    ],
+    [
+     "Fine white dust on the fins and slime threads",
+     "**Ich** or **velvet** in its early stage"
+    ],
+    [
+     "Slimy fish with pale, stringy droppings",
+     "**Internal parasites** as well as skin stress"
+    ],
+    [
+     "Film after a move to a new tank",
+     "**Transport stress** and water differences"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why angelfish produce extra slime"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Nitrate build-up.** Angelfish are large, messy eaters. Without regular water changes, nitrate climbs and the skin reacts with mucus.",
+    "**pH crash.** In soft water with little buffering, pH can drop sharply between water changes. Angelfish do best around **pH 6.5–7.5** and **26–28 °C**.",
+    "**Gill flukes.** Common in commercially bred angelfish. Flukes irritate gills and skin, and the fish answers with slime.",
+    "**Fin nippers.** Tiger barbs or serpae tetras nipping at the long fins leave wounds that the slime coat tries to cover."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite, nitrate and pH.** Keep nitrate below **40 ppm**, ideally under 20. Change **30–40%** of the water if it is higher.",
+    "**Steady the pH.** If it has dropped, raise it slowly over several days with smaller, more frequent water changes rather than chemicals.",
+    "**Treat flukes with praziquantel.** Fast breathing through one gill plus head scraping points to flukes. Treat the whole tank and repeat after a week.",
+    "**Watch for white dust.** If spots or gold dust appear, treat for ich or velvet at **28–29 °C** with extra aeration.",
+    "**Separate bullies or nippers.** A stressed angelfish heals slowly while it is still being harassed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish varieties and normal colour"
+  },
+  {
+   "type": "p",
+   "text": "Platinum, gold and silver angelfish look pale by nature, and their bars can fade and return within minutes depending on mood. A film is different: it dulls the whole surface and stays put. Look at the fish side-on under good light, comparing it with a healthy tank mate if you have one."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help the same day if:** the angelfish is lying on its side, the film is peeling to show red skin, or breathing is very fast and laboured."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Angelfish slime coat FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my angelfish slimy?",
+     "a": "Usually poor water, gill flukes or skin parasites. Test the water first, then look closely at the gills."
+    },
+    {
+     "q": "Can angelfish lose their slime coat?",
+     "a": "Yes, after rough handling or harsh treatments. Clean, stable water lets it rebuild in a few days."
+    },
+    {
+     "q": "What temperature helps angelfish recover?",
+     "a": "Keep them at 26–28 °C. Go to 28–29 °C only when treating ich or velvet."
+    },
+    {
+     "q": "Are gill flukes dangerous for angelfish?",
+     "a": "Yes, if left untreated. They damage the gills, which makes the fish more vulnerable to infection."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Angelfish care guide",
+     "url": "/guides/angelfish-care/"
+    },
+    {
+     "label": "Angelfish tank mates",
+     "url": "/guides/angelfish-tank-mates/"
+    },
+    {
+     "label": "Angelfish diseases",
+     "url": "/aquarium-fish-diseases/angelfish-diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/angelfish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "slug": "guppy-mucus-coating",
+ "updated": "2026-12-08",
+ "meta_title": "Guppy Slime Coat: Why Guppies Get a White Film",
+ "meta_description": "Guppies with a white or grey film are often reacting to soft water, flukes or the ciliate that breeders call guppy disease. How to find the cause and treat it.",
+ "intro": "A guppy with excess mucus looks dusty or milky, its colours lose their shine, and its tail often stays folded. Because guppies are small and kept in groups, a slime problem usually shows on several fish at once. Water that is too soft or acidic, *Gyrodactylus* flukes and the ciliate *Tetrahymena* are the three causes to check first.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Telling the causes apart in guppies"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Signs in the group",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Whole group dull and slimy, gasping a little, water is soft",
+     "**Low pH or low hardness**"
+    ],
+    [
+     "Fish flick and scrape; tail fins clamped and frayed",
+     "***Gyrodactylus* flukes**, very common in guppies"
+    ],
+    [
+     "White patches that spread fast, fish dying within days",
+     "***Tetrahymena*** (\"guppy disease\")"
+    ],
+    [
+     "Grey film plus white edges on the tail",
+     "**Columnaris** or early tail rot"
+    ],
+    [
+     "Film after adding new guppies",
+     "**Parasites from the new fish** or shipping stress"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies get it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Soft, acidic water.** Guppies come from hard, alkaline water. Below about **pH 7** or with little mineral content their skin and gills struggle, and they produce extra mucus.",
+    "**Flukes.** *Gyrodactylus* gives birth to live young on the fish, so numbers rise quickly in a crowded tank of guppies.",
+    "***Tetrahymena*.** This ciliate lives harmlessly in many tanks but attacks guppies weakened by poor water or inbreeding.",
+    "**Overcrowding.** Guppies breed constantly. A tank that held ten fish in spring may hold forty by summer, and the waste load rises with them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to treat a slimy guppy"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test pH, hardness, ammonia and nitrite.** Aim for **pH 7.0–8.0**, a GH of at least **8**, and zero ammonia and nitrite at **24–26 °C**.",
+    "**Change 30–40% of the water.** If your tap water is soft, add a mineral supplement or a small amount of crushed coral to the filter.",
+    "**Watch for flashing.** If the guppies scrape on surfaces, treat for flukes with praziquantel and repeat after a week.",
+    "**Use salt for mild protozoa.** Guppies tolerate aquarium salt at **1–2 g per litre** for a week or two, which helps many skin infections.",
+    "**Remove badly affected fish.** If white patches spread within a day, move those fish to a hospital tank. *Tetrahymena* is hard to treat once it is inside the body."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it in a guppy colony"
+  },
+  {
+   "type": "p",
+   "text": "Quarantine new guppies for two to three weeks, because most flukes arrive with shop fish. Keep the group at about **2 gallons (8 L) per adult**, rehome extra fry, and check hardness as well as pH: many guppy problems start in water that tests \"fine\" for ammonia but is too soft."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Move fast if:** fish are dying one after another, white patches appear on the head and grow by the hour, or the whole group is gasping. Read [guppy rubbing](/fish-health/guppy-rubbing) for more on flukes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy slime FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my guppies look white and dusty?",
+     "a": "Usually soft water, flukes or a protozoan infection. Test pH and hardness first."
+    },
+    {
+     "q": "What is guppy disease?",
+     "a": "Breeders use the name for *Tetrahymena*, a ciliate that causes white patches and quick deaths in weakened guppies."
+    },
+    {
+     "q": "Does salt help guppies?",
+     "a": "Yes, guppies tolerate low doses well. It helps with mild skin parasites but not with flukes."
+    },
+    {
+     "q": "Should I treat the fry too?",
+     "a": "Fry are more sensitive. Use the lower salt dose and check the medicine label before treating a tank with fry."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Guppy fish care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Guppy tank size calculator",
+     "url": "/calculators/guppy-tank-size/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

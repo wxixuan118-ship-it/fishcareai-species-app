@@ -1,0 +1,145 @@
+{
+ "slug": "guppy-spots-on-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Spots on Guppy Tails: Pattern, Ich or Tail Rot?",
+ "meta_description": "Spots on a guppy tail can be its colour pattern, ich, tail rot or columnaris. How to tell a normal guppy pattern from disease and treat the spots that matter.",
+ "intro": "Guppy tails come in hundreds of patterns, from leopard and mosaic spots to solid colours, so a spotted tail is often perfectly normal. Spots that appear suddenly, spread, or change the edge of the tail are different. In guppies the common causes are ich, tail rot and columnaris, and all three are linked to water quality and crowding.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal pattern or disease?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spots on the tail",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Black or coloured spots present since the fish was young, symmetrical",
+     "**Normal pattern** (leopard, mosaic, grass)"
+    ],
+    [
+     "Raised white dots on the tail and body, appearing over days",
+     "**Ich**"
+    ],
+    [
+     "White or grey edge, tail getting shorter or ragged",
+     "**Tail rot** or **columnaris**"
+    ],
+    [
+     "Red spots or streaks in the tail",
+     "**Poor water** or **bacterial infection**"
+    ],
+    [
+     "Clear, thin new tissue along a split tail",
+     "**Regrowth** after nipping"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Compare the fish with photos from when you bought it. Pattern spots stay in place and look the same on both sides of the tail; disease spots spread, cluster or change shape."
+  },
+  {
+   "type": "h2",
+   "text": "Why guppy tails get sick"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Long, heavy tails.** Fancy males carry large tails that tear easily and recover slowly.",
+    "**Crowding.** Guppies breed fast. Keep about **2 gallons (8 L)** per adult and rehome extra fry.",
+    "**Soft water.** Guppies need **pH 7.0–8.0** and hard water; soft water weakens their skin.",
+    "**Nippers.** Tiger barbs, some tetras and even other guppies nip long tails."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Ammonia and nitrite should be zero, temperature **24–26 °C**.",
+    "**For ich:** raise the temperature to **28 °C** over a day and use an ich treatment. Guppies also tolerate aquarium salt at **1–2 g per litre**.",
+    "**For tail rot:** change **30%** of the water every few days and use an antibacterial treatment if the edge keeps receding. See [guppy fin rot](/fish-health/guppy-fin-rot).",
+    "**For columnaris:** treat early with an antibacterial treatment; do not raise the temperature, which speeds the bacteria.",
+    "**Separate nippers** or badly affected fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy patterns that look like disease"
+  },
+  {
+   "type": "p",
+   "text": "Leopard and grass guppies have fine black spots across the tail. Some strains develop new spots as they mature. Females often show a dark gravid spot near the vent, which is not on the fin at all. None of these needs treatment. Watch behaviour: a healthy guppy with spots swims, eats and displays normally."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** the tail is shrinking day by day, white patches appear on the body, or several fish are affected at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy tail spot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my guppy have white spots on its tail?",
+     "a": "Usually ich if the dots are raised and spread over days. Tail rot shows as a white edge instead."
+    },
+    {
+     "q": "Are black spots on a guppy tail normal?",
+     "a": "Often yes. Many strains are spotted. New black edges that eat into the tail are not."
+    },
+    {
+     "q": "Can a guppy tail grow back?",
+     "a": "Yes, if the base is healthy and the water is clean. Regrowth takes a few weeks."
+    },
+    {
+     "q": "Do guppies need salt for fin spots?",
+     "a": "Not always, but low doses help with ich and mild skin infections."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Guppy fish care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "slug": "molly-darting",
+ "updated": "2026-12-08",
+ "meta_title": "Mollies Darting Around: Males Chasing, Ich or Soft Water?",
+ "meta_description": "Mollies dart when males chase females, when ich or flukes irritate them, or when the water is soft or cold. How to calm the tank and what to check first.",
+ "intro": "Mollies are active fish, and males spend much of the day chasing females. Short dashes are normal. Darting becomes a problem when females are chased into hiding, when the whole group dashes and scrapes, or when mollies also shimmy and look grey. Then the water or a skin parasite is the likely cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Which kind of darting?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Males chasing females, displaying fins",
+     "**Mating behaviour**"
+    ],
+    [
+     "Females hiding, males chasing constantly",
+     "**Too many males**"
+    ],
+    [
+     "Darting with scraping and white spots",
+     "**Ich** or **flukes**"
+    ],
+    [
+     "Darting and shimmying, grey colour",
+     "**Soft or cold water**"
+    ],
+    [
+     "Darting after a water change",
+     "**Water shock**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies dart"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Mating.** Males chase females. Keep two or three females per male.",
+    "**Parasites.** Ich shows clearly on black mollies; flukes cause scraping.",
+    "**Water.** Mollies need **pH 7.5–8.5**, **GH 15–30** and **25–27 °C**.",
+    "**Crowding.** Mollies need at least **110 L**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count males and females.** Add females or rehome extra males.",
+    "**Test pH and hardness.** Raise hardness slowly if it is low.",
+    "**Check the temperature.** Keep it at **25–27 °C**.",
+    "**Look for spots or scraping.** Treat ich or flukes as needed; see [molly rubbing](/fish-health/molly-rubbing).",
+    "**Add plants** for females to rest."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sailfin displays"
+  },
+  {
+   "type": "p",
+   "text": "Sailfin males raise their huge dorsal fin and dart alongside females or rivals to show off. The display looks dramatic but rarely ends in injury. Two males of similar size may spar for days, darting at each other with fins up, until one gives way. Give them space and plants, and keep the number of males low: one male with three or four females is calmer than a tank of several males."
+  },
+  {
+   "type": "h2",
+   "text": "Ich on black mollies"
+  },
+  {
+   "type": "p",
+   "text": "White spots are easy to see on black mollies, and darting is often the first sign before the spots appear. Raise the temperature slowly to **28 °C**, add aquarium salt if your tank mates allow it, and use an ich treatment as labelled. Keep treating for several days after the last spot has dropped, because the parasite's free-swimming stage is still in the water."
+  },
+  {
+   "type": "h2",
+   "text": "Salt and darting"
+  },
+  {
+   "type": "p",
+   "text": "Many mollies calm down when a little aquarium salt is added to soft water, about **2–3 g per litre**. Salt helps their skin and reduces some parasites. Check that tank mates and plants can handle it before adding salt."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** mollies are gasping, dying or covered in white spots."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my mollies darting around?",
+     "a": "Usually males chasing females. Frantic darting suggests parasites or poor water."
+    },
+    {
+     "q": "How many females per male molly?",
+     "a": "Two or three."
+    },
+    {
+     "q": "Can mollies jump?",
+     "a": "Yes, especially when stressed. Keep a lid on."
+    },
+    {
+     "q": "Do mollies need salt?",
+     "a": "Not always, but a little salt helps in soft water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

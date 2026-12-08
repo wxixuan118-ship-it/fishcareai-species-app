@@ -1,0 +1,140 @@
+{
+ "slug": "neon-tetra-pale-color",
+ "updated": "2026-12-08",
+ "meta_title": "Pale Neon Tetras in the Daytime: Stress, Shock or Disease?",
+ "meta_description": "Neon tetras that stay pale after the lights come on are stressed, cold, shocked by a water change or sick. Quick checks and what to do for each cause.",
+ "intro": "Every neon tetra looks pale first thing in the morning. Their stripe dims at night and brightens within minutes of the lights coming on, so morning paleness on its own is normal. What matters is a school that is still pale an hour later, or one neon that stays pale while the others are bright. That points to stress, a water problem or, in a single fish, neon tetra disease.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The one-hour test"
+  },
+  {
+   "type": "p",
+   "text": "Turn on the room light first, then the tank light, and wait an hour. If the school is bright again, the paleness was their night colour. If they are still pale, work through the checks below. Note whether the whole school is pale or just one or two fish."
+  },
+  {
+   "type": "h2",
+   "text": "Whole school or one fish?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Whole school pale, hiding, after a water change",
+     "**pH, hardness or temperature shock**"
+    ],
+    [
+     "Whole school pale under bright light, no plants",
+     "**Exposed tank**: too bright, too little cover"
+    ],
+    [
+     "Whole school pale, few fish left in the group",
+     "**School too small**: neons feel unsafe"
+    ],
+    [
+     "One neon pale, stripe broken, swimming restlessly",
+     "**Neon tetra disease**"
+    ],
+    [
+     "Pale and flicking, clamped fins",
+     "**Skin parasites**"
+    ],
+    [
+     "Fading slowly over weeks",
+     "See [neon tetra losing color](/fish-health/neon-tetra-losing-color)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fixing a pale school"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the water.** Ammonia and nitrite at zero, temperature **22–24 °C**, pH **5.5–7.5**.",
+    "**Change water in small amounts.** Big changes with water of a different pH or hardness often pale neons for a day or two.",
+    "**Add cover.** Floating plants, dark substrate and dense planting help neons feel safe and colour up.",
+    "**Grow the school.** Keep at least **6**, ideally **10 or more**, in about **60 L**.",
+    "**Check tank mates.** Large or fast fish chasing neons will keep them pale."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra disease"
+  },
+  {
+   "type": "p",
+   "text": "A single neon that stays pale, often with a white patch under the skin near the dorsal fin, a broken stripe and a restless way of swimming, may have neon tetra disease. It is caused by a microsporidian parasite and has no reliable cure. Remove the fish from the school, because others can catch it by eating the dead or dying fish."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** the whole school is pale and gasping, fish are dying, or several neons have white patches."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale neon tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my neon tetras pale in the morning?",
+     "a": "They fade at night and colour up within minutes of light. That is normal."
+    },
+    {
+     "q": "Why is one neon tetra pale?",
+     "a": "It may be stressed, bullied or sick. A white patch and restless swimming suggest neon tetra disease."
+    },
+    {
+     "q": "Do neon tetras need a dark tank?",
+     "a": "They colour best with plants, shade and darker substrate."
+    },
+    {
+     "q": "Can neon tetras recover their colour?",
+     "a": "Yes, if the cause is stress or water. Neon tetra disease does not improve."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Neon tetra tank size calculator",
+     "url": "/calculators/neon-tetra-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Water parameter checker",
+     "url": "/tools/water-parameter-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

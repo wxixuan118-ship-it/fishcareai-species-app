@@ -1,0 +1,153 @@
+{
+ "slug": "molly-pale-color",
+ "updated": "2026-12-08",
+ "meta_title": "Pale Molly Fish: Why Mollies Suddenly Turn Grey",
+ "meta_description": "Mollies that turn pale quickly are usually in water that is too soft, cold or acidic, or stressed by a move. How to read it and bring their colour back.",
+ "intro": "A molly that suddenly turns grey or washed out is often telling you about its water. Mollies need warm, hard, alkaline water, and soft or cold water turns them pale within a day. Black mollies show it most clearly. Stress from a move, a new tank or males chasing females can also pale them quickly.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the paleness tells you"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Most likely cause"
+   ],
+   "rows": [
+    [
+     "Black molly turning grey, shimmying",
+     "**Soft, acidic or cold water**"
+    ],
+    [
+     "Pale and hiding after a move",
+     "**Transport stress**"
+    ],
+    [
+     "Female pale, being chased by males",
+     "**Harassment** by males"
+    ],
+    [
+     "Pale with white or fuzzy patches",
+     "**Columnaris** or other infection"
+    ],
+    [
+     "White, gold or dalmatian molly looks light",
+     "**Normal colour variety**"
+    ],
+    [
+     "Fading slowly over weeks",
+     "See [molly losing color](/fish-health/molly-losing-color)"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies turn pale"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Water chemistry.** Mollies need **pH 7.5–8.5** and **GH 15–30**. In softer water they pale and shimmy.",
+    "**Temperature.** Keep mollies at **25–27 °C**. Below about **24 °C** they lose colour quickly.",
+    "**Males chasing females.** Keep two or three females per male.",
+    "**Crowding.** Mollies need at least **110 L**."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bringing colour back"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test pH and hardness.** Raise hardness slowly with crushed coral or a livebearer mineral supplement.",
+    "**Warm the tank** to **25–27 °C**.",
+    "**Add a little salt.** Mollies tolerate aquarium salt well; about **2–3 g per litre** can help in soft water. Check tank mates first.",
+    "**Balance the sexes** and add plants for cover.",
+    "**Feed plant matter** as well as flakes: mollies graze algae and colour better with vegetable foods."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Paleness with the shimmies"
+  },
+  {
+   "type": "p",
+   "text": "When a pale molly also rocks from side to side without swimming forward, the two signs point the same way: the water does not suit it. Shimmying mollies are usually in water that is too soft, too cold or too acidic, sometimes all three. Fix the hardness and temperature first, using the steps above, and most mollies stop shimmying and colour up again within **three to five days**. A molly that keeps shimmying in correct water should be checked for parasites."
+  },
+  {
+   "type": "h2",
+   "text": "After a move"
+  },
+  {
+   "type": "p",
+   "text": "Mollies bought from a shop often look pale for the first few days, especially if the shop water was harder or warmer than yours. Match the new tank's temperature, hardness and pH as closely as you can and give them a few days of quiet. If they still look grey after a week, check the water again."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** pale mollies also have fuzzy patches, are gasping or stop eating. Read [molly fuzzy growth](/fish-health/molly-fuzzy-growth)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale molly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my black molly turning grey?",
+     "a": "Usually soft, acidic or cold water. Test pH and hardness."
+    },
+    {
+     "q": "Do mollies need salt to keep their colour?",
+     "a": "Not always, but a little salt can help in soft water."
+    },
+    {
+     "q": "Why is my female molly pale?",
+     "a": "Often she is being chased by males. Add more females or plants."
+    },
+    {
+     "q": "How long until a pale molly recovers?",
+     "a": "Usually a few days once the water is right."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

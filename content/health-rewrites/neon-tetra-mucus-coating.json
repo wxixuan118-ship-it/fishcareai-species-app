@@ -1,0 +1,141 @@
+{
+ "slug": "neon-tetra-mucus-coating",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetra Slime Coat: Grey Film and Faded Stripe",
+ "meta_description": "Neon tetras with a grey film are reacting to water changes, chloramine or skin parasites. How to spot it on such small fish, fix the water and treat gently.",
+ "intro": "On a fish as small as a neon tetra, excess slime is easy to miss. The first sign is often that the blue stripe looks dull and slightly blurred, as if the fish were behind frosted glass. Neons are sensitive to sudden changes in water chemistry, so the cause is often a big water change, chloramine, or skin parasites brought in with new fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spotting slime on neon tetras"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you notice",
+    "What it usually means"
+   ],
+   "rows": [
+    [
+     "Blue stripe blurred, body slightly grey, school hiding",
+     "**Water shock**: pH, hardness or temperature changed quickly"
+    ],
+    [
+     "Grey haze plus quick breathing after a water change",
+     "**Chloramine** that was not neutralised"
+    ],
+    [
+     "Neons flicking against plants, fins clamped",
+     "**Skin protozoa** such as costia, or **flukes**"
+    ],
+    [
+     "Fine white dust and scratching",
+     "**Early ich or velvet**"
+    ],
+    [
+     "One fish pale, curved spine, others fine",
+     "**Neon tetra disease**, not a slime problem"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neon tetras react this way"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**They come from soft water.** Neons do best at **pH 5.5–7.5, GH 1–10**. Large water changes with hard tap water can shock them even when the numbers end up in range.",
+    "**Small bodies, small margins.** A neon's gills are tiny, so a little chlorine or ammonia irritates them more than it would a larger fish.",
+    "**Imported fish carry parasites.** Most neons are farmed in large numbers and shipped long distances; costia and flukes are common in new batches.",
+    "**Cool water.** Below about **21 °C** neons become sluggish and their immune response slows."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating a slimy school"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the water.** Ammonia and nitrite should be zero, temperature **22–24 °C**. Note the pH and hardness of the tank and of your tap water.",
+    "**Change water in small steps.** Replace **20–25%** at a time with water that matches the tank's temperature and pH, rather than one big change.",
+    "**Dose conditioner for the whole tank.** Chloramine needs a conditioner that neutralises it, dosed for the full tank volume.",
+    "**Treat parasites gently.** Small tetras are sensitive to many medicines, and some labels give a reduced dose for them. Follow the label, add an air stone and remove carbon.",
+    "**Avoid long salt treatments.** Neons tolerate salt less well than livebearers; use medicine designed for the parasite instead."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Not every dull neon is slimy"
+  },
+  {
+   "type": "p",
+   "text": "Neon tetras dim their stripe at night and when resting, so a neon that looks faded early in the morning is usually fine. A single fish that loses colour in a patch near the dorsal fin, swims restlessly and develops a curved back may have neon tetra disease, which is caused by a different parasite and does not respond to slime-coat treatments. See [neon tetra losing colour](/fish-health/neon-tetra-losing-color)."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Get help quickly if:** several neons are breathing fast at the surface, fish are dying daily, or the film is turning into white patches."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra slime FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my neon tetras look grey?",
+     "a": "Usually stress from a water change, chloramine or parasites. At night a dull stripe is normal."
+    },
+    {
+     "q": "Can I use aquarium salt on neon tetras?",
+     "a": "Only briefly and at low doses. Neons are less salt-tolerant than guppies or mollies, so most keepers use a medicine instead."
+    },
+    {
+     "q": "How many neons should I keep?",
+     "a": "At least 6, ideally 10 or more, in about 60 L. A bigger school is calmer and less stressed."
+    },
+    {
+     "q": "How long does it take to clear?",
+     "a": "With stable water, the film usually fades in 3–5 days; parasites need the full treatment course."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Neon tetra tank size calculator",
+     "url": "/calculators/neon-tetra-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

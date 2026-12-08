@@ -1,0 +1,150 @@
+{
+ "slug": "betta-fish-mucus-coating",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Fish Slime Coat: Why Your Betta Looks Cloudy or Slimy",
+ "meta_description": "A betta with a grey film or slimy patches is reacting to its water or to skin parasites. How to tell the causes apart, fix the tank and treat safely.",
+ "intro": "Every betta wears a thin, invisible slime coat. When it thickens into a grey or white film, peels off in strings, or makes the colours look washed out, the skin is irritated. In bettas the trigger is usually the water itself, often an unheated or unfiltered tank, and sometimes velvet or another skin parasite.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Signs of a thickened slime coat"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see on the betta",
+    "What it usually points to"
+   ],
+   "rows": [
+    [
+     "A dull, milky film over the whole body; colours look faded",
+     "**Water irritation**: ammonia, chlorine or a pH swing"
+    ],
+    [
+     "A gold or rusty dust that shows under a torch, plus a slimy look",
+     "**Velvet** (*Piscinoodinium*)"
+    ],
+    [
+     "Ragged grey-white patches, often on the back or near the mouth",
+     "**Columnaris**, a bacterial infection"
+    ],
+    [
+     "Strings of slime trailing from the fins, rubbing on decor",
+     "**Skin protozoa** or **flukes**"
+    ],
+    [
+     "Film appeared the day after a water change",
+     "**Untreated tap water** or a temperature jump"
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Bettas are kept in smaller volumes than most fish, so a single missed water change or a heater that failed overnight is enough to change the water chemistry. Start with the water before you reach for medicine."
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas make extra slime"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ammonia in small tanks.** In a bowl or a tank under **19 L** with no filter, ammonia from one betta builds up within days.",
+    "**Cold water.** Below about **24 °C** a betta's immune response slows, and parasites such as *Chilodonella* thrive.",
+    "**Chlorine or chloramine.** Water conditioner dosed for the bucket instead of the full volume leaves chloramine behind, which burns the skin.",
+    "**Velvet.** Shop bettas often carry it; the parasite irritates the skin and the betta answers with mucus.",
+    "**Too much medication or salt.** Stacking treatments, or leaving salt in for weeks, strips and then over-thickens the coat."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clearing it up"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and pH.** Ammonia and nitrite must read zero. If either is above zero, change **50%** of the water with conditioned water at the same temperature.",
+    "**Check the heater.** Hold the water at **26–27 °C** with a thermometer you trust.",
+    "**Look for velvet.** Shine a torch along the body in a dark room. Gold dust means velvet: raise the temperature to **28 °C**, darken the tank and use a velvet treatment, following the label.",
+    "**If the film stays after the water is right,** suspect skin protozoa or flukes. A short course of aquarium salt at about **1 g per litre** helps many bettas; for flukes, praziquantel is the usual choice.",
+    "**Treat one thing at a time** and remove carbon from the filter while a medicine is in the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What a healthy betta slime coat looks like"
+  },
+  {
+   "type": "p",
+   "text": "You should not be able to see it. A healthy betta looks glossy, with sharp colour edges between body and fins. A slightly dull look after a move or a big water change is normal and should clear in a day or two. A film that is still there after three days of clean, warm water is not."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act the same day if:** the betta is lying on the bottom and no longer going up for air, patches are turning ragged or yellow, or gold dust covers the gills. Read [betta white spots](/fish-health/betta-fish-white-spots) to tell velvet from ich."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Slimy betta FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it normal for a betta to have a slime coat?",
+     "a": "Yes. The coat protects the skin and is normally invisible. Only a thick, cloudy or peeling coat is a problem."
+    },
+    {
+     "q": "Can a betta lose its slime coat?",
+     "a": "Yes, after rough netting, chlorine or harsh medicine. The skin then looks raw or blotchy. Clean, warm, conditioned water lets it rebuild within a few days."
+    },
+    {
+     "q": "Does stress coat or slime coat conditioner help?",
+     "a": "Products with aloe can reduce irritation after a move, but they do not fix ammonia, cold water or parasites. Fix those first."
+    },
+    {
+     "q": "Why does my betta look cloudy after a water change?",
+     "a": "Usually the new water was colder, warmer or not fully dechlorinated. Match the temperature and dose conditioner for the whole tank volume."
+    },
+    {
+     "q": "How long until the cloudy film goes away?",
+     "a": "Two to five days once the cause is fixed. Velvet needs the full treatment course, about 10–14 days."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Betta fish temperature guide",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "Betta tank setup",
+     "url": "/guides/betta-fish-care/tank-setup/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}

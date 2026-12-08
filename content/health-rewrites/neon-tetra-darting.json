@@ -1,0 +1,153 @@
+{
+ "slug": "neon-tetra-darting",
+ "updated": "2026-12-08",
+ "meta_title": "Neon Tetras Darting: Scared School, Water or Parasites?",
+ "meta_description": "Neon tetras dart when the school is too small, the tank too bright, the water changes fast or parasites irritate them. How to calm the school and what to check.",
+ "intro": "Neon tetras are prey fish. When something startles them they bunch together and dart, which is how a school protects itself. A neon school that darts now and then is normal. One that keeps darting, hides all day or bolts every time you walk past is stressed. The usual reasons are a school that is too small, too little cover, fast tank mates, or a water problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why is the school darting?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "School bunches and darts when you walk past, then settles",
+     "**Normal fright**"
+    ],
+    [
+     "Constant darting, fish hiding, few neons",
+     "**School too small**"
+    ],
+    [
+     "Darting in a bright, bare tank",
+     "**No cover**"
+    ],
+    [
+     "Darting after a water change, fast breathing",
+     "**Water shock**"
+    ],
+    [
+     "Darting with scraping and clamped fins",
+     "**Parasites**"
+    ],
+    [
+     "Darting at night when the light goes off",
+     "**Sudden darkness**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why neon tetras dart"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Small schools.** Neons feel safe in numbers. Keep at least **6**, ideally **10 or more**.",
+    "**Bright, open tanks.** Neons come from shaded streams. Bright light and bare gravel make them nervous.",
+    "**Big tank mates.** Fast or large fish chasing them keeps them darting.",
+    "**Water changes.** Neons do best at **22–24 °C** and **pH 5.5–7.5**. Sudden changes make them dart and hide."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Calming the school"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add more neons** if you have fewer than six.",
+    "**Add cover.** Plants, driftwood and floating plants help neons feel safe.",
+    "**Dim the lights** or use a timer with a gradual change.",
+    "**Test the water.** Ammonia and nitrite at zero, temperature **22–24 °C**.",
+    "**Look for flicking.** If neons scrape against surfaces, see [neon tetra rubbing](/fish-health/neon-tetra-rubbing)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates that keep neons on edge"
+  },
+  {
+   "type": "p",
+   "text": "Neons will dart all day if something in the tank looks like a threat. Adult angelfish, large gouramis and big barbs may eat or chase them, and even a peaceful fish much larger than a neon can keep the school nervous. Good company for neons is small and calm: other small tetras, rasboras, corydoras and otocinclus. If the darting started when a new fish was added, that fish is the first thing to look at."
+  },
+  {
+   "type": "h2",
+   "text": "Lights on, lights off"
+  },
+  {
+   "type": "p",
+   "text": "Switching the tank light on or off in a dark room can make neons dart in panic. Turn the room light on first, wait a few minutes, then switch on the tank light. At night, switch off the tank light before the room light. This small change stops a lot of darting and stops neons from crashing into the glass."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** neons are gasping, dying or covered in white spots."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my neon tetras dart around?",
+     "a": "Usually fright or a small school. Constant darting suggests stress."
+    },
+    {
+     "q": "How many neon tetras should be together?",
+     "a": "At least 6, ideally 10 or more."
+    },
+    {
+     "q": "Do neon tetras like bright light?",
+     "a": "No. They prefer shade and plants."
+    },
+    {
+     "q": "Can neon tetras jump?",
+     "a": "Yes, especially when startled. Keep a lid on."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Neon tetra tank size calculator",
+     "url": "/calculators/neon-tetra-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish symptom checker",
+     "url": "/tools/fish-symptom-checker/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/neon-tetra"
+    }
+   ]
+  }
+ ]
+}

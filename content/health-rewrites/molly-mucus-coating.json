@@ -1,0 +1,141 @@
+{
+ "slug": "molly-mucus-coating",
+ "updated": "2026-12-08",
+ "meta_title": "Molly Fish Slime Coat: Grey Film, Shimmies and Soft Water",
+ "meta_description": "Mollies with a grey film usually live in water that is too soft, too acidic or too cold. How to fix the water, when to use salt and how to treat parasites.",
+ "intro": "Mollies covered in a grey film often have a second sign as well: they \"shimmy\", rocking from side to side without moving forward. Both are classic signs that the water does not suit them. Mollies need warm, hard, alkaline water, and in soft water their skin and gills struggle. Parasites and columnaris are the next things to rule out.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What you see and why"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign in your mollies",
+    "Most likely cause"
+   ],
+   "rows": [
+    [
+     "Grey film plus shimmying, fins clamped",
+     "**Water too soft, acidic or cold**"
+    ],
+    [
+     "Film plus flicking against decor",
+     "**Skin protozoa** or **flukes**"
+    ],
+    [
+     "White, fuzzy patches near the mouth or dorsal fin",
+     "**Columnaris**"
+    ],
+    [
+     "Fine white spots on black mollies",
+     "**Ich**"
+    ],
+    [
+     "Film after a big water change",
+     "**Sudden change** in hardness or temperature"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why mollies are prone to it"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**They need hard water.** Mollies do best at **pH 7.5–8.5** and **GH 15–30**. Many tap waters are softer than that, and the difference shows in the skin.",
+    "**Warmth matters.** Keep mollies at **25–27 °C**. Below about **24 °C** they become sluggish, slimy and prone to ich.",
+    "**Brackish tolerance.** Many mollies come from brackish waters; a little salt helps them more than it would most freshwater fish.",
+    "**Columnaris risk.** Mollies are one of the species most often hit by columnaris, which starts as a grey film before turning fuzzy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to fix it"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test pH and hardness, not just ammonia.** Raise hardness slowly with crushed coral or a mineral supplement for livebearers.",
+    "**Raise the temperature to 25–27 °C** if it has dropped.",
+    "**Add aquarium salt.** Mollies tolerate it well: about **2–3 g per litre** helps the skin and reduces many parasites. Check that tank mates and plants can handle salt.",
+    "**Treat flukes with praziquantel** if the mollies scrape against surfaces.",
+    "**Treat columnaris early.** If the film turns into fuzzy white patches, use an antibacterial treatment as labelled, and do not raise the temperature further."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Preventing it"
+  },
+  {
+   "type": "p",
+   "text": "Keep mollies in at least **110 L**, with regular water changes using water that matches the tank's hardness. If your tap water is soft, prepare change water in advance so its pH and hardness are already right. Quarantine new mollies for two weeks before they join the tank."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act fast if:** white patches spread within hours, the gills look pale or eroded, or mollies are dying one after another. Read [molly clamped fins](/fish-health/molly-clamped-fins) and [molly fuzzy growth](/fish-health/molly-fuzzy-growth)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Molly slime coat FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my molly covered in slime?",
+     "a": "Usually the water is too soft, acidic or cold. Test pH and hardness first."
+    },
+    {
+     "q": "Do mollies need salt?",
+     "a": "Not always, but a little salt often helps, especially in soft water or during treatment."
+    },
+    {
+     "q": "What are the shimmies?",
+     "a": "A side-to-side rocking motion that signals stress, most often from soft or cold water."
+    },
+    {
+     "q": "Can mollies live in brackish water?",
+     "a": "Yes. Many do very well in brackish setups, as long as their tank mates can tolerate the salt."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly fish care guide",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/molly"
+    }
+   ]
+  }
+ ]
+}

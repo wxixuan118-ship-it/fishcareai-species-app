@@ -1,0 +1,149 @@
+{
+ "slug": "guppy-darting",
+ "updated": "2026-12-08",
+ "meta_title": "Guppies Darting Around: Mating Chases, Stress or Flukes?",
+ "meta_description": "Guppies dart when males chase females, when they are stressed or when flukes and ich irritate the skin. How to tell mating chases from a problem and what to do.",
+ "intro": "A guppy tank is rarely still. Males chase females almost constantly, dashing alongside them and curving their bodies to display. That is normal. Darting is a problem when females are chased into hiding, when the whole group dashes and scrapes, or when it comes with clamped fins and gasping. Then the cause is usually too many males, poor water or skin parasites, especially flukes.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What kind of darting?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Males dashing beside females, curving their bodies",
+     "**Mating display**"
+    ],
+    [
+     "Females darting away and hiding",
+     "**Too many males**"
+    ],
+    [
+     "Whole group dashing and scraping on decor",
+     "**Flukes** or **ich**"
+    ],
+    [
+     "Darting right after a water change",
+     "**Water shock**"
+    ],
+    [
+     "Darting and jumping at the surface",
+     "**Poor water** or **fright**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why guppies dart"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Mating chases.** Male guppies spend much of the day chasing females. Keep two or three females per male so no female is chased all day.",
+    "**Flukes.** *Gyrodactylus* is very common in guppies. Itchy fish dart and scrape.",
+    "**Water quality.** Guppies need **pH 7.0–8.0**, hard water and **24–26 °C**.",
+    "**Crowding.** Guppies breed quickly, and crowded tanks are stressful."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the males and females.** Rehome extra males or add more females.",
+    "**Add plants.** Dense plants give females somewhere to rest.",
+    "**Test the water.** Ammonia and nitrite at zero; check pH and hardness.",
+    "**Look for scraping and spots.** If guppies flick against surfaces, treat for flukes with praziquantel. See [guppy rubbing](/fish-health/guppy-rubbing).",
+    "**Match water changes.** Keep the new water at the same temperature and hardness."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Flukes in guppies"
+  },
+  {
+   "type": "p",
+   "text": "*Gyrodactylus* flukes are tiny worms, under half a millimetre long, that live on the skin and fins. They give birth to live young, so a few flukes become hundreds within weeks in a warm, crowded guppy tank. Infected guppies dart, scrape their sides on gravel, clamp their tails and may look slightly grey. Praziquantel treats them; dose the whole tank, then repeat after about a week, because the treatment may not reach every fluke the first time. Quarantine new guppies for two to three weeks so flukes do not come in at all."
+  },
+  {
+   "type": "h2",
+   "text": "Mating chases versus stress"
+  },
+  {
+   "type": "p",
+   "text": "A male guppy chasing a female will swim beside her, spread his fins and curve his body in an S shape. She may swim away, but she still eats and swims in the open. A female who hides all day, has torn fins or stays at the surface is being chased too much. Give her a break in a separate tank or rehome some males."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** guppies are gasping, scraping and dying, or females are injured."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Guppy darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my guppies darting around?",
+     "a": "Usually males chasing females. Frantic darting with scraping suggests flukes."
+    },
+    {
+     "q": "How many female guppies per male?",
+     "a": "Two or three."
+    },
+    {
+     "q": "Can guppies jump out of the tank?",
+     "a": "Yes, when startled or in poor water. Keep a lid on."
+    },
+    {
+     "q": "Do guppies dart when they are happy?",
+     "a": "Active swimming is normal. Frantic darting is not."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Guppy fish care guide",
+     "url": "/guides/guppy-fish-care/"
+    },
+    {
+     "label": "Guppy tank size calculator",
+     "url": "/calculators/guppy-tank-size/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/guppy"
+    }
+   ]
+  }
+ ]
+}

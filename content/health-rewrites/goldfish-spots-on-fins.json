@@ -1,0 +1,152 @@
+{
+ "slug": "goldfish-spots-on-fins",
+ "updated": "2026-12-08",
+ "meta_title": "Spots on Goldfish Fins: Breeding Stars, Ich or Black Patches",
+ "meta_description": "White, black or red spots on goldfish fins can be breeding tubercles, ich, healing burns or infection. How to tell them apart and what each one needs.",
+ "intro": "Goldfish fins pick up spots of every colour, and only some of them are a problem. The most common harmless spots are breeding stars, the white bumps male goldfish grow in spring. The most common harmful ones are ich and the black or red marks left by ammonia. Looking at the shape, the colour and which fins are affected usually settles it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the colour and pattern tell you"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spots on the fins",
+    "Likely cause",
+    "Need to act?"
+   ],
+   "rows": [
+    [
+     "Small white bumps in rows on the first ray of the pectoral fins",
+     "**Breeding tubercles** in males",
+     "No"
+    ],
+    [
+     "White salt grains on all fins and body; fish flicking",
+     "**Ich**",
+     "Yes"
+    ],
+    [
+     "Black patches or edges, often after a spell of poor water",
+     "**Healing ammonia burns**",
+     "Fix the water"
+    ],
+    [
+     "Red lines or blotches in the fins",
+     "**Ammonia, nitrite or bacterial infection**",
+     "Yes"
+    ],
+    [
+     "White, cottony tufts on a torn fin",
+     "**Fungus** on damaged tissue",
+     "Yes"
+    ],
+    [
+     "Black dots like pepper in pond goldfish",
+     "**Black spot disease** (a fluke larva)",
+     "Usually not"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Breeding stars versus ich"
+  },
+  {
+   "type": "p",
+   "text": "Breeding tubercles appear on mature males, mostly at **1–2 years** old and in spring or after a cool spell followed by warming. They sit in neat rows on the leading ray of each pectoral fin and on the gill covers, and the fish behaves normally, often chasing females. Ich spots are scattered over every fin and the body, increase over a few days, and come with flicking and clamped fins. See [goldfish white spots](/fish-health/goldfish-white-spots)."
+  },
+  {
+   "type": "h2",
+   "text": "Why goldfish fins get damaged"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**High waste.** Goldfish need about **75 L** for one fancy fish and **40 L** more for each extra. In smaller tanks ammonia burns the fins.",
+    "**Rough decor.** Long-finned fancies tear their fins on sharp ornaments, and the tears can become infected.",
+    "**Temperature swings.** Ich often breaks out when an unheated tank cools quickly.",
+    "**Pond life.** Snails and birds carry the larvae that cause black spot disease in pond fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** Ammonia and nitrite at zero, pH around **7.0–8.0**. Change **30–50%** if needed.",
+    "**For ich:** warm the tank slowly to about **25 °C** and use an ich treatment or salt at **3 g per litre**, following the label.",
+    "**For red streaks:** change the water daily until they fade. If they spread or the fish is lethargic, use an antibacterial treatment.",
+    "**For black patches:** keep the water clean. They are scars from healing and often fade over weeks.",
+    "**For breeding tubercles:** nothing; they come and go with the seasons."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** red streaks reach the base of the fins, the fish is lying on the bottom, or the fins are dissolving. Read [goldfish red streaks](/fish-health/goldfish-red-streaks)."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Goldfish fin spot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my goldfish have white spots on its fins?",
+     "a": "Either breeding tubercles, on males in spring, or ich. Ich spreads over the whole body and makes the fish flick."
+    },
+    {
+     "q": "Why are my goldfish fins turning black?",
+     "a": "Usually healing from an ammonia burn. Keep the water clean and the black often fades."
+    },
+    {
+     "q": "Are red spots on goldfish fins dangerous?",
+     "a": "They show stress or infection. Fix the water first and watch whether they spread."
+    },
+    {
+     "q": "Do female goldfish get breeding stars?",
+     "a": "No. Tubercles are a reliable sign that a goldfish is male."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Goldfish spots and colour changes",
+     "url": "/guides/goldfish-care/spots-colour/"
+    },
+    {
+     "label": "Goldfish breeding",
+     "url": "/guides/goldfish-care/breeding/"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/goldfish"
+    }
+   ]
+  }
+ ]
+}

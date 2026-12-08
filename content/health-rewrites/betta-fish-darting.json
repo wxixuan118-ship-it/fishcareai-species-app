@@ -1,0 +1,149 @@
+{
+ "slug": "betta-fish-darting",
+ "updated": "2026-12-08",
+ "meta_title": "Betta Darting Around the Tank: Zoomies, Shock or Parasites?",
+ "meta_description": "A betta that darts around the tank may be playing, flaring at its reflection, reacting to bad water or itching from parasites. How to tell which and what to do.",
+ "intro": "Bettas are curious, active fish, and short bursts of darting are often normal: a betta may zoom around after a water change, chase a pellet or flare at its reflection. Darting becomes a concern when it is frantic, happens again and again, or comes with rubbing, clamped fins or gasping. Then the water or a skin parasite is the usual cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal or a problem?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What the darting looks like",
+    "What it usually means"
+   ],
+   "rows": [
+    [
+     "Short bursts after a water change or feeding, then calm",
+     "**Normal activity**"
+    ],
+    [
+     "Darting and flaring at the glass, gills out",
+     "**Reflection** or another betta in view"
+    ],
+    [
+     "Frantic dashing right after a water change, fast breathing",
+     "**Temperature or chlorine shock**"
+    ],
+    [
+     "Darting plus scraping on decor",
+     "**Ich, velvet or flukes**"
+    ],
+    [
+     "Darting up for air, staying near the surface",
+     "**Low oxygen** or **ammonia**"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why bettas dart"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Reflections.** In a bright room the glass works like a mirror. A male betta will flare and dart at his own reflection for hours.",
+    "**Water shock.** New water more than **2 °C** colder or warmer, or not fully dechlorinated, sends a betta darting within minutes.",
+    "**Parasites.** Itchy skin from ich or velvet makes bettas dash and scrape.",
+    "**Small, hot or cold tanks.** Bettas need **24–28 °C** and at least **19 L** with a gentle filter."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for ten minutes.** Does the betta calm down, or keep darting? Does it rub against objects?",
+    "**Check temperature and test the water.** Ammonia and nitrite at zero, temperature **26–27 °C**.",
+    "**Reduce reflections.** Add a background, move the tank away from a window, or add floating plants.",
+    "**Look for spots or gold dust** with a torch. If you see them, treat for ich or velvet; see [betta rubbing](/fish-health/betta-fish-rubbing).",
+    "**After water changes:** match the temperature and dose conditioner for the whole tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta zoomies"
+  },
+  {
+   "type": "p",
+   "text": "Many bettas have short bursts of energy, especially in the morning or after a water change, when they dash from end to end and then settle to explore. These \"zoomies\" last a minute or two. The betta eats, builds bubble nests and has open fins. That is a healthy betta, not a sick one."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates that keep a betta on edge"
+  },
+  {
+   "type": "p",
+   "text": "In a community tank, a betta that darts and hides may be getting nipped. Fast, nippy fish such as tiger barbs or some tetras go for the long fins, and a betta cannot outrun them. Watch the tank at feeding time, when chasing is easiest to see. If the fins show fresh splits or the betta spends the day behind the filter, move it to its own tank or rehome the nippers."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "**Act quickly if:** darting is frantic, the betta is gasping at the surface, or it is jumping. Bettas can jump out of open tanks, so keep a lid on."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my betta darting around the tank?",
+     "a": "Often normal activity or flaring. Frantic darting suggests shock or parasites."
+    },
+    {
+     "q": "Why does my betta dart after a water change?",
+     "a": "The new water may be a different temperature or not fully conditioned."
+    },
+    {
+     "q": "Can bettas see their reflection?",
+     "a": "Yes. They often flare and dart at it in bright rooms."
+    },
+    {
+     "q": "Is darting a sign of ich?",
+     "a": "It can be, especially with rubbing and white spots."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Betta tank setup",
+     "url": "/guides/betta-fish-care/tank-setup/"
+    },
+    {
+     "label": "Betta fish temperature guide",
+     "url": "/guides/betta-fish-care/temperature/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-fish"
+    }
+   ]
+  }
+ ]
+}
