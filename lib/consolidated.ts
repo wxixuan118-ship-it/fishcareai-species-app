@@ -32,6 +32,9 @@ const clownfishGuide = (species: string) => `/aquarium-fish-diseases/${species}-
 const MERGED_HEALTH: Record<string, string> = {
   'goldfish-pale-color': '/guides/goldfish-care/spots-colour/',
   'oscar-swimming-sideways': '/guides/oscar-fish-care/swimming-problems/',
+  // nginx 301s these too; listed here so the app stops linking and listing them.
+  'oscar-not-eating': '/guides/oscar-fish-care/not-eating/',
+  'weather-fish-floating': '/fish-health/fish/weather-loach',
 }
 
 // Care guides nginx 301s to a main-site /guides/ page.

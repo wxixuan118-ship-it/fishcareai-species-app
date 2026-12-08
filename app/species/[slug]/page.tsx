@@ -2,7 +2,8 @@ import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { getSpeciesBySlug, getPublishedGuide, getRelatedSpeciesByTaxonomy } from '@/lib/species'
 import { faqSchemaFor, guideTocItems } from '@/lib/guide-sections'
-import { resolveSpeciesTitle, SPECIES_META_OVERRIDES } from '@/lib/species-meta'
+import FaqAccordion from '@/components/FaqAccordion'
+import { resolveSpeciesTitle, resolveSpeciesDescription, speciesDataFaq, SPECIES_META_OVERRIDES } from '@/lib/species-meta'
 import { hasClownfishHealthGuide, mainSiteGuide } from '@/lib/main-site-guides'
 import SpeciesHero from '@/components/SpeciesHero'
 import QuickFactsCard from '@/components/QuickFactsCard'
@@ -38,8 +39,8 @@ export async function generateMetadata(
   if (!species) return { title: 'Species Not Found' }
 
   const override    = SPECIES_META_OVERRIDES[species.slug]
-  const title       = override?.title ?? resolveSpeciesTitle(species.meta_title, species.common_name, species.scientific_name)
-  const description = override?.description ?? species.meta_description ?? `Full ${species.common_name} species profile: classification, natural habitat, water requirements, behavior, and care overview for ${species.scientific_name}.`
+  const title       = override?.title ?? resolveSpeciesTitle(species.meta_title, species.common_name, species.scientific_name, Boolean(mainSiteGuide(species.slug)))
+  const description = override?.description ?? resolveSpeciesDescription(species.meta_description, species, Boolean(mainSiteGuide(species.slug)))
   const canonical   = `${SITE_URL}/species/${species.slug}`
 
   return {
@@ -132,6 +133,7 @@ export default async function SpeciesEncyclopediaPage(
     { id: 'keep-healthy', label: 'Keeping It Healthy' },
     ...(guide ? guideTocItems(guide) : []),
     facts.length > 0 && { id: 'facts', label: 'Interesting Facts' },
+    !(guide?.faq?.length) && speciesDataFaq(species).length > 0 && { id: 'faq', label: 'FAQ' },
     relatedSlugs.length > 0 && { id: 'related', label: 'Related Species' },
   ].filter((item): item is TocItem => Boolean(item))
 
@@ -150,7 +152,7 @@ export default async function SpeciesEncyclopediaPage(
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: `${species.common_name} (${species.scientific_name}) — Complete Species Profile`,
-    description: species.meta_description ?? '',
+    description: SPECIES_META_OVERRIDES[species.slug]?.description ?? resolveSpeciesDescription(species.meta_description, species, Boolean(mainSiteGuide(species.slug))),
     url: canonical,
     image: `${SITE_URL}/assets/encyclopedia/real/${species.slug}-wikimedia-real.jpg`,
     datePublished: species.created_at,
@@ -160,7 +162,18 @@ export default async function SpeciesEncyclopediaPage(
     mainEntityOfPage: canonical,
   }
 
+  // Profiles without a care-guide FAQ get questions answered from the species row.
+  const dataFaq   = guide?.faq?.length ? [] : speciesDataFaq(species)
   const faqSchema = guide ? faqSchemaFor(guide) : null
+  const dataFaqSchema = dataFaq.length ? {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: dataFaq.map((item) => ({
+      '@type': 'Question',
+      name: item.q,
+      acceptedAnswer: { '@type': 'Answer', text: item.a },
+    })),
+  } : null
 
   return (
     <>
@@ -169,10 +182,10 @@ export default async function SpeciesEncyclopediaPage(
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
-      {faqSchema && (
+      {(faqSchema ?? dataFaqSchema) && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema ?? dataFaqSchema) }}
         />
       )}
       <script
@@ -342,6 +355,14 @@ export default async function SpeciesEncyclopediaPage(
                     <li key={i}><FormattedText text={fact} /></li>
                   ))}
                 </ul>
+              </>
+            )}
+
+            {/* FAQ from the species row — only when the care guide has none */}
+            {dataFaq.length > 0 && (
+              <>
+                <h2 id="faq">{species.common_name} FAQ</h2>
+                <FaqAccordion items={dataFaq} />
               </>
             )}
 

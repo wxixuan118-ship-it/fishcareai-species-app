@@ -1,5 +1,6 @@
 
 import sql from '@/lib/db'
+import { healthSlugIsGone } from '@/lib/consolidated'
 
 export type SpeciesHealthProblem = {
   slug: string
@@ -20,5 +21,9 @@ export async function getSpeciesHealthProblems(fishSlug: string): Promise<Specie
     WHERE s.slug = ${fishSlug} AND fhc.published = true AND hp.published = true
     ORDER BY hp.problem_name
   `
-  return rows.sort((a, b) => (RANK[a.urgency] ?? 3) - (RANK[b.urgency] ?? 3))
+  // Only guides that still live at /fish-health/<slug>: merged pages redirect
+  // and retired ones 404, so linking them from the profile wastes crawl budget.
+  return rows
+    .filter((r) => !healthSlugIsGone(r.slug))
+    .sort((a, b) => (RANK[a.urgency] ?? 3) - (RANK[b.urgency] ?? 3))
 }
