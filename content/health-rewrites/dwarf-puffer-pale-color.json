@@ -1,0 +1,170 @@
+{
+ "slug": "dwarf-puffer-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Dwarf Puffer: Mood, Hunger or Hidden Parasites?",
+ "meta_description": "Dwarf puffers wear their mood on their skin. When a washed-out puffer is resting, settling in, losing fights, hungry or carrying internal parasites.",
+ "intro": "Dwarf puffers (Carinotetraodon travancoricus) are tiny freshwater puffers from south India, normally yellow-green with dark patches. The species profile on this site notes that they change colour with mood, and that makes colour a useful window into how a puffer is feeling.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting colours"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf puffers rest among plants at night and often look duller then, sometimes wedged between leaves. Check again once they are active and hunting. A healthy puffer brightens quickly once it starts moving around and inspecting the tank."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "Most dwarf puffers in shops have been collected from the wild. New fish are often pale and nervous for a while. Dense plants help them settle."
+  },
+  {
+   "type": "h2",
+   "text": "Losing fights"
+  },
+  {
+   "type": "p",
+   "text": "The profile describes dwarf puffers as aggressive to their own kind. A puffer that is chased constantly may stay pale and hide. Plants that break up sight lines and more space reduce fights."
+  },
+  {
+   "type": "h2",
+   "text": "Hunger"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf puffers hunt small live and frozen foods and snails. Many refuse flakes. A puffer that is pale and thin may not be eating enough. Offer frozen foods and small snails, and watch each puffer at feeding time, because a shy one can miss out while the bolder fish eat."
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "Wild-caught puffers often carry internal parasites. A puffer that eats well but stays thin and pale may need treatment. The puffer care guide covers this."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C and pH 6.5–7.5. Puffers are messy eaters, so keep up with water changes."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When pale",
+    "Likely",
+    "Do"
+   ],
+   "rows": [
+    [
+     "At night, resting",
+     "Normal",
+     "Look again later"
+    ],
+    [
+     "Newly bought",
+     "Settling in",
+     "Plants, time"
+    ],
+    [
+     "After chasing",
+     "Losing fights",
+     "Break sight lines"
+    ],
+    [
+     "Pale and thin",
+     "Hunger",
+     "Frozen food, snails"
+    ],
+    [
+     "Thin despite eating",
+     "Parasites",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check it when active.**",
+    "**Give a new puffer time.**",
+    "**Watch for chasing.**",
+    "**Feed frozen foods and snails.**",
+    "**Watch its weight.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Dwarf puffers change colour with mood. A pale puffer that is also thin needs attention."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale dwarf puffer FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my dwarf puffer pale?",
+     "a": "Mood, hunger or parasites."
+    },
+    {
+     "q": "Do dwarf puffers change colour?",
+     "a": "Yes, with mood."
+    },
+    {
+     "q": "Do dwarf puffers eat flakes?",
+     "a": "Many refuse them."
+    },
+    {
+     "q": "Are dwarf puffers aggressive?",
+     "a": "To each other."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Puffer fish care",
+     "url": "/guides/puffer-fish-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Dwarf puffer cloudy eyes",
+     "url": "/fish-health/dwarf-puffer-cloudy-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-puffer"
+    }
+   ]
+  }
+ ]
+}

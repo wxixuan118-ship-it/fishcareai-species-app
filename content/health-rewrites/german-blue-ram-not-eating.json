@@ -1,0 +1,170 @@
+{
+ "slug": "german-blue-ram-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "German Blue Ram Not Eating: New Arrival, Cold or Parasites?",
+ "meta_description": "Rams are fussy, delicate feeders. Why a new or established German blue ram refuses food, and how temperature, food type and internal parasites matter.",
+ "intro": "German blue rams are small, delicate South American cichlids that pick food carefully from the bottom. They are not greedy eaters at the best of times. When one stops eating altogether, act quickly: the species profile on this site warns that ammonia spikes and temperature drops can be fatal.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fresh from the shop"
+  },
+  {
+   "type": "p",
+   "text": "Many rams arrive weak after shipping. A new ram may refuse food for a few days. Offer small amounts of frozen brine shrimp or bloodworm, which most rams find hard to resist, and remove leftovers."
+  },
+  {
+   "type": "h2",
+   "text": "The wrong food"
+  },
+  {
+   "type": "p",
+   "text": "Rams feed near the bottom. Floating flakes may be ignored. Try small sinking pellets, granules and frozen foods, and drop them where the ram can find them."
+  },
+  {
+   "type": "h2",
+   "text": "Too cool"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 26–30 °C, warmer than most community tanks. A ram kept at 24 °C may eat little or nothing. Raise the temperature slowly."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 5.5–7 and nitrate under 10 ppm. Rams are less tolerant of nitrate than many fish. Test ammonia, nitrite and nitrate."
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "A ram that eats a little and keeps losing weight, with a hollow belly or white, stringy droppings, may have internal parasites. Separate it and treat."
+  },
+  {
+   "type": "h2",
+   "text": "Eggs"
+  },
+  {
+   "type": "p",
+   "text": "A ram guarding eggs may eat less for a few days, as it spends its time fanning the eggs and chasing other fish away. This passes once the eggs hatch or are lost. A ram that refuses food for a week with no eggs in sight needs a closer look."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause",
+    "What to try"
+   ],
+   "rows": [
+    [
+     "New arrival",
+     "Weak after shipping",
+     "Frozen foods, patience"
+    ],
+    [
+     "Ignores flakes",
+     "Wrong food",
+     "Sinking pellets"
+    ],
+    [
+     "Tank below 26 °C",
+     "Too cool",
+     "Raise slowly"
+    ],
+    [
+     "Nitrate above 10 ppm",
+     "Water",
+     "Water changes"
+    ],
+    [
+     "Thin, white droppings",
+     "Parasites",
+     "Separate, treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Offer frozen foods.**",
+    "**Use sinking food.**",
+    "**Check the temperature.**",
+    "**Test nitrate.**",
+    "**Watch for weight loss.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A ram that stops eating for more than a few days needs attention. Check temperature and water first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "German blue ram not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my ram not eating?",
+     "a": "Shipping stress, cold or water."
+    },
+    {
+     "q": "What do rams like to eat?",
+     "a": "Frozen and sinking foods."
+    },
+    {
+     "q": "What temperature do rams need?",
+     "a": "26–30 °C."
+    },
+    {
+     "q": "Can parasites stop rams eating?",
+     "a": "Yes."
+    },
+    {
+     "q": "What nitrate do rams need?",
+     "a": "Under 10 ppm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "German blue ram hiding",
+     "url": "/fish-health/german-blue-ram-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/german-blue-ram"
+    }
+   ]
+  }
+ ]
+}

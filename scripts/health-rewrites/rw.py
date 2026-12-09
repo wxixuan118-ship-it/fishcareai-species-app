@@ -160,6 +160,9 @@ SPECIES_NAMES = {
     'badis': ['badis badis', 'chameleon fishes', 'chameleon fish', 'chameleons', 'badids', 'badis'],
     'orchid-dottyback': ['orchid dottybacks', 'orchid dottyback', 'orchid dottys', 'orchid dotty', 'dottybacks', 'dottyback', 'dottys', 'dotty'],
     'watchman-goby': ['yellow watchman gobies', 'yellow watchman goby', 'watchman gobies', 'watchman goby', 'watchmen', 'watchman', 'gobies', 'goby'],
+    'midas-cichlid': ['midas cichlids', 'midas cichlid', 'midases', 'midas', 'cichlids', 'cichlid'],
+    'pristella-tetra': ['pristella tetras', 'pristella tetra', 'x-ray tetras', 'x-ray tetra', 'pristellas', 'pristella', 'tetras', 'tetra'],
+    'yellow-tang': ['yellow tangs', 'yellow tang', 'tangs', 'tang'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

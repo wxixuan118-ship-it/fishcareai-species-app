@@ -1,0 +1,170 @@
+{
+ "slug": "chinese-algae-eater-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Chinese Algae Eater Hiding: A Cave Claimer Grows Up",
+ "meta_description": "Young Chinese algae eaters graze in the open, but adults claim a cave and come out mostly at night. When hiding is normal and when it means trouble.",
+ "intro": "Chinese algae eaters (Gyrinocheilus aymonieri) are sold as small, busy algae grazers. As they grow, they change. The species profile on this site describes adults as aggressive, and many owners notice the change first as a fish that disappears into a cave by day.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "From grazer to cave owner"
+  },
+  {
+   "type": "p",
+   "text": "Young Chinese algae eaters spend the day stuck to the glass and decor. Adults claim a cave or gap and defend it, coming out to feed mostly in the evening and at night. An adult hiding by day is usually just holding its territory."
+  },
+  {
+   "type": "h2",
+   "text": "Night activity"
+  },
+  {
+   "type": "p",
+   "text": "Check the tank after the lights go out. A Chinese algae eater that is out and about then is healthy. This is also when it may latch onto flat-bodied fish such as discus or angelfish to rasp their slime coat."
+  },
+  {
+   "type": "h2",
+   "text": "Two in one tank"
+  },
+  {
+   "type": "p",
+   "text": "Two Chinese algae eaters may fight over caves. The loser may hide all the time. One per tank is usually best."
+  },
+  {
+   "type": "h2",
+   "text": "Not enough food"
+  },
+  {
+   "type": "p",
+   "text": "Adults eat less algae and need wafers, pellets and vegetables. A hungry fish may hide and grow thin. The algae eater guide covers feeding."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 25–28 °C. In a cool tank, it may become sluggish and stay hidden."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–8 and a 150 litre minimum. A Chinese algae eater that hides and breathes fast may be reacting to the water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Meaning",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Adult in a cave by day, out at night",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Two fish, one always hidden",
+     "Lost a cave fight",
+     "Keep one"
+    ],
+    [
+     "Hiding and thin",
+     "Hungry",
+     "Wafers, vegetables"
+    ],
+    [
+     "Sluggish in a cool tank",
+     "Too cold",
+     "Check the heater"
+    ],
+    [
+     "Hiding with fast breathing",
+     "Water",
+     "Test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check it at night.**",
+    "**Count the algae eaters.**",
+    "**Feed wafers and vegetables.**",
+    "**Check the temperature.**",
+    "**Watch flat-bodied tank mates.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Adult Chinese algae eaters hide by day and come out at night. A gold morph behaves the same way."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Chinese algae eater hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Chinese algae eater hiding?",
+     "a": "Adults claim caves and feed at night."
+    },
+    {
+     "q": "Do they change as they grow?",
+     "a": "Yes, adults become territorial."
+    },
+    {
+     "q": "Can I keep two together?",
+     "a": "Usually not."
+    },
+    {
+     "q": "Do adults still eat algae?",
+     "a": "Less; feed wafers too."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "25–28 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Algae eater fish",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Aggressive Chinese algae eater",
+     "url": "/fish-health/chinese-algae-eater-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chinese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

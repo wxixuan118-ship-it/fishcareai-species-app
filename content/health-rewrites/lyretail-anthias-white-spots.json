@@ -1,0 +1,170 @@
+{
+ "slug": "lyretail-anthias-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Lyretail Anthias: Marine Ich in a Reef Tank",
+ "meta_description": "Anthias catch marine ich easily, and reef tanks rule out copper. How to confirm it, move and keep feeding the fish, and leave the display empty.",
+ "intro": "Lyretail anthias (Pseudanthias squamipinnis) are orange and pink reef fish that live in groups, usually one bright male with several females. They are often added to established reef tanks, and new anthias are a common route for marine ich, a parasite that shows as small white grains on the body and fins.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Confirming it is ich"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich grains are raised and white, roughly the size of salt grains, and appear on the fins and body over a day or two. Fish may scratch against rock and breathe faster. A fine, dusty coating with fast breathing points to marine velvet instead, which moves faster and needs urgent action."
+  },
+  {
+   "type": "h2",
+   "text": "Why the reef matters"
+  },
+  {
+   "type": "p",
+   "text": "Most reliable marine ich treatments, such as copper, cannot be used in a tank with corals, shrimp, snails and other invertebrates. The fish have to be treated somewhere else. The saltwater ich treatment guide compares the options."
+  },
+  {
+   "type": "h2",
+   "text": "Moving a group"
+  },
+  {
+   "type": "p",
+   "text": "Anthias live in groups, and all the fish in the display have been exposed, not only the ones with spots. Catch them all, usually at night with a light dimmed, and move them to a hospital tank with matching salinity and temperature."
+  },
+  {
+   "type": "h2",
+   "text": "Keep feeding"
+  },
+  {
+   "type": "p",
+   "text": "Anthias feed on plankton in the wild and need small meals several times a day. A hungry anthias loses condition fast, and weak fish fight parasites poorly. Keep feeding small frozen foods often during treatment."
+  },
+  {
+   "type": "h2",
+   "text": "The empty display"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich needs fish to survive. Leaving the display without fish for a long period, many keepers allow ten weeks or more, lets the parasite die out. Invertebrates and corals can stay."
+  },
+  {
+   "type": "h2",
+   "text": "Water and quarantine"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–27 °C, pH 8–8.3, nitrate under 20 ppm and a 125 litre minimum. Quarantining new fish is the best protection. The saltwater quarantine guide explains how."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Stage",
+    "Detail",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Confirm",
+     "Raised grains, scratching",
+     "Rule out velvet"
+    ],
+    [
+     "Move",
+     "Every fish in the display",
+     "All are exposed"
+    ],
+    [
+     "Treat",
+     "In a hospital tank",
+     "Copper harms invertebrates"
+    ],
+    [
+     "Feed",
+     "Small meals, several a day",
+     "Anthias weaken fast"
+    ],
+    [
+     "Wait",
+     "Display without fish for weeks",
+     "Parasite dies out"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check grains against a dusty coating.**",
+    "**Move all the fish.**",
+    "**Treat in the hospital tank.**",
+    "**Feed small meals often.**",
+    "**Leave the display fishless.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Do not dose copper in a reef tank. Treat the fish in a separate tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lyretail anthias white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can anthias get marine ich?",
+     "a": "Yes, often after new arrivals."
+    },
+    {
+     "q": "Can I treat ich in a reef tank?",
+     "a": "Not with copper."
+    },
+    {
+     "q": "Do all the fish need moving?",
+     "a": "Yes."
+    },
+    {
+     "q": "How often should I feed anthias?",
+     "a": "Several small meals a day."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Pale lyretail anthias",
+     "url": "/fish-health/lyretail-anthias-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/lyretail-anthias"
+    }
+   ]
+  }
+ ]
+}

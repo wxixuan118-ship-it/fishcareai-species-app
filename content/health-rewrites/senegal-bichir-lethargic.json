@@ -1,0 +1,170 @@
+{
+ "slug": "senegal-bichir-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Senegal Bichir: Day Rest, Cold Water or Illness?",
+ "meta_description": "Bichirs lie still all day and wake up at night, so stillness alone means little. When a lethargic Senegal bichir points to cold, water quality or illness.",
+ "intro": "Senegal bichirs (Polypterus senegalus) are long, grey, eel-like fish that breathe air and spend most of the day lying on the bottom. New owners often worry that their bichir hardly moves. Usually that is just how bichirs are. The useful question is whether it wakes up at night and still eats.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A night hunter"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are most active after dark. They prowl the bottom, nose through the substrate and rise to gulp air. Check an hour after the lights go out. A bichir that is moving then is healthy, however still it was during the day."
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C. A bichir in a cool tank, or in a tank whose heater has failed, becomes sluggish and stops feeding. Check the thermometer, especially in winter."
+  },
+  {
+   "type": "h2",
+   "text": "Digesting"
+  },
+  {
+   "type": "p",
+   "text": "After a big meal, a bichir may lie still for a day or more. Adults do not need to eat every day. Lethargy after feeding, with normal behaviour afterwards, is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm. Bichirs eat meaty food and produce a lot of waste. A bichir that stays still at night as well, especially with red skin or cloudy eyes, may be reacting to the water. Test it."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "Real lethargy comes with other signs: no interest in food, pale or patchy skin, a swollen belly or frequent trips to the surface. Separate a bichir that shows these signs."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 200 litre minimum. Bichirs need a long base to roam at night."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it is still",
+    "What it means",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Daytime only",
+     "Normal",
+     "Check at night"
+    ],
+    [
+     "All the time, cool tank",
+     "Too cold",
+     "Check the heater"
+    ],
+    [
+     "After a big meal",
+     "Digesting",
+     "Wait"
+    ],
+    [
+     "Day and night, red skin",
+     "Water",
+     "Test"
+    ],
+    [
+     "Not eating, swollen",
+     "Illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it after dark.**",
+    "**Check the temperature.**",
+    "**Note when it last ate.**",
+    "**Test the water.**",
+    "**Look for other signs.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Senegal bichirs rest all day. Check them at night before deciding something is wrong."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic Senegal bichir FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bichir not moving?",
+     "a": "Usually daytime rest."
+    },
+    {
+     "q": "When are bichirs active?",
+     "a": "At night."
+    },
+    {
+     "q": "Can cold water make bichirs sluggish?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do bichirs breathe air?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Senegal bichir hiding",
+     "url": "/fish-health/senegal-bichir-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/senegal-bichir"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "banggai-cardinalfish-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Banggai Cardinalfish: When Adults Pair Off",
+ "meta_description": "Young Banggais group peacefully, but adults pair up and chase others away. Why it happens, why it gets worse in small tanks, and how to keep them safely.",
+ "intro": "Banggai cardinalfish (Pterapogon kauderni) are striking black-and-silver fish with long fins and white spots, found in the wild only around the Banggai Islands of Indonesia. They are endangered there, so captive-bred fish are the better choice. Owners often buy a group of young Banggais, then find that the group falls apart as they grow.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Juveniles get along"
+  },
+  {
+   "type": "p",
+   "text": "Young Banggais hover together and rarely squabble. As they mature, they sort themselves into pairs and individuals, and the mood of the group changes."
+  },
+  {
+   "type": "h2",
+   "text": "Adults pair off"
+  },
+  {
+   "type": "p",
+   "text": "An adult pair claims an area and chases other Banggais away from it. Males in particular can be aggressive to each other. In a large tank, the losers keep their distance. In a small tank, they cannot escape, and fish may be injured or killed."
+  },
+  {
+   "type": "h2",
+   "text": "Small tanks"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives a 120 litre minimum. That is enough for a pair, but a larger group needs much more space and plenty of hiding places among rock or coral branches."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding"
+  },
+  {
+   "type": "p",
+   "text": "The male broods the eggs in his mouth for three to four weeks. Pairs may become more defensive at this time."
+  },
+  {
+   "type": "h2",
+   "text": "Other species"
+  },
+  {
+   "type": "p",
+   "text": "Banggais are calm with most other reef fish. Aggression is mostly between Banggais. Slow, gentle tank mates suit them."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 8.1–8.4, KH 8–12 and nitrate under 5 ppm. The saltwater quarantine guide covers adding new fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Why",
+    "Approach"
+   ],
+   "rows": [
+    [
+     "A juvenile group",
+     "Peaceful",
+     "Watch as they grow"
+    ],
+    [
+     "Adults chasing one fish",
+     "Pair forming",
+     "More space or rehome"
+    ],
+    [
+     "Two males fighting",
+     "Rivals",
+     "Separate"
+    ],
+    [
+     "Injuries in a small tank",
+     "Nowhere to escape",
+     "Keep a pair only"
+    ],
+    [
+     "Male with a full mouth",
+     "Brooding",
+     "Leave him be"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for pairing.**",
+    "**Check the tank size.**",
+    "**Add rock or coral cover.**",
+    "**Separate injured fish.**",
+    "**Buy captive-bred.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Adult Banggais can kill each other in small tanks. A single pair is safer than a group."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive Banggai cardinalfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are Banggai cardinals aggressive?",
+     "a": "To each other as adults."
+    },
+    {
+     "q": "Can I keep a group?",
+     "a": "Only in a large tank."
+    },
+    {
+     "q": "Do Banggais pair up?",
+     "a": "Yes."
+    },
+    {
+     "q": "Who broods the eggs?",
+     "a": "The male, in his mouth."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Banggai cardinalfish not eating",
+     "url": "/fish-health/banggai-cardinalfish-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/banggai-cardinalfish"
+    }
+   ]
+  }
+ ]
+}

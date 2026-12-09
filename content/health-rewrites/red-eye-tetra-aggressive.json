@@ -1,0 +1,170 @@
+{
+ "slug": "red-eye-tetra-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Red Eye Tetras: Fin Nipping and How to Stop It",
+ "meta_description": "Red eye tetras are lively shoalers with a habit of nipping fins, especially in small groups. Who gets nipped, why, and the changes that calm them down.",
+ "intro": "Red eye tetras (Moenkhausia sanctaefilomenae) are active silver tetras with a red ring above the eye and a dark band near the tail. They are usually sold as community fish, and in the right setup they are. But they have a reputation as fin nippers, and owners who see them chasing other fish are often surprised.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Nipping is the usual complaint"
+  },
+  {
+   "type": "p",
+   "text": "Most red eye tetra aggression is quick nips at other fishes' fins. The target fish ends up with ragged edges and small bites out of the fins. Watch the tank for a few minutes; the culprits are usually easy to spot."
+  },
+  {
+   "type": "h2",
+   "text": "A small group turns on others"
+  },
+  {
+   "type": "p",
+   "text": "Red eyes are shoaling fish. In a group of three or four, the extra energy that would go into chasing each other goes into chasing other fish. A larger group usually keeps most of the nipping inside the group."
+  },
+  {
+   "type": "h2",
+   "text": "Long fins draw attention"
+  },
+  {
+   "type": "p",
+   "text": "Slow fish with long, trailing fins, such as bettas, fancy guppies and angelfish, are the usual victims. Red eyes do better with fish of similar speed and shorter fins."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding time"
+  },
+  {
+   "type": "p",
+   "text": "Red eyes feed greedily and may nip in the rush for food. Spread the food across the surface so every fish gets a share."
+  },
+  {
+   "type": "h2",
+   "text": "Room to swim"
+  },
+  {
+   "type": "p",
+   "text": "These are active midwater swimmers. A cramped tank with little open water leaves them restless. Plants around the edges with open space in the middle suits them."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm. Stressed fish nip more, so check the water if nipping starts suddenly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Cause",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Ragged fins on tank mates",
+     "Nipping",
+     "Bigger red eye group"
+    ],
+    [
+     "Betta or guppy targeted",
+     "Long, slow fins",
+     "Rehome one or the other"
+    ],
+    [
+     "Nips at feeding time",
+     "Competition",
+     "Spread the food"
+    ],
+    [
+     "Restless chasing",
+     "Cramped tank",
+     "More open water"
+    ],
+    [
+     "Sudden change",
+     "Stress",
+     "Test the water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the red eyes.**",
+    "**Check who is being nipped.**",
+    "**Spread the food.**",
+    "**Give them open water.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Red eye tetras in a good-sized group nip far less. Small groups cause most of the trouble."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive red eye tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are red eye tetras aggressive?",
+     "a": "They can be fin nippers."
+    },
+    {
+     "q": "Why do red eyes nip fins?",
+     "a": "Small groups and long-finned tank mates."
+    },
+    {
+     "q": "Can red eyes live with bettas?",
+     "a": "Not ideal."
+    },
+    {
+     "q": "Do bigger groups help?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Red eye tetra black spots",
+     "url": "/fish-health/red-eye-tetra-black-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/red-eye-tetra"
+    }
+   ]
+  }
+ ]
+}

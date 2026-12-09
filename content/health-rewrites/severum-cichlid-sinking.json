@@ -1,0 +1,170 @@
+{
+ "slug": "severum-cichlid-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Severum Sinking to the Bottom: Sleep, Cold or Swim Bladder?",
+ "meta_description": "A severum resting on the bottom may be asleep, chilled or struggling with its swim bladder. How to tell a tired fish from one that cannot stay up.",
+ "intro": "Severums (Heros efasciatus) are deep-bodied cichlids that normally hover calmly in mid-water. When one drops to the bottom and stays there, owners naturally worry. The key is whether it can still swim up when it wants to.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Asleep on the bottom"
+  },
+  {
+   "type": "p",
+   "text": "Many severums rest close to the substrate at night or in the early morning, sometimes tilted slightly against a rock. When the lights come on or food appears, a sleeping severum swims up normally."
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C. A severum in a tank whose heater has failed, or in a cool room in winter, becomes sluggish and drifts down. Check the thermometer first."
+  },
+  {
+   "type": "h2",
+   "text": "A swim bladder problem"
+  },
+  {
+   "type": "p",
+   "text": "A severum that tries to swim up but sinks back, or rests nose-down or tail-down, may have a swim bladder problem. This often follows heavy feeding on dry food. Fast it for a day or two, then offer softer food such as shelled peas or soaked pellets."
+  },
+  {
+   "type": "h2",
+   "text": "Weak from the water"
+  },
+  {
+   "type": "p",
+   "text": "A severum that sinks and also breathes fast, clamps its fins or loses colour may be reacting to the water. The profile gives pH 6–7.5. Large cichlids produce a lot of waste, so test ammonia, nitrite and nitrate."
+  },
+  {
+   "type": "h2",
+   "text": "Beaten in a fight"
+  },
+  {
+   "type": "p",
+   "text": "A severum that has lost a fight with a tank mate may sit on the bottom, battered and pale. The profile notes that severums are territorial when breeding. Look for torn fins and missing scales."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "Severums can live for many years. An old fish may spend more time resting on the bottom while still eating."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Rests at night, swims up for food",
+     "Sleep",
+     "Nothing"
+    ],
+    [
+     "Sluggish, cool tank",
+     "Cold",
+     "Check the heater"
+    ],
+    [
+     "Tries to rise but sinks back",
+     "Swim bladder",
+     "Fast, then soft food"
+    ],
+    [
+     "Sinking with fast breathing",
+     "Water",
+     "Test"
+    ],
+    [
+     "Torn fins, pale",
+     "Lost a fight",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Offer food.**",
+    "**Check the thermometer.**",
+    "**Watch it try to swim up.**",
+    "**Test the water.**",
+    "**Look for injuries.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A severum that swims up normally for food is just resting."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my severum on the bottom?",
+     "a": "Often resting, cold or a swim bladder issue."
+    },
+    {
+     "q": "Do severums sleep on the bottom?",
+     "a": "Often, at night."
+    },
+    {
+     "q": "Can overfeeding cause sinking?",
+     "a": "Yes, through the swim bladder."
+    },
+    {
+     "q": "What temperature do severums need?",
+     "a": "24–28 °C."
+    },
+    {
+     "q": "Can a fight make a severum sink?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Severum swimming sideways",
+     "url": "/fish-health/severum-cichlid-swimming-sideways"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

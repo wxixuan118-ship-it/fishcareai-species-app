@@ -1,0 +1,166 @@
+{
+ "slug": "midas-cichlid-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Midas Cichlid With a Bulging Eye: Fights, Rocks or Water?",
+ "meta_description": "Midas cichlids are big, dominant fish that fight, dig and rearrange rocks. How to tell an eye injury from a water problem, and how to prevent the next one.",
+ "intro": "Midas cichlids (Amphilophus citrinellus) are large, heavy-bodied cichlids from Central America. They are often bred in gold, orange or white forms, and many develop a hump on the forehead. The species profile on this site describes them as dominant and territorial, with males especially aggressive when breeding. That temperament explains most bulging eyes.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye after a fight"
+  },
+  {
+   "type": "p",
+   "text": "Midas cichlids fight with their mouths, locking jaws and pushing, and they ram rivals. An eye can be knocked in the process. A single swollen eye, especially with scrapes or torn fins nearby, points to a fight. Watch the tank and separate the attacker if needed."
+  },
+  {
+   "type": "h2",
+   "text": "Rocks that move"
+  },
+  {
+   "type": "p",
+   "text": "Large cichlids dig and push decor around. Rocks stacked loosely can fall, trapping or striking the fish. Set rocks on the tank floor, not on the sand, and keep stacks low and stable."
+  },
+  {
+   "type": "h2",
+   "text": "A tank that is too small"
+  },
+  {
+   "type": "p",
+   "text": "Adults grow far larger than many shop-sized juveniles suggest, often 25–35 cm. In a cramped tank, they turn sharply and hit the glass and decor more often. Plan for a big tank from the start."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes swell, look at the water. Midas cichlids eat large meals and produce a lot of waste. The profile gives 24–28 °C, pH 7–8, GH 5–15 and nitrate under 20 ppm. Large, regular water changes keep nitrate down."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "A bulging eye that turns cloudy, or a fish that stops eating and hides, may have an infection. The pop-eye treatment guide covers hospital-tank care."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Injured eyes usually settle over a week or two in clean water. The swelling goes down slowly. Damage to the eye itself may leave it cloudy or blind, and the fish usually copes well."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "Prevention"
+   ],
+   "rows": [
+    [
+     "One eye, scrapes nearby",
+     "Fight",
+     "Separate rivals"
+    ],
+    [
+     "One eye, after digging",
+     "Fallen rock",
+     "Stable rockwork"
+    ],
+    [
+     "Repeated knocks",
+     "Cramped tank",
+     "Larger tank"
+    ],
+    [
+     "Both eyes",
+     "Water",
+     "Bigger water changes"
+    ],
+    [
+     "Eye turns cloudy",
+     "Infection",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for fight damage.**",
+    "**Check the rockwork.**",
+    "**Measure the fish against the tank.**",
+    "**Test nitrate.**",
+    "**Watch for cloudiness.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Most one-sided bulging eyes in Midas cichlids come from fights or decor. Both eyes swollen points to the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Midas cichlid bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my Midas have a bulging eye?",
+     "a": "Often a fight or a knock."
+    },
+    {
+     "q": "Do Midas cichlids fight?",
+     "a": "Yes, they are dominant and territorial."
+    },
+    {
+     "q": "Can rocks injure them?",
+     "a": "Yes, if stacks are unstable."
+    },
+    {
+     "q": "How big do Midas cichlids get?",
+     "a": "Often 25–35 cm."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 7–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/midas-cichlid"
+    }
+   ]
+  }
+ ]
+}

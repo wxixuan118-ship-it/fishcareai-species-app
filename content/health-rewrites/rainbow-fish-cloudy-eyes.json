@@ -1,0 +1,170 @@
+{
+ "slug": "rainbow-fish-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbowfish Cloudy Eyes: Glass Strikes, Soft Water, Nitrate",
+ "meta_description": "Fast rainbowfish hit the glass when startled, dislike soft water and are sensitive to nitrate. How each causes cloudy eyes and what clears them.",
+ "intro": "Rainbowfish such as Melanotaenia lacustris are fast, active schooling fish with large, reflective eyes. Their eyes can catch the light in a way that looks milky from some angles. Real cloudiness stays the same from every angle and usually has a clear cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A trick of the light"
+  },
+  {
+   "type": "p",
+   "text": "Look at the fish from several angles. A silvery reflection moves as the fish turns. A cloudy eye stays dull and milky."
+  },
+  {
+   "type": "h2",
+   "text": "Glass strikes"
+  },
+  {
+   "type": "p",
+   "text": "Rainbowfish are fast swimmers. When startled by a sudden light or movement, the school can dash into the glass. A single cloudy eye after a panic points to an injury. Turn on the room lights before the tank lights."
+  },
+  {
+   "type": "h2",
+   "text": "Soft water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives pH 7–8. Rainbowfish kept in soft, acidic water may be more stressed and prone to eye and skin problems."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrate"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives nitrate under 30 ppm. Active rainbowfish eat a lot and produce a lot of waste. Cloudy eyes in several fish point to the water, especially if water changes have slipped for a few weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "A cloudy eye that spreads or a fish that stops eating may have an infection. The cloudy eye treatment guide covers the options."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 150 litre minimum and 22–27 °C. A long tank gives rainbows room to swim without hitting the glass, and plants along the back and sides leave a clear swimming lane through the middle."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Changes with the angle",
+     "Reflection",
+     "Nothing"
+    ],
+    [
+     "One eye, after a panic",
+     "Glass strike",
+     "Calmer lighting"
+    ],
+    [
+     "Several fish, soft water",
+     "Stress",
+     "Raise pH slowly"
+    ],
+    [
+     "Several fish, high nitrate",
+     "Water",
+     "Water changes"
+    ],
+    [
+     "Spreading, not eating",
+     "Infection",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check from several angles.**",
+    "**Count the cloudy eyes.**",
+    "**Test pH and nitrate.**",
+    "**Calm the lighting.**",
+    "**Watch for spreading.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Rainbowfish eyes are reflective. Real cloudiness looks the same from every angle."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbowfish cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my rainbowfish have a cloudy eye?",
+     "a": "Often an injury or water."
+    },
+    {
+     "q": "Do rainbowfish hit the glass?",
+     "a": "Yes, when startled."
+    },
+    {
+     "q": "What pH do rainbowfish need?",
+     "a": "pH 7–8."
+    },
+    {
+     "q": "Does nitrate affect eyes?",
+     "a": "High nitrate stresses fish."
+    },
+    {
+     "q": "What tank do rainbowfish need?",
+     "a": "At least 150 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Rainbowfish care",
+     "url": "/guides/rainbow-fish-care/"
+    },
+    {
+     "label": "Rainbowfish bulging eyes",
+     "url": "/fish-health/rainbow-fish-bulging-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-fish"
+    }
+   ]
+  }
+ ]
+}

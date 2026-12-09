@@ -1,0 +1,170 @@
+{
+ "slug": "head-and-tail-light-tetra-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Head and Tail Light Tetras: Mark or Disease?",
+ "meta_description": "Head and tail lights carry a dark spot at the tail base by design. How to tell that mark from the pepper dots of black spot disease or healing burns.",
+ "intro": "Head and tail light tetras (Hemigrammus ocellifer) take their name from two glowing patches: one above the eye and one at the base of the tail. The tail patch sits beside a dark spot, and many fish also have a faint dark mark behind the gill cover. These are part of the fish. Other black spots are worth a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Marks every healthy fish has"
+  },
+  {
+   "type": "p",
+   "text": "Look at several fish in the group. A dark spot at the base of the tail, edged with gold or orange, and a faint dark mark just behind the gill cover appear on all of them. If the spots match across the group and sit in the same places, they are normal markings."
+  },
+  {
+   "type": "h2",
+   "text": "Tiny raised dots"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised black dots scattered over the body and fins, like grains of pepper, point to black spot disease. Each dot is a cyst around a tiny parasite larva that the fish's body has walled off in dark pigment. The parasite needs snails and fish-eating birds to finish its life cycle, so it cannot spread in a normal aquarium. Most cases arrive with the fish. The black spot disease guide explains more."
+  },
+  {
+   "type": "h2",
+   "text": "Dark patches that were once red"
+  },
+  {
+   "type": "p",
+   "text": "Flat, dark patches on the body or fins can be ammonia burns healing. If the fish went through a water problem a week or two ago, the damaged skin may darken as it heals. Test the water to be sure the problem has gone."
+  },
+  {
+   "type": "h2",
+   "text": "Darkened fin edges"
+  },
+  {
+   "type": "p",
+   "text": "Black or dark grey edges on the fins can follow fin rot or nipping as the fin heals. Clean water lets the fin regrow. If the edges are white and spreading instead, see the fin rot guide."
+  },
+  {
+   "type": "h2",
+   "text": "Planted, settled tanks"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site describes head and tail lights as hardy, and they do best in a planted tank with open swimming space. Stable water reduces the burns and fin damage that cause most dark patches."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6–7 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot",
+    "What it is",
+    "Response"
+   ],
+   "rows": [
+    [
+     "At the tail base, on every fish",
+     "Normal marking",
+     "Nothing"
+    ],
+    [
+     "Behind the gill, faint",
+     "Normal marking",
+     "Nothing"
+    ],
+    [
+     "Pepper-like raised dots",
+     "Black spot disease",
+     "Usually harmless"
+    ],
+    [
+     "Flat dark patches",
+     "Healing burns",
+     "Test the water"
+    ],
+    [
+     "Dark fin edges",
+     "Healing fins",
+     "Keep water clean"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare several fish.**",
+    "**Check whether the dots are raised.**",
+    "**Think about recent water problems.**",
+    "**Look at the fin edges.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Head and tail light tetras have a dark spot at the base of the tail. That one is meant to be there."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Head and tail light tetra black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my head and tail light have a black spot?",
+     "a": "The spot at the tail base is normal."
+    },
+    {
+     "q": "What is black spot disease?",
+     "a": "Parasite cysts walled off in dark pigment."
+    },
+    {
+     "q": "Does black spot disease spread?",
+     "a": "Not in a normal aquarium."
+    },
+    {
+     "q": "Can ammonia burns turn black?",
+     "a": "Yes, as they heal."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Head and tail light tetra losing colour",
+     "url": "/fish-health/head-and-tail-light-tetra-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/head-and-tail-light-tetra"
+    }
+   ]
+  }
+ ]
+}

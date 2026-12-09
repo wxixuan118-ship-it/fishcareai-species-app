@@ -1,0 +1,170 @@
+{
+ "slug": "serpae-tetra-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Serpae Tetras: Shoulder Mark, Cysts or Burns?",
+ "meta_description": "Serpaes carry a black comma behind the gills and a black dorsal fin. When other black spots point to cysts, healing burns or old nipping wounds.",
+ "intro": "Serpae tetras (Hyphessobrycon eques) are deep red tetras that come with black already built in: a comma-shaped mark just behind the gill cover and a dark dorsal fin, often tipped with white. Owners sometimes only notice the comma when a fish colours up and it suddenly looks bolder. Anything beyond those two marks deserves three quick questions.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A fish that redraws its own markings"
+  },
+  {
+   "type": "p",
+   "text": "Serpaes change intensity with mood. A newly bought, frightened or sleepy serpae is washed out, with a faint comma. A settled, well-fed fish turns deep red and the comma stands out strongly. The dorsal fin darkens and lightens in the same way. None of this is a disease."
+  },
+  {
+   "type": "h2",
+   "text": "Question one: raised or flat?"
+  },
+  {
+   "type": "p",
+   "text": "Look closely from the side with a torch. Dots that stand up from the skin, like grains of ground pepper, are a different problem from smudges that lie flat."
+  },
+  {
+   "type": "h2",
+   "text": "Raised and gritty"
+  },
+  {
+   "type": "p",
+   "text": "Raised dots are usually cysts around the larvae of a parasitic fluke, which the fish has surrounded with dark pigment. The fluke needs snails and birds to finish its life cycle, so it does not pass from fish to fish indoors. Fish raised in outdoor farm ponds often arrive with a few. The black spot disease guide explains when treatment is worth it."
+  },
+  {
+   "type": "h2",
+   "text": "Flat and smudgy"
+  },
+  {
+   "type": "p",
+   "text": "Flat dark smudges are usually skin that was damaged and is now healing: by ammonia or nitrite after a water problem, or by rough netting. Ask what happened a week or two ago, and test the water to make sure it has settled."
+  },
+  {
+   "type": "h2",
+   "text": "Question two: one fish or many?"
+  },
+  {
+   "type": "p",
+   "text": "A mark on a single fish points to something that happened to that fish, such as a fight or a knock. Marks on most of the group point to the tank. Serpaes are well known for nipping, and in a group of only a few fish they nip each other as well as tank mates. Bitten fin edges can look dark while they grow back."
+  },
+  {
+   "type": "h2",
+   "text": "Question three: what changed?"
+  },
+  {
+   "type": "p",
+   "text": "New fish, a missed water change or a filter clean often come shortly before new marks. The species profile on this site gives 22–28 °C, pH 6–7, GH 5–15 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Question",
+    "Answer",
+    "Points to"
+   ],
+   "rows": [
+    [
+     "Is it the comma or dorsal fin?",
+     "Yes",
+     "Normal colour, varies with mood"
+    ],
+    [
+     "Raised or flat?",
+     "Raised, pepper-like",
+     "Fluke cysts"
+    ],
+    [
+     "Raised or flat?",
+     "Flat smudge",
+     "Healing skin damage"
+    ],
+    [
+     "One fish or many?",
+     "One, ragged fins",
+     "Nipping"
+    ],
+    [
+     "What changed?",
+     "Water problem",
+     "Test and correct"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Rule out the comma and dorsal fin.**",
+    "**Shine a torch from the side.**",
+    "**Count how many fish are marked.**",
+    "**Think back two weeks.**",
+    "**Grow the group** to spread the nipping."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "The serpae's black comma and dark dorsal fin are normal and change with mood."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Serpae tetra black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my serpae have a black spot behind its gills?",
+     "a": "It is a normal marking."
+    },
+    {
+     "q": "Why does the spot look bolder some days?",
+     "a": "Colour changes with mood."
+    },
+    {
+     "q": "What are raised black dots?",
+     "a": "Usually fluke cysts."
+    },
+    {
+     "q": "Do serpaes nip each other?",
+     "a": "Yes, more in small groups."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Pale serpae tetra",
+     "url": "/fish-health/serpae-tetra-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/serpae-tetra"
+    }
+   ]
+  }
+ ]
+}

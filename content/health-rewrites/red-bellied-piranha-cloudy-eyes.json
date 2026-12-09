@@ -1,0 +1,170 @@
+{
+ "slug": "red-bellied-piranha-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Red-Bellied Piranha With Cloudy Eyes: Panic, Bites or Water?",
+ "meta_description": "Piranhas panic easily and hit the glass, nip each other at feeding time and leave a lot of waste. How each causes cloudy eyes and what helps.",
+ "intro": "Red-bellied piranhas (Pygocentrus nattereri) are group-living South American fish with a reputation far fiercer than their behaviour in most aquariums. In a tank, they are often nervous. Cloudy eyes in a piranha usually trace back to that nervousness, to group squabbles or to the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Panic and the glass"
+  },
+  {
+   "type": "p",
+   "text": "Piranhas startle easily. A light switched on in a dark room, a sudden movement or a knock on the glass can send the group racing, and fish hit the glass and decor. A single cloudy eye after a panic points to an injury. Turn on room lights before tank lights, and keep the tank in a quiet spot."
+  },
+  {
+   "type": "h2",
+   "text": "Bites from group mates"
+  },
+  {
+   "type": "p",
+   "text": "Piranhas live in groups and sometimes nip each other, especially at feeding time. A bite near the eye can leave it cloudy. Feed enough, spread the food and watch for one fish being targeted."
+  },
+  {
+   "type": "h2",
+   "text": "Waste from meaty food"
+  },
+  {
+   "type": "p",
+   "text": "Piranhas eat fish, prawns and other meaty food, and leftovers rot quickly. Cloudy eyes in several fish point to the water. The species profile on this site gives 23–27 °C, pH 6–7, GH 5–15 and nitrate under 20 ppm. Remove leftovers and test."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "A cloudy eye that spreads, or a fish that also stops eating, may have a bacterial infection. The cloudy eye treatment guide covers the options."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Injury-related cloudiness usually clears over a week or two in clean water."
+  },
+  {
+   "type": "h2",
+   "text": "Handling"
+  },
+  {
+   "type": "p",
+   "text": "Piranhas have sharp teeth. Use long tools and a container rather than your hands when moving or treating them."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Probable cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "One eye, after a panic",
+     "Hit the glass",
+     "Calmer lighting"
+    ],
+    [
+     "One eye, bite marks",
+     "Group mate",
+     "Feed more, spread food"
+    ],
+    [
+     "Several fish",
+     "Water",
+     "Remove leftovers, test"
+    ],
+    [
+     "Spreading, not eating",
+     "Infection",
+     "Treat"
+    ],
+    [
+     "Clearing slowly",
+     "Healing",
+     "Keep water clean"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the cloudy eyes.**",
+    "**Look for bite marks.**",
+    "**Remove leftovers.**",
+    "**Test the water.**",
+    "**Turn room lights on first.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Nervous piranhas often hit the glass when startled. Calm lighting reduces eye injuries."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red-bellied piranha cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my piranha have a cloudy eye?",
+     "a": "Often an injury after a panic."
+    },
+    {
+     "q": "Do piranhas bite each other?",
+     "a": "Sometimes, at feeding time."
+    },
+    {
+     "q": "Can leftovers cause cloudy eyes?",
+     "a": "Yes, through the water."
+    },
+    {
+     "q": "Are piranhas nervous?",
+     "a": "Yes, in most tanks."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Red-bellied piranha not eating",
+     "url": "/fish-health/red-bellied-piranha-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/red-bellied-piranha"
+    }
+   ]
+  }
+ ]
+}

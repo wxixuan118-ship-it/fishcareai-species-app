@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on White Cloud Minnows: Summer Tubs and Burns",
+ "meta_description": "White clouds kept outdoors for the summer often come back with black spot cysts. How to tell those from ammonia burns in unfiltered bowls and normal markings.",
+ "intro": "White cloud mountain minnows are small, hardy cool-water fish. Many owners keep them in unheated tanks, and some move them to outdoor tubs or ponds for the summer. That habit explains many of the black spots people find on them.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Summer outdoors"
+  },
+  {
+   "type": "p",
+   "text": "Outdoors, white clouds share water with snails and are visited by birds. Those are exactly what the black spot parasite needs. The larvae burrow into the fish's skin and the fish walls them off in dark pigment, leaving small raised black dots. Fish brought back indoors may carry these for months."
+  },
+  {
+   "type": "h2",
+   "text": "Are they harmful?"
+  },
+  {
+   "type": "p",
+   "text": "A few black spot cysts rarely harm a healthy fish, and the parasite cannot complete its life cycle in an indoor aquarium. The spots fade slowly. Heavy infections in very small fish are more serious. The black spot disease guide covers treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Burns in bowls"
+  },
+  {
+   "type": "p",
+   "text": "White clouds are often sold for small, unfiltered bowls because they do not need a heater. In a bowl, ammonia builds up quickly. Skin and fins damaged by ammonia may turn dark as they heal. Flat dark patches with no raised dots point to this. The species profile on this site gives a 40 litre minimum, which also gives room for a filter."
+  },
+  {
+   "type": "h2",
+   "text": "Normal markings"
+  },
+  {
+   "type": "p",
+   "text": "White clouds have a dark line along the side under a gold or pink stripe. Older fish may look darker overall. These are not spots."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 16–22 °C. White clouds kept too warm for long periods are more stressed and prone to illness."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–8 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "What it points to",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Raised dots after summer outdoors",
+     "Black spot cysts",
+     "Usually leave"
+    ],
+    [
+     "Flat dark patches, unfiltered bowl",
+     "Healing ammonia burns",
+     "Bigger, filtered tank"
+    ],
+    [
+     "Dark line along the side",
+     "Normal marking",
+     "Nothing"
+    ],
+    [
+     "Darker overall with age",
+     "Age",
+     "Nothing"
+    ],
+    [
+     "Many dots, fish weak",
+     "Heavy infection",
+     "See the guide"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think about where they have been.**",
+    "**Check whether the spots are raised.**",
+    "**Look at the tank size.**",
+    "**Check the temperature.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "White clouds kept outdoors often pick up black spot cysts. They usually fade without harm."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud minnow black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my white cloud have black spots?",
+     "a": "Often black spot cysts from outdoors."
+    },
+    {
+     "q": "Is black spot disease dangerous?",
+     "a": "Rarely, in healthy fish."
+    },
+    {
+     "q": "Can white clouds live in a bowl?",
+     "a": "A 40 litre tank is better."
+    },
+    {
+     "q": "Do white clouds need a heater?",
+     "a": "No, 16–22 °C."
+    },
+    {
+     "q": "Will the spots fade?",
+     "a": "Slowly, over months."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "White cloud minnow tank size calculator",
+     "url": "/calculators/white-cloud-minnow-tank-size/"
+    },
+    {
+     "label": "White cloud minnow fin rot",
+     "url": "/fish-health/white-cloud-mountain-minnow-fin-rot"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

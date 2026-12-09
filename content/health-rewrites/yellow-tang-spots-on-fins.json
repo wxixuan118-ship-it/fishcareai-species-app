@@ -1,0 +1,166 @@
+{
+ "slug": "yellow-tang-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on a Yellow Tang's Fins: Black, White or Night Colours",
+ "meta_description": "Tiny black dots, white grains and cauliflower growths mean different things on a yellow tang. How to tell them apart and when a pale patch is just night colour.",
+ "intro": "Yellow tangs (Zebrasoma flavescens) are bright yellow herbivores from Hawaii and the central Pacific, with a small white spine near the tail. On a fish that colourful, any spot stands out. Spots on the fins can be harmless, a sign of a parasite or a growth, and the colour of the spot is the first clue.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Night colours"
+  },
+  {
+   "type": "p",
+   "text": "At night, many tangs fade and show a paler patch along the side. A yellow tang that looks blotchy first thing in the morning usually returns to full yellow within an hour of the lights coming on. Look again later before worrying."
+  },
+  {
+   "type": "h2",
+   "text": "Tiny black dots"
+  },
+  {
+   "type": "p",
+   "text": "Small black dots on the fins and body of a yellow tang are often black spot disease, caused by tiny flatworms that live on the skin. Yellow tangs are among the fish most often affected. Many keepers use a short freshwater dip, matched for temperature and pH, followed by treatment in a hospital tank. The black spot disease guide covers it."
+  },
+  {
+   "type": "h2",
+   "text": "White grains"
+  },
+  {
+   "type": "p",
+   "text": "Raised white grains on the fins and body point to marine ich. Fish may scratch against rock and breathe faster. Treat all the fish in a separate tank. The saltwater ich treatment guide explains how."
+  },
+  {
+   "type": "h2",
+   "text": "Cauliflower growths"
+  },
+  {
+   "type": "p",
+   "text": "White or pinkish lumps on the fin edges that grow slowly point to lymphocystis, a virus. It is unsightly but rarely dangerous, and usually fades as water quality and diet improve."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site describes yellow tangs as herbivores that graze algae and seaweed. A tang fed mostly meaty food is in poorer condition and more prone to skin problems. Offer dried seaweed and algae-based foods daily."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 8–8.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot",
+    "Likely",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Pale patch in the morning",
+     "Night colours",
+     "Look again later"
+    ],
+    [
+     "Tiny black dots",
+     "Black spot disease",
+     "Freshwater dip, hospital tank"
+    ],
+    [
+     "White grains, scratching",
+     "Marine ich",
+     "Treat separately"
+    ],
+    [
+     "Slow white lumps on fin edges",
+     "Lymphocystis",
+     "Improve water, diet"
+    ],
+    [
+     "Faded, thin fish",
+     "Poor diet",
+     "Seaweed daily"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the colour of the spots.**",
+    "**Look again after lights-on.**",
+    "**Watch for scratching.**",
+    "**Feed seaweed daily.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Tiny black dots on a yellow tang are often black spot disease, which is common in this species."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Yellow tang spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my yellow tang have black spots?",
+     "a": "Often black spot disease."
+    },
+    {
+     "q": "What are white grains on a tang?",
+     "a": "Usually marine ich."
+    },
+    {
+     "q": "Do tangs change colour at night?",
+     "a": "Yes."
+    },
+    {
+     "q": "What do yellow tangs eat?",
+     "a": "Algae and seaweed."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 8–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/yellow-tang"
+    }
+   ]
+  }
+ ]
+}

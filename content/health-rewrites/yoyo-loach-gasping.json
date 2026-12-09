@@ -1,0 +1,170 @@
+{
+ "slug": "yoyo-loach-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Yoyo Loach Gasping at the Surface: Why a Bottom Fish Rises",
+ "meta_description": "Yoyo loaches live on the bottom, so one gulping at the surface is a warning sign. How filter stops, night-time oxygen dips and medication cause it.",
+ "intro": "Yoyo loaches (Botia almorhae) spend most of their lives on the bottom, sifting sand and squeezing into caves. A yoyo loach hanging at the surface and gulping is out of place. Treat it as a sign that the water is short of oxygen or something is wrong with the gills.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A bottom fish at the top"
+  },
+  {
+   "type": "p",
+   "text": "Loaches will sometimes dash to the surface briefly during play or feeding. Gulping that lasts for minutes, with the fish hanging just below the surface, is different. Check whether other fish are doing the same."
+  },
+  {
+   "type": "h2",
+   "text": "The filter stopped"
+  },
+  {
+   "type": "p",
+   "text": "A blocked or stopped filter, a power cut or an air pump that has failed means less water movement at the surface and less oxygen. Check that the outlet is moving the surface."
+  },
+  {
+   "type": "h2",
+   "text": "Early morning dips"
+  },
+  {
+   "type": "p",
+   "text": "Oxygen is lowest at the end of the night, especially in tanks with many plants and many fish. Gasping just after the lights come on points to this. More surface movement at night helps. The guide on keeping fish without an air pump covers oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "Medication"
+  },
+  {
+   "type": "p",
+   "text": "Some medications lower oxygen or irritate gills, and loaches are known to be sensitive. Read the label and add aeration whenever you treat."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite damage gills, so fish gasp even when there is oxygen. Test both straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Why",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "After a power cut",
+     "Filter stopped",
+     "Restart, check flow"
+    ],
+    [
+     "Early morning",
+     "Night-time oxygen dip",
+     "Surface movement at night"
+    ],
+    [
+     "During treatment",
+     "Medication",
+     "Aeration"
+    ],
+    [
+     "Any time, several fish",
+     "Ammonia or nitrite",
+     "Test, change water"
+    ],
+    [
+     "Brief dashes up",
+     "Play",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the filter.**",
+    "**Note the time of day.**",
+    "**Add surface movement.**",
+    "**Test ammonia and nitrite.**",
+    "**Aerate during treatment.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A bottom-dwelling loach gulping at the surface is a warning. Check oxygen and test the water now."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Yoyo loach gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my yoyo loach gasping?",
+     "a": "Low oxygen or gill irritation."
+    },
+    {
+     "q": "Do loaches visit the surface?",
+     "a": "Briefly, but not to gulp."
+    },
+    {
+     "q": "Is oxygen lower at night?",
+     "a": "Yes, especially in planted tanks."
+    },
+    {
+     "q": "Are loaches sensitive to medication?",
+     "a": "Some are."
+    },
+    {
+     "q": "What water do yoyos need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Yoyo loach rapid breathing",
+     "url": "/fish-health/yoyo-loach-rapid-breathing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/yoyo-loach"
+    }
+   ]
+  }
+ ]
+}

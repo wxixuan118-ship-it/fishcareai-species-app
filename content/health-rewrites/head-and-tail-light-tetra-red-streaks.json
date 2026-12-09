@@ -1,0 +1,170 @@
+{
+ "slug": "head-and-tail-light-tetra-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on Head and Tail Lights: Normal or Trouble?",
+ "meta_description": "Head and tail lights have glowing orange-red patches by design. How to tell those from red lines in the clear fins that point to water or infection.",
+ "intro": "Head and tail light tetras (Hemigrammus ocellifer) are named for two glowing patches: an orange-gold spot above the eye and another at the base of the tail. In some light, these can look red. Owners searching for red streaks often mean something else, though: fine red lines in the clear fins or on the body.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The lights themselves"
+  },
+  {
+   "type": "p",
+   "text": "The head light and tail light are small, glowing patches that every fish has. They do not spread or form lines. Compare several fish."
+  },
+  {
+   "type": "h2",
+   "text": "Lines in the clear fins"
+  },
+  {
+   "type": "p",
+   "text": "Head and tail light fins are almost clear, which makes red lines easy to see. Fine red streaks along the fin rays mean irritated blood vessels. Check the tail, the dorsal fin and the anal fin."
+  },
+  {
+   "type": "h2",
+   "text": "After a water change or a new tank"
+  },
+  {
+   "type": "p",
+   "text": "Red streaks that appear in several fish within a day or two often follow a water problem: a new tank, untreated tap water or a filter that has been cleaned too hard. Test ammonia and nitrite straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Nipped fins"
+  },
+  {
+   "type": "p",
+   "text": "A fish nipped by tank mates may show red at the damaged fin edges. Watch for chasing."
+  },
+  {
+   "type": "h2",
+   "text": "Red on the body"
+  },
+  {
+   "type": "p",
+   "text": "Red patches or streaks on the body, with clamped fins and a lost appetite, may be a bacterial infection. Move the fish to a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C, pH 6–7 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Spots above the eye and at the tail",
+     "The \"lights\"",
+     "Nothing"
+    ],
+    [
+     "Lines in the fins, several fish",
+     "Water",
+     "Test now"
+    ],
+    [
+     "Red at a torn fin edge",
+     "Nipping",
+     "Check tank mates"
+    ],
+    [
+     "Body streaks, fish unwell",
+     "Infection",
+     "Hospital tank"
+    ],
+    [
+     "After untreated tap water",
+     "Chlorine",
+     "Dechlorinate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with the lights.**",
+    "**Look through the clear fins.**",
+    "**Test ammonia and nitrite.**",
+    "**Watch for nipping.**",
+    "**Isolate** an unwell fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Red lines in the clear fins of several tetras point to the water. Test straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Head and tail light tetra red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my tetra have red spots near the tail?",
+     "a": "That is the tail light."
+    },
+    {
+     "q": "What do red lines in the fins mean?",
+     "a": "Usually water problems."
+    },
+    {
+     "q": "Can nipping cause red streaks?",
+     "a": "Yes, at the fin edges."
+    },
+    {
+     "q": "When is it an infection?",
+     "a": "When the body is affected and the fish is unwell."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Black spots on head and tail light tetras",
+     "url": "/fish-health/head-and-tail-light-tetra-black-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/head-and-tail-light-tetra"
+    }
+   ]
+  }
+ ]
+}

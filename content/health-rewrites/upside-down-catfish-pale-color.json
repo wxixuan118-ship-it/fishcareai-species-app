@@ -1,0 +1,166 @@
+{
+ "slug": "upside-down-catfish-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Upside-Down Catfish: Lone, New or Unwell?",
+ "meta_description": "Upside-down catfish have a dark belly and blotched back. When a faded catfish points to life alone, a bright tank, missed night feeds or the water.",
+ "intro": "The upside-down catfish (Synodontis nigriventris) from the middle Congo basin spends much of its life swimming belly-up. Its colouring matches: the belly, which faces the surface, is darker than the back. A healthy fish is light brown with dark blotches. A catfish that looks faded, washed out or patchy may be stressed or unwell.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal colouring"
+  },
+  {
+   "type": "p",
+   "text": "Check from several angles. A darker belly and paler back are normal. Juveniles, which swim upright for about their first two months, may look different from adults."
+  },
+  {
+   "type": "h2",
+   "text": "Kept alone"
+  },
+  {
+   "type": "p",
+   "text": "Upside-down catfish live in groups. A single fish is often nervous and pale. A group of four or five usually shows better colour and spends more time in view."
+  },
+  {
+   "type": "h2",
+   "text": "A bright, open tank"
+  },
+  {
+   "type": "p",
+   "text": "These catfish hide by day under wood and overhangs. In a bright tank with little cover, they stay stressed and pale. Wood, caves and floating plants help."
+  },
+  {
+   "type": "h2",
+   "text": "Missing the food"
+  },
+  {
+   "type": "p",
+   "text": "Upside-down catfish feed at night and from the surface. In a busy tank, other fish may eat everything first. A thin, pale catfish may simply be hungry. Feed after the lights go out."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Keep it around 24–26 °C and pH 6.0–7.5. A whole group turning pale together points to the water. An adult that stays upright and listless also needs a water test."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A pale catfish with clamped fins, white patches or no appetite may be ill. Watch it closely, ideally after dark, when it should be out and feeding. A catfish that stays hidden and pale even at night is the one to worry about."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Explanation",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Darker belly, paler back",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Single fish",
+     "Lonely",
+     "A group of four or five"
+    ],
+    [
+     "Bright tank, little cover",
+     "Stress",
+     "Wood, caves, floating plants"
+    ],
+    [
+     "Thin and pale",
+     "Underfed",
+     "Feed at night"
+    ],
+    [
+     "Whole group pale",
+     "Water",
+     "Test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the normal pattern.**",
+    "**Count the catfish.**",
+    "**Add cover.**",
+    "**Feed after lights out.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Upside-down catfish colour up in groups with plenty of cover."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale upside-down catfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my upside-down catfish pale?",
+     "a": "Often stress or hunger."
+    },
+    {
+     "q": "Should they be kept in groups?",
+     "a": "Yes, four or five."
+    },
+    {
+     "q": "When do they eat?",
+     "a": "At night, often at the surface."
+    },
+    {
+     "q": "Is a darker belly normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "About 24–26 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Upside-down catfish floating",
+     "url": "/fish-health/upside-down-catfish-floating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/upside-down-catfish"
+    }
+   ]
+  }
+ ]
+}

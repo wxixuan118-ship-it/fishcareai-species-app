@@ -1,0 +1,166 @@
+{
+ "slug": "severum-cichlid-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Severum Hiding Behind the Filter: Shy, Bullied or Breeding?",
+ "meta_description": "Severums are calmer than most big cichlids and often hide when young, outranked or nesting. How to work out which, and how to bring one back into view.",
+ "intro": "Severums (Heros efasciatus) are round-bodied South American cichlids, calmer than many of their relatives. They usually cruise in the open and come to the front at feeding time. One that spends its days behind the filter or under wood is telling you something about where it stands in the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Young fish and newcomers"
+  },
+  {
+   "type": "p",
+   "text": "Small severums are more nervous than adults. A juvenile, or any severum moved to a new tank, may stay tucked away for a week or more. Feed near its hiding place and keep the room quiet."
+  },
+  {
+   "type": "h2",
+   "text": "A bigger cichlid in charge"
+  },
+  {
+   "type": "p",
+   "text": "Severums are often kept with oscars, larger cichlids or bolder fish. If another fish has claimed most of the tank, the severum may hide to stay out of trouble. Watch who controls the front of the tank and the feeding spot."
+  },
+  {
+   "type": "h2",
+   "text": "Nowhere to retreat"
+  },
+  {
+   "type": "p",
+   "text": "In a bare tank, a nervous severum picks the only cover there is, often behind the heater or filter. Driftwood, tall plants and floating plants give it a choice, and fish that feel they can retreat usually spend more time in the open."
+  },
+  {
+   "type": "h2",
+   "text": "A pair with eggs"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that severums are territorial when breeding. A pair may clean a flat stone or piece of wood, lay eggs and stay close to them, which can look like hiding. Look for eggs before worrying."
+  },
+  {
+   "type": "h2",
+   "text": "Health and water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C and pH 6–7.5. A severum that hides and also breathes fast, refuses food or shows white spots or cloudy eyes may be ill or reacting to the water. Test it."
+  },
+  {
+   "type": "h2",
+   "text": "Coaxing it out"
+  },
+  {
+   "type": "p",
+   "text": "Dim the lights for a few days, feed at the same time each day and avoid sudden movements near the tank. Severums learn routines quickly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Meaning",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "Young or newly moved",
+     "Settling in",
+     "Time, quiet room"
+    ],
+    [
+     "Another fish holds the front",
+     "Outranked",
+     "Rehome the bully"
+    ],
+    [
+     "Hides behind equipment",
+     "No proper cover",
+     "Wood and plants"
+    ],
+    [
+     "Stays near a flat stone with a partner",
+     "Eggs",
+     "Leave them"
+    ],
+    [
+     "Hiding and not eating",
+     "Illness or water",
+     "Test, watch"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think about its age and arrival.**",
+    "**Watch who rules the tank.**",
+    "**Add wood and plants.**",
+    "**Look for eggs.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Severums with plenty of cover usually spend more time in the open, not less."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my severum hiding?",
+     "a": "Settling in, bullying or eggs."
+    },
+    {
+     "q": "Are severums shy?",
+     "a": "Young ones often are."
+    },
+    {
+     "q": "Do severums hide when breeding?",
+     "a": "They stay close to the eggs."
+    },
+    {
+     "q": "Will cover help?",
+     "a": "Yes, it usually brings them out."
+    },
+    {
+     "q": "What water do severums need?",
+     "a": "24–28 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Severum darting",
+     "url": "/fish-health/severum-cichlid-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "tiger-barb-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Tiger Barb Not Eating: Why a Greedy Fish Stops",
+ "meta_description": "Tiger barbs normally rush every meal, so a barb that ignores food stands out. How a move, rank, cold water, illness or constipation can be behind it.",
+ "intro": "Tiger barbs (Puntigrus tetrazona) are some of the greediest fish in the hobby. They race to the surface at feeding time and fight over every flake. That makes a tiger barb that ignores food easy to notice, and worth taking seriously.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Just moved"
+  },
+  {
+   "type": "p",
+   "text": "A new tiger barb may not eat for a day or two. Once it joins the group and learns where the food lands, it usually starts competing like the rest. Feed small amounts so leftovers do not foul the water in the meantime."
+  },
+  {
+   "type": "h2",
+   "text": "Low in the pecking order"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs sort themselves into ranks, with plenty of chasing. A fish at the bottom may be chased away from food. The species profile on this site suggests groups of six or more, and ten or more is better. A larger group spreads the chasing."
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 20–26 °C. A tank that has dropped below this, perhaps after a heater failure, makes barbs sluggish and less hungry."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "A barb that has been overfed on dry food may stop eating for a while and look swollen. Fast it for a day, then offer soaked food or shelled peas."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A barb that refuses food and also has white spots, frayed fins, clamped fins or a hollow belly is unwell. The ich treatment guide covers white spots."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–8, nitrate under 20 ppm and an 80 litre minimum. Several barbs losing appetite at once points to the water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Probable cause",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "New fish",
+     "Settling in",
+     "Give it time"
+    ],
+    [
+     "One fish chased off food",
+     "Low rank",
+     "Larger group"
+    ],
+    [
+     "Whole group slow",
+     "Cold or water",
+     "Check heater, test"
+    ],
+    [
+     "Swollen after big meals",
+     "Constipation",
+     "Fast, then peas"
+    ],
+    [
+     "Spots or frayed fins",
+     "Illness",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch feeding time.**",
+    "**Count the group.**",
+    "**Check the temperature.**",
+    "**Look for spots or swelling.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A tiger barb that stops eating is unusual. Watch it closely."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tiger barb not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my tiger barb not eating?",
+     "a": "Stress, cold or illness."
+    },
+    {
+     "q": "How many tiger barbs should I keep?",
+     "a": "Six or more, ideally ten."
+    },
+    {
+     "q": "Can overfeeding stop them eating?",
+     "a": "Yes, through constipation."
+    },
+    {
+     "q": "What temperature do tiger barbs need?",
+     "a": "20–26 °C."
+    },
+    {
+     "q": "Are tiger barbs greedy?",
+     "a": "Normally, very."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Bloated tiger barb",
+     "url": "/fish-health/tiger-barb-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tiger-barb"
+    }
+   ]
+  }
+ ]
+}

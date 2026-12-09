@@ -65,6 +65,7 @@ database row (body, intro, title, description, updated date).
 | 31 | 24 | queue 2 ranks 193-216: 18 species (1 new), sources b31_q2_a/b/c |
 | 32 | 24 | queue 2 ranks 217-240: 19 species (5 new), sources b32_q2_a/b/c |
 | 33 | 24 | queue 2 ranks 241-264: 21 species (3 new), sources b33_q2_a/b/c |
+| 34 | 24 | queue 2 ranks 265-288: 21 species (3 new), sources b34_q2_a/b/c |
 
 Batch 7 finished the six core species (betta fish, goldfish, guppy, neon
 tetra, angelfish, molly): every remaining symptom slug for them is now

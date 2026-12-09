@@ -1,0 +1,170 @@
+{
+ "slug": "yellow-tang-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Yellow Tang: Full of Seaweed or Something Wrong?",
+ "meta_description": "Yellow tangs graze all day and often look round. When a swollen tang points to the wrong diet, internal parasites, constipation or infection.",
+ "intro": "Yellow tangs (Zebrasoma flavescens) are grazers. In the wild, they pick at algae all day, and in a well-fed tank, their bellies often look full. A rounded belly on its own is not a problem. A tang that looks swollen and behaves differently is.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A grazer's full belly"
+  },
+  {
+   "type": "p",
+   "text": "After a day of grazing on seaweed, a yellow tang's belly may look round. If it swims, eats and behaves normally, it is just full. Check again the next morning, when the belly should look flatter."
+  },
+  {
+   "type": "h2",
+   "text": "Too much meaty food"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site describes yellow tangs as herbivores that eat algae and seaweed. A diet heavy in meaty frozen food can upset digestion. Offer dried seaweed daily and keep meaty foods as an extra."
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "A tang with a thin back and a swollen belly, or with white, stringy droppings, may carry internal parasites. These are common in newly imported fish. Quarantine new tangs and treat for parasites if needed. The saltwater quarantine guide explains how."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "A tang fed mostly dry pellets may become constipated, with a firm, swollen belly and few droppings. Fresh or soaked seaweed helps, and so does spreading food across the day in small amounts, which is closer to how tangs graze in the wild."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "A swollen tang that stops eating, hides or breathes fast may have an internal bacterial infection. Move it to a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 8–8.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Explanation",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Round after grazing, active",
+     "Full",
+     "Nothing"
+    ],
+    [
+     "Swollen on a meaty diet",
+     "Diet",
+     "Seaweed daily"
+    ],
+    [
+     "Thin back, swollen belly",
+     "Parasites",
+     "Quarantine, treat"
+    ],
+    [
+     "Swollen, few droppings",
+     "Constipation",
+     "Soaked seaweed"
+    ],
+    [
+     "Swollen and not eating",
+     "Infection",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check it the next morning.**",
+    "**Review the diet.**",
+    "**Look at the droppings.**",
+    "**Watch it eat.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A yellow tang's belly is often round after grazing. Look for other signs before worrying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated yellow tang FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my yellow tang look bloated?",
+     "a": "Often just full of seaweed."
+    },
+    {
+     "q": "What do yellow tangs eat?",
+     "a": "Algae and seaweed."
+    },
+    {
+     "q": "Can tangs get internal parasites?",
+     "a": "Yes, especially new imports."
+    },
+    {
+     "q": "Should I feed meaty food?",
+     "a": "Only as an extra."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 8–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Spots on a yellow tang's fins",
+     "url": "/fish-health/yellow-tang-spots-on-fins"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/yellow-tang"
+    }
+   ]
+  }
+ ]
+}

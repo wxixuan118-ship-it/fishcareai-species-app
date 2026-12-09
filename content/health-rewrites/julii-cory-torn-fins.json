@@ -1,0 +1,170 @@
+{
+ "slug": "julii-cory-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Julii Cory Torn Fins: Nets, Nippers or Fin Rot?",
+ "meta_description": "Cory spines snag in nets, slow corys attract fin nippers, and dirty substrate invites fin rot. How to find the cause of torn fins on a julii cory.",
+ "intro": "Julii corys (Corydoras julii) are spotted bottom-dwelling catfish that spend their days sifting the sand in groups. Their fins are short and sturdy, so torn fins on a cory have a cause worth finding.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Snagged in a net"
+  },
+  {
+   "type": "p",
+   "text": "Corys have sharp spines at the front of their pectoral and dorsal fins, which they can lock upright. In a net, those spines catch, and the fins can tear as the fish is freed. Use a container to move corys, guiding them in gently rather than chasing them around the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Fin nippers"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs, serpae tetras and other nippers may pick at corys' fins, especially the tail. Watch the tank at feeding time, when corys are busy at the bottom."
+  },
+  {
+   "type": "h2",
+   "text": "Sharp substrate and decor"
+  },
+  {
+   "type": "p",
+   "text": "Corys dig with their snouts and brush against the substrate. Coarse, sharp gravel and rough decor can damage fins and barbels. Fine sand suits them best."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot"
+  },
+  {
+   "type": "p",
+   "text": "Corys live where waste settles. In a tank with dirty substrate, fin edges can rot. White, ragged or spreading edges point to fin rot. The fin rot guide covers treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Fins usually regrow in clean water over a few weeks. The new growth is often clear at first and fills in with colour later. Keep the substrate clean while the fins heal, because a cory spends all day in contact with it."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Damage",
+    "Likely",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Torn after a move",
+     "Net",
+     "Use a container"
+    ],
+    [
+     "Nibbled tail",
+     "Fin nippers",
+     "Change tank mates"
+    ],
+    [
+     "Ragged fins and barbels",
+     "Sharp gravel",
+     "Fine sand"
+    ],
+    [
+     "White, spreading edges",
+     "Fin rot",
+     "Clean, treat"
+    ],
+    [
+     "Clear regrowth",
+     "Healing",
+     "Keep water clean"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think about recent moves.**",
+    "**Watch for nippers.**",
+    "**Check the substrate.**",
+    "**Look at the fin edges.**",
+    "**Vacuum the substrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Cory spines catch in nets. Use a container to move them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Julii cory torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my cory's fins torn?",
+     "a": "Nets, nippers or rough substrate."
+    },
+    {
+     "q": "Do corys get caught in nets?",
+     "a": "Yes, their spines snag."
+    },
+    {
+     "q": "What substrate suits corys?",
+     "a": "Fine sand."
+    },
+    {
+     "q": "Will the fins grow back?",
+     "a": "Usually, in clean water."
+    },
+    {
+     "q": "What water do julii corys need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Julii cory losing colour",
+     "url": "/fish-health/julii-cory-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/julii-cory"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "blood-parrot-cichlid-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on a Blood Parrot: Burns, Bruises or Infection?",
+ "meta_description": "Red streaks are easy to miss on an orange-red fish. Where to look on a blood parrot, and how ammonia, heater burns, ramming and infection each show up.",
+ "intro": "Blood parrots are man-made hybrid cichlids with round bodies, small beaked mouths and bright orange or red colouring. That colour makes red streaks hard to see. By the time an owner notices them, they are often well developed, so it is worth knowing where to look and what each kind of streak means.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Hard to spot on a red fish"
+  },
+  {
+   "type": "p",
+   "text": "Look at the fins rather than the body. The thin membrane between the fin rays is paler, and fine red lines running along the rays stand out there. Check the base of each fin, the edges of the gill covers and the belly. A torch from the side helps."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Streaks in several fins on more than one fish point first to the water. Ammonia and nitrite irritate the fins and gills, and the tiny blood vessels in the fins show as red lines. Blood parrots are large, messy eaters, so a missed water change or a filter that has been cleaned too hard can cause a spike. Test straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Bruises from ramming"
+  },
+  {
+   "type": "p",
+   "text": "A blood parrot cannot bite well, because its mouth does not close properly. Instead it pushes, rams and slaps with its tail. A fish that keeps losing these contests may show red patches or streaks on one side or on the fins nearest the rival."
+  },
+  {
+   "type": "h2",
+   "text": "Heater burns"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots often rest close to the heater. A fish that sits against an unguarded heater can be burned, leaving a red or pale patch on the side that touches it. A heater guard prevents this. The heater guide covers guards and placement."
+  },
+  {
+   "type": "h2",
+   "text": "Infection in the blood"
+  },
+  {
+   "type": "p",
+   "text": "Red streaks on the body as well as the fins, with clamped fins, a dull colour and a lost appetite, can mean a bacterial infection has spread through the blood. This is serious. Move the fish to a hospital tank and treat promptly."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C, pH 6.5–7.5, nitrate under 30 ppm and a 200 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where the red is",
+    "Likely cause",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Fins of several fish",
+     "Ammonia or nitrite",
+     "Test, change water"
+    ],
+    [
+     "One side, after squabbles",
+     "Ramming",
+     "Separate the rival"
+    ],
+    [
+     "Patch on the side near the heater",
+     "Burn",
+     "Fit a heater guard"
+    ],
+    [
+     "Body and fins, fish unwell",
+     "Infection",
+     "Hospital tank"
+    ],
+    [
+     "After a move",
+     "Transport stress",
+     "Clean water, watch"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the paler fin membranes.**",
+    "**Test ammonia and nitrite.**",
+    "**Watch for ramming.**",
+    "**Check the heater.**",
+    "**Isolate** a fish that stops eating."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Red streaks on the body of a blood parrot that has stopped eating can mean a blood infection. Act quickly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Blood parrot red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my blood parrot have red streaks?",
+     "a": "Often water, bruising or a burn."
+    },
+    {
+     "q": "Where should I look for streaks?",
+     "a": "In the paler fin membranes."
+    },
+    {
+     "q": "Can blood parrots bite?",
+     "a": "Not well; they ram instead."
+    },
+    {
+     "q": "Do blood parrots get heater burns?",
+     "a": "Yes, without a guard."
+    },
+    {
+     "q": "What water do blood parrots need?",
+     "a": "24–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Blood parrot white spots",
+     "url": "/fish-health/blood-parrot-cichlid-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blood-parrot-cichlid"
+    }
+   ]
+  }
+ ]
+}
