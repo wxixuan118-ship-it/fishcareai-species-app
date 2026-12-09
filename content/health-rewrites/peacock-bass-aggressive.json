@@ -1,0 +1,153 @@
+{
+ "slug": "peacock-bass-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Peacock Bass: Hunter, Territory or Cramped Tank?",
+ "meta_description": "Peacock bass are Amazon predators that grow past 60 cm. Why yours attacks tank mates, glass or other peacocks, and how tank size and feeding change it.",
+ "intro": "Peacock bass (Cichla ocellaris) are among the largest cichlids. The species profile on this site gives an adult size of 60–70 cm and a minimum tank of 1000 litres, about 264 gallons, for a single fish. In the Amazon they hunt fish in slow, weedy water. Some of the aggression keepers see is simply a predator being a predator. The rest usually comes from too little space or a rival of the same species.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Hunting is not the same as fighting"
+  },
+  {
+   "type": "p",
+   "text": "A peacock bass that stalks a smaller fish and swallows it is feeding, not fighting. Anything that fits in its mouth is prey, and that mouth gets very large. A tank mate that is safe at 10 cm can disappear when the peacock reaches 30 cm, and young peacocks grow quickly. Choose companions that will stay too big to swallow when the bass is fully grown."
+  },
+  {
+   "type": "h2",
+   "text": "Peacocks against peacocks"
+  },
+  {
+   "type": "p",
+   "text": "The profile warns that peacock bass are aggressive towards their own kind as well as other fish. Males hold a territory and, in the wild, gather several females to spawn there. Two peacocks in one tank usually end up as one boss and one battered fish hiding in a corner. Keep one, or a properly sized group in a very large system where each fish can find its own space."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Who is being attacked",
+    "Most likely reason",
+    "What to change"
+   ],
+   "rows": [
+    [
+     "Small fish vanishing",
+     "Predation",
+     "Only keep fish too big to swallow"
+    ],
+    [
+     "Another peacock bass",
+     "Rivalry for territory",
+     "Separate, or give far more room"
+    ],
+    [
+     "Similar-sized cichlids at feeding time",
+     "Food competition",
+     "Feed at two spots at once"
+    ],
+    [
+     "The glass, heater or your hand",
+     "Feeding excitement or a cramped tank",
+     "Use tongs; plan a larger tank"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Space shapes temper"
+  },
+  {
+   "type": "p",
+   "text": "A peacock that can barely turn round spends its day patrolling the glass and striking at anything that moves. Fish kept below the profile minimum are more likely to bite tank mates, damage their own snouts on the glass and refuse to settle. The profile also notes that peacocks leap out of the water to catch prey, so a heavy, tight lid is essential."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding time"
+  },
+  {
+   "type": "p",
+   "text": "Peacock bass strike hard at food and can bite a hand that is in the way. Use feeding tongs. Many are sold as juveniles that only accept live fish; wean them onto frozen prawns, fish fillet and large carnivore pellets. Feeder fish bring disease and keep the bass in hunting mode."
+  },
+  {
+   "type": "h2",
+   "text": "Clean water calms a big predator"
+  },
+  {
+   "type": "p",
+   "text": "A fish this size eats a lot and produces a lot of waste. The profile gives 24–28 °C, pH 6.5–7.5 and nitrate under 30 ppm, and says most peacock bass problems in captivity start with the water. Ammonia and high nitrate make any fish edgy. Large, frequent water changes and oversized filtration are part of keeping a peacock calm."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check every tank mate** against the bass's adult mouth size.",
+    "**Remove rival peacocks** if one is being hunted.",
+    "**Feed with tongs** and switch off live food.",
+    "**Test the water** and keep nitrate under 30 ppm.",
+    "**Plan for 1000 litres or more** before the fish outgrows its tank."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A jumping peacock bass can injure itself on the lid or land on the floor. Keep the cover weighted and leave no gaps."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive peacock bass FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my peacock bass eating my other fish?",
+     "a": "It is a predator. Anything that fits in its mouth is food."
+    },
+    {
+     "q": "Can I keep two peacock bass together?",
+     "a": "Usually not, unless the tank is very large. They fight their own kind."
+    },
+    {
+     "q": "How big a tank does a peacock bass need?",
+     "a": "The profile gives 1000 litres for one adult."
+    },
+    {
+     "q": "Do peacock bass bite?",
+     "a": "They strike hard at feeding time. Use tongs."
+    },
+    {
+     "q": "Should I feed live fish?",
+     "a": "No. Wean them onto frozen and pellet foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peacock-bass"
+    }
+   ]
+  }
+ ]
+}

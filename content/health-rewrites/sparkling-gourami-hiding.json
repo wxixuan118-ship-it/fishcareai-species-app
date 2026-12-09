@@ -1,0 +1,174 @@
+{
+ "slug": "sparkling-gourami-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Sparkling Gourami Hiding: Shy by Nature or Stressed?",
+ "meta_description": "Sparkling gouramis are tiny, shy labyrinth fish that live among plants. When hiding is normal, when it means bullying or poor water, and how to help.",
+ "intro": "Sparkling gouramis (Trichopsis pumila) are among the smallest gouramis. They come from slow streams, ditches and rice paddies in Southeast Asia, according to the species profile on this site, and they live among dense plants. They are shy by nature, so a sparkling gourami that spends much of its time in the plants is normal. One that never comes out to feed may be stressed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal behaviour"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Hovering among plants** and under floating leaves.",
+    "**Coming out to feed** and then going back.",
+    "**Males displaying** to each other with spread fins.",
+    "**Croaking sounds:** males can make quiet croaking noises when displaying.",
+    "**Trips to the surface** to gulp air."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Signs of a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Never coming out, even to feed",
+     "Bullying or a bare tank"
+    ],
+    [
+     "Torn fins",
+     "Larger or nippy tank mates"
+    ],
+    [
+     "Clamped fins, pale colour",
+     "Poor water or illness"
+    ],
+    [
+     "Gasping at the surface",
+     "Poor water or no air access"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Plants and cover"
+  },
+  {
+   "type": "p",
+   "text": "Sparkling gouramis feel safe in dense plants and under floating plants. In a bare tank they hide behind the filter or heater. Add stem plants, mosses and floating plants, and keep the light soft."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends non-aggressive tank mates. Larger or boisterous fish frighten them, and fast feeders take their food. Small, calm fish such as small rasboras suit them."
+  },
+  {
+   "type": "h2",
+   "text": "Gentle flow and air"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes they like gentle water flow. Strong currents stress them. They breathe air from the surface using a labyrinth organ, so leave part of the surface open."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–28 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add plants and floating cover.**",
+    "**Check tank mates.**",
+    "**Reduce strong flow.**",
+    "**Test the water.**",
+    "**Feed near cover.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Sparkling gouramis are easy to miss in a planted tank. Count them at feeding time."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Croaking contests"
+  },
+  {
+   "type": "p",
+   "text": "Male sparkling gouramis settle disputes with displays rather than real fights. Two males face each other, spread their fins wide, circle and make short croaking or purring sounds that you can sometimes hear across the room. In a roomy, planted tank the loser simply swims off. In a small or bare tank he has nowhere to go and may spend his days tucked behind the heater. More plants, or one male fewer, fixes that."
+  },
+  {
+   "type": "h2",
+   "text": "Tiny mouths"
+  },
+  {
+   "type": "p",
+   "text": "Sparklers have very small mouths. Flakes that suit tetras may be too big, so a shy fish can stay in the plants because it cannot eat what is on offer. Try micro pellets, crushed flake, daphnia, baby brine shrimp or microworms, fed near the plants."
+  },
+  {
+   "type": "h2",
+   "text": "Sparkling gourami hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it normal for sparkling gouramis to hide?",
+     "a": "Yes, they are shy."
+    },
+    {
+     "q": "Do sparkling gouramis make noise?",
+     "a": "Males can make quiet croaking sounds."
+    },
+    {
+     "q": "What tank mates suit sparkling gouramis?",
+     "a": "Small, calm fish."
+    },
+    {
+     "q": "Do sparkling gouramis need plants?",
+     "a": "Yes, dense plants help."
+    },
+    {
+     "q": "Do they breathe air?",
+     "a": "Yes, they have a labyrinth organ."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Honey gourami hiding",
+     "url": "/fish-health/honey-gourami-hiding"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sparkling-gourami"
+    }
+   ]
+  }
+ ]
+}

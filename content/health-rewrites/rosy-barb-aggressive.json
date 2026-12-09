@@ -1,0 +1,153 @@
+{
+ "slug": "rosy-barb-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Rosy Barb: Nipping, Chasing and Breeding Males",
+ "meta_description": "Rosy barbs are peaceful in a big group but nip in small ones, and males chase hard when breeding. How to stop the nipping and pick safe tank mates.",
+ "intro": "Rosy barbs (Pethia conchonius) come from rivers in India. They are lively, hardy and usually listed as community fish. The species profile on this site adds two warnings: they can be nippy towards their own kind when kept in small groups, and they become territorial in the breeding season. Most rosy barb aggression comes from one of those two things.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Small groups nip"
+  },
+  {
+   "type": "p",
+   "text": "A group of three or four rosy barbs usually has one fish that chases the others all day. In a group of six or more, and ideally eight or ten, the chasing is shared out and rarely does damage. If you only have room for a few, rosy barbs may not suit the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding males"
+  },
+  {
+   "type": "p",
+   "text": "Males turn deep rosy red when they are ready to breed. They chase females hard and spar with each other. Keeping more females than males, around two females per male, spreads the attention. Plants and wood give chased females somewhere to rest."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fish being bothered",
+    "Why",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Other rosy barbs",
+     "Group too small",
+     "Increase to eight or more"
+    ],
+    [
+     "Females",
+     "Breeding males",
+     "Two females per male; more cover"
+    ],
+    [
+     "Long-finned fish",
+     "Trailing fins invite nipping",
+     "Choose short-finned tank mates"
+    ],
+    [
+     "Long-finned rosy barbs",
+     "Their own kind nip them",
+     "Keep long-fin forms in a big group"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates to avoid"
+  },
+  {
+   "type": "p",
+   "text": "Rosy barbs are fast and grow larger than many small barbs. Slow fish with long fins, such as bettas, fancy guppies and angelfish, are easy targets. Good companions are other active, robust fish of similar size, such as larger danios and other barbs."
+  },
+  {
+   "type": "h2",
+   "text": "Hungry barbs nip"
+  },
+  {
+   "type": "p",
+   "text": "Rosy barbs are omnivores and eat a lot. They also nibble soft plants. Feed two or three small meals a day with some vegetable food, such as spirulina flake or blanched spinach. A well-fed group nips less."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. As subtropical river fish, rosy barbs do not need very warm water. They are active swimmers, so a long tank with open water down the middle matters more than height."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the group** and grow it if it is small.",
+    "**Balance males and females.**",
+    "**Remove long-finned tank mates** that are being nipped.",
+    "**Feed more often** and include plant food.",
+    "**Add plants or wood** to break up sight lines."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Some chasing in a rosy barb group is normal. It is a problem only when one fish is hiding, losing weight or showing torn fins."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive rosy barb FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are rosy barbs aggressive?",
+     "a": "They are usually peaceful in a big group, but nip in small ones."
+    },
+    {
+     "q": "How many rosy barbs should I keep?",
+     "a": "Six at least; eight or more is better."
+    },
+    {
+     "q": "Why are my rosy barbs chasing each other?",
+     "a": "Breeding males, or a group that is too small."
+    },
+    {
+     "q": "Can rosy barbs live with bettas?",
+     "a": "Not a good idea. They may nip the long fins."
+    },
+    {
+     "q": "Do rosy barbs eat plants?",
+     "a": "They nibble soft plants."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rosy-barb"
+    }
+   ]
+  }
+ ]
+}

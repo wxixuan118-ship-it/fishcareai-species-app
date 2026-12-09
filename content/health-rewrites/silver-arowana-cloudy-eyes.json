@@ -1,0 +1,140 @@
+{
+ "slug": "silver-arowana-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Arowana Cloudy Eyes: Water, Injury or Infection?",
+ "meta_description": "Cloudy eyes in a silver arowana usually trace back to water quality or a knock from jumping. How to tell the causes apart, and how it differs from drop eye.",
+ "intro": "Silver arowanas are long, silver surface hunters with an upturned mouth and large eyes set high on the head. The species profile on this site gives an adult size of 50–80 cm and a minimum tank of 2000 litres, and describes them as shy and sensitive to changes in water and surroundings. Cloudy eyes in an arowana usually point to the water or to an injury, and both are common in big fish kept in tanks that are too small.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Water first"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas eat large, meaty meals and produce a lot of waste. Ammonia and nitrate build up quickly, and the eyes are often the first place irritation shows, as a grey or milky film. The profile gives 22–30 °C, pH 6–7.5 and nitrate under 20 ppm. Test the water before anything else. Many cloudy eyes clear within a week of steady, clean water."
+  },
+  {
+   "type": "h2",
+   "text": "Jumping and knocks"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas are powerful jumpers. In the wild they leap out of the water to grab insects and small animals from branches. In a tank, a startled arowana can hit the lid or the glass hard. A single cloudy eye after a crash, often with a scrape on the head, is usually injury. A heavy, tight lid and a calm room help. Avoid sudden lights and people moving quickly near the tank."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Both eyes cloudy, fish otherwise normal",
+     "Water quality"
+    ],
+    [
+     "One eye cloudy after a crash",
+     "Injury"
+    ],
+    [
+     "Cloudy and swelling",
+     "Bacterial infection"
+    ],
+    [
+     "Eye looking downward, not cloudy",
+     "Drop eye"
+    ],
+    [
+     "Cloudy after a big water change",
+     "Sudden change in temperature or pH"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cloudy eye or drop eye?"
+  },
+  {
+   "type": "p",
+   "text": "Drop eye is a well-known arowana problem in which one or both eyes turn downward and stay that way. The eye is not cloudy. It is often linked to fish that spend their time looking down at food or at the tank floor. Cloudy eye is a film over the surface of the eye. The two need different care, so check which you are seeing."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change water to bring ammonia to zero and nitrate down.",
+    "**Make changes gradually,** with new water matched for temperature and pH.",
+    "**Keep the room calm** to reduce jumping.",
+    "**Watch for swelling** or worsening.",
+    "**Talk to a vet** about antibiotics if the eye gets worse after a week of clean water."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Arowanas are sensitive to sudden changes. Several medium water changes are safer than one huge one."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver arowana cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my arowana's eyes cloudy?",
+     "a": "Usually water quality or injury."
+    },
+    {
+     "q": "What is drop eye?",
+     "a": "An eye that turns downward and stays that way. It is not cloudy."
+    },
+    {
+     "q": "Do arowanas jump?",
+     "a": "Yes, powerfully. Keep a heavy lid on the tank."
+    },
+    {
+     "q": "How big a tank does a silver arowana need?",
+     "a": "The profile gives 2000 litres."
+    },
+    {
+     "q": "Can cloudy eyes heal?",
+     "a": "Often, with clean water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Silver arowana black spots",
+     "url": "/fish-health/silver-arowana-black-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

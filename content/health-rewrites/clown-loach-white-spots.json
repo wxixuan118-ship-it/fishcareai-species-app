@@ -1,0 +1,152 @@
+{
+ "slug": "clown-loach-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Loach White Spots: Why Loaches Catch Ich First",
+ "meta_description": "Clown loaches are famous for catching ich, and they react badly to full-strength medicine. How to confirm it and treat with heat and half doses.",
+ "intro": "Clown loaches are often the first fish in a tank to show ich, and sometimes the hardest hit. Many are wild-caught and arrive stressed from shipping. They also have tiny, embedded scales, which leave their skin more exposed. The good news is that clown loaches like warm water, which makes ich easier to treat.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Raised white grains over body and fins",
+     "Ich"
+    ],
+    [
+     "Rubbing against décor, then spots",
+     "Ich starting"
+    ],
+    [
+     "Fluffy white tufts",
+     "Fungus"
+    ],
+    [
+     "White mark on the snout",
+     "Rubbing or digging injury"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Heat suits clown loaches"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 25–30 °C. Many tropical fish struggle at the top of that range, but clown loaches are comfortable there. Raising the temperature slowly to about 30 °C speeds up the parasite's life cycle so it can be killed sooner. Add an air stone, because warm water holds less oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "Medicine: half doses"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches react badly to full doses of some ich medicines, especially those containing malachite green or formalin. Start at half the label dose and watch the fish for a few hours. If they gasp, roll over or stop moving, change water and add carbon."
+  },
+  {
+   "type": "h2",
+   "text": "Treat the whole tank"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches spend much of the day in caves and in the substrate, where the parasite's cysts settle. Treat the whole tank, not just the loaches, and vacuum the substrate before each dose."
+  },
+  {
+   "type": "h2",
+   "text": "Snails"
+  },
+  {
+   "type": "p",
+   "text": "Many ich medicines kill snails. Clown loaches eat snails anyway, but if you keep snails on purpose, move them first."
+  },
+  {
+   "type": "h2",
+   "text": "After treatment"
+  },
+  {
+   "type": "p",
+   "text": "Keep the temperature up and keep dosing for several days after the last spot has gone. Ich comes back if treatment stops too early."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Raise the temperature slowly** to about 30 °C.",
+    "**Add aeration.**",
+    "**Treat at half dose.**",
+    "**Vacuum the substrate** before each dose.",
+    "**Continue for several days** after the last spot."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Quarantine new clown loaches for several weeks. Most ich arrives with new fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown loach white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do clown loaches get ich so easily?",
+     "a": "Stress from shipping and tiny scales."
+    },
+    {
+     "q": "Is heat safe for clown loaches?",
+     "a": "Yes, up to about 30 °C."
+    },
+    {
+     "q": "Are clown loaches sensitive to ich medicine?",
+     "a": "Yes. Use half doses."
+    },
+    {
+     "q": "Should I treat the whole tank?",
+     "a": "Yes."
+    },
+    {
+     "q": "How long should treatment last?",
+     "a": "Several days after the last spot."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Pale clown loach",
+     "url": "/fish-health/clown-loach-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-loach"
+    }
+   ]
+  }
+ ]
+}

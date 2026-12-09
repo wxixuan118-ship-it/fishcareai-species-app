@@ -1,0 +1,148 @@
+{
+ "slug": "peppered-cory-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Peppered Cory Darting Up the Glass: Spawning or Stress?",
+ "meta_description": "Peppered corys often zoom up the glass before spawning or to gulp air. How to tell that from darting caused by warm water, dirty gravel or parasites.",
+ "intro": "Peppered corydoras (Corydoras paleatus) are one of the oldest aquarium catfish, with a grey-olive body blotched in dark brown. They come from cooler, subtropical rivers than most corys. Sudden darting is common in this species, and much of it is harmless. It becomes a worry when it never stops, when the fish scrape against the bottom, or when it follows a water change or dose.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Darting before spawning"
+  },
+  {
+   "type": "p",
+   "text": "Peppered corys are among the easiest corys to breed. A cool water change often triggers spawning. Before they lay, the males chase the females and the whole group races up and down the front glass. You may then see a pair in the \"T-position\", with the male clasping the female's barbels, and small sticky eggs on the glass. If that is what follows the darting, nothing is wrong."
+  },
+  {
+   "type": "h2",
+   "text": "Dashing for a breath"
+  },
+  {
+   "type": "p",
+   "text": "Every cory swims up now and then to swallow a bubble, which it uses as a back-up oxygen supply. In a healthy tank a peppered cory might do this a few times an hour. When the whole group is making the trip every minute or two, the water is short of oxygen, usually because it is too warm or the surface is still. As a cooler-water cory, this species struggles sooner than most: the species profile on this site gives 22–26 °C."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When the darting happens",
+    "What it usually means"
+   ],
+   "rows": [
+    [
+     "After a cool water change, with chasing",
+     "Spawning behaviour"
+    ],
+    [
+     "A single trip to the surface and back",
+     "Normal air breathing"
+    ],
+    [
+     "Constant trips to the surface",
+     "Low oxygen or warm water"
+    ],
+    [
+     "Darting, then rubbing on sand or gravel",
+     "Irritated skin or gills"
+    ],
+    [
+     "Right after a dose of medicine",
+     "Medicine reaction"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dirty gravel"
+  },
+  {
+   "type": "p",
+   "text": "Corys spend their lives with their barbels in the substrate. Waste trapped in deep or coarse gravel raises ammonia and nitrate right where they feed. Vacuum the substrate at every water change. The profile gives nitrate under 20 ppm and pH 6–7."
+  },
+  {
+   "type": "h2",
+   "text": "Itchy skin and gills"
+  },
+  {
+   "type": "p",
+   "text": "Darting that ends in a scrape along the sand, a flick of the body or a shiver points to something irritating the skin or gills. Under a torch, check for salt-grain spots, a grey haze on the body or gills pumping quickly. Gill flukes and ich are the usual suspects. Peppered corys react badly to full-strength copper and malachite green, so choose a catfish-safe product and begin at half the dose on the label."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch what follows the darting.** Chasing and eggs mean spawning.",
+    "**Count surface trips** over a few minutes.",
+    "**Check the thermometer** and add surface movement if needed.",
+    "**Vacuum the gravel** and test the water.",
+    "**Treat only for signs you can see.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Keep peppered corys in a group of at least six. A small group is more nervous and darts at every shadow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peppered cory darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my peppered corys swimming up and down the glass?",
+     "a": "Often spawning behaviour, especially after a cool water change."
+    },
+    {
+     "q": "What is the cory T-position?",
+     "a": "The mating position, with the male clasping the female's barbels."
+    },
+    {
+     "q": "Is it normal for corys to go to the surface?",
+     "a": "Occasional trips for air are normal."
+    },
+    {
+     "q": "Do peppered corys like warm water?",
+     "a": "No. The profile gives 22–26 °C."
+    },
+    {
+     "q": "Are corys sensitive to medicine?",
+     "a": "Yes. Start with half doses."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Corydoras tank size calculator",
+     "url": "/calculators/corydoras-tank-size/"
+    },
+    {
+     "label": "Peppered cory floating",
+     "url": "/fish-health/peppered-cory-floating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

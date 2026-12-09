@@ -1,0 +1,174 @@
+{
+ "slug": "siamese-algae-eater-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Siamese Algae Eater: Real SAE or a Look-Alike?",
+ "meta_description": "Adult Siamese algae eaters chase each other, and two look-alikes are far more aggressive. How to identify your fish, calm a true SAE, and protect tank mates.",
+ "intro": "Siamese algae eaters are popular because the species profile on this site calls them one of the only fish reliably documented to eat black beard algae. Young SAEs are peaceful grazers. Adults, which reach 12–15 cm, become more territorial and may chase each other and other fish. Before trying to fix the aggression, check what fish you actually have, because two look-alikes are often sold as SAEs.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Identify your fish"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Feature",
+    "Siamese algae eater",
+    "Flying fox",
+    "Chinese algae eater"
+   ],
+   "rows": [
+    [
+     "Black stripe",
+     "Runs into the tail fork, ragged edge",
+     "Smooth edge, gold line above",
+     "No stripe into tail; blotchy or gold"
+    ],
+    [
+     "Fins",
+     "Clear",
+     "Often orange or red-tinted",
+     "Clear or gold"
+    ],
+    [
+     "Mouth",
+     "Downturned, barbels",
+     "Downturned, barbels",
+     "Sucker mouth"
+    ],
+    [
+     "Temper",
+     "Mildly territorial as adults",
+     "Territorial",
+     "Aggressive as adults"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "True SAEs as adults"
+  },
+  {
+   "type": "p",
+   "text": "Adult SAEs chase each other around the tank and sometimes chase other fish, especially at feeding time. It looks dramatic but rarely causes injury. Two SAEs often fight more than one or three, because one fish gets all the attention."
+  },
+  {
+   "type": "h2",
+   "text": "Hungry SAEs"
+  },
+  {
+   "type": "p",
+   "text": "Adult SAEs eat algae, pellets, vegetables and frozen foods. When well fed with other foods, they eat less algae. When underfed, they become pushy at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "Chasing other grazers"
+  },
+  {
+   "type": "p",
+   "text": "In a tank with otocinclus, bristlenose plecos or other algae eaters, an adult SAE may chase them off the best patches of algae or the spot where wafers land. This is food competition. Drop wafers in two or three places at once and add more grazing surfaces such as wood and broad-leaved plants."
+  },
+  {
+   "type": "h2",
+   "text": "Less algae with age"
+  },
+  {
+   "type": "p",
+   "text": "Keepers often notice that adult SAEs eat less algae and more prepared food. That is normal, and a well-fed adult is calmer. Leave some algae growing on wood and rocks so they still have something to graze."
+  },
+  {
+   "type": "h2",
+   "text": "Jumping"
+  },
+  {
+   "type": "p",
+   "text": "SAEs are strong jumpers, especially when chased. Keep a tight lid."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–26 °C, pH 6.5–7 and nitrate under 20 ppm, and 110 litres as a minimum. A cramped SAE is more aggressive."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Identify the fish.**",
+    "**Keep one or three or more,** not two.",
+    "**Feed enough** so they are not hungry.",
+    "**Add cover** to break up sight lines.",
+    "**Keep the lid on.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "If your \"SAE\" latches onto other fish, it is probably a Chinese algae eater."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive Siamese algae eater FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my SAE aggressive?",
+     "a": "Adults become territorial, especially with each other."
+    },
+    {
+     "q": "How do I tell an SAE from a flying fox?",
+     "a": "The SAE stripe runs into the tail fork."
+    },
+    {
+     "q": "Should I keep two SAEs?",
+     "a": "One or three or more is better."
+    },
+    {
+     "q": "Do SAEs eat black beard algae?",
+     "a": "Yes, according to the profile."
+    },
+    {
+     "q": "Do SAEs jump?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Siamese algae eater guide",
+     "url": "/guides/algae-eater-fish/siamese-algae-eaters/"
+    },
+    {
+     "label": "Aggressive Chinese algae eater",
+     "url": "/fish-health/chinese-algae-eater-aggressive"
+    },
+    {
+     "label": "Siamese algae eater jumping",
+     "url": "/fish-health/siamese-algae-eater-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/siamese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

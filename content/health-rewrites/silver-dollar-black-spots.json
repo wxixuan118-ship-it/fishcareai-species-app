@@ -1,0 +1,142 @@
+{
+ "slug": "silver-dollar-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Dollar Black Spots: Natural Markings or a Problem?",
+ "meta_description": "Some silver dollars are naturally spotted. How to tell normal markings from black spot disease, ammonia burns or bruises from crashing into glass.",
+ "intro": "Several different fish are sold as silver dollars. Some are plain silver, and some, like the spotted silver dollar, are naturally speckled with small dark spots. Before treating anything, work out which kind you have. Spots that were there when you bought the fish, and look the same on every fish of that kind, are markings. Spots that appear suddenly, or on only one fish, have another cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Markings that belong"
+  },
+  {
+   "type": "p",
+   "text": "Spotted silver dollars carry small dark speckles scattered over the body. Other silver dollars may show a darker area near the gill cover or along the back. These marks are part of the fish. Take a photo when you buy new fish: if the pattern looks the same a month later, it is natural."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Possible cause"
+   ],
+   "rows": [
+    [
+     "Even spots on every fish of the same kind",
+     "Natural markings"
+    ],
+    [
+     "Pinhead raised dots in the skin",
+     "Black spot disease"
+    ],
+    [
+     "Darkened fin edges",
+     "Old ammonia burns healing"
+    ],
+    [
+     "Dark patch on one side or the snout",
+     "Bruising"
+    ],
+    [
+     "Spots growing and spreading",
+     "Infection; isolate and get advice"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bruising from bolting"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars are skittish schooling fish. When something startles them, the whole group bolts, and fish can crash into the glass or décor. A dark patch on the snout or side of one fish after a scare is usually a bruise and fades over a week or two. Keep the tank away from doors, avoid sudden lights, and keep a group of at least five so they feel safer."
+  },
+  {
+   "type": "h2",
+   "text": "Fluke cysts"
+  },
+  {
+   "type": "p",
+   "text": "Many silver dollars are raised in outdoor ponds. There, fluke larvae from snails can burrow into the skin and form small black cysts, which is what black spot disease is. The cycle needs snails and fish-eating birds, so it cannot spread in a home tank. Heavy infestations are rare; a vet can advise on a dewormer if a fish is weak."
+  },
+  {
+   "type": "h2",
+   "text": "Healing burns"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite can burn fin edges, and the damage often turns dark as it heals. Test the water. The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm, with 200 litres as a minimum for these active fish."
+  },
+  {
+   "type": "h2",
+   "text": "Plant eaters"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars eat plants and need vegetable foods. A varied diet with spirulina, blanched greens and pellets helps the skin heal."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "The profile warns against keeping silver dollars with fin-nippers, which cause damage that can darken as it heals."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver dollar black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are black spots on silver dollars normal?",
+     "a": "On spotted types, yes."
+    },
+    {
+     "q": "Why does my silver dollar have a dark patch?",
+     "a": "Often a bruise from bolting into glass."
+    },
+    {
+     "q": "Can black spot disease spread in my tank?",
+     "a": "No. It needs snails and birds."
+    },
+    {
+     "q": "How many silver dollars should I keep?",
+     "a": "At least five."
+    },
+    {
+     "q": "Do silver dollars eat plants?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Silver dollar swimming sideways",
+     "url": "/fish-health/silver-dollar-swimming-sideways"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-dollar"
+    }
+   ]
+  }
+ ]
+}

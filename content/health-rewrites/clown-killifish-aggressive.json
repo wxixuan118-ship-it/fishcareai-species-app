@@ -1,0 +1,161 @@
+{
+ "slug": "clown-killifish-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Killifish Fighting: Male Displays, Fry and Shrimplets",
+ "meta_description": "Clown killifish males flare and chase each other at the surface, and they eat fry and baby shrimp. What is normal, what is not, and how to set up the tank.",
+ "intro": "Clown killifish (Epiplatys annulatus) are tiny West African killifish, about 3–4 cm long according to the species profile on this site. They have a cream to yellow body with four broad black bands and, in males, a striking tail streaked with red and blue. The profile describes them as peaceful. Most of the \"aggression\" owners see is males displaying, or hunting very small animals.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males showing off"
+  },
+  {
+   "type": "p",
+   "text": "Males spread their fins and circle each other just under the surface. The profile notes that males are more colourful than females and that colour changes with mood: a displaying male shows his brightest tail. These contests rarely cause injury. They become a problem only in a very small tank, where one male cannot get away from another."
+  },
+  {
+   "type": "h2",
+   "text": "Life at the surface"
+  },
+  {
+   "type": "p",
+   "text": "Clown killifish live in the top few centimetres of water, under floating plants and leaves. Each male tends to claim a patch of surface. Floating plants such as salvinia or frogbit break the surface into separate areas so males can each have one."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Males flaring at the surface",
+     "Display",
+     "Nothing, if no damage"
+    ],
+    [
+     "One male chased all day",
+     "Too little space",
+     "More floating plants or fewer males"
+    ],
+    [
+     "Baby shrimp disappearing",
+     "Predation",
+     "Give shrimplets dense moss"
+    ],
+    [
+     "Fry vanishing",
+     "Predation by adults",
+     "Move eggs or fry to a separate tank"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fry and shrimplets"
+  },
+  {
+   "type": "p",
+   "text": "Clown killifish eat anything small enough to swallow at the surface, including their own fry and newborn shrimp. That is hunting, not aggression. Adult shrimp are safe."
+  },
+  {
+   "type": "h2",
+   "text": "Ratio"
+  },
+  {
+   "type": "p",
+   "text": "Keep one male with two or three females, or a larger group in a bigger tank so displays are spread out."
+  },
+  {
+   "type": "h2",
+   "text": "Jumping"
+  },
+  {
+   "type": "p",
+   "text": "Surface-dwelling killifish are excellent jumpers. A tight lid is essential."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C and pH 6–7.5."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for real damage.**",
+    "**Add floating plants.**",
+    "**Adjust the male-to-female ratio.**",
+    "**Protect fry and shrimplets.**",
+    "**Keep the lid on.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Avoid larger, aggressive tank mates. The profile warns that they bully these tiny fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown killifish aggressive FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are clown killifish aggressive?",
+     "a": "Not really. Males display to each other."
+    },
+    {
+     "q": "Do clown killifish eat shrimp?",
+     "a": "Baby shrimp, yes. Adults are safe."
+    },
+    {
+     "q": "Do clown killifish jump?",
+     "a": "Yes. Keep a tight lid."
+    },
+    {
+     "q": "How many males should I keep?",
+     "a": "One male per two or three females."
+    },
+    {
+     "q": "Where do clown killifish live in the tank?",
+     "a": "Just under the surface."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aggressive gardneri killifish",
+     "url": "/fish-health/gardneri-killifish-aggressive"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-killifish"
+    }
+   ]
+  }
+ ]
+}

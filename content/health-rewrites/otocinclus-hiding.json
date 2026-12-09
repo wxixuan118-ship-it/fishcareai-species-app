@@ -1,0 +1,160 @@
+{
+ "slug": "otocinclus-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Otocinclus Hiding: Lonely, Hungry or Just Resting?",
+ "meta_description": "Otos rest motionless on leaves, which can look like hiding. How to tell resting from a lonely, starving or stressed oto, and what to check first.",
+ "intro": "Otocinclus are tiny, peaceful algae-grazing catfish. They spend a lot of time sitting still on leaves, glass and wood, grazing a little and then resting. That is not hiding. An oto that stays tucked behind décor, does not graze and gets thinner is in trouble. The usual causes are being kept alone or in a small group, hunger, and a tank that is too new.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting or hiding?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Sitting on a leaf or the glass, grazing now and then",
+     "Normal"
+    ],
+    [
+     "Several otos resting together",
+     "Normal group behaviour"
+    ],
+    [
+     "Wedged behind décor all day",
+     "Stress or hunger"
+    ],
+    [
+     "Sunken belly, not grazing",
+     "Starving"
+    ],
+    [
+     "Fast gill movement, near the surface",
+     "Low oxygen"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Check the belly"
+  },
+  {
+   "type": "p",
+   "text": "The most useful check for an oto is its belly. Look from below or from the side when it is on the glass. A healthy oto has a gently rounded belly. A sunken, hollow belly means it is not getting enough to eat. The species profile on this site notes that many otos arrive starved after being imported."
+  },
+  {
+   "type": "h2",
+   "text": "Company"
+  },
+  {
+   "type": "p",
+   "text": "The profile says otos must be kept in groups of at least six, and that ten to twelve lets them shoal and rest together naturally. A lone oto or a pair stays stressed and hides."
+  },
+  {
+   "type": "h2",
+   "text": "A tank that is too new"
+  },
+  {
+   "type": "p",
+   "text": "Otos rely on biofilm and soft algae that only grow in a mature tank. The profile advises waiting two to three months after setting up a tank before adding them. In a new tank, they hide and starve."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding"
+  },
+  {
+   "type": "p",
+   "text": "Even in a mature tank, a group of otos can strip the algae within weeks. Offer blanched zucchini, cucumber or spinach weighed down on the bottom, and spirulina wafers. Feed after the lights dim if faster fish take the food."
+  },
+  {
+   "type": "h2",
+   "text": "Oxygen and temperature"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 21–26 °C and warns against heat spikes above 28 °C, which reduce oxygen. Otos need oxygen-rich water with gentle to moderate flow."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the belly.**",
+    "**Count the group.**",
+    "**Feed vegetables and wafers.**",
+    "**Check the temperature and oxygen.**",
+    "**Be patient** with new fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Otos are peaceful and safe with shrimp, snails and small fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Otocinclus hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oto not moving?",
+     "a": "Otos often rest still. Check its belly."
+    },
+    {
+     "q": "How many otos should I keep?",
+     "a": "At least six; ten to twelve is better."
+    },
+    {
+     "q": "Why are my otos dying?",
+     "a": "Often starvation or a tank that is too new."
+    },
+    {
+     "q": "What do otos eat?",
+     "a": "Algae, biofilm, vegetables and wafers."
+    },
+    {
+     "q": "Can otos live in a new tank?",
+     "a": "Not well. Wait two to three months."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Otocinclus tank size calculator",
+     "url": "/calculators/otocinclus-tank-size/"
+    },
+    {
+     "label": "Algae eater fish guide",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Pale otocinclus",
+     "url": "/fish-health/otocinclus-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/otocinclus"
+    }
+   ]
+  }
+ ]
+}

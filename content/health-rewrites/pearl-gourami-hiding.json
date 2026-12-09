@@ -1,0 +1,168 @@
+{
+ "slug": "pearl-gourami-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Pearl Gourami Hiding: Shy Fish, Nippy Tank Mates or Males?",
+ "meta_description": "Pearl gouramis are gentle and often shy. Why yours hides, from fin-nipping tank mates and rival males to bright light, and how to bring it out.",
+ "intro": "Pearl gouramis (Trichopodus leerii) are gentle, elegant fish covered in pearly spots. The species profile on this site gives an adult size of 12 cm. They are calm and slow, and new fish often hide for a while. Long-term hiding usually means something in the tank is stressing them.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "New fish"
+  },
+  {
+   "type": "p",
+   "text": "Pearl gouramis often hide for days or a couple of weeks after being moved. Keep the light low and avoid moving décor. They usually come out to feed once settled."
+  },
+  {
+   "type": "h2",
+   "text": "Nippy tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Pearl gouramis have long, thread-like ventral fins that they use to feel their way. Fin-nippers like tiger barbs and some tetras target them. A pearl gourami with short or torn feelers is being nipped and will hide."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Hiding with torn ventral fins",
+     "Nipping by tank mates"
+    ],
+    [
+     "One male hiding from another",
+     "Rival males"
+    ],
+    [
+     "Female hiding from a nest-building male",
+     "Breeding behaviour"
+    ],
+    [
+     "Hiding, pale, not eating",
+     "Poor water or illness"
+    ],
+    [
+     "Hiding in a bare tank",
+     "Not enough cover"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Males and bubble nests"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that males build bubble nests at the surface. Breeding males develop an orange-red throat. They can chase other males and, after spawning, chase the female away. Keep one male with several females, or a single fish."
+  },
+  {
+   "type": "h2",
+   "text": "Cover and light"
+  },
+  {
+   "type": "p",
+   "text": "Pearl gouramis like planted tanks with floating plants. Bright light and a bare tank make them shy."
+  },
+  {
+   "type": "h2",
+   "text": "Air and water"
+  },
+  {
+   "type": "p",
+   "text": "Pearl gouramis are labyrinth fish and breathe air from the surface. Leave part of the surface open. The profile gives 24–28 °C, pH 6.5–8.5 and nitrate under 30 ppm."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for nipped fins.**",
+    "**Watch male behaviour.**",
+    "**Add plants and floating cover.**",
+    "**Test the water.**",
+    "**Feed near cover.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pearl gouramis are among the most peaceful gouramis. They need calm tank mates."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What the feelers tell you"
+  },
+  {
+   "type": "p",
+   "text": "A relaxed pearl gourami moves slowly, touching plants, the glass and other fish with the tips of its long feelers. A frightened one holds them close to the body or keeps them still. If the feelers are short and blunt, they have probably been bitten off; they can regrow once the nipper is gone."
+  },
+  {
+   "type": "h2",
+   "text": "Room to retreat"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 120 litres as a minimum for an adult. A 12 cm fish in a small tank has no quiet corner to escape busy tank mates, so it wedges itself behind décor instead. Space and plants together let a shy gourami stay in view."
+  },
+  {
+   "type": "h2",
+   "text": "Pearl gourami hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pearl gourami hiding?",
+     "a": "New fish, nippy tank mates or rival males."
+    },
+    {
+     "q": "Do pearl gouramis get bullied?",
+     "a": "Yes, especially by fin-nippers."
+    },
+    {
+     "q": "Do male pearl gouramis fight?",
+     "a": "They can."
+    },
+    {
+     "q": "Do pearl gouramis breathe air?",
+     "a": "Yes."
+    },
+    {
+     "q": "How big do pearl gouramis get?",
+     "a": "About 12 cm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pearl gourami losing colour",
+     "url": "/fish-health/pearl-gourami-losing-color"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pearl-gourami"
+    }
+   ]
+  }
+ ]
+}

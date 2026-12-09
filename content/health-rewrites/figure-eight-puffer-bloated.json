@@ -1,0 +1,156 @@
+{
+ "slug": "figure-eight-puffer-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Figure Eight Puffer: Puffed Up, Overfed or Sick?",
+ "meta_description": "Figure eight puffers inflate when scared and beg for food constantly. How to tell a puffed-up or full puffer from one that is constipated or sick.",
+ "intro": "Figure eight puffers (Dichotomyctere ocellatus) are small puffers with a brown body and a gold pattern that often loops like the number eight. The species profile on this site describes them as brackish-water fish that live alone and can be shy. Like all puffers, they can inflate when threatened, and they are greedy eaters. Both can make a healthy puffer look swollen.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Puffing up"
+  },
+  {
+   "type": "p",
+   "text": "A frightened puffer swallows water to blow itself up into a ball. It usually deflates within a few minutes once the threat has gone. Repeated puffing is stressful, so find what is scaring the fish. Never lift a puffer out of the water in a net. If it puffs up with air instead of water, it can struggle to get the air out. Move puffers in a container of water."
+  },
+  {
+   "type": "h2",
+   "text": "Full or bloated?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Round, spiny ball that goes down in minutes",
+     "Puffing up"
+    ],
+    [
+     "Round belly after feeding, flat next day",
+     "A full puffer"
+    ],
+    [
+     "Swollen for days, few droppings",
+     "Constipation"
+    ],
+    [
+     "Swollen belly but thin face and back",
+     "Internal parasites"
+    ],
+    [
+     "Floating with trapped air",
+     "Swallowed air"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a figure eight"
+  },
+  {
+   "type": "p",
+   "text": "Puffers are carnivores. Feed meaty foods: snails, frozen bloodworms, brine shrimp and mysis. Snails are important because they wear down the puffer's beak-like teeth, which never stop growing. Adults do well fed once a day or every other day. Puffers beg for food constantly, so it is easy to overfeed them."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "A puffer fed mostly dry or freeze-dried food can become constipated. Skip feeding for two or three days, then offer frozen foods and live snails."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "Many puffers carry internal worms. A puffer that eats well but stays thin behind the head, with a swollen belly, may need a dewormer. Ask a vet or an experienced puffer keeper."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 8–8.5 and nitrate under 20 ppm, in brackish water. Puffers are messy eaters, so remove snail shells and uneaten food."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is puffing up.**",
+    "**Skip feeding** if it is swollen.",
+    "**Feed frozen food and snails** afterwards.",
+    "**Watch the head and back** for weight loss.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never make a puffer puff up on purpose. It is a stress response."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated figure eight puffer FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my puffer puff up?",
+     "a": "Fear or stress."
+    },
+    {
+     "q": "How often should I feed a figure eight puffer?",
+     "a": "Once a day or every other day for adults."
+    },
+    {
+     "q": "Why do puffers need snails?",
+     "a": "To wear down their teeth."
+    },
+    {
+     "q": "Can puffers get constipated?",
+     "a": "Yes, on dry food."
+    },
+    {
+     "q": "Do figure eight puffers need brackish water?",
+     "a": "The profile describes them as brackish-water fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Puffer fish care",
+     "url": "/guides/puffer-fish-care/"
+    },
+    {
+     "label": "Puffer fish diseases",
+     "url": "/guides/puffer-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/figure-eight-puffer"
+    }
+   ]
+  }
+ ]
+}

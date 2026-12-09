@@ -1,0 +1,168 @@
+{
+ "slug": "blood-parrot-cichlid-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Blood Parrot: Round Shape, Overfed or Swim Bladder?",
+ "meta_description": "Blood parrots are bred round, so a fat parrot is not always sick. How to tell normal shape from overfeeding, swim bladder trouble, eggs or dropsy.",
+ "intro": "Blood parrots are hybrid cichlids bred for a round body, a curved back and a small mouth that does not close fully. That body shape is normal for them, so a round parrot is not necessarily bloated. Their shape does make them more prone to swim bladder trouble and to swallowing air when they feed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What normal looks like"
+  },
+  {
+   "type": "p",
+   "text": "A healthy blood parrot has a round, deep body, a beak-like mouth and a slightly awkward swimming style. It swims level and can hold its position in the water. Compare your fish with its own usual shape, not with other cichlids."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Round but swimming level",
+     "Normal shape"
+    ],
+    [
+     "Rounder after feeding, normal next day",
+     "Overfeeding"
+    ],
+    [
+     "Tilting, floating or sinking",
+     "Swim bladder trouble"
+    ],
+    [
+     "Female swollen near the vent, cleaning rocks",
+     "Eggs"
+    ],
+    [
+     "Scales lifting like a pinecone",
+     "Dropsy"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots gulp air when they feed at the surface. Dry floating pellets swell in the gut. Both can push on the swim bladder and make the fish tilt or float. The species profile on this site recommends sinking pellets. Soaking them for a minute before feeding helps further."
+  },
+  {
+   "type": "h2",
+   "text": "Watch it feed"
+  },
+  {
+   "type": "p",
+   "text": "Because of its small, fixed mouth, a blood parrot often has to suck at food several times to swallow it, and it can take in air at the same time. If you see bubbles escaping from the gills or mouth after feeding at the surface, switch to sinking food so it can feed from the bottom."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "A diet of only dry pellets can leave a parrot bloated with few droppings. Skip a day, then offer frozen daphnia, brine shrimp or a few skinned, cooked peas."
+  },
+  {
+   "type": "h2",
+   "text": "Eggs"
+  },
+  {
+   "type": "p",
+   "text": "Female blood parrots lay eggs, even though most males are infertile. A female preparing to spawn may look swollen and will clean a flat rock."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "If the scales lift, move the fish to a hospital tank, add Epsom salt at about 1 tablespoon per 5 gallons and keep the water clean."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 6.5–7.5 and nitrate under 30 ppm."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with the usual shape.**",
+    "**Feed soaked sinking pellets.**",
+    "**Skip feeding** if tilting.",
+    "**Isolate a fish** with lifted scales.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Blood parrots can struggle to eat because of their mouth shape. Small, soft foods help."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated blood parrot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my blood parrot fat or bloated?",
+     "a": "They are naturally round. Watch how it swims."
+    },
+    {
+     "q": "Why does my blood parrot float?",
+     "a": "Often swim bladder trouble from air or swollen food."
+    },
+    {
+     "q": "Should I feed sinking pellets?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do blood parrots lay eggs?",
+     "a": "Females do."
+    },
+    {
+     "q": "Can blood parrots get dropsy?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "What blood parrots eat",
+     "url": "/guides/parrot-fish-care/food/"
+    },
+    {
+     "label": "Blood parrot white spots",
+     "url": "/fish-health/blood-parrot-cichlid-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blood-parrot-cichlid"
+    }
+   ]
+  }
+ ]
+}

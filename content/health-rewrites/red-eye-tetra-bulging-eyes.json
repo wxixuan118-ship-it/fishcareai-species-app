@@ -1,0 +1,153 @@
+{
+ "slug": "red-eye-tetra-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Red Eye Tetra Bulging Eyes: Big Eyes or Popeye?",
+ "meta_description": "Red eye tetras have big, red-topped eyes by nature. How to tell normal eyes from popeye, why one swollen eye is usually injury, and how to treat it.",
+ "intro": "Red eye tetras (Moenkhausia sanctaefilomenae) are hardy South American tetras with a silvery body, a black band edged in white at the base of the tail, and a bright red upper half to each eye. Their eyes are large for the size of the fish. That can make a healthy red eye look as if it is bulging. Popeye is different: the eye is pushed out from the socket and often looks cloudy.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal eyes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Large eyes** set flush with the head.",
+    "**Bright red** across the upper part of the eye.",
+    "**Both eyes the same** size and shape.",
+    "**Clear lens** with a dark pupil."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Signs of popeye"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One eye pushed out, fish otherwise fine",
+     "Injury"
+    ],
+    [
+     "Both eyes pushed out",
+     "Poor water or internal infection"
+    ],
+    [
+     "Swelling with a cloudy lens",
+     "Bacterial infection"
+    ],
+    [
+     "Ring of white or red around the eye",
+     "Inflammation"
+    ],
+    [
+     "Eye red fades to pale",
+     "Stress; check the water"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eye colour as an early warning"
+  },
+  {
+   "type": "p",
+   "text": "In a healthy, settled red eye tetra, the red in the eye is bright. It fades when the fish is stressed, sick or living in poor water. If the eyes of the whole group look dull, test the water before any swelling appears. The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "One eye: injury"
+  },
+  {
+   "type": "p",
+   "text": "Red eye tetras are fast, active fish. One can hit the glass, a rock or the net and bruise an eye. If only one eye is swollen and the fish is eating and swimming normally, injury is the most likely cause. Keep the water very clean, and the swelling usually goes down within one to two weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: water or infection"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes bulge, the cause is usually inside the fish: fluid building up behind the eyes from a bacterial infection or long exposure to poor water. Test ammonia, nitrite and nitrate and change water. Move the fish to a hospital tank, add Epsom salt at about 1 tablespoon per 5 gallons to help draw out fluid, and ask a vet about antibiotics if the eyes cloud over."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare both eyes** from above and the side.",
+    "**Test the water.**",
+    "**Clean the water** and keep it clean.",
+    "**Use Epsom salt in a hospital tank** for both-eye swelling.",
+    "**Watch for cloudiness,** which means infection."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Keep red eye tetras in a group of six or more. A settled group shows brighter eyes and is less likely to dash into décor."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red eye tetra bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are red eye tetras' eyes meant to be big?",
+     "a": "Yes. They are large and red on top."
+    },
+    {
+     "q": "What does popeye look like?",
+     "a": "The eye is pushed out from the socket, often cloudy."
+    },
+    {
+     "q": "Why is only one eye swollen?",
+     "a": "Usually an injury."
+    },
+    {
+     "q": "Can popeye heal?",
+     "a": "Often, with clean water and time."
+    },
+    {
+     "q": "Why are my red eye tetra's eyes pale?",
+     "a": "Stress or poor water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/red-eye-tetra"
+    }
+   ]
+  }
+ ]
+}

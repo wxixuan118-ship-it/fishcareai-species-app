@@ -1,0 +1,157 @@
+{
+ "slug": "royal-gramma-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Royal Gramma Hiding: Cave Life, New Tank Nerves or Bullies?",
+ "meta_description": "Royal grammas claim a cave and often hang upside down under ledges. When hiding is normal, when it means bullies or disease, and how to settle a new gramma.",
+ "intro": "Royal grammas (Gramma loreto) are small reef fish from the Western Atlantic, from the Gulf of Mexico to Brazil, according to the species profile on this site. They are bright magenta-purple at the front fading into yellow at the back. In the wild they live in caves and under ledges, often swimming upside down with their belly towards the rock. So a gramma that stays near its cave is behaving normally.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal gramma behaviour"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Claiming one cave** or overhang and staying near it.",
+    "**Swimming upside down** under ledges.",
+    "**Darting out** to grab food and then back.",
+    "**Hiding for days** after being added."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "New fish"
+  },
+  {
+   "type": "p",
+   "text": "New grammas often hide for several days to a week. Keep the lights low for the first few days and feed near the cave. They usually start coming out once they find a home."
+  },
+  {
+   "type": "h2",
+   "text": "Bullies"
+  },
+  {
+   "type": "p",
+   "text": "Grammas are peaceful but defend their cave. They can be bullied by more aggressive fish such as dottybacks and damsels. Two grammas in a small tank may fight. A gramma that cannot claim a cave stays hidden and stressed."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Near its cave, coming out to feed",
+     "Normal"
+    ],
+    [
+     "Hiding and not eating",
+     "New fish or bullying"
+    ],
+    [
+     "Hiding with fast breathing",
+     "Disease or poor water"
+    ],
+    [
+     "Hiding with white spots or dust",
+     "Marine ich or velvet"
+    ],
+    [
+     "Torn fins",
+     "Bullying"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Disease"
+  },
+  {
+   "type": "p",
+   "text": "Hiding with fast breathing can be an early sign of marine ich or velvet. Look closely for white spots or a fine dusty coating. Treat in a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 8–8.5 and nitrate under 20 ppm. Test ammonia, nitrite and nitrate if a settled gramma starts hiding."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Give it a cave** of its own.",
+    "**Check tank mates.**",
+    "**Feed near the cave.**",
+    "**Watch for spots** or fast breathing.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Quarantine new grammas before adding them to a display tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Royal gramma hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my royal gramma hiding?",
+     "a": "Often it is just near its cave."
+    },
+    {
+     "q": "Is it normal for grammas to swim upside down?",
+     "a": "Yes, under ledges."
+    },
+    {
+     "q": "How long do new grammas hide?",
+     "a": "Several days to a week."
+    },
+    {
+     "q": "Can I keep two royal grammas?",
+     "a": "Only in a large tank."
+    },
+    {
+     "q": "What do royal grammas eat?",
+     "a": "Frozen mysis, brine shrimp and pellets."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater fish quarantine",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/royal-gramma"
+    }
+   ]
+  }
+ ]
+}

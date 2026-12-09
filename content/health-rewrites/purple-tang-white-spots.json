@@ -1,0 +1,155 @@
+{
+ "slug": "purple-tang-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Purple Tang White Spots: Marine Ich, Velvet or HLLE?",
+ "meta_description": "White spots on a purple tang are often marine ich. How to tell it from velvet and HLLE, why copper needs care with tangs, and how to treat outside the reef.",
+ "intro": "Purple tangs (Zebrasoma xanthurum) are deep purple with a bright yellow tail, as the species profile on this site describes. Most are collected from the wild, and like other tangs they are often the first fish in a tank to show marine ich. The white grains stand out clearly on the dark body. Velvet and head and lateral line erosion (HLLE) can be confused with ich at first, and each needs a different response.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Telling them apart"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "How urgent"
+   ],
+   "rows": [
+    [
+     "Raised white grains that come and go",
+     "Marine ich",
+     "Treat within days"
+    ],
+    [
+     "Fine gold or grey dust, very fast breathing",
+     "Velvet",
+     "Act the same day"
+    ],
+    [
+     "Pale pits around the face and along the side",
+     "HLLE",
+     "Diet and water, not medicine"
+    ],
+    [
+     "One or two specks that never change",
+     "Sand or debris",
+     "None"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why spots come and go"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich has a cycle. The parasites feed on the fish for a few days, drop off, and form cysts on rock and sand. Each cyst then releases hundreds of new parasites that look for a fish. That is why a tang can look clear for a week and then be covered again. Spots fading does not mean the problem has gone."
+  },
+  {
+   "type": "h2",
+   "text": "Velvet"
+  },
+  {
+   "type": "p",
+   "text": "Velvet is smaller, faster and far more dangerous. It looks like a fine dusting rather than distinct grains, and the fish breathes very fast and may stop eating. Move the fish to a hospital tank and start treatment the same day."
+  },
+  {
+   "type": "h2",
+   "text": "Copper and tangs"
+  },
+  {
+   "type": "p",
+   "text": "Copper is the standard treatment for marine ich and velvet, but tangs can react badly to it and often stop eating during treatment. Use a copper test kit, keep the level in range and watch appetite. Two alternatives used often for tangs are hyposalinity (lowering the salinity of the hospital tank for several weeks) and the tank transfer method (moving the fish to a clean tank every few days so the cysts are left behind)."
+  },
+  {
+   "type": "h2",
+   "text": "The display tank"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich cannot finish its life cycle without fish. Leaving the display with no fish for about 76 days clears it. Never add copper to a reef tank: it kills corals and invertebrates."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a sick tang"
+  },
+  {
+   "type": "p",
+   "text": "Tangs graze on algae all day. Offer seaweed sheets daily during and after treatment, plus a quality marine pellet. A well-fed tang recovers faster and is less likely to develop HLLE."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "The profile notes that purple tangs are strong jumpers. Cover the hospital tank as well as the display."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Purple tang white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do purple tangs get ich?",
+     "a": "Yes. Tangs are often the first fish to show it."
+    },
+    {
+     "q": "Why do the spots come and go?",
+     "a": "That is the parasite's life cycle, not a cure."
+    },
+    {
+     "q": "Is copper safe for tangs?",
+     "a": "Use it with care; tangs can stop eating."
+    },
+    {
+     "q": "What is velvet?",
+     "a": "A fast, dangerous parasite that looks like dust."
+    },
+    {
+     "q": "How long should the display be fishless?",
+     "a": "About 76 days."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Saltwater fish quarantine",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Tang diseases",
+     "url": "/guides/tang-fish-care/diseases/"
+    },
+    {
+     "label": "Blue tang white spots",
+     "url": "/fish-health/blue-tang-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/purple-tang"
+    }
+   ]
+  }
+ ]
+}

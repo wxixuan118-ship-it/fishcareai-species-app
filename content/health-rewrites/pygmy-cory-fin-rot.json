@@ -1,0 +1,152 @@
+{
+ "slug": "pygmy-cory-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Pygmy Cory Fin Rot: Spotting It Early and Treating Gently",
+ "meta_description": "Pygmy cory fins are small and clear, so fin rot is easy to miss. How to spot ragged edges early, what causes it, and how to treat such a small catfish.",
+ "intro": "Pygmy corydoras are among the smallest catfish in the hobby. Their fins are tiny and almost transparent, so fin rot is easy to miss until a good part of the fin has gone. Most cases start with dirty water or nipping tank mates. Caught early, the fins grow back.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What to look at"
+  },
+  {
+   "type": "p",
+   "text": "Clear fins are normal for pygmy corys; they are not a sign of damage. Look instead at the edges. A healthy tail is a neat fork with smooth tips. Fin rot shows as ragged, uneven edges, a white or milky rim, red streaks at the base of the fins, or a tail that gets shorter week by week. Check the dorsal fin and tail first, because they are the easiest to see."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Clean V-shaped notches",
+     "Nipping by tank mates"
+    ],
+    [
+     "Ragged edge with a white rim",
+     "Fin rot"
+    ],
+    [
+     "Red streaks in the fins",
+     "Fin rot or poor water"
+    ],
+    [
+     "Short, worn barbels as well",
+     "Dirty or sharp substrate"
+    ],
+    [
+     "Fins clamped but intact",
+     "Stress, not fin rot"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Midwater fish get nipped"
+  },
+  {
+   "type": "p",
+   "text": "Unlike most corys, pygmies spend much of their time hovering in midwater, where fin-nipping tetras and barbs can reach them. If the damage is clean bites rather than rotting edges, watch the tank for a few minutes after the lights come on to find the culprit."
+  },
+  {
+   "type": "h2",
+   "text": "Substrate and barbels"
+  },
+  {
+   "type": "p",
+   "text": "The bacteria that cause fin rot also attack barbels. Pygmies still sift the bottom for food, and sharp gravel or a layer of waste wears their barbels down. Soft sand, vacuumed regularly, protects both."
+  },
+  {
+   "type": "h2",
+   "text": "Treating a very small catfish"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.** The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm.",
+    "**Change 25–30% of the water** every few days while the fins heal.",
+    "**Use a small hospital tank** with a sponge filter taken from the main tank, so it is already cycled.",
+    "**Choose an antibacterial medicine** labelled safe for catfish, and start at half the label dose.",
+    "**Skip aquarium salt.** Corydoras tolerate it poorly, and clean water usually does more good."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "New fin tissue grows in as a clear or whitish edge and may look uneven at first. That is healing, not more rot. Full regrowth can take several weeks."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Keep pygmy corys in a group of six or more in a quiet, planted tank. Stressed, isolated fish heal more slowly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pygmy cory fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are clear fins on a pygmy cory normal?",
+     "a": "Yes. Look for ragged or white edges instead."
+    },
+    {
+     "q": "Can pygmy corys recover from fin rot?",
+     "a": "Yes, if it is caught early and the water is cleaned up."
+    },
+    {
+     "q": "Is salt safe for corydoras?",
+     "a": "They tolerate it poorly. Most keepers avoid it."
+    },
+    {
+     "q": "Why are my cory's barbels short?",
+     "a": "Dirty or sharp substrate, often alongside fin rot."
+    },
+    {
+     "q": "How long do fins take to grow back?",
+     "a": "Several weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Pygmy corydoras tank size calculator",
+     "url": "/calculators/pygmy-corydoras-tank-size/"
+    },
+    {
+     "label": "Pygmy cory darting",
+     "url": "/fish-health/pygmy-cory-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

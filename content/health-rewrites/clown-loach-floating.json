@@ -1,0 +1,162 @@
+{
+ "slug": "clown-loach-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Loach Floating or Lying on Its Side: Resting or Dying?",
+ "meta_description": "Clown loaches famously lie on their sides and play dead. How to tell a resting loach from one that is floating, gasping or too weak to swim down.",
+ "intro": "Clown loaches are known for alarming their owners. The species profile on this site points out that they are often found lying on their side or in odd positions, and that this is completely normal. They wedge into caves, rest upright against plants, or lie flat on the sand as if dead, then race off when food appears. A loach that is drifting at the surface and cannot swim down is a different story.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal loach positions"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Lying flat on its side** on the substrate or in a cave.",
+    "**Resting vertically,** head up or head down, among plants.",
+    "**Piled together** with other loaches in one hiding place.",
+    "**\"Dancing\" up and down the glass** in a group, often in the evening.",
+    "**Sudden recovery** when food goes in."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Signs it is not resting"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Floating at the surface, cannot dive",
+     "Swallowed air, bloating or a swim bladder problem"
+    ],
+    [
+     "On its side, gills pumping fast",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "Does not react to food or a tap on the glass",
+     "Serious illness"
+    ],
+    [
+     "Belly-up, drifting with the current",
+     "Very weak or dying"
+    ],
+    [
+     "Several loaches on their sides after a dose",
+     "Medicine reaction"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The food test"
+  },
+  {
+   "type": "p",
+   "text": "The quickest way to check a \"dead\" clown loach is to drop in a few sinking pellets or some frozen bloodworms. A resting loach rights itself and joins in within seconds. A sick one stays where it is. Clown loaches are hearty eaters, so a loach that ignores food is worth watching closely."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are sensitive to poor water. The profile gives 25–30 °C, pH 6–7.5 and nitrate under 15 ppm. Test ammonia and nitrite at once if a loach is gasping on its side, and change water if either is above zero."
+  },
+  {
+   "type": "h2",
+   "text": "Floating after a big meal"
+  },
+  {
+   "type": "p",
+   "text": "Loaches eat greedily, and dry pellets swell in the gut. A loach that has gorged can float or tilt for a while. Skip food for a day or two, then feed soaked pellets and frozen foods."
+  },
+  {
+   "type": "h2",
+   "text": "Medicine reactions"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches have tiny, embedded scales and react badly to full doses of some medicines. If loaches roll onto their sides after a dose, change 30–50% of the water and add carbon to the filter."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Do the food test.**",
+    "**Test ammonia and nitrite.**",
+    "**Add surface movement** if they are gasping.",
+    "**Fast a bloated loach** for a day or two.",
+    "**Stop any medicine** that seems to be causing a reaction."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Clown loaches are much happier in a group of five or more. A single loach is more nervous and harder to read."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown loach floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my clown loach lying on its side?",
+     "a": "Usually it is resting. That is normal for clown loaches."
+    },
+    {
+     "q": "How do I tell if my loach is dead or sleeping?",
+     "a": "Drop in food. A sleeping loach reacts."
+    },
+    {
+     "q": "Why is my clown loach floating at the top?",
+     "a": "Swallowed air, bloating or poor water."
+    },
+    {
+     "q": "Are clown loaches sensitive to medicine?",
+     "a": "Yes. Start with half doses."
+    },
+    {
+     "q": "What temperature do clown loaches need?",
+     "a": "25–30 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Clown loach breathing fast",
+     "url": "/fish-health/clown-loach-rapid-breathing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-loach"
+    }
+   ]
+  }
+ ]
+}

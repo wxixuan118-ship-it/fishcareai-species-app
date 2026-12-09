@@ -1,0 +1,156 @@
+{
+ "slug": "black-neon-tetra-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Black Neon Tetra: Eggs, Overfeeding or Disease?",
+ "meta_description": "A round black neon is often a female with eggs or an overfed fish. When swelling means dropsy, worms or the microsporidian behind neon tetra disease.",
+ "intro": "Black neon tetras (Hyphessobrycon herbertaxelrodi) are slim, hardy tetras about 3.5 cm long, according to the species profile on this site. Females are naturally deeper-bodied than males, and become rounder still when carrying eggs. Overfeeding also gives black neons a round belly. Swelling that lasts, or comes with lumps or pale patches, points to illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Female or bloated?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rounder fish, still active, others similar",
+     "Female"
+    ],
+    [
+     "Round after feeding, normal next day",
+     "Overfeeding"
+    ],
+    [
+     "Swollen for days, few droppings",
+     "Constipation"
+    ],
+    [
+     "Scales lifting",
+     "Dropsy"
+    ],
+    [
+     "Lumpy body, pale patches, fading stripe",
+     "Possible neon tetra disease"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Not just a neon tetra disease"
+  },
+  {
+   "type": "p",
+   "text": "Neon tetra disease is caused by a microsporidian parasite. Despite the name, it can infect other tetras, including black neons, which belong to the same genus as neon tetras. Signs include a lumpy or swollen body, pale patches in the muscle, colour fading, restlessness and a curved spine. There is no reliable cure. Remove affected fish to protect the rest."
+  },
+  {
+   "type": "h2",
+   "text": "Females full of eggs"
+  },
+  {
+   "type": "p",
+   "text": "Black neons scatter eggs among fine-leaved plants and moss, and adults eat most of them. A female carrying eggs looks round from the side but swims and feeds normally. If no male is present, she may stay round for a while before releasing them. That is not a problem unless she stops eating or the swelling keeps growing."
+  },
+  {
+   "type": "h2",
+   "text": "Overfeeding and constipation"
+  },
+  {
+   "type": "p",
+   "text": "Black neons are eager eaters and will take more than they need. Feed small amounts once or twice a day. A diet of only dry flake can cause constipation; add frozen daphnia and brine shrimp."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "If the scales lift away from the body, move the fish to a hospital tank, add Epsom salt at about 1 tablespoon per 5 gallons and keep the water clean."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 20–28 °C, pH 5.0–7.5 and a group of at least 8–10."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with others** in the school.",
+    "**Feed less** and vary the diet.",
+    "**Watch for lumps** or pale patches.",
+    "**Isolate a fish** with raised scales.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If several black neons develop lumps and pale patches, remove them quickly and talk to a vet. Neon tetra disease spreads when healthy fish eat dead or dying ones."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated black neon tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my black neon fat?",
+     "a": "It may be a female or overfed."
+    },
+    {
+     "q": "Can black neons get neon tetra disease?",
+     "a": "Yes."
+    },
+    {
+     "q": "Is neon tetra disease curable?",
+     "a": "No reliable cure exists."
+    },
+    {
+     "q": "How often should I feed black neons?",
+     "a": "Small amounts once or twice a day."
+    },
+    {
+     "q": "How many black neons should I keep?",
+     "a": "At least 8–10."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Black neon tetra black spots",
+     "url": "/fish-health/black-neon-tetra-black-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-neon-tetra"
+    }
+   ]
+  }
+ ]
+}

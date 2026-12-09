@@ -1,0 +1,153 @@
+{
+ "slug": "green-terror-cichlid-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Green Terror: Pairs, Territory and Tank Mates",
+ "meta_description": "Green terrors earn their name when they pair up and claim ground. Why yours attacks tank mates or its partner, and how to manage a terror tank.",
+ "intro": "Green terrors (Andinoacara rivulatus) are South American cichlids with a green-blue body, red or orange edging on the fins in many fish, and a temper. The species profile on this site describes them as aggressive and unsuitable for community tanks. Most attacks come from territory, breeding pairs, or a male that is much bigger than the fish around him.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males grow bigger"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that males grow much larger than females, and that colour patterns develop as the fish mature. Adult males often develop a bump on the forehead. A big male can bully or kill a female that is not ready to spawn, so watch pairs closely."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding brings out the worst"
+  },
+  {
+   "type": "p",
+   "text": "When a pair forms, they clean a flat rock, dig pits in the substrate and defend the area against everything. The profile also notes that green terrors often eat their own eggs, so you may see the aggression without ever seeing fry. Breeding aggression comes and goes in cycles."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Who is being attacked",
+    "Likely reason",
+    "What to try"
+   ],
+   "rows": [
+    [
+     "Every fish near one rock or cave",
+     "Territory",
+     "Rearrange décor to reset territories"
+    ],
+    [
+     "The female",
+     "Male ready to spawn before she is",
+     "Use a divider or separate them"
+    ],
+    [
+     "Smaller cichlids",
+     "Size difference",
+     "Choose tank mates of similar size"
+    ],
+    [
+     "Another green terror",
+     "Rivalry",
+     "Keep one, or a confirmed pair"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Green terrors need tank mates that can stand up for themselves: other robust South and Central American cichlids of similar size, large catfish and plecos. Small, slow or peaceful fish are bullied or eaten. Fast, robust dither fish can help spread out aggression."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 200 litres as a floor. That suits a young fish. An adult male, a pair or a mixed cichlid tank needs much more. A cramped tank gives every fish nowhere to escape."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6–8 and nitrate under 20 ppm. Cichlids in poor water are more stressed and more aggressive. Keep up with water changes and use strong filtration."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch who starts the fights.**",
+    "**Remove small or peaceful tank mates.**",
+    "**Rearrange rocks and caves** to break up territories.",
+    "**Divide a pair** if the female is being hurt.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A female hiding in a corner with torn fins needs to be separated quickly. Cichlid males can kill partners."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive green terror FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are green terrors aggressive?",
+     "a": "Yes, especially when breeding."
+    },
+    {
+     "q": "Why is my green terror attacking its partner?",
+     "a": "The male may be ready to spawn before the female."
+    },
+    {
+     "q": "Do green terrors eat their eggs?",
+     "a": "Often, according to the profile."
+    },
+    {
+     "q": "What tank mates suit green terrors?",
+     "a": "Robust cichlids of similar size and large catfish."
+    },
+    {
+     "q": "Do male green terrors get a hump?",
+     "a": "Adult males often do."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/green-terror-cichlid"
+    }
+   ]
+  }
+ ]
+}

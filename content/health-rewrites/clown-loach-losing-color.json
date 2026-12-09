@@ -1,0 +1,160 @@
+{
+ "slug": "clown-loach-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Loach Losing Colour Over Weeks: What Is Behind It?",
+ "meta_description": "When clown loaches slowly lose their orange over weeks, the cause is usually cool water, nitrate, a small group or worms. How to find it.",
+ "intro": "A clown loach that pales for a few minutes while resting is normal; the [pale clown loach page](/fish-health/clown-loach-pale-color) covers that. This page is about a slower change: orange that fades to dull yellow over weeks, bands that turn grey, and fish that look thinner. Clown loaches live 15–20 years, according to the species profile on this site, so a long-term problem has plenty of time to wear them down.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Cool water"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches need warmer water than many community fish. The profile gives 25–30 °C. A tank kept at 23–24 °C for tetras or plecos is too cool for them, and they slowly lose colour and appetite. Check the thermometer, and check it again at night."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrate creep"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives nitrate under 15 ppm, lower than many fish. Clown loaches grow large and are messy, and nitrate climbs quietly between water changes. A slow fade often lines up with skipped or smaller water changes."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Whole group fading, eating well",
+     "Cool water or nitrate"
+    ],
+    [
+     "Thin bellies, stringy white droppings",
+     "Internal worms"
+    ],
+    [
+     "One loach pale and alone",
+     "Too few loaches or bullying"
+    ],
+    [
+     "Fading plus white spots",
+     "Ich"
+    ],
+    [
+     "Faded and stunted",
+     "Tank too small"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Worms"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are still mostly wild-caught, and many arrive carrying internal worms. A loach that eats but stays thin, with a sunken belly and stringy white droppings, may have worms. A vet can advise on a dewormer such as praziquantel."
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are social and live in groups. A lone loach, or two, often stays pale. Keep five or more if the tank allows."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 400 litres as a minimum for adults. Clown loaches grow slowly, and a fish kept in a small tank for years can become stunted and dull."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches eat sinking pellets, frozen bloodworms and brine shrimp, and are well known for eating snails. A varied diet supports colour."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature.**",
+    "**Test nitrate.**",
+    "**Look at bellies and droppings.**",
+    "**Grow the group.**",
+    "**Vary the diet.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Colour can take several weeks to return after the cause is fixed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown loach losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my clown loach losing colour?",
+     "a": "Cool water, nitrate, a small group or worms."
+    },
+    {
+     "q": "What temperature do clown loaches need?",
+     "a": "25–30 °C."
+    },
+    {
+     "q": "Do clown loaches get worms?",
+     "a": "Many wild-caught loaches do."
+    },
+    {
+     "q": "How many clown loaches should I keep?",
+     "a": "Five or more."
+    },
+    {
+     "q": "Do clown loaches eat snails?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Pale clown loach",
+     "url": "/fish-health/clown-loach-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-loach"
+    }
+   ]
+  }
+ ]
+}

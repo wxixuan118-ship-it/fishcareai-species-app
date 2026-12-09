@@ -92,6 +92,15 @@ SPECIES_NAMES = {
     'gertrudae-rainbowfish': ['gertrudae rainbowfishes', 'gertrudae rainbowfish', 'spotted blue eyes', 'spotted blue eye', 'blue eyes', 'blue eye', 'gertrudae', 'pseudomugil'],
     'porcupine-puffer': ['porcupine puffers', 'porcupine puffer', 'porcupinefish', 'puffers', 'puffer'],
     'sailfin-molly': ['sailfin mollies', 'sailfin molly', 'sailfins', 'sailfin', 'mollies', 'molly'],
+    'peacock-bass': ['peacock basses', 'peacock bass', 'peacocks', 'cichla', 'bass'],
+    'rosy-barb': ['rosy barbs', 'rosy barb', 'rosies', 'barbs', 'barb'],
+    'red-eye-tetra': ['red eye tetras', 'red eye tetra', 'red-eye tetras', 'red-eye tetra', 'tetras', 'tetra'],
+    'green-terror-cichlid': ['green terror cichlids', 'green terror cichlid', 'green terrors', 'green terror', 'terrors', 'terror', 'cichlids', 'cichlid'],
+    'figure-eight-puffer': ['figure eight puffers', 'figure eight puffer', 'figure 8 puffers', 'figure 8 puffer', 'f8 puffers', 'f8 puffer', 'f8s', 'f8', 'puffers', 'puffer'],
+    'sparkling-gourami': ['sparkling gouramis', 'sparkling gourami', 'sparklers', 'sparkler', 'gouramis', 'gourami'],
+    'clown-killifish': ['clown killifishes', 'clown killifish', 'clown killies', 'clown killis', 'clown killi', 'killifish', 'killies', 'killis', 'killi'],
+    'royal-gramma': ['royal grammas', 'royal gramma', 'grammas', 'gramma'],
+    'purple-tang': ['purple tangs', 'purple tang', 'tangs', 'tang'],
 }
 
 

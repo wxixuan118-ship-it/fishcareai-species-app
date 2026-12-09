@@ -1,0 +1,146 @@
+{
+ "slug": "pygmy-cory-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Pygmy Cory Bulging Eyes: Cory Wink or Popeye?",
+ "meta_description": "Pygmy corys roll their eyes, which can look alarming. How to tell that normal \"wink\" from popeye, and how to nurse a 2 cm catfish with a swollen eye.",
+ "intro": "Pygmy corydoras are tiny catfish with surprisingly mobile eyes. Every so often a cory rolls one or both eyes downward so that only the white shows for a second, then rolls them back. Keepers call it the \"cory wink\", and it alarms many new owners. It is normal. Popeye is different: the eye is pushed out of its socket and stays that way, often with a cloudy lens.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The cory wink"
+  },
+  {
+   "type": "p",
+   "text": "Corys have no eyelids. Rolling the eye down into the socket is the closest they get to a blink, and they do it most often while resting on a leaf or the sand. The eye looks white or empty for a moment and then returns to normal. If the eye looks normal a few seconds later, there is nothing to treat."
+  },
+  {
+   "type": "h2",
+   "text": "Looking at a very small fish"
+  },
+  {
+   "type": "p",
+   "text": "On a fish this small, mild swelling is hard to judge. Shine a torch from the side and compare the two eyes from above, where any bulge stands out. A zoomed phone photo helps too, and lets you compare the same fish a few days later."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Eye rolls down and back within seconds",
+     "Normal cory wink"
+    ],
+    [
+     "One eye sticking out, fish eating normally",
+     "Knock or scrape"
+    ],
+    [
+     "Both eyes sticking out",
+     "Water quality or internal infection"
+    ],
+    [
+     "Swollen with a milky lens",
+     "Bacterial infection"
+    ],
+    [
+     "Swelling plus a bloated body",
+     "Fluid build-up, possibly dropsy"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "One eye: a knock"
+  },
+  {
+   "type": "p",
+   "text": "Pygmies spend much of their time in midwater and bolt as a group when startled. A fish that crashes into the glass or a sharp rock can bruise one eye. That kind of swelling usually goes down on its own in one to three weeks if the water stays clean."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: look at the water"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys are often kept in small nano tanks, where waste builds up quickly. Test ammonia, nitrite and nitrate if both eyes swell. The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Hospital care for a tiny catfish"
+  },
+  {
+   "type": "p",
+   "text": "A 10-litre tank or tub works as a hospital tank, with a heater, a lid and a sponge filter taken from the main tank so it is already cycled. Epsom salt at about 1 tablespoon per 5 gallons is a common popeye remedy because it helps draw fluid out; dose carefully in such a small volume and watch the fish, as corys can react to additives. Corys are social, so keep the stay short or add a healthy companion."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "An eye that clouded badly may stay cloudy or be lost. One-eyed corys usually cope well in a calm tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pygmy cory bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my cory roll its eyes?",
+     "a": "It is the normal \"cory wink\"."
+    },
+    {
+     "q": "How do I spot popeye on a small fish?",
+     "a": "Compare both eyes from above with a torch."
+    },
+    {
+     "q": "Why is only one eye swollen?",
+     "a": "Usually a knock against glass or rock."
+    },
+    {
+     "q": "Can I use Epsom salt for corys?",
+     "a": "It is commonly used. Dose carefully and watch the fish."
+    },
+    {
+     "q": "How long does popeye take to heal?",
+     "a": "Often one to three weeks with clean water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Pygmy corydoras tank size calculator",
+     "url": "/calculators/pygmy-corydoras-tank-size/"
+    },
+    {
+     "label": "Pygmy cory fin rot",
+     "url": "/fish-health/pygmy-cory-fin-rot"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

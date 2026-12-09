@@ -52,6 +52,7 @@ database row (body, intro, title, description, updated date).
 | 18 | 24 | top of the remaining template pages by GSC CTR (28 days to 2026-12-07, at least 100 impressions and 2 clicks, phantom "health problems" queries removed): 21 species, sources b18_ctr_a/b/c |
 | 19 | 24 | ranks 25-48 of the same CTR queue: 20 species (13 new), sources b19_ctr_a/b/c |
 | 20 | 24 | ranks 49-72 of the same CTR queue: 22 species (11 new), sources b20_ctr_a/b/c |
+| 21 | 24 | ranks 73-96 of the same CTR queue: 20 species (9 new), sources b21_ctr_a/b/c |
 
 Batch 7 finished the six core species (betta fish, goldfish, guppy, neon
 tetra, angelfish, molly): every remaining symptom slug for them is now

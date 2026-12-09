@@ -1,0 +1,152 @@
+{
+ "slug": "ember-tetra-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Ember Tetra White Spots: Treating Ich in a 2 cm Fish",
+ "meta_description": "Ich looks huge on a tiny ember tetra and spreads fast in a nano tank. How to confirm it, dose a small tank safely, and protect shrimp kept with embers.",
+ "intro": "Ember tetras grow to only about 2 cm, according to the species profile on this site. On a fish that small, a few grains of ich stand out clearly against the orange body. Ich spreads quickly in small tanks and can kill tiny fish fast, so act on the first spots. Most embers live in nano tanks, often with shrimp, which changes how you treat them.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Raised white grains, more each day",
+     "Ich"
+    ],
+    [
+     "Fine gold or rusty dust, rapid breathing",
+     "Velvet"
+    ],
+    [
+     "Cotton-like tufts on a wound",
+     "Fungus"
+    ],
+    [
+     "One white mark that does not spread",
+     "Injury or a speck of debris"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why small tanks need care"
+  },
+  {
+   "type": "p",
+   "text": "A 40-litre tank needs a very small dose of medicine, and it is easy to overdose by a few drops. Measure the real water volume, not the size on the box, because substrate and décor take up space. Dissolve the dose in a cup of tank water and pour it in slowly. Take out carbon from the filter while you treat."
+  },
+  {
+   "type": "h2",
+   "text": "Shrimp and embers"
+  },
+  {
+   "type": "p",
+   "text": "Embers are popular with shrimp keepers because they are too small to eat adult shrimp. Many ich medicines kill shrimp and snails. If your embers share a tank with shrimp, move the fish to a hospital tank, or use heat and clean water without medicine. Ich cannot complete its life cycle without fish, so a display left without fish for several weeks clears it."
+  },
+  {
+   "type": "h2",
+   "text": "Heat"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C. Raising the temperature slowly to about 28–30 °C over a day speeds up the parasite's life cycle so treatments work sooner. Warm water holds less oxygen, so add an air stone."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment plan"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Measure the real water volume.**",
+    "**Raise the temperature slowly** and add aeration.",
+    "**Treat at half the label dose** first; tiny fish in soft water can react strongly.",
+    "**Change 25% of the water** and siphon the substrate before each new dose.",
+    "**Carry on for several days** after the last spot has gone."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding sick embers"
+  },
+  {
+   "type": "p",
+   "text": "Keep feeding small amounts of tiny food: crushed flake, micro pellets and baby brine shrimp. Remove anything uneaten, because waste builds up fast in a small tank."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Keep embers in a group of 8–10, as the profile recommends, and quarantine new fish before adding them. Most ich arrives with new stock."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ember tetra white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do ember tetras get ich?",
+     "a": "Yes, and it spreads fast in small tanks."
+    },
+    {
+     "q": "Is ich medicine safe for shrimp?",
+     "a": "Many are not. Treat the fish in a separate tank."
+    },
+    {
+     "q": "Can I treat ich with heat alone?",
+     "a": "Heat plus clean water helps, but many keepers add medicine too."
+    },
+    {
+     "q": "How do I dose a small tank?",
+     "a": "Measure the real volume and dissolve the dose first."
+    },
+    {
+     "q": "What do ember tetras eat?",
+     "a": "Very small foods like crushed flake and baby brine shrimp."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "Ember tetra bulging eyes",
+     "url": "/fish-health/ember-tetra-bulging-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}

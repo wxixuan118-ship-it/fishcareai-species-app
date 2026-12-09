@@ -1,0 +1,160 @@
+{
+ "slug": "ember-tetra-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Ember Tetras Hiding: Too Few, Too Exposed or Bullied?",
+ "meta_description": "Ember tetras hide when the group is too small, tank mates are too big or the tank is bare. How to make them come out and show their colour.",
+ "intro": "Ember tetras are tiny orange tetras, up to about 2 cm long according to the species profile on this site. In a well-set-up tank they hover in a loose group in midwater. When they spend all day in the plants or behind the filter, something in the tank is making them feel unsafe. The usual causes are a small group, large or boisterous tank mates, and a bare, bright tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends keeping at least 8–10 embers together. A group of three or four feels exposed and stays hidden. A larger group is bolder and comes out to feed and explore."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "The profile warns against boisterous or much larger tank mates. To a 2 cm fish, a 6 cm barb or a gourami is a threat. Embers do best with other tiny, calm fish, shrimp and snails."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Whole group hiding",
+     "Group too small or large tank mates"
+    ],
+    [
+     "Hiding after a water change",
+     "pH or temperature shift"
+    ],
+    [
+     "Pale colour while hiding",
+     "Stress"
+    ],
+    [
+     "Hiding and not eating",
+     "Illness or food taken by others"
+    ],
+    [
+     "Hiding in a new tank",
+     "Settling in"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Light and cover"
+  },
+  {
+   "type": "p",
+   "text": "Embers come from soft, often tea-stained water with plants. Bright light and a bare tank make them nervous. Add plants, floating plants and dark substrate, and leaf litter if you like the look."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C and pH 5.5–7. Embers like soft, slightly acidic water. A large water change with hard tap water can shift pH and send them into hiding."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding"
+  },
+  {
+   "type": "p",
+   "text": "Embers have tiny mouths. Feed crushed flake, micro pellets and baby brine shrimp. Faster fish may take the food before embers dare to come out."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Grow the group** to 8–10 or more.",
+    "**Remove large or boisterous tank mates.**",
+    "**Add plants and floating cover.**",
+    "**Make smaller water changes.**",
+    "**Feed tiny foods.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Colour is a good sign. Embers that are bright orange are settled."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Night-time is different"
+  },
+  {
+   "type": "p",
+   "text": "At night, embers drop low among the plants, lose some colour and barely move. That is how they rest. Judge their behaviour an hour or two after the lights come on, not first thing in the morning."
+  },
+  {
+   "type": "h2",
+   "text": "Ember tetras hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my ember tetras hiding?",
+     "a": "Often a small group or large tank mates."
+    },
+    {
+     "q": "How many ember tetras should I keep?",
+     "a": "At least 8–10."
+    },
+    {
+     "q": "Do ember tetras like plants?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can embers live with shrimp?",
+     "a": "Yes."
+    },
+    {
+     "q": "What do ember tetras eat?",
+     "a": "Tiny foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "Ember tetra white spots",
+     "url": "/fish-health/ember-tetra-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}
