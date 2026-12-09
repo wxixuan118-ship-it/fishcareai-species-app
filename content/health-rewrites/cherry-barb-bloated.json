@@ -1,0 +1,152 @@
+{
+ "slug": "cherry-barb-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Cherry Barb: Full of Eggs, Overfed or Sick?",
+ "meta_description": "A round cherry barb is often just a female full of eggs. How to tell eggs from overfeeding, constipation or dropsy, and what to do in each case.",
+ "intro": "A cherry barb with a rounded belly is not automatically ill. Females are deeper-bodied than males, and a ripe female carrying eggs can look surprisingly round. The first job is to work out which fish you are looking at, and whether the swelling is smooth and even or comes with other changes.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Male or female?"
+  },
+  {
+   "type": "p",
+   "text": "Males are slimmer and turn a deep cherry red, especially when they are ready to breed. Females are a muted tan or brown with a dark stripe along the side and a fuller belly. In a mixed group, it is normal for the females to look plumper than the males all the time."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to"
+   ],
+   "rows": [
+    [
+     "Brownish female, belly round but smooth, still active",
+     "Eggs"
+    ],
+    [
+     "Swelling after a heavy feeding, fish normal otherwise",
+     "Overfeeding"
+    ],
+    [
+     "Swollen belly and stringy or no droppings",
+     "Constipation"
+    ],
+    [
+     "Scales sticking out like a pinecone",
+     "Dropsy"
+    ],
+    [
+     "Belly swollen but back thin",
+     "Internal parasites or a long-term illness"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is eggs"
+  },
+  {
+   "type": "p",
+   "text": "Cherry barbs scatter their eggs among fine-leaved plants and moss and then eat many of them. A female usually releases eggs within days once a male shows interest. You do not need to do anything. If you want fry, move the female and a male to a small tank with moss and remove them after spawning."
+  },
+  {
+   "type": "h2",
+   "text": "If it is overfeeding or constipation"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Skip food for a day or two.** Healthy barbs handle this easily.",
+    "**Feed less afterwards:** only what is eaten in under a minute.",
+    "**Mix the diet:** add frozen or live daphnia, brine shrimp or a vegetable-based food, not just dry flake.",
+    "**Watch the droppings.** Normal ones are short and dark."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is dropsy"
+  },
+  {
+   "type": "p",
+   "text": "Dropsy is swelling caused by fluid inside the body, often from organ failure or a bacterial infection. The giveaway is scales that lift away from the body. Move the fish to a hospital tank, keep the water very clean, and add Epsom salt at about 1 tablespoon per 5 gallons to help draw out fluid. An antibiotic can help in early cases, but many fish with obvious pineconing do not recover."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Check nitrate as well. The species profile gives under 30 ppm for cherry barbs; anything higher stresses the fish and can make bloating worse."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When to worry"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "The fish stops eating or hides for more than a day.",
+    "Its scales lift or its eyes bulge.",
+    "More than one fish swells up within a short time.",
+    "The swelling keeps growing after you have stopped feeding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated cherry barb FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my cherry barb pregnant?",
+     "a": "Barbs lay eggs; a round female is usually full of eggs."
+    },
+    {
+     "q": "How long can a female carry eggs?",
+     "a": "Usually a few days to a couple of weeks. She may release them unseen."
+    },
+    {
+     "q": "Can a female get egg-bound?",
+     "a": "It is rare. Keeping males with females usually prevents it."
+    },
+    {
+     "q": "Should I feed peas?",
+     "a": "A small piece of skinned pea can help with constipation, but a varied diet is better."
+    },
+    {
+     "q": "Is dropsy contagious?",
+     "a": "The bacteria behind it can be. Keep the sick fish separate."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cherry barb tank size calculator",
+     "url": "/calculators/cherry-barb-tank-size/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cherry-barb"
+    }
+   ]
+  }
+ ]
+}

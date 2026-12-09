@@ -1,0 +1,157 @@
+{
+ "slug": "severum-cichlid-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Severum White Spots: Ich, Head Pits or Lymphocystis?",
+ "meta_description": "White spots on a severum can be ich, head-and-lateral-line pits or lymphocystis. How to tell them apart and how to dose a large cichlid tank safely.",
+ "intro": "Severums are calm, slow-growing cichlids that live for many years in a well-kept tank. White marks on one can mean several things. Small, salt-like spots spreading across the body point to ich. Pale pits around the head point to hole-in-the-head disease. Lumpy, cauliflower-like growths point to lymphocystis, a virus. Each needs a different response.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Telling the marks apart"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Many small raised white dots, spreading",
+     "Ich",
+     "Heat plus medicine or salt"
+    ],
+    [
+     "Pale pits or holes on the head and along the side",
+     "Hole in the head (HITH)",
+     "Improve water and diet; treat for parasites"
+    ],
+    [
+     "White, lumpy growths on fins or lips",
+     "Lymphocystis",
+     "Clean water; it usually goes away slowly"
+    ],
+    [
+     "Fluffy white tufts on a wound",
+     "Fungus",
+     "Antifungal treatment and clean water"
+    ],
+    [
+     "Small white bump near the vent",
+     "Breeding tube",
+     "Normal before spawning"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich in a big tank"
+  },
+  {
+   "type": "p",
+   "text": "Severums usually live in large tanks, so the dose matters. Work out the real water volume, not the tank's rated size: rocks, wood and substrate take up space, and overdosing a large tank is easy. Raise the temperature slowly to about 30 °C, add aeration, and use an ich medicine at the label dose. Keep treating for several days after the last spot falls off."
+  },
+  {
+   "type": "p",
+   "text": "Salt is another option for severums, at about 1–2 grams per litre added in stages. Remove sensitive tank mates first: many catfish and plecos kept with severums do not handle salt or some medicines well."
+  },
+  {
+   "type": "h2",
+   "text": "Hole in the head"
+  },
+  {
+   "type": "p",
+   "text": "HITH starts as small pale pits around the eyes and head and can spread along the lateral line. It is linked to poor water quality, high nitrate, a poor diet and the parasite Hexamita. Improve water changes, feed a varied diet with vegetable matter and vitamins, and treat with metronidazole if a vet or the medicine instructions advise it."
+  },
+  {
+   "type": "h2",
+   "text": "Lymphocystis"
+  },
+  {
+   "type": "p",
+   "text": "This virus causes white, cauliflower-like growths, often on the fins. It is not usually fatal and often clears in weeks or months. Good water and low stress help. Do not cut the growths off."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "On gold severums, white spots are easy to miss because the body is pale. Check the dark fins and look in side light."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "Quarantine new fish for two to four weeks.",
+    "Keep the temperature steady: the profile gives 24–28 °C.",
+    "Change water weekly and keep nitrate low.",
+    "Feed a varied diet, not just one pellet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it ich or HITH?",
+     "a": "Ich is raised dots across the body; HITH is pits or holes on the head."
+    },
+    {
+     "q": "Can I raise the temperature for a severum?",
+     "a": "Yes, to about 30 °C, slowly and with extra aeration."
+    },
+    {
+     "q": "Is salt safe for severums?",
+     "a": "Usually, but check tank mates first."
+    },
+    {
+     "q": "Is lymphocystis contagious?",
+     "a": "It can spread, but usually only to stressed fish."
+    },
+    {
+     "q": "How long does ich treatment take?",
+     "a": "About 10–14 days."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Hole in the head disease (oscar guide)",
+     "url": "/guides/oscar-fish-care/hole-in-the-head/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

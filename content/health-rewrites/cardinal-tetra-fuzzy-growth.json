@@ -1,0 +1,161 @@
+{
+ "slug": "cardinal-tetra-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Cardinal Tetra Fuzzy Growth: Fungus or Columnaris?",
+ "meta_description": "Cotton-like patches on a cardinal tetra can be fungus or columnaris. How to tell them apart, why warm discus tanks matter, and what to treat with.",
+ "intro": "Fuzzy white or grey patches on a cardinal tetra usually mean fungus or columnaris. Fungus grows on wounds or weak fish and looks like fluffy cotton. Columnaris is a bacterial infection that can look similar but spreads faster and is more dangerous. Telling them apart helps you choose the right treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fungus or columnaris?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Fungus",
+    "Columnaris"
+   ],
+   "rows": [
+    [
+     "Look",
+     "Fluffy, cotton-like tufts",
+     "Flat, greyish-white patches"
+    ],
+    [
+     "Where",
+     "On wounds or damaged fins",
+     "Mouth, back or gills"
+    ],
+    [
+     "Speed",
+     "Slow",
+     "Fast, often within a day or two"
+    ],
+    [
+     "Other signs",
+     "Fish otherwise active",
+     "Fast breathing, frayed fins, lethargy"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why cardinals get it"
+  },
+  {
+   "type": "p",
+   "text": "Cardinals are often shipped from the wild and arrive stressed. Stress, injuries and poor water open the door to fungus and bacteria. Cardinals are also kept warm, often in discus tanks at higher temperatures. Columnaris grows faster in warm water, so infections can spread quickly."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Isolate the sick fish** if possible.",
+    "**Improve water quality:** test and change water.",
+    "**Use an antifungal for true fungus** and an antibacterial for columnaris, following the label.",
+    "**Lower the temperature slightly** for columnaris, within the cardinal range of 23–27 °C.",
+    "**Watch the rest of the group** for new patches."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Columnaris can kill within days. If patches spread fast or the fish stops eating, treat promptly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cardinals kept with discus"
+  },
+  {
+   "type": "p",
+   "text": "Cardinals are a popular choice for discus tanks, which often run at 28–30 °C, above the 23–27 °C range given in the cardinal profile. The tetras cope, but warm water favours columnaris and shortens the time you have to react. In a discus tank, choose a medicine that is safe for both species, add aeration, and watch the cardinals daily for greyish patches around the mouth."
+  },
+  {
+   "type": "h2",
+   "text": "Fuzz that is not on a fish"
+  },
+  {
+   "type": "p",
+   "text": "White fuzz on leftover food or unfertilised eggs is common and harmless to healthy fish, but it shows that too much food is being left. Remove it and feed less."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Quarantine new cardinals and keep the water clean and soft. The species profile gives nitrate under 15 ppm. Avoid rough décor that can injure fish. Feed a varied diet to keep their immune system strong."
+  },
+  {
+   "type": "h2",
+   "text": "Related problems"
+  },
+  {
+   "type": "p",
+   "text": "Neon tetras get similar fungal and bacterial infections. The neon tetra fuzzy growth page covers this in more detail. If fins are fraying as well, the fin rot guide may help."
+  },
+  {
+   "type": "h2",
+   "text": "Cardinal tetra fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is the fuzz fungus or bacteria?",
+     "a": "Fluffy tufts are usually fungus; flat patches are usually columnaris."
+    },
+    {
+     "q": "Can cardinals recover?",
+     "a": "Yes, if treated early."
+    },
+    {
+     "q": "Is columnaris contagious?",
+     "a": "Yes. Watch the whole group."
+    },
+    {
+     "q": "Should I lower the temperature?",
+     "a": "Slightly for columnaris, staying within the cardinal range."
+    },
+    {
+     "q": "How do I prevent it?",
+     "a": "Quarantine, clean water and gentle handling."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Neon tetra fuzzy growth",
+     "url": "/fish-health/neon-tetra-fuzzy-growth"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cardinal-tetra"
+    }
+   ]
+  }
+ ]
+}

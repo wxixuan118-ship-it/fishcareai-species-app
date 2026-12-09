@@ -1,0 +1,149 @@
+{
+ "slug": "otocinclus-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Otocinclus: Eggs, Overeating or Dropsy?",
+ "meta_description": "A swollen otocinclus can be a female full of eggs, a fish that overate, or one with dropsy. How to tell them apart and what to do next.",
+ "intro": "Most otocinclus problems involve a belly that is too thin, not too round. That makes a bloated oto stand out. The belly may be simply full after a good meal, or swollen because of eggs, parasites or fluid. A careful look from above and below usually shows which.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Look from two angles"
+  },
+  {
+   "type": "p",
+   "text": "From above, mature females are broader than males, as the species profile on this site notes. From below, a well-fed oto has a gently rounded belly. A belly that is round, tight and shiny, or that bulges to the sides, is not normal and needs attention."
+  },
+  {
+   "type": "h2",
+   "text": "Possible causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "What you see",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Eggs",
+     "Broad, plump female; still active and feeding",
+     "Nothing; females may lay eggs on plants or glass"
+    ],
+    [
+     "Overeating",
+     "Round after a large vegetable or wafer meal",
+     "Feed less often; it should go down in a day"
+    ],
+    [
+     "Constipation",
+     "Swollen belly and few droppings",
+     "Offer vegetables; avoid protein-rich foods"
+    ],
+    [
+     "Internal parasites",
+     "Swollen belly with a thin back or tail",
+     "Consider a dewormer; many otos are wild-caught"
+    ],
+    [
+     "Dropsy",
+     "Scales lifting, belly very round",
+     "Hospital tank, Epsom salt, possibly antibiotics"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Air in the gut"
+  },
+  {
+   "type": "p",
+   "text": "Otocinclus can gulp air at the surface and absorb oxygen through a pouch in the gut. If an oto keeps darting up for air, its belly may look fuller for a while. The real problem is low oxygen, so add surface movement, check the temperature and test for ammonia."
+  },
+  {
+   "type": "h2",
+   "text": "Wild-caught fish and parasites"
+  },
+  {
+   "type": "p",
+   "text": "Most otos in shops are still collected from the wild. They can carry worms or other internal parasites. A swollen belly with a thin body, or white stringy droppings, is a warning sign. Quarantine new otos for two weeks and feed them well during that time."
+  },
+  {
+   "type": "h2",
+   "text": "Treating dropsy"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the fish to a hospital tank** with clean water at the same temperature.",
+    "**Add Epsom salt** at about 1 tablespoon per 5 gallons, dissolved first.",
+    "**Use an antibiotic if advised,** following the label carefully.",
+    "**Keep the oto fed** with vegetables if it is still eating."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Otocinclus are sensitive to medicines. Remove carbon only during treatment, add extra aeration and watch the fish closely."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated oto FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can otocinclus get pregnant?",
+     "a": "They lay eggs. A wide female may be full of eggs."
+    },
+    {
+     "q": "Why is my oto fat?",
+     "a": "It may be female, well fed or overfed. Check for pinecone scales."
+    },
+    {
+     "q": "Do otos need deworming?",
+     "a": "Not always, but wild-caught fish sometimes carry parasites."
+    },
+    {
+     "q": "Is a bloated oto contagious?",
+     "a": "Dropsy and parasites can affect others; keep it separate."
+    },
+    {
+     "q": "Should I feed less?",
+     "a": "Yes, for a day or two if it looks overfull."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Otocinclus tank size calculator",
+     "url": "/calculators/otocinclus-tank-size/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/otocinclus"
+    }
+   ]
+  }
+ ]
+}

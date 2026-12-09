@@ -1,0 +1,140 @@
+{
+ "slug": "glowlight-danio-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Glowlight Danio: Eggs, Food or Dropsy?",
+ "meta_description": "Glowlight danios are tiny, quick spawners. How to tell an egg-filled female from an overfed fish or dropsy, and why water in small tanks matters.",
+ "intro": "Glowlight danios (Danio choprae) are small, lively shoaling fish, usually kept in groups in nano and planted tanks. A rounded belly is often a female ready to spawn. It can also be overfeeding, constipation or, less often, dropsy. Because these danios are small and often kept in small tanks, water quality can change fast, so check the tank as well as the fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Signs of a female with eggs"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fuller belly, but the fish swims and eats normally.",
+    "Males chase her more than usual.",
+    "The swelling goes down after a morning spawn."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Overfeeding in small tanks"
+  },
+  {
+   "type": "p",
+   "text": "In a small tank, a little too much food goes a long way. Leftovers break down into ammonia, and the fish themselves may be stuffed. Feed only what the group eats in about a minute, once or twice a day. Use small foods that fit their mouths."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Belly shape",
+    "What it suggests"
+   ],
+   "rows": [
+    [
+     "Round, smooth, fish active",
+     "Eggs or a recent meal"
+    ],
+    [
+     "Swollen, few droppings",
+     "Constipation"
+    ],
+    [
+     "Very round, scales lifting",
+     "Dropsy"
+    ],
+    [
+     "Swollen belly, thin back",
+     "Internal parasites"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water checks"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C, pH 6–7.5 and nitrate under 20 ppm. In a nano tank, test weekly and change water regularly. Ammonia or nitrite above zero stresses the fish and makes bloating and infection more likely."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish for a day or two.** Egg swelling and food swelling usually pass.",
+    "**Fast the group for a day** if they look overfull.",
+    "**Feed a varied diet:** small flakes, micro pellets and frozen foods like daphnia.",
+    "**Isolate any fish with pinecone scales** in a small hospital tank with Epsom salt at about 1 level teaspoon per 5 L.",
+    "**Check the whole group.** If several swell, look at water and diet."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Glowlight danios are active and like a group of six or more. A stressed, lonely fish eats poorly and is more likely to get sick."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated glowlight danio FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my glowlight danio pregnant?",
+     "a": "They lay eggs. A round female is often ready to spawn."
+    },
+    {
+     "q": "How much should I feed glowlight danios?",
+     "a": "Small amounts once or twice a day."
+    },
+    {
+     "q": "Can glowlight danios get dropsy?",
+     "a": "Yes, but it is less common than eggs or overfeeding."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "22–28 °C."
+    },
+    {
+     "q": "Do glowlight danios need a large tank?",
+     "a": "They are small but active; give them room to swim."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Zebra danio care guide",
+     "url": "/guides/zebra-danio-fish-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glowlight-danio"
+    }
+   ]
+  }
+ ]
+}

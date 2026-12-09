@@ -47,6 +47,27 @@ SPECIES_NAMES = {
     'bristlenose-pleco': ['bristlenose plecos', 'bristlenose pleco', 'bristlenoses', 'bristlenose', 'plecos', 'pleco'],
     'harlequin-rasbora': ['harlequin rasboras', 'harlequin rasbora', 'harlequins', 'harlequin', 'rasboras', 'rasbora'],
     'kuhli-loach': ['kuhli loaches', 'kuhli loach', 'kuhlis', 'kuhli', 'loaches', 'loach'],
+    # batch 18+: single pages picked by GSC CTR
+    'german-blue-ram': ['german blue rams', 'german blue ram', 'blue rams', 'blue ram', 'rams', 'ram'],
+    'cherry-barb': ['cherry barbs', 'cherry barb', 'barbs', 'barb'],
+    'otocinclus': ['otocinclus', 'otos', 'oto'],
+    'pygmy-cory': ['pygmy corydoras', 'pygmy cories', 'pygmy corys', 'pygmy cory', 'pygmies', 'corydoras', 'cories', 'corys', 'cory'],
+    'tiger-barb': ['tiger barbs', 'tiger barb', 'tigers', 'barbs', 'barb'],
+    'giant-danio': ['giant danios', 'giant danio', 'danios', 'danio'],
+    'clown-loach': ['clown loaches', 'clown loach', 'clowns', 'loaches', 'loach'],
+    'rainbow-fish': ['rainbowfishes', 'rainbowfish', 'rainbow fish', 'rainbows'],
+    'white-cloud-mountain-minnow': ['white cloud mountain minnows', 'white cloud mountain minnow', 'white clouds', 'white cloud', 'minnows', 'minnow'],
+    'severum-cichlid': ['severum cichlids', 'severum cichlid', 'severums', 'severum'],
+    'ember-tetra': ['ember tetras', 'ember tetra', 'embers', 'tetras', 'tetra'],
+    'mandarin-dragonet': ['mandarin dragonets', 'mandarin dragonet', 'mandarins', 'mandarin', 'dragonets', 'dragonet'],
+    'siamese-algae-eater': ['siamese algae eaters', 'siamese algae eater', 'saes', 'sae'],
+    'glowlight-danio': ['glowlight danios', 'glowlight danio', 'glowlights', 'danios', 'danio'],
+    'salt-and-pepper-cory': ['salt and pepper corydoras', 'salt and pepper cories', 'salt and pepper corys', 'salt and pepper cory', 'dwarf cories', 'corydoras', 'cories', 'corys', 'cory'],
+    'blue-tang': ['blue tangs', 'blue tang', 'tangs', 'tang'],
+    'chili-rasbora': ['chili rasboras', 'chili rasbora', 'chilis', 'rasboras', 'rasbora'],
+    'silver-arowana': ['silver arowanas', 'silver arowana', 'arowanas', 'arowana', 'arows'],
+    'cardinal-tetra': ['cardinal tetras', 'cardinal tetra', 'cardinals', 'tetras', 'tetra'],
+    'peppered-cory': ['peppered corydoras', 'peppered cories', 'peppered corys', 'peppered cory', 'corydoras', 'cories', 'corys', 'cory'],
 }
 
 

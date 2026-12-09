@@ -1,0 +1,148 @@
+{
+ "slug": "german-blue-ram-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "German Blue Ram White Spots: Ich or Normal Spangles?",
+ "meta_description": "German blue rams have shiny blue spangles that can look like spots. How to tell them from ich, and how to treat ich without stressing a sensitive ram.",
+ "intro": "German blue rams are covered in shiny blue and turquoise spangles. In some lights, these can look like white dots. Real white spots that look like salt grains and multiply over a few days are likely ich. Rams are sensitive fish, so treat ich carefully.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal spangles or ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Shiny, iridescent dots that change with light",
+     "Normal spangles"
+    ],
+    [
+     "Raised white salt-like spots that increase",
+     "Ich"
+    ],
+    [
+     "Fuzzy white patches",
+     "Fungus or bacteria"
+    ],
+    [
+     "Small white tube near the vent",
+     "Breeding tube"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why rams get ich"
+  },
+  {
+   "type": "p",
+   "text": "Rams are sensitive to water changes and stress. A drop in temperature, poor water or a new fish with ich can trigger an outbreak. The species profile on this site warns that rams are very sensitive to ammonia and temperature drops."
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich in a ram tank"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Keep the temperature high:** rams live at 26–30 °C, so ich treatment at about 30 °C is within their range.",
+    "**Add aeration** because warm water holds less oxygen.",
+    "**Use an ich medicine** at the label dose, or start at half if the label warns about sensitive fish.",
+    "**Change water** and vacuum the substrate before each dose.",
+    "**Continue treatment** for several days after the last spot falls off."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Rams dislike sudden changes. Raise the temperature slowly and keep the water clean during treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ich moves fast at ram temperatures"
+  },
+  {
+   "type": "p",
+   "text": "The ich parasite completes its life cycle faster in warm water. In a ram tank at 29–30 °C, new free-swimming parasites can appear within a few days, so missed doses or early stops let it return. Keep treating for at least 10 days, and for three days after the last spot. Watch breathing closely: rams in a warm, medicated tank can run short of oxygen at night."
+  },
+  {
+   "type": "h2",
+   "text": "Salt"
+  },
+  {
+   "type": "p",
+   "text": "Rams prefer soft water, and some keepers avoid salt. If you use salt, use a low dose and raise it slowly. Remove it with water changes after treatment."
+  },
+  {
+   "type": "h2",
+   "text": "After treatment"
+  },
+  {
+   "type": "p",
+   "text": "Keep the water stable and test often. The profile gives pH 5.5–7 and nitrate under 10 ppm. Quarantine new fish before adding them to the tank."
+  },
+  {
+   "type": "h2",
+   "text": "German blue ram white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are the shiny spots on my ram normal?",
+     "a": "Yes, rams have iridescent spangles."
+    },
+    {
+     "q": "Can rams survive ich?",
+     "a": "Yes, with careful treatment."
+    },
+    {
+     "q": "What temperature should I use for ich?",
+     "a": "About 30 °C, raised slowly."
+    },
+    {
+     "q": "Is salt safe for rams?",
+     "a": "Use it with caution, at low doses."
+    },
+    {
+     "q": "How do I prevent ich?",
+     "a": "Quarantine new fish and keep the water stable."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "German blue ram tank size calculator",
+     "url": "/calculators/german-blue-ram-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/german-blue-ram"
+    }
+   ]
+  }
+ ]
+}

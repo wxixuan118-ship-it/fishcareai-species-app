@@ -1,0 +1,148 @@
+{
+ "slug": "silver-arowana-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Arowana Black Spots: Injury, Burns or Parasites?",
+ "meta_description": "Black marks on a silver arowana are often healing scale damage or ammonia burns. When to suspect parasites, and how to protect a fish that jumps.",
+ "intro": "Silver arowanas are large, surface-hunting fish with big, shiny scales. Black spots or patches on those scales usually mean something has damaged the skin. The most common causes are injuries from jumping, ammonia burns, or healing after an infection. Parasites are less common but possible in fish that eat live feeders.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the marks mean"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Dark patch on a scale after a fright",
+     "Bruise or scale damage from hitting the lid or glass"
+    ],
+    [
+     "Black edges on fins or patches after a water problem",
+     "Ammonia burns healing"
+    ],
+    [
+     "Small raised black dots",
+     "Parasites such as black spot disease"
+    ],
+    [
+     "Dark areas around a healed wound",
+     "Normal healing"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Jumping injuries"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas are jumpers. In the wild they leap to catch insects. In a tank they can hit the lid or glass when startled, damaging scales. Use a heavy, tight lid, avoid sudden lights or movement, and keep the tank in a calm place."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia burns"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas grow large and eat a lot. If filtration or water changes cannot keep up, ammonia rises and burns the skin and fins. These burns often turn black as they heal. Test ammonia and nitrite and make sure both are zero."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites from feeders"
+  },
+  {
+   "type": "p",
+   "text": "Feeding live fish can bring in parasites, including the flukes that cause black spot disease. These show as small, raised black dots. If you see them, stop using untreated live feeders and treat the fish with an anti-parasitic medicine."
+  },
+  {
+   "type": "h2",
+   "text": "Tank size and stress"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 2,000 litres (528 gallons) as the minimum for an adult. A fish kept in a tank that is too small is more stressed and more likely to injure itself. It also produces more waste than a small tank can handle."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** for ammonia, nitrite and nitrate.",
+    "**Change water** if any reading is high.",
+    "**Check the lid** and remove sharp décor.",
+    "**Stop live feeders** if parasites are suspected.",
+    "**Watch the spots:** healing marks fade slowly; spreading spots need treatment."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "The species profile gives 22–30 °C and pH 6–7.5. Keep conditions stable to help healing."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver arowana black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my arowana have black spots?",
+     "a": "Usually injury, ammonia burns or healing."
+    },
+    {
+     "q": "Do black spots go away?",
+     "a": "Healing marks often fade over weeks."
+    },
+    {
+     "q": "Can arowanas get parasites from feeders?",
+     "a": "Yes. Use safe foods or quarantine feeders."
+    },
+    {
+     "q": "How do I stop my arowana jumping out?",
+     "a": "Use a tight, heavy lid and keep the tank calm."
+    },
+    {
+     "q": "How big a tank does an arowana need?",
+     "a": "The profile gives 2,000 litres for an adult."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

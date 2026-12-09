@@ -1,0 +1,152 @@
+{
+ "slug": "cardinal-tetra-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Cardinal Tetra: Eggs, Food or Disease?",
+ "meta_description": "A rounded cardinal tetra is often a female or a well-fed fish. When to worry about dropsy or parasites, and how soft, clean water helps prevent it.",
+ "intro": "Cardinal tetras are small, schooling fish from soft, acidic waters in South America. A round cardinal is often a female full of eggs or a fish that ate well. Bloating that does not go away, or comes with lifted scales, points to dropsy, parasites or another illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Females and eggs"
+  },
+  {
+   "type": "p",
+   "text": "Female cardinals are rounder than males, especially when carrying eggs. In a full female, the blue line along the body can look slightly bent where the belly bulges. A female with eggs still swims and eats normally."
+  },
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "What to look for"
+   ],
+   "rows": [
+    [
+     "Eggs",
+     "Round female, normal behaviour"
+    ],
+    [
+     "Overfeeding",
+     "Round after meals, normal the next day"
+    ],
+    [
+     "Constipation",
+     "Few droppings, swelling stays"
+    ],
+    [
+     "Internal parasites",
+     "Swollen belly but thin back"
+    ],
+    [
+     "Dropsy",
+     "Lifted scales, fish inactive"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Wild-caught fish"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that most cardinals sold are wild-caught. Wild fish can carry parasites and are stressed by shipping. Quarantine new cardinals for two weeks and watch for swollen bellies or weight loss."
+  },
+  {
+   "type": "h2",
+   "text": "Water matters"
+  },
+  {
+   "type": "p",
+   "text": "Cardinals prefer very soft, acidic water. The profile gives pH 4.5–7, GH 1–8 and nitrate under 15 ppm. Hard or polluted water stresses them over time and makes illness more likely. Test regularly and change water weekly."
+  },
+  {
+   "type": "h2",
+   "text": "Lumps that are not bloating"
+  },
+  {
+   "type": "p",
+   "text": "Microsporidian infections, best known as neon tetra disease, can make a small tetra look lumpy or swollen in odd places rather than evenly round. The colour fades in patches, the spine may curve and the fish swims restlessly at night. There is no reliable cure, so a cardinal with these signs should be removed from the school quickly to protect the others."
+  },
+  {
+   "type": "h2",
+   "text": "A plan for a round cardinal"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the days.** A belly that is smaller the next morning was food; one that stays the same for a week is eggs or illness.",
+    "**Cut meals to a pinch** of crushed flake or micro pellets, and add frozen daphnia or cyclops once or twice a week.",
+    "**Net out a fish whose scales lift** and give it a small tank with Epsom salt, about 1 level teaspoon per 5 L.",
+    "**Treat the school for worms** if several cardinals swell while their backs get thinner.",
+    "**Bring the water back to soft and clean** with regular changes using RO or rain-softened water if your tap water is hard."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bloating in neon tetras and cardinals looks similar. The neon tetra page has more on dropsy and parasites in small tetras."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated cardinal tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my cardinal tetra pregnant?",
+     "a": "They lay eggs. A round female is likely full of eggs."
+    },
+    {
+     "q": "Why is my cardinal tetra fat?",
+     "a": "Usually eggs or overfeeding."
+    },
+    {
+     "q": "Do cardinals get dropsy?",
+     "a": "They can, especially in poor water."
+    },
+    {
+     "q": "Are cardinals wild-caught?",
+     "a": "Most sold are, according to the species profile."
+    },
+    {
+     "q": "What water do cardinals need?",
+     "a": "Soft, acidic and clean."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Bloated neon tetra",
+     "url": "/fish-health/neon-tetra-bloated"
+    },
+    {
+     "label": "Cardinal tetra tank size calculator",
+     "url": "/calculators/cardinal-tetra-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cardinal-tetra"
+    }
+   ]
+  }
+ ]
+}

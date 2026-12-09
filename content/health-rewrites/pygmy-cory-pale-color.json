@@ -1,0 +1,149 @@
+{
+ "slug": "pygmy-cory-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Pygmy Cory: Sand Colour, Stress or Sickness?",
+ "meta_description": "Pygmy corydoras can look pale on light sand or after a move. When fading is normal, when it signals stress or poor water, and what to change.",
+ "intro": "Pygmy corydoras are among the smallest catfish in the hobby, with a silvery body and a dark line along the side. They are unusual for corydoras because they often swim in mid-water as a group instead of staying on the bottom. A pale pygmy cory is not always sick, but if the pale colour lasts, look for stress or a water problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal reasons for pale colour"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Light sand or white gravel:** many small fish lighten their colour to match the bottom.",
+    "**Bright lights and little cover:** they fade when they feel exposed.",
+    "**Night or early morning:** colours are often duller while resting.",
+    "**First days in a new tank:** colour usually returns within a week."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Signs that something is wrong"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale plus…",
+    "What to check"
+   ],
+   "rows": [
+    [
+     "Clamped fins and hiding",
+     "Water quality and tank mates"
+    ],
+    [
+     "Frequent dashes to the surface",
+     "Oxygen and temperature"
+    ],
+    [
+     "Thin body",
+     "Feeding; small fish are easily outcompeted"
+    ],
+    [
+     "Red or frayed fins",
+     "Bacterial infection or a rough substrate"
+    ],
+    [
+     "Fast breathing at the bottom",
+     "Ammonia or nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water to aim for"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm. Pygmy corys are sensitive to ammonia and nitrite, and they are often placed in small tanks where both can rise quickly. Test the water and do a partial water change if any reading is off. Avoid the high temperatures used for some tropical fish: above 26 °C, they become stressed."
+  },
+  {
+   "type": "h2",
+   "text": "Group size and tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys feel safest in a group. Six is the usual minimum, and more is better in a planted tank. Fast or boisterous tank mates scare them and take their food. Good companions include small tetras, rasboras and shrimp. Feed small sinking foods where they can reach them."
+  },
+  {
+   "type": "h2",
+   "text": "A simple plan"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and fix anything outside the range.",
+    "**Add cover:** plants, leaf litter or a cave.",
+    "**Feed small sinking foods** after lights out.",
+    "**Increase the group** if you have fewer than six.",
+    "**Watch for a week.** Colour should improve as the fish settle."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If pale colour comes with bloating, sores or fin rot, treat the illness, not just the colour."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale pygmy cory FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pygmy cory pale?",
+     "a": "Usually stress, light sand or a new tank. Check the water if it lasts."
+    },
+    {
+     "q": "Do pygmy corys change colour?",
+     "a": "Yes. They can look lighter on pale substrate."
+    },
+    {
+     "q": "How many pygmy corys should I keep?",
+     "a": "At least six, more if the tank allows."
+    },
+    {
+     "q": "What temperature do they like?",
+     "a": "22–26 °C."
+    },
+    {
+     "q": "Can pygmy corys live with bettas?",
+     "a": "Often yes, if the betta is calm and the tank has cover."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pygmy corydoras tank size calculator",
+     "url": "/calculators/pygmy-corydoras-tank-size/"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

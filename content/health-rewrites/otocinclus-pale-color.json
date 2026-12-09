@@ -1,0 +1,139 @@
+{
+ "slug": "otocinclus-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Otocinclus: Stress, Starvation or Poor Water?",
+ "meta_description": "An otocinclus that turns pale or washed out is often stressed or underfed. How to check its belly, what to feed, and which water problems cause fading.",
+ "intro": "Otocinclus are tiny suckermouth catfish that graze on algae and biofilm. A healthy oto is olive to tan with a crisp black stripe from snout to tail. When it turns pale, grey or washed out, the cause is usually stress, hunger or water quality. Because otos hide their problems until late, a faded fish needs attention the same day.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Check the belly first"
+  },
+  {
+   "type": "p",
+   "text": "Wait until the oto is stuck to the front glass and look at it from below. A well-fed oto has a gently rounded belly. A sunken, hollow belly means the fish is starving. Many otos arrive starved: they are collected in the wild, held for weeks with little food, and then placed in tanks with no algae. The site's otocinclus profile says never to add them to a tank younger than two to three months."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Pale and hollow belly",
+     "Not enough food; starvation after import"
+    ],
+    [
+     "Pale, hiding, few other otos",
+     "Stress from being kept alone or in a small group"
+    ],
+    [
+     "Pale and gasping or darting to the surface",
+     "Low oxygen or high temperature"
+    ],
+    [
+     "Pale after a big water change",
+     "Sudden change in temperature or water hardness"
+    ],
+    [
+     "Pale at night only",
+     "Normal colour change while resting"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a pale oto"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add blanched zucchini or cucumber,** weighed down near where the otos rest. Remove leftovers after 24 hours.",
+    "**Offer algae or spirulina wafers** after lights out, when faster fish are less active.",
+    "**Leave some algae on the glass and décor.** Do not scrub everything.",
+    "**Watch the belly over the next few days.** It should round out within a week."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Otos tolerate very little ammonia or nitrite and prefer nitrate under 15–20 ppm. Keep the temperature between 21 and 26 °C; above about 28 °C the water holds less oxygen and they suffer. An oto that keeps darting to the surface is gulping air, which it can absorb through a special pouch in its gut. That is an emergency backup, not normal behaviour, so add surface movement and check the water."
+  },
+  {
+   "type": "h2",
+   "text": "Company matters"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, otos live in large groups. Kept alone or in pairs they hide and stay pale. The species profile recommends six as a minimum and ten to twelve for natural behaviour. Add new ones in a single group, not one at a time."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pale colour can come and go with mood. A fish that regains its stripe within an hour of settling is not a cause for concern."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale otocinclus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my new oto so pale?",
+     "a": "It is probably stressed and hungry after shipping. Feed and keep it in a group."
+    },
+    {
+     "q": "Do otos lose colour before they die?",
+     "a": "Often, yes. A pale, thin oto needs food urgently."
+    },
+    {
+     "q": "Can one oto live alone?",
+     "a": "It can survive but usually stays shy and pale."
+    },
+    {
+     "q": "What should I feed otocinclus?",
+     "a": "Biofilm, soft algae, blanched vegetables and algae wafers."
+    },
+    {
+     "q": "Is pale colour contagious?",
+     "a": "No, but the cause, such as poor water, can affect other fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Otocinclus tank size calculator",
+     "url": "/calculators/otocinclus-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/otocinclus"
+    }
+   ]
+  }
+ ]
+}

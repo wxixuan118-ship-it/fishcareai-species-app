@@ -1,0 +1,150 @@
+{
+ "slug": "german-blue-ram-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "German Blue Ram Popeye: Injury, Water or Infection?",
+ "meta_description": "A bulging eye on a German blue ram: what a single swollen eye means versus two, why warm ram water speeds it up, and how to treat it without chilling the fish.",
+ "intro": "German blue rams are among the least forgiving fish in a community tank. They live at 26–30 °C in soft water, and their species profile on this site warns that an ammonia spike or a temperature drop can kill them. Popeye, where one or both eyes swell outward, is usually the visible end of one of those problems or of a knock against the décor. The pattern of the swelling tells you which.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Look at the eye before you reach for medicine"
+  },
+  {
+   "type": "p",
+   "text": "Check the fish from the front, not just the side. A ram that pushes its eye out on one side only, with a clear cornea, has most often hurt itself. Rams dig in the sand, wedge into gaps between stones and chase each other hard when a pair forms, and a single collision is enough. Two swollen eyes, or one eye that is also cloudy, point to something in the water or a bacterial infection that is affecting the whole fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Most likely behind it",
+    "First move"
+   ],
+   "rows": [
+    [
+     "One eye swollen, clear, fish eating",
+     "Knock against rock, wood or glass",
+     "Clean water and watch for a week"
+    ],
+    [
+     "Both eyes swollen",
+     "Ammonia, nitrite or high nitrate",
+     "Test, then a large matched water change"
+    ],
+    [
+     "Eye swollen and milky",
+     "Bacterial infection on top of poor water",
+     "Hospital tank, consider an antibiotic"
+    ],
+    [
+     "Swelling plus raised scales",
+     "Fluid build-up through the body (dropsy)",
+     "Separate the fish at once"
+    ],
+    [
+     "Several fish affected in a week",
+     "A tank-wide water problem",
+     "Fix the water before treating anyone"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why rams in particular"
+  },
+  {
+   "type": "p",
+   "text": "Warm water holds less oxygen and lets bacteria multiply faster, so a small lapse that a 24 °C tank would shrug off becomes a crisis at 29 °C. Rams are also kept to a nitrate target of under 10 ppm, far tighter than most community fish. Many shop rams are line-bred colour forms, such as electric blue and gold, and they tend to be weaker than wild-type fish. Pairs fight in short, violent bursts while they bond, and the loser often hits the glass."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment that suits a ram"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.** Anything above zero for the first two, or nitrate above 10 ppm, is the first thing to fix.",
+    "**Change 30–50% of the water,** matched to the tank temperature within a degree. Do not let new water chill a ram.",
+    "**Keep the heat in the ram range.** Do not lower the temperature to slow bacteria; a cold ram is a weaker ram.",
+    "**Add Epsom salt** at about **1 tablespoon per 5 gallons**, dissolved first, in a hospital tank of 10 gallons or more. Run it for up to a week to help draw fluid from behind the eye.",
+    "**Use an antibiotic only if the eye clouds over or both eyes swell,** and follow the label for the volume you are treating."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Rams react badly to big swings. Make every change gradually, and remove carbon from the filter only while a medicine is in the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "After the swelling goes down"
+  },
+  {
+   "type": "p",
+   "text": "Most single-eye injuries settle in one to three weeks. The eye may stay slightly larger or cloudy, and a ram can live normally with one damaged eye. If a pair keeps fighting, separate them with a divider or add more cover so the weaker fish can break line of sight. If the whole group keeps getting eye problems, look at filtration, feeding and your water-change routine rather than the fish."
+  },
+  {
+   "type": "h2",
+   "text": "Ram popeye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is popeye in a German blue ram contagious?",
+     "a": "Not by itself. The infection or water problem behind it can affect other fish, so test the tank."
+    },
+    {
+     "q": "Can I lower the temperature to treat popeye?",
+     "a": "No. Keep rams within 26–30 °C. A temperature drop weakens them."
+    },
+    {
+     "q": "How long does it take to heal?",
+     "a": "One to three weeks for an injury; longer if bacteria are involved."
+    },
+    {
+     "q": "Will the eye go back to normal?",
+     "a": "Often, but some swelling or cloudiness can remain."
+    },
+    {
+     "q": "Do I need a hospital tank?",
+     "a": "For Epsom salt or antibiotics, yes. Plants and other fish do not need the dose."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "German blue ram tank size calculator",
+     "url": "/calculators/german-blue-ram-tank-size/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/german-blue-ram"
+    }
+   ]
+  }
+ ]
+}

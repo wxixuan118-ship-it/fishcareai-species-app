@@ -1,0 +1,128 @@
+{
+ "slug": "cherry-barb-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Cherry Barb White Spots: Ich or Something Harmless?",
+ "meta_description": "Salt-grain spots on a cherry barb are usually ich. How to tell ich from harmless marks, a safe heat-and-medicine plan, and what to do if you keep shrimp.",
+ "intro": "Cherry barbs are tough, peaceful little fish from Sri Lanka, and they rarely get sick in a settled tank. When white spots appear, it is usually within a few weeks of new fish arriving. White spots the size of salt grains, scattered over the body and fins, are almost always ich, the parasite Ichthyophthirius. It is easy to treat when you catch it early.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Ich or not ich?"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Ich:** raised white dots, like salt, on fins and body. More appear each day. Fish may flick against plants or the substrate.",
+    "**Larger, fuzzy white patches:** more likely fungus or a bacterial infection, often on a wound.",
+    "**One small white lump that does not change for weeks:** probably a cyst or scar, not ich.",
+    "**Pale shine on the scales of a female:** normal colour. Females are brownish with a dark stripe, not red."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why barbs pick it up"
+  },
+  {
+   "type": "p",
+   "text": "Ich comes in with new fish, plants or water from a shop tank. It spreads when fish are stressed: a chilly night, a missed water change, a long bag trip. Cherry barbs live at 23–27 °C, and a heater that fails overnight is a classic trigger. Because they shoal through the whole tank, once one fish has spots the others have been exposed too."
+  },
+  {
+   "type": "h2",
+   "text": "A treatment plan for a community tank"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Treat the whole tank,** not just the fish with spots.",
+    "**Raise the temperature slowly to 28–29 °C,** about one degree a day, and add an air stone. Warmer water speeds up the parasite's life cycle so the medicine can reach it sooner.",
+    "**Use an ich medicine at the label dose** and keep treating for several days after the last spot falls off.",
+    "**Vacuum the substrate and change about 25% of the water** before each dose to remove free-swimming parasites.",
+    "**Return to normal temperature slowly** once the fish are clear."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Many ich medicines contain copper or dyes that kill shrimp and snails. If you keep cherry barbs with shrimp, move the fish to a bare hospital tank and treat there, or choose a medicine labelled as invertebrate-safe."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Salt as an alternative"
+  },
+  {
+   "type": "p",
+   "text": "Aquarium salt works against ich in hardy fish like barbs. A commonly used level is 1–2 grams per litre, added in stages over a day. Salt will damage some plants and is not safe for shrimp, so use it in a hospital tank if your barb tank is planted. Keep the salt in for at least 10 days, then remove it with water changes."
+  },
+  {
+   "type": "h2",
+   "text": "After treatment"
+  },
+  {
+   "type": "p",
+   "text": "The fish should be clear in one to two weeks. Keep testing the water and quarantine new fish for at least two weeks next time. If spots return quickly, check the heater and look for a stress source, such as fin-nipping tank mates."
+  },
+  {
+   "type": "h2",
+   "text": "Cherry barb ich FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can cherry barbs survive ich?",
+     "a": "Yes, if treated early. Healthy barbs usually recover fully."
+    },
+    {
+     "q": "Is heat alone enough?",
+     "a": "Heat helps, but with barbs it is safer combined with medicine or salt."
+    },
+    {
+     "q": "Will the treatment hurt my shrimp?",
+     "a": "Many will. Treat in a separate tank if you keep shrimp."
+    },
+    {
+     "q": "How long does ich treatment take?",
+     "a": "Usually 10–14 days, including a few days after the last spot."
+    },
+    {
+     "q": "Why did ich appear after I bought new fish?",
+     "a": "New fish often carry the parasite without showing it."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Cherry barb tank size calculator",
+     "url": "/calculators/cherry-barb-tank-size/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cherry-barb"
+    }
+   ]
+  }
+ ]
+}

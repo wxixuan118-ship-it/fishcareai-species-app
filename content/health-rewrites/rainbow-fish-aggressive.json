@@ -1,0 +1,153 @@
+{
+ "slug": "rainbow-fish-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Rainbowfish: Male Displays and Chasing",
+ "meta_description": "Rainbowfish chase each other a lot, and most of it is male display. How to tell sparring from bullying, the right male-to-female mix, and what calms a group.",
+ "intro": "Rainbowfish are active schooling fish, and a busy group can look aggressive. Most of what you see is males showing off. They spread their fins, flash brighter colours and chase each other or the females. This is normal and rarely causes injury. Real aggression, where one fish is cornered or loses fins, usually comes from the wrong group size, too few females or too small a tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What normal display looks like"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Fins spread and colours brighter:** males showing off to each other and to females.",
+    "**A pale stripe flashing on the forehead:** a sign of a displaying male.",
+    "**Short chases that stop quickly:** sparring between males.",
+    "**Males circling females near plants:** courtship."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Likely reason"
+   ],
+   "rows": [
+    [
+     "One fish hiding all day and not feeding",
+     "Bullied by a dominant male"
+    ],
+    [
+     "Torn fins or missing scales",
+     "Constant chasing in a cramped tank"
+    ],
+    [
+     "Females chased without rest",
+     "Too few females"
+    ],
+    [
+     "Slow tank mates losing food or fins",
+     "Rainbows are too fast or boisterous for them"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Get the group right"
+  },
+  {
+   "type": "p",
+   "text": "Keep rainbowfish in a group of at least six, and more where possible. Aim for more females than males; many keepers use about two females per male. A larger group spreads the attention so no single fish gets all of it. Males that are evenly matched spend their time displaying rather than fighting."
+  },
+  {
+   "type": "h2",
+   "text": "Give them space"
+  },
+  {
+   "type": "p",
+   "text": "Rainbowfish are long-bodied and fast, and they need swimming room. The species profile on this site gives 150 litres (40 gallons) as a minimum. A long tank with open water in the middle and plants along the back and sides lets the fish swim and gives a stressed fish somewhere to break line of sight."
+  },
+  {
+   "type": "h2",
+   "text": "Choose suitable tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Rainbows do best with other active, similar-sized fish such as larger tetras, barbs and peaceful catfish. Slow, long-finned fish can be outcompeted at feeding time or nipped. Very small fish may be harassed or eaten."
+  },
+  {
+   "type": "h2",
+   "text": "Calming a stressed group"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add more females** if the ratio is off.",
+    "**Rearrange décor** to break up territories.",
+    "**Add plants or tall décor** for cover.",
+    "**Check water quality:** the profile gives 22–27 °C and pH 7–8.",
+    "**Separate a fish** only if it is injured."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Brighter colours and more displaying after a water change or in the morning light are normal and a sign that the fish are healthy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive rainbowfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are rainbowfish aggressive?",
+     "a": "Mostly not. Males display and chase, but rarely cause damage."
+    },
+    {
+     "q": "How many rainbowfish should I keep?",
+     "a": "At least six, with more females than males."
+    },
+    {
+     "q": "Why is my male rainbowfish chasing females?",
+     "a": "Courtship. Add more females to share the attention."
+    },
+    {
+     "q": "Do rainbowfish nip fins?",
+     "a": "Rarely, but they can outcompete slow fish for food."
+    },
+    {
+     "q": "How big a tank do rainbowfish need?",
+     "a": "At least 150 litres for a group."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Rainbowfish behaviour",
+     "url": "/guides/rainbow-fish-care/behavior/"
+    },
+    {
+     "label": "Rainbowfish tank size calculator",
+     "url": "/calculators/rainbow-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-fish"
+    }
+   ]
+  }
+ ]
+}

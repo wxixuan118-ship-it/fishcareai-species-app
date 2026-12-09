@@ -1,0 +1,149 @@
+{
+ "slug": "chili-rasbora-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Chili Rasbora: Females, Stress or Water?",
+ "meta_description": "Chili rasboras fade when stressed, and females are paler anyway. How to tell normal from a problem, and which tank changes bring the red colour back.",
+ "intro": "Chili rasboras (Boraras brigittae) are tiny red fish, often kept in nano and planted tanks. Their colour changes a lot with mood. A pale chili is not always sick: females are naturally paler than males, and the whole group fades when they are stressed or new. If the colour stays pale for days, look at the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal reasons for pale colour"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Females** are less red than males.",
+    "**New fish** are often pale for the first week.",
+    "**Night or early morning:** colours are duller while resting.",
+    "**Bright light and little cover:** the fish feel exposed and fade."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Stress and water"
+  },
+  {
+   "type": "p",
+   "text": "Chili rasboras prefer soft, slightly acidic water with plants and gentle flow. The species profile on this site gives 22–26 °C. They also need a group: alone or in small numbers they stay pale and shy. Test ammonia, nitrite and nitrate, and check that the filter is not too strong."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale plus…",
+    "What it may mean"
+   ],
+   "rows": [
+    [
+     "Clamped fins",
+     "Stress or illness"
+    ],
+    [
+     "Hiding all the time",
+     "Tank mates too large or boisterous"
+    ],
+    [
+     "Thin body",
+     "Not enough food"
+    ],
+    [
+     "Fast breathing",
+     "Water quality problem"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bringing colour back"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Keep a group** of at least eight.",
+    "**Add plants and floating cover** to soften the light.",
+    "**Use a dark substrate** or leaf litter.",
+    "**Feed small foods:** micro pellets, crushed flakes and frozen foods like daphnia or baby brine shrimp.",
+    "**Keep water clean and stable.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Males show their deepest red when they display to females or each other. A mix of males and females helps colour."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When to worry"
+  },
+  {
+   "type": "p",
+   "text": "If a chili rasbora stays pale for more than a few days and also stops eating, hides or shows spots or sores, look for illness. Small fish can decline quickly. Check the rest of the group too."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Chili rasboras are best with other very small, peaceful fish and shrimp. Larger or fast fish can scare them and take their food, which keeps them pale."
+  },
+  {
+   "type": "h2",
+   "text": "Pale chili rasbora FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my chili rasbora pale?",
+     "a": "Usually stress, a new tank or because it is female."
+    },
+    {
+     "q": "Do chili rasboras change colour?",
+     "a": "Yes, with mood, light and time of day."
+    },
+    {
+     "q": "How many chili rasboras should I keep?",
+     "a": "At least eight."
+    },
+    {
+     "q": "What do chili rasboras eat?",
+     "a": "Small foods such as micro pellets and baby brine shrimp."
+    },
+    {
+     "q": "Do chili rasboras need soft water?",
+     "a": "They prefer it, but stability matters most."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pale harlequin rasbora",
+     "url": "/fish-health/harlequin-rasbora-pale-color"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chili-rasbora"
+    }
+   ]
+  }
+ ]
+}

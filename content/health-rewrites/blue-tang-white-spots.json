@@ -1,0 +1,151 @@
+{
+ "slug": "blue-tang-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Blue Tang White Spots: Marine Ich and How to Beat It",
+ "meta_description": "Blue tangs are prone to marine ich. How to tell it from velvet or skin marks, why freshwater ich advice fails, and how to treat a tang safely.",
+ "intro": "Blue tangs (Paracanthurus hepatus) are famous for catching marine ich, the saltwater parasite Cryptocaryon irritans. White spots, like grains of salt, on the fins and body are the usual sign. Marine ich is not the same as freshwater ich, so treatments that work in a freshwater tank, such as raising the temperature or adding aquarium salt, do not apply. A tang with ich needs a plan.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Salt-grain white spots, fish scratching",
+     "Marine ich"
+    ],
+    [
+     "Fine dust, fast breathing, fish weakens fast",
+     "Marine velvet"
+    ],
+    [
+     "Pale pits along the head and lateral line",
+     "Head and lateral line erosion (HLLE)"
+    ],
+    [
+     "Pale patches after a fright or at night",
+     "Normal colour change"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why tangs get ich"
+  },
+  {
+   "type": "p",
+   "text": "Tangs have a thin slime coat and are often stressed by shipping, new tanks or aggression from other tangs. Stress lowers their defences, and ich takes hold. They are also often added to tanks without quarantine. Once ich is in a display tank, it can come back whenever the fish are stressed."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment options"
+  },
+  {
+   "type": "p",
+   "text": "The standard treatment is copper or another anti-parasitic in a separate hospital tank, monitored with a test kit. Treating the main tank is not an option if it holds corals or invertebrates, because copper kills them. Another option is the tank transfer method, where the fish is moved to a clean tank every three days, about four times. The site's saltwater ich guide covers these methods in detail."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Copper levels must stay in the safe range for the product you use. Test daily. Too much copper can kill a tang."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Leave the display tank fishless"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich cannot survive long without fish. Leaving the display tank fishless for about 76 days breaks its life cycle. Corals and invertebrates can stay in the tank during this time."
+  },
+  {
+   "type": "h2",
+   "text": "Support the tang's health"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Feed plenty of algae:** tangs are grazers. Offer seaweed sheets and quality marine foods.",
+    "**Keep the water stable:** the species profile gives 24–27 °C and pH 8.1–8.4.",
+    "**Avoid aggression:** too many tangs in one tank leads to fighting and stress.",
+    "**Quarantine new fish** for several weeks before adding them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ich and velvet are different"
+  },
+  {
+   "type": "p",
+   "text": "Velvet is faster and more dangerous than ich. Its spots are smaller, like fine dust, and fish breathe heavily. If you suspect velvet, act at once and seek expert help."
+  },
+  {
+   "type": "h2",
+   "text": "Blue tang white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do blue tangs always get ich?",
+     "a": "They are prone to it, especially when stressed or new."
+    },
+    {
+     "q": "Can I raise the temperature to treat marine ich?",
+     "a": "No. That method is for freshwater ich."
+    },
+    {
+     "q": "Can I treat ich in my reef tank?",
+     "a": "No. Treat fish in a separate tank."
+    },
+    {
+     "q": "How long should the tank stay fishless?",
+     "a": "About 76 days."
+    },
+    {
+     "q": "Will garlic cure ich?",
+     "a": "There is no reliable evidence that it does."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Tang diseases",
+     "url": "/guides/tang-fish-care/diseases/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blue-tang"
+    }
+   ]
+  }
+ ]
+}

@@ -49,6 +49,7 @@ database row (body, intro, title, description, updated date).
 | 15 | 21 | bristlenose pleco: every live template symptom (bloated, not eating, pale color and torn fins are nginx static) |
 | 16 | 29 | harlequin rasbora: every live template symptom (clamped fins is merged) |
 | 17 | 27 | kuhli loach: every live template symptom (coughing, hiding and sinking are merged) |
+| 18 | 24 | top of the remaining template pages by GSC CTR (28 days to 2026-12-07, at least 100 impressions and 2 clicks, phantom "health problems" queries removed): 21 species, sources b18_ctr_a/b/c |
 
 Batch 7 finished the six core species (betta fish, goldfish, guppy, neon
 tetra, angelfish, molly): every remaining symptom slug for them is now

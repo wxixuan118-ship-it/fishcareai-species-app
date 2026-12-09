@@ -1,0 +1,150 @@
+{
+ "slug": "mandarin-dragonet-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Mandarin Dragonet White Spots: Ich, Velvet or Sand?",
+ "meta_description": "White specks on a mandarin dragonet may be marine ich, velvet or just sand. How to tell them apart and treat a fish that lives on copepods.",
+ "intro": "Mandarin dragonets have a thick, slimy coat instead of normal scales, and many reef keepers find they catch marine ich less often than tangs or clownfish. They are not immune, though. When white specks appear, check whether they are a parasite or just sand grains or bubbles stuck to the slime coat. Then think about treatment, because a mandarin that relies on live copepods is hard to move to a hospital tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What are the white spots?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Salt-grain white dots on fins and body",
+     "Marine ich (Cryptocaryon)"
+    ],
+    [
+     "Fine dust, rapid breathing, fish fades quickly",
+     "Marine velvet (Amyloodinium)"
+    ],
+    [
+     "Specks that fall off when the fish moves",
+     "Sand or bubbles stuck to the slime coat"
+    ],
+    [
+     "Pale patches or cloudy skin",
+     "Stress, poor water or bacterial infection"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Velvet is the emergency"
+  },
+  {
+   "type": "p",
+   "text": "Velvet looks like fine gold or white dust and attacks the gills. Fish breathe rapidly and can die within days. If you see dusty skin and fast breathing, treat it as an emergency and get expert help. Ich is slower and more forgiving."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment choices for a mandarin"
+  },
+  {
+   "type": "p",
+   "text": "Copper is the standard treatment for marine ich, but scaleless fish such as mandarins tolerate it poorly. Copper also kills copepods and other invertebrates, so it must never go into a reef display. Many keepers use the tank transfer method instead: the fish moves to a clean, bare tank every three days, about four times, which leaves the parasites behind. A mandarin will only survive this if it already eats frozen foods such as brine shrimp or mysis."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never treat the main reef tank with copper or hyposalinity. Corals and invertebrates will die."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding during treatment"
+  },
+  {
+   "type": "p",
+   "text": "Mandarins usually feed on copepods and amphipods all day. In a bare hospital tank there are none. If your mandarin does not take frozen foods, add live copepods to the hospital tank or ask a vet or experienced reef keeper for advice. A starving mandarin is in more danger than a mildly spotted one."
+  },
+  {
+   "type": "h2",
+   "text": "Clearing the display tank"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich cannot survive without fish. Leaving the display tank fishless for about 76 days breaks its life cycle. Corals and invertebrates can stay."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "Quarantine new fish before they go into the reef.",
+    "Keep temperature and pH stable: the profile gives 23–27 °C and pH 8.1–8.4.",
+    "Add mandarins only to established tanks with plenty of live rock and copepods."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mandarin white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do mandarins get ich?",
+     "a": "Less often than many reef fish, but they can."
+    },
+    {
+     "q": "Is copper safe for mandarins?",
+     "a": "It is risky. Use alternatives where possible."
+    },
+    {
+     "q": "What is the tank transfer method?",
+     "a": "Moving the fish to a clean tank every three days to leave parasites behind."
+    },
+    {
+     "q": "Can I treat ich in a reef tank?",
+     "a": "No. Treat fish in a separate tank and leave the reef fishless."
+    },
+    {
+     "q": "Will a mandarin eat frozen food?",
+     "a": "Some learn to; many need live copepods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/mandarin-dragonet"
+    }
+   ]
+  }
+ ]
+}

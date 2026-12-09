@@ -1,0 +1,144 @@
+{
+ "slug": "salt-and-pepper-cory-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Salt and Pepper Cory: Eggs, Air or Overfeeding?",
+ "meta_description": "Salt and pepper corys are tiny, so a little extra food shows quickly. How to tell eggs, swallowed air and overfeeding from dropsy, and what to do.",
+ "intro": "Salt and pepper corydoras (Corydoras habrosus) are one of the dwarf cory species, small enough for nano tanks. Because they are so small, a full belly is very noticeable. A round salt and pepper cory is usually a female carrying eggs or a fish that has eaten well. Sometimes it is swallowed air or constipation, and occasionally dropsy.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Look from below"
+  },
+  {
+   "type": "p",
+   "text": "When the cory is on the glass or a leaf, look at its belly. Females are wider and rounder than males, especially when full of eggs. A belly that is a little round and soft is normal. A belly that is tight, shiny or bulging to the sides is not."
+  },
+  {
+   "type": "h2",
+   "text": "Possible causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Clues"
+   ],
+   "rows": [
+    [
+     "Eggs",
+     "Wide female; males follow her; eggs may appear on the glass"
+    ],
+    [
+     "Overfeeding",
+     "Round after a meal; returns to normal in a day"
+    ],
+    [
+     "Swallowed air",
+     "Frequent trips to the surface; belly looks puffy for a while"
+    ],
+    [
+     "Constipation",
+     "Few droppings, belly stays swollen"
+    ],
+    [
+     "Dropsy",
+     "Scales lifting, fish inactive"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Air breathing"
+  },
+  {
+   "type": "p",
+   "text": "Corydoras can gulp air at the surface and absorb oxygen through their gut. A trip to the surface now and then is normal. Constant trips can mean the water is low in oxygen or high in ammonia. A cory that has gulped a lot of air may look puffy for a short time."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding dwarf corys"
+  },
+  {
+   "type": "p",
+   "text": "Salt and pepper corys need small, sinking foods. Large wafers break into pieces they cannot finish, and leftovers foul the water. Feed small amounts of crushed pellets, micro foods and frozen foods such as daphnia or baby brine shrimp. Faster fish can take food before it reaches the bottom, so feed near the corys or after lights out."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for a day.** Food and egg swelling usually go down.",
+    "**Test the water:** the species profile gives 22–26 °C, pH 6–7 and nitrate under 20 ppm.",
+    "**Skip a meal** if the cory looks overfull.",
+    "**Isolate any fish with lifted scales** in a small hospital tank with Epsom salt at about 1 level teaspoon per 5 L.",
+    "**Keep a group** of at least six; corys are social."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Corydoras lay sticky eggs on the glass and plants. If you see small clear eggs, the round female has likely spawned."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated salt and pepper cory FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my salt and pepper cory pregnant?",
+     "a": "They lay eggs. A wide female is likely full of eggs."
+    },
+    {
+     "q": "Why does my cory swim to the surface?",
+     "a": "To gulp air. Constant trips may mean low oxygen."
+    },
+    {
+     "q": "How much should I feed dwarf corys?",
+     "a": "Small amounts of small sinking foods."
+    },
+    {
+     "q": "Can corys get dropsy?",
+     "a": "Yes, but it is uncommon."
+    },
+    {
+     "q": "How many salt and pepper corys should I keep?",
+     "a": "At least six."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Corydoras tank size calculator",
+     "url": "/calculators/corydoras-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/salt-and-pepper-cory"
+    }
+   ]
+  }
+ ]
+}

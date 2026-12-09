@@ -1,0 +1,151 @@
+{
+ "slug": "peppered-cory-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Peppered Cory: Eggs, Cool Water Spawning or Dropsy?",
+ "meta_description": "Peppered corys often spawn after a cool water change, so a round female is common. How to tell eggs from overfeeding or dropsy, and what to do.",
+ "intro": "Peppered corydoras (Corydoras paleatus) are hardy, peaceful catfish that prefer slightly cooler water than many tropical fish. Females are larger and rounder than males, and they often fill with eggs. A cool water change can trigger spawning. So a round peppered cory is very often a female about to lay eggs, not a sick fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spawning and eggs"
+  },
+  {
+   "type": "p",
+   "text": "Peppered corys often spawn after a large water change with slightly cooler water. Females fill with eggs and then lay them on the glass, plants or décor. The male follows her closely. If you see sticky eggs on the glass, the round female has likely spawned."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Large round female, males following",
+     "Eggs"
+    ],
+    [
+     "Round after feeding, normal next day",
+     "Overfeeding"
+    ],
+    [
+     "Swollen, few droppings",
+     "Constipation"
+    ],
+    [
+     "Scales lifted, fish lethargic",
+     "Dropsy"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Telling the sexes apart"
+  },
+  {
+   "type": "p",
+   "text": "Male peppered corys are smaller and slimmer, with a taller, more pointed dorsal fin and longer pectoral fins. Females are bigger and, seen from above, clearly wider across the body. In a group, the widest fish are almost always females, and their round bellies are normal."
+  },
+  {
+   "type": "h2",
+   "text": "The T-position"
+  },
+  {
+   "type": "p",
+   "text": "When a female is ready, a male lines up across her head so the pair forms a T. She then carries a few eggs between her pelvic fins to a clean spot on the glass or a leaf and sticks them on. This repeats many times over an hour or two. Afterwards she will look noticeably slimmer."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding"
+  },
+  {
+   "type": "p",
+   "text": "Peppered corys eat sinking pellets, wafers and frozen foods. Give only what the group clears in a few minutes. Leftovers rot in the substrate, and corys, which sift through it with their barbels, feel the effect first."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm. Keep the substrate clean. Corys rest and feed on the bottom, so dirty gravel affects them first."
+  },
+  {
+   "type": "h2",
+   "text": "If it is dropsy"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move the fish** to a hospital tank.",
+    "**Add Epsom salt** at about 1 tablespoon per 5 gallons, dissolved first.",
+    "**Consider an antibiotic** if advised.",
+    "**Check the main tank** water."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Peppered corys come from cooler, subtropical rivers. Kept above about 26 °C for long periods, they are more stressed and more prone to illness."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peppered cory bloated FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my peppered cory pregnant?",
+     "a": "They lay eggs. A round female is likely full of eggs."
+    },
+    {
+     "q": "Why do corys spawn after water changes?",
+     "a": "Cooler water can trigger spawning."
+    },
+    {
+     "q": "Can corys get dropsy?",
+     "a": "Yes, but it is uncommon."
+    },
+    {
+     "q": "What temperature do peppered corys need?",
+     "a": "22–26 °C."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "At least six."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

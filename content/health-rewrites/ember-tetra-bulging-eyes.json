@@ -1,0 +1,144 @@
+{
+ "slug": "ember-tetra-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Ember Tetra Popeye: Spotting and Treating a Tiny Fish",
+ "meta_description": "Popeye in an ember tetra is easy to miss and tricky to dose. How to spot a bulging eye, what causes it in soft-water tanks, and how to treat a fish this small.",
+ "intro": "Ember tetras are among the smallest fish in the hobby, around 2 cm long. A bulging eye on a fish this size can be hard to see until it is quite swollen. Look for an eye that sticks out like a bead from the side of the head, or a fish that swims with its head tilted. Popeye is a sign of a problem, not a disease in itself.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye or both?"
+  },
+  {
+   "type": "p",
+   "text": "One swollen eye usually means an injury. Embers dart into plants and décor when startled, and a single knock can do it. Both eyes swelling usually points to water quality or an infection that affects the whole fish. Check the rest of the group closely."
+  },
+  {
+   "type": "h2",
+   "text": "Soft water and pH swings"
+  },
+  {
+   "type": "p",
+   "text": "Embers prefer soft, slightly acidic water. The species profile on this site gives pH 5.5–7 and GH 1–8. Very soft water has little buffering, so the pH can drop suddenly when driftwood, leaves or CO2 push it down. A sudden pH crash, or ammonia in a small tank, can cause eye swelling across several fish. Test pH, KH, ammonia and nitrite."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Possible cause"
+   ],
+   "rows": [
+    [
+     "One eye bulging, fish active",
+     "Injury"
+    ],
+    [
+     "Both eyes bulging",
+     "Water quality or infection"
+    ],
+    [
+     "Eye bulging and cloudy",
+     "Bacterial infection"
+    ],
+    [
+     "Tiny bubbles in the eye or fins",
+     "Gas bubble disease from supersaturated water"
+    ],
+    [
+     "Several fish affected",
+     "Water problem in the tank"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Treating a very small fish"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fix the water first** with a partial water change at the same temperature and hardness.",
+    "**Use a small hospital tank,** such as 5–10 litres, with a sponge filter and heater.",
+    "**Add Epsom salt** at about 1 level teaspoon per 5 L, dissolved first, for up to a week.",
+    "**Dose medicines carefully.** Small volumes make accurate dosing hard; dissolve the dose in a cup of tank water first.",
+    "**Return the fish** only when the swelling has gone down."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Do not add salt or medicine to a planted display tank with shrimp. Treat in a separate container."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gas bubble disease"
+  },
+  {
+   "type": "p",
+   "text": "Very occasionally, popeye comes from water that is supersaturated with gas. This can happen in heavily planted tanks under strong light, or when cold tap water is added and warms up. Tiny bubbles under the skin or in the eye are the clue. Reduce lighting, increase surface movement and avoid adding large amounts of cold water."
+  },
+  {
+   "type": "h2",
+   "text": "Ember tetra popeye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can ember tetras recover from popeye?",
+     "a": "Yes, especially if it is from an injury and the water is clean."
+    },
+    {
+     "q": "Should I treat the whole tank?",
+     "a": "Only if several fish are affected and the water is the cause."
+    },
+    {
+     "q": "How do I dose such a small tank?",
+     "a": "Dissolve the medicine first and measure carefully."
+    },
+    {
+     "q": "Do embers need soft water?",
+     "a": "They prefer it, but stability matters most."
+    },
+    {
+     "q": "How many embers should I keep?",
+     "a": "At least 8–10."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}

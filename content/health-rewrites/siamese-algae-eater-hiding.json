@@ -1,0 +1,152 @@
+{
+ "slug": "siamese-algae-eater-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Siamese Algae Eater Hiding: Bullying, Stress or Illness?",
+ "meta_description": "Siamese algae eaters are usually bold. Why one starts hiding, from rival SAEs and new tanks to illness, and how to tell resting from real hiding.",
+ "intro": "Siamese algae eaters are busy fish that spend the day grazing on plants, glass and wood. A healthy SAE is easy to see. When one starts hiding for long periods, look for a reason. The most common are a new tank, a bullying rival, or stress from water quality or tank mates. Illness comes next.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting is not hiding"
+  },
+  {
+   "type": "p",
+   "text": "SAEs often rest on leaves, wood or the substrate, sometimes propped on their fins. This is normal. A resting SAE moves off as soon as food appears. A hiding SAE stays tucked away, ignores food and may have clamped fins or pale colour."
+  },
+  {
+   "type": "h2",
+   "text": "Common reasons for hiding"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Reason",
+    "What to look for"
+   ],
+   "rows": [
+    [
+     "New to the tank",
+     "Hides for a few days, then comes out"
+    ],
+    [
+     "Bullied by another SAE",
+     "One fish chases the other away from food and resting spots"
+    ],
+    [
+     "Larger or aggressive tank mates",
+     "Hides when cichlids or other bold fish are active"
+    ],
+    [
+     "Poor water quality",
+     "Hiding plus clamped fins or fast breathing"
+    ],
+    [
+     "Illness",
+     "Weight loss, spots, sores or not eating"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "SAEs and each other"
+  },
+  {
+   "type": "p",
+   "text": "Juvenile SAEs get along, but adults can become territorial with each other, especially in smaller tanks. One fish may claim the best spots and chase the other. Either keep a single SAE in a small tank or a group of three or more in a larger one, so aggression is spread out. The species profile gives 110 litres (29 gallons) as a minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Is it really an SAE?"
+  },
+  {
+   "type": "p",
+   "text": "Siamese algae eaters are often mixed up with flying foxes. The species profile notes that true SAEs lack the flap at the corner of the mouth that flying foxes have. Flying foxes are more territorial and can drive other fish into hiding."
+  },
+  {
+   "type": "h2",
+   "text": "Diet and age"
+  },
+  {
+   "type": "p",
+   "text": "Young SAEs eat a lot of algae, including black beard algae. Adults prefer protein foods and may hide less if they get enough to eat. Offer sinking pellets, algae wafers and frozen foods."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** the profile gives 24–26 °C and pH 6.5–7.",
+    "**Watch the tank at feeding time** to see who chases whom.",
+    "**Add cover** and break up sight lines with plants and wood.",
+    "**Rehome a bully** or add more SAEs if space allows.",
+    "**Check for illness** if hiding lasts more than a few days."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "SAEs are good jumpers. Keep a tight lid, especially when a fish is stressed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hiding SAE FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Siamese algae eater hiding?",
+     "a": "Usually a new tank, bullying or stress."
+    },
+    {
+     "q": "Do SAEs fight each other?",
+     "a": "Adults can, especially in small tanks."
+    },
+    {
+     "q": "Is it normal for an SAE to rest on leaves?",
+     "a": "Yes."
+    },
+    {
+     "q": "How do I tell an SAE from a flying fox?",
+     "a": "Look for the mouth flap; true SAEs do not have one."
+    },
+    {
+     "q": "Do SAEs need a group?",
+     "a": "They can live alone or in groups of three or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Siamese algae eater guide",
+     "url": "/guides/algae-eater-fish/siamese-algae-eaters/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/siamese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

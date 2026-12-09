@@ -1,0 +1,125 @@
+{
+ "slug": "giant-danio-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Giant Danio: Eggs, Overfeeding or Fish TB?",
+ "meta_description": "A swollen giant danio is often a female carrying eggs or a fish that overate. When to suspect dropsy or fish TB, and what to do for the whole group.",
+ "intro": "Giant danios are large, fast, open-water fish that spend all day patrolling the upper half of the tank. They eat quickly and grab food at the surface. A round belly is often a female ready to spawn or simply a full fish. Swelling that lasts, or comes with weight loss elsewhere, needs a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Start with the basics"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Females are deeper-bodied** than males, especially in breeding condition.",
+    "**Overeating** shows as a round belly right after a meal that goes down within a day.",
+    "**Constipation** shows as a swollen belly and few droppings.",
+    "**Dropsy** shows as scales sticking out and a very round body.",
+    "**Fish TB** shows as slow weight loss, a bent spine or a swollen belly that never goes down."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eggs"
+  },
+  {
+   "type": "p",
+   "text": "Giant danios scatter eggs across plants and the substrate, usually early in the morning. A female full of eggs looks rounder but stays active and keeps feeding. If you have both sexes, she will usually spawn within a few days. Without males she may still drop the eggs on her own."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding"
+  },
+  {
+   "type": "p",
+   "text": "Giant danios are not fussy. Give flakes or small pellets, plus frozen or live foods such as bloodworms or daphnia. Feed only what disappears in about a minute. Because they eat at the surface, they can swallow some air with dry food; soaking flakes or pellets for a few seconds first can help."
+  },
+  {
+   "type": "h2",
+   "text": "Fish TB in danios"
+  },
+  {
+   "type": "p",
+   "text": "Danios are closely related to the zebrafish used in laboratories, and mycobacterial infection, often called fish TB, is a well-known problem in those colonies. In a home tank it shows as slow wasting, swelling, sores or a crooked spine. There is no reliable cure. If several fish in a group develop these signs over weeks, ask a vet for advice. Wear gloves when you handle the water, because the bacteria can infect cuts on human skin."
+  },
+  {
+   "type": "h2",
+   "text": "What to do now"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish for a day.** Swelling from food or eggs often goes down on its own.",
+    "**Test the water.** The species profile gives 22–28 °C, pH 6.5–7.5 and nitrate under 20 ppm.",
+    "**Isolate the fish** if its scales stick out or it stops eating.",
+    "**Use Epsom salt** at about 1 tablespoon per 5 gallons in the hospital tank for dropsy.",
+    "**Get advice** if more than one fish is affected."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Giant danios need a long tank and room to swim. A cramped, overstocked tank stresses them and makes illness more likely."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated giant danio FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my giant danio pregnant?",
+     "a": "Danios lay eggs. A round female is usually full of eggs."
+    },
+    {
+     "q": "How often do giant danios spawn?",
+     "a": "Often, in a well-fed group with males and females."
+    },
+    {
+     "q": "Can fish TB spread to people?",
+     "a": "Rarely, through cuts. Wear gloves when working in the tank."
+    },
+    {
+     "q": "Is dropsy treatable?",
+     "a": "Sometimes, if caught early. Advanced cases often do not recover."
+    },
+    {
+     "q": "What do giant danios eat?",
+     "a": "Flakes, pellets and small live or frozen foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Zebra danio care guide",
+     "url": "/guides/zebra-danio-fish-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-danio"
+    }
+   ]
+  }
+ ]
+}

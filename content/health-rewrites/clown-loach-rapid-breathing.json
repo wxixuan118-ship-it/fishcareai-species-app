@@ -1,0 +1,152 @@
+{
+ "slug": "clown-loach-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Loach Breathing Fast: Oxygen, Gills or Ich?",
+ "meta_description": "A clown loach breathing fast is short of oxygen or has irritated gills. How to tell it from normal resting, what to test, and which treatments loaches tolerate.",
+ "intro": "Clown loaches do a lot of odd things that are completely normal. They lie on their sides, wedge themselves into gaps and click loudly at feeding time. Fast breathing is different. If the gill covers are pumping hard while the fish is resting, something is wrong with the water or the gills. Act the same day, because clown loaches go downhill quickly once they are struggling.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal resting or a problem?"
+  },
+  {
+   "type": "p",
+   "text": "A resting clown loach lying on its side breathes slowly and evenly, and it moves off quickly if you disturb it. Compare it with the others in the group. If one fish is breathing much faster than its tankmates, look at that fish. If all of them are, look at the water. Fast breathing plus hanging near the surface or near the filter outlet is a classic sign of low oxygen."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "What to suspect"
+   ],
+   "rows": [
+    [
+     "Whole group breathing fast, near the surface",
+     "Low oxygen, high temperature or ammonia"
+    ],
+    [
+     "One fish, gills held open, flicking",
+     "Gill flukes or another gill parasite"
+    ],
+    [
+     "White spots appear a few days later",
+     "Ich, which often hits the gills first"
+    ],
+    [
+     "Red or swollen gills",
+     "Ammonia burn or a bacterial infection"
+    ],
+    [
+     "Right after a medicine dose",
+     "A reaction to the medicine"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oxygen first"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches like warm water, 25–30 °C on the site's species profile, and warm water holds less oxygen. They also grow big and are kept in groups, so a tank that was fine with small juveniles can run short as they grow. Oxygen is lowest at night, when plants stop producing it. Add an air stone or point the filter outlet at the surface, and see whether breathing slows within an hour."
+  },
+  {
+   "type": "h2",
+   "text": "Then test the water"
+  },
+  {
+   "type": "p",
+   "text": "Test ammonia and nitrite; both should be zero. The profile gives nitrate under 15 ppm, which is tighter than for many fish. Change 30–50% of the water with dechlorinated water at the same temperature if anything is high. Check the heater, too: a stuck thermostat that pushes the tank past 30 °C cuts oxygen further."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites and ich"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are known for catching ich, and the parasite often attacks the gills before spots show on the body. Gill flukes are also common, especially in new fish. If breathing stays fast after the water is fixed, treat for parasites. Use a medicine suitable for loaches and start at half the label dose, because loaches are sensitive to some treatments. Raise the dose gradually if the fish cope."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Avoid full-strength copper, formalin or malachite green treatments unless the label says they are safe for loaches. Always add extra aeration while medicating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Quick checklist"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "Add surface movement or an air stone.",
+    "Test ammonia, nitrite, nitrate and temperature.",
+    "Change water if any reading is off.",
+    "Watch for white spots or flicking over the next three days.",
+    "Treat for parasites at a reduced dose if breathing does not improve."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown loach breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my clown loach breathing fast?",
+     "a": "Usually low oxygen, poor water or gill parasites."
+    },
+    {
+     "q": "Is it normal for clown loaches to lie on their side?",
+     "a": "Yes. Breathing should still be slow and even."
+    },
+    {
+     "q": "Can clown loaches get ich on their gills?",
+     "a": "Yes, often before spots appear."
+    },
+    {
+     "q": "Are clown loaches sensitive to medication?",
+     "a": "Yes. Start with a reduced dose."
+    },
+    {
+     "q": "How big a tank do clown loaches need?",
+     "a": "The species profile gives 400 litres as a minimum for adults."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-loach"
+    }
+   ]
+  }
+ ]
+}

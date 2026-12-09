@@ -1,0 +1,137 @@
+{
+ "slug": "white-cloud-mountain-minnow-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated White Cloud Minnow: Eggs, Cold or Overfed?",
+ "meta_description": "White cloud minnows live in cool water, and their digestion slows when it is cold. How to tell eggs from overfeeding or dropsy, and how to feed by season.",
+ "intro": "White cloud mountain minnows are small, hardy cyprinids that do best in unheated tanks at 16–22 °C, according to the species profile on this site. Because they live in cool water, they digest food more slowly than tropical fish. A bloated white cloud is usually a female full of eggs or a fish that has eaten more than it can process in cool water. Dropsy is less common but more serious.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it a female with eggs?"
+  },
+  {
+   "type": "p",
+   "text": "Females are fuller-bodied and less colourful than males, which show brighter red fins and spread them to display. In a mature tank with plants, white clouds spawn often, and a few fry may grow up alongside the adults. A female with eggs looks rounder but keeps swimming and feeding normally."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature and digestion"
+  },
+  {
+   "type": "p",
+   "text": "In winter, an unheated tank can cool down to the low end of their range. At these temperatures fish eat less and digest food more slowly. If you keep feeding summer-sized meals, food sits in the gut and the belly swells. Adjust portions to the temperature."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Water temperature",
+    "Feeding"
+   ],
+   "rows": [
+    [
+     "20–22 °C",
+     "Normal small meals once or twice a day"
+    ],
+    [
+     "17–19 °C",
+     "One small meal a day"
+    ],
+    [
+     "Around 16 °C or lower",
+     "Small meals every other day"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Other causes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Constipation:** few droppings and a swollen belly. Fast a day, then feed a varied diet.",
+    "**Dropsy:** scales stick out like a pinecone. This needs a hospital tank.",
+    "**Internal parasites:** swollen belly but thin back.",
+    "**Kept too warm:** the profile warns against keeping them above 22 °C; warm white clouds become lethargic and stressed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature** and adjust feeding to it.",
+    "**Test the water:** nitrate should be under 20 ppm.",
+    "**Skip a day of feeding** if the fish looks overfull.",
+    "**Isolate any fish with pinecone scales** and use Epsom salt at about 1 tablespoon per 5 gallons.",
+    "**Watch for a week.** Eggs and overfeeding usually resolve; dropsy does not."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "White clouds kept in outdoor tubs or ponds in summer often look fuller than tank fish because they find insect larvae and algae to eat. This is usually healthy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated white cloud FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my white cloud minnow fat?",
+     "a": "Usually eggs or overfeeding. Check for pinecone scales."
+    },
+    {
+     "q": "Do white cloud minnows need a heater?",
+     "a": "Usually not. They prefer 16–22 °C."
+    },
+    {
+     "q": "How often should I feed white clouds in winter?",
+     "a": "Less often; their digestion slows in cool water."
+    },
+    {
+     "q": "Do white clouds eat their fry?",
+     "a": "Less than many fish; some fry survive in planted tanks."
+    },
+    {
+     "q": "Is dropsy treatable?",
+     "a": "Sometimes in early cases; advanced cases rarely recover."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

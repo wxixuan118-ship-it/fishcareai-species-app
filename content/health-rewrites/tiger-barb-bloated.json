@@ -1,0 +1,139 @@
+{
+ "slug": "tiger-barb-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Tiger Barb: Greedy Eater, Eggs or Dropsy?",
+ "meta_description": "Tiger barbs gulp food, and a swollen belly is often overeating or eggs. How to tell when it is dropsy, and how to feed a group so no fish overeats.",
+ "intro": "Tiger barbs are fast and greedy. At feeding time the boldest fish take most of the food, and a few of them end up with stretched bellies. That is the most common reason a tiger barb looks bloated. Females full of eggs come next. Dropsy and internal illness are less common but more serious.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Who is getting the food?"
+  },
+  {
+   "type": "p",
+   "text": "Watch a feeding. In a group of tiger barbs there is a pecking order, and the top fish swim through the food first. Those fish may look round for a few hours, then return to normal. If one barb stays swollen for days while the rest stay slim, the swelling is less likely to be from food alone."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Round right after feeding, slim next day",
+     "Overeating"
+    ],
+    [
+     "Fuller-bodied female, still active",
+     "Eggs"
+    ],
+    [
+     "Swollen and few or stringy droppings",
+     "Constipation"
+    ],
+    [
+     "Pinecone scales, sitting still",
+     "Dropsy"
+    ],
+    [
+     "Swollen belly but bony back",
+     "Internal parasites or chronic illness"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a barb group"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Feed small amounts two or three times a day** instead of one big meal.",
+    "**Spread the food across the surface** so weaker fish get some.",
+    "**Use a mix of foods:** flake or pellets, plus frozen bloodworm or daphnia once or twice a week.",
+    "**Fast once a week.** Adult barbs handle a day without food easily."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Eggs"
+  },
+  {
+   "type": "p",
+   "text": "Females are rounder and less colourful than males, which have red noses and fins when they are in breeding condition. A ripe female may look full for days before she scatters her eggs. Tiger barbs eat their own eggs, so most of them disappear unseen."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy and other illnesses"
+  },
+  {
+   "type": "p",
+   "text": "If the scales stick out, the eyes bulge or the barb stops eating, move it to a hospital tank. Keep the water clean, add Epsom salt at about 1 tablespoon per 5 gallons, and consider an antibiotic. Test the main tank as well: the species profile gives nitrate under 20 ppm and a temperature of 20–26 °C."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Keeping six or more tiger barbs, and ten or more where space allows, spreads out chasing and feeding pressure. It does not change how much a single greedy fish eats, but it reduces stress, which helps recovery."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated tiger barb FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my tiger barb so fat?",
+     "a": "Usually overeating or eggs. Check for pinecone scales."
+    },
+    {
+     "q": "How often should I feed tiger barbs?",
+     "a": "Small meals two or three times a day, or once a day in the evening."
+    },
+    {
+     "q": "Can tiger barbs die from overeating?",
+     "a": "Rarely, but constant overfeeding harms water quality and health."
+    },
+    {
+     "q": "Do tiger barbs get dropsy?",
+     "a": "They can, usually after stress or poor water."
+    },
+    {
+     "q": "Should I isolate a bloated barb?",
+     "a": "Only if it shows pinecone scales, stops eating or the swelling lasts."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Tiger barb tank size calculator",
+     "url": "/calculators/tiger-barb-tank-size/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tiger-barb"
+    }
+   ]
+  }
+ ]
+}
