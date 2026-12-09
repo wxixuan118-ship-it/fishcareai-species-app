@@ -1,0 +1,166 @@
+{
+ "slug": "denison-barb-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Denison Barbs: Chasing, Nipping or Cramped Tank?",
+ "meta_description": "Denison barbs are fast, sociable river fish that turn pushy in small groups or short tanks. How to tell normal school chases from bullying, and what fixes it.",
+ "intro": "Denison barbs (Sahyadria denisonii), also sold as roseline sharks or red line torpedo barbs, are slim, silver fish with a black stripe and a red line running from the snout. They come from fast hill streams in the Western Ghats of southern India. The species profile on this site notes that they should be kept in groups and are shy in new surroundings. Most of their chasing is part of normal group life.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Chases within the school"
+  },
+  {
+   "type": "p",
+   "text": "Denisons sort out their ranks with short, fast chases, especially around feeding time and in the morning. The chased fish rejoins the group seconds later. Brief chases with no torn fins are normal."
+  },
+  {
+   "type": "h2",
+   "text": "Too few fish"
+  },
+  {
+   "type": "p",
+   "text": "In a group of three or four, one fish often bullies the rest. A group of six or more spreads the chasing so that no single fish takes all of it."
+  },
+  {
+   "type": "h2",
+   "text": "A short tank"
+  },
+  {
+   "type": "p",
+   "text": "Denisons are fast swimmers and grow fairly large for barbs. In a short tank, they keep running into each other and into territory disputes. A long tank with open swimming lanes down the middle calms them."
+  },
+  {
+   "type": "h2",
+   "text": "Slow tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Long-finned, slow fish such as angelfish and bettas can be harassed by active barbs. Choose quick, sturdy tank mates that can keep up."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding rush"
+  },
+  {
+   "type": "p",
+   "text": "Denisons are quick to the food and can push others aside. Scatter food over a wide area so every fish gets a share."
+  },
+  {
+   "type": "h2",
+   "text": "Water and flow"
+  },
+  {
+   "type": "p",
+   "text": "In the wild they live in cool, clear, oxygen-rich water with current. Fish kept in warm, still water are more stressed and more irritable. The profile gives pH 6–7.5 and GH 5–15. Strong filtration and good surface movement suit them."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Reason",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Short chases, no damage",
+     "Sorting ranks",
+     "Nothing"
+    ],
+    [
+     "One fish always chased",
+     "Group too small",
+     "Six or more"
+    ],
+    [
+     "Constant clashes",
+     "Tank too short",
+     "Longer tank"
+    ],
+    [
+     "Slow fish with nipped fins",
+     "Wrong tank mates",
+     "Faster tank mates"
+    ],
+    [
+     "Pushing at meals",
+     "Competition",
+     "Scatter the food"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the group.**",
+    "**Check the tank length.**",
+    "**Watch who gets nipped.**",
+    "**Spread the food.**",
+    "**Add flow** and oxygen."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Denison barbs chase within their school. Without torn fins, it is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive Denison barb FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are Denison barbs aggressive?",
+     "a": "Not usually, in a proper group."
+    },
+    {
+     "q": "How many Denisons should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Do Denisons need a long tank?",
+     "a": "Yes, they are fast swimmers."
+    },
+    {
+     "q": "Do they nip slow fish?",
+     "a": "They can harass them."
+    },
+    {
+     "q": "Where do Denison barbs come from?",
+     "a": "Hill streams in southern India."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Denison barb white spots",
+     "url": "/fish-health/denison-barb-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/denison-barb"
+    }
+   ]
+  }
+ ]
+}

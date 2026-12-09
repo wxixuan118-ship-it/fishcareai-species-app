@@ -1,0 +1,170 @@
+{
+ "slug": "clown-pleco-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Pleco Hiding All Day: Normal Pleco Life or a Problem?",
+ "meta_description": "Clown plecos are nocturnal and spend daylight in caves and wood, so hiding is normal. When it means no driftwood, a rival pleco, hunger or poor water.",
+ "intro": "Clown plecos (Panaqolus maccus) are small, banded catfish that rasp at driftwood. The species profile on this site describes them as nocturnal, spending most of the day resting in caves or behind rocks. Many owners rarely see theirs in daylight. That is normal, but there are a few things worth checking.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A nocturnal fish"
+  },
+  {
+   "type": "p",
+   "text": "Clown plecos come out after dark to feed. Check the tank with a dim light an hour after the lights go out. A pleco that is out grazing at night is fine."
+  },
+  {
+   "type": "h2",
+   "text": "Wood is food and shelter"
+  },
+  {
+   "type": "p",
+   "text": "Clown plecos eat wood, and driftwood gives them both food and a place to hide. A clown pleco without driftwood may hide more and grow thin. Add a few pieces of real driftwood."
+  },
+  {
+   "type": "h2",
+   "text": "A cave of its own"
+  },
+  {
+   "type": "p",
+   "text": "Plecos claim caves and defend them. If there are more plecos than caves, the weaker ones are pushed out and hide wherever they can. Provide at least one cave per pleco."
+  },
+  {
+   "type": "h2",
+   "text": "Is it eating?"
+  },
+  {
+   "type": "p",
+   "text": "Offer sinking wafers and vegetables such as courgette after the lights go out, and check the next morning whether they have been eaten. A pleco with a hollow belly needs more food or less competition."
+  },
+  {
+   "type": "h2",
+   "text": "Too much light"
+  },
+  {
+   "type": "p",
+   "text": "In a brightly lit tank with little shade, clown plecos stay deep in cover. Floating plants and wood give shade."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6–7 and nitrate under 20 ppm. Wood-eating plecos produce a lot of fine waste. Vacuum the substrate and test the water if a pleco stops coming out at night too. The pleco care guide covers setup."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hiding pattern",
+    "What it means",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Hidden by day, out at night",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Hidden and thin",
+     "Not enough food or wood",
+     "Driftwood, vegetables"
+    ],
+    [
+     "Pushed out of caves",
+     "Rival plecos",
+     "More caves"
+    ],
+    [
+     "Never seen, even at night",
+     "Stress or illness",
+     "Test the water"
+    ],
+    [
+     "Deep in cover in a bright tank",
+     "Too much light",
+     "Add shade"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check at night.**",
+    "**Add driftwood.**",
+    "**Count the caves.**",
+    "**Feed after lights out.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Clown plecos are nocturnal. Look for them after dark, not during the day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown pleco hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my clown pleco always hiding?",
+     "a": "It is nocturnal."
+    },
+    {
+     "q": "Do clown plecos need driftwood?",
+     "a": "Yes, they eat it."
+    },
+    {
+     "q": "How many caves do plecos need?",
+     "a": "At least one each."
+    },
+    {
+     "q": "When should I feed plecos?",
+     "a": "After lights out."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Clown pleco floating",
+     "url": "/fish-health/clown-pleco-floating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-pleco"
+    }
+   ]
+  }
+ ]
+}

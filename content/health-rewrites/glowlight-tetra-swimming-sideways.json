@@ -1,0 +1,170 @@
+{
+ "slug": "glowlight-tetra-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Glowlight Tetra Swimming Sideways: What It Means",
+ "meta_description": "A glowlight that tilts or rolls has lost control of its balance. How swim bladder trouble, water shock, a slow infection or old age each show, and what to do.",
+ "intro": "Glowlight tetras (Hemigrammus erythrozonus) are slim, peaceful tetras with a glowing orange-red line along the body. They swim level, in a loose school, so a glowlight that tilts, rolls or swims on its side stands out quickly. The timing and the other signs tell you most of what you need to know.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Tilting after meals"
+  },
+  {
+   "type": "p",
+   "text": "Dry flakes and pellets swell as they absorb water. A glowlight that eats too fast may tilt or float awkwardly afterwards. Soak dry food before feeding and give amounts they finish in under a minute. A day without food often settles it."
+  },
+  {
+   "type": "h2",
+   "text": "After a water change"
+  },
+  {
+   "type": "p",
+   "text": "Glowlights prefer soft, slightly acidic water. The species profile on this site gives 22–26 °C and pH 6–7. A big shift in pH, hardness or temperature during a water change can leave fish disoriented. Match the new water and change smaller amounts."
+  },
+  {
+   "type": "h2",
+   "text": "Spinning and twitching"
+  },
+  {
+   "type": "p",
+   "text": "Sudden spinning, twitching or rolling, often in several fish, points to something toxic in the water: ammonia, nitrite or a medication overdose. Test straight away and do a large water change."
+  },
+  {
+   "type": "h2",
+   "text": "A slow decline"
+  },
+  {
+   "type": "p",
+   "text": "A single glowlight that slowly loses balance, grows thin, loses its glow or develops a bent spine may have a slow infection. These rarely respond to treatment. Remove the fish to protect the rest of the school."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "Glowlights live several years. An older fish may slow down and swim less steadily. If it still eats, keep it comfortable."
+  },
+  {
+   "type": "h2",
+   "text": "A shallow hospital tank"
+  },
+  {
+   "type": "p",
+   "text": "A fish that struggles to stay upright copes better in shallow water, where it does not have to fight to reach the surface."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Probably",
+    "Next move"
+   ],
+   "rows": [
+    [
+     "Tilting after meals",
+     "Swim bladder",
+     "Soak food, fast a day"
+    ],
+    [
+     "After a water change",
+     "Water shock",
+     "Match the water"
+    ],
+    [
+     "Several fish spinning",
+     "Toxin",
+     "Large water change"
+    ],
+    [
+     "One fish, slowly wasting",
+     "Slow infection",
+     "Remove the fish"
+    ],
+    [
+     "Older, slower fish",
+     "Age",
+     "Keep comfortable"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note when it started.**",
+    "**Soak dry food.**",
+    "**Test the water.**",
+    "**Check other fish.**",
+    "**Use shallow water** for a weak fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Several glowlights spinning at once points to the water. Test and change it straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Glowlight tetra swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my glowlight swimming sideways?",
+     "a": "Swim bladder, water or illness."
+    },
+    {
+     "q": "Can dry food cause balance problems?",
+     "a": "Yes, it swells in the gut."
+    },
+    {
+     "q": "What if several fish spin?",
+     "a": "Test the water straight away."
+    },
+    {
+     "q": "How long do glowlights live?",
+     "a": "Several years."
+    },
+    {
+     "q": "What water do glowlights need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Swollen glowlight tetra",
+     "url": "/fish-health/glowlight-tetra-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glowlight-tetra"
+    }
+   ]
+  }
+ ]
+}

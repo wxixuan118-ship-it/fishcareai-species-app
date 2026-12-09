@@ -1,0 +1,166 @@
+{
+ "slug": "clown-triggerfish-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Triggerfish With a Bulging Eye: Rock, Fight or Water?",
+ "meta_description": "Triggerfish lock themselves into rock crevices with their spine, and eye injuries often follow. How to tell injury popeye from water problems and help it heal.",
+ "intro": "The clown triggerfish (Balistoides conspicillum) is a bold, heavy-bodied reef fish, black with large white spots on its lower half and a yellow-patterned back. The species profile on this site notes it can be territorial, especially when spawning. Triggerfish also have a habit that can lead to eye injuries: they wedge themselves into rock.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Wedged in the rock"
+  },
+  {
+   "type": "p",
+   "text": "Triggerfish raise their first dorsal spine and lock it upright to jam themselves into crevices, especially at night or when frightened. A fish that dives into rough rock, or struggles to get out, can scrape or bruise an eye."
+  },
+  {
+   "type": "h2",
+   "text": "Never pull it out"
+  },
+  {
+   "type": "p",
+   "text": "If a triggerfish is locked into the rock, do not try to pull it out. Wait for it to release itself. Pulling can injure the fish and the eye."
+  },
+  {
+   "type": "h2",
+   "text": "Fights and rammed glass"
+  },
+  {
+   "type": "p",
+   "text": "Clown triggers are aggressive and may charge tank mates, equipment or even their reflection. A single bulging eye that appears after such a charge often points to injury."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: the water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes bulge, test the water. The profile gives 23–27 °C, pH 8.1–8.4 and nitrate under 20 ppm. Triggers are messy eaters and produce a lot of waste. Check salinity as well."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers use Epsom salt in a hospital tank to reduce swelling; the pop-eye treatment guide explains dosing. Most injury-related cases settle within a few weeks in clean, stable water."
+  },
+  {
+   "type": "h2",
+   "text": "A big fish"
+  },
+  {
+   "type": "p",
+   "text": "Clown triggers grow large and need a very large tank with open swimming space and smooth rockwork. Cramped tanks lead to more crashes and fights."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Suggests",
+    "Do"
+   ],
+   "rows": [
+    [
+     "One eye after a night in the rock",
+     "Scrape",
+     "Check the rock"
+    ],
+    [
+     "Swelling after charging",
+     "Impact injury",
+     "Calm the tank"
+    ],
+    [
+     "Both eyes swollen",
+     "Water",
+     "Test, water change"
+    ],
+    [
+     "Eye cloudy and growing",
+     "Infection",
+     "Vet advice"
+    ],
+    [
+     "Repeated injuries",
+     "Cramped tank",
+     "More space"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the swollen eyes.**",
+    "**Check the rockwork.**",
+    "**Never pull it out** of the rock.",
+    "**Test the water.**",
+    "**Use Epsom salt** if advised."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never pull a triggerfish out of the rock. Wait for it to unlock its spine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown triggerfish bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my clown trigger have a bulging eye?",
+     "a": "Usually an injury from rock or a charge."
+    },
+    {
+     "q": "Why do triggers lock into rock?",
+     "a": "They raise and lock their spine to stay put."
+    },
+    {
+     "q": "Should I pull a trigger out of the rock?",
+     "a": "No, wait for it to release."
+    },
+    {
+     "q": "Are clown triggers aggressive?",
+     "a": "Yes, very."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-triggerfish"
+    }
+   ]
+  }
+ ]
+}

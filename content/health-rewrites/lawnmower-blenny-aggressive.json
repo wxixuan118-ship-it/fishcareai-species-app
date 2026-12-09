@@ -1,0 +1,170 @@
+{
+ "slug": "lawnmower-blenny-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Lawnmower Blenny: Turf Wars and Empty Rocks",
+ "meta_description": "Lawnmower blennies guard their grazing patch from other blennies and look-alikes, and get pushier when the algae runs out. How to read it and keep the peace.",
+ "intro": "The lawnmower blenny (Salarias fasciatus) is a mottled Indo-Pacific blenny with feathery tufts above its eyes. It spends its day perched on rock, scraping algae, and the species profile on this site describes it as an algae grazer. It is usually calm with unrelated fish, but it treats its patch of rock as its own.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Guarding a patch"
+  },
+  {
+   "type": "p",
+   "text": "A lawnmower blenny picks a few favourite perches and the algae around them. It will chase fish that come to graze there. Short chases are territorial and normal."
+  },
+  {
+   "type": "h2",
+   "text": "Other blennies and look-alikes"
+  },
+  {
+   "type": "p",
+   "text": "The biggest fights are with another lawnmower blenny, or with fish of a similar shape that also perch and graze. Two lawnmowers in an average reef tank often fight until one is badly hurt. Keep one per tank unless it is very large."
+  },
+  {
+   "type": "h2",
+   "text": "When the algae runs out"
+  },
+  {
+   "type": "p",
+   "text": "Lawnmowers can strip a tank of algae within weeks. A hungry blenny becomes pushier, chasing other grazers and competing at feeding time. Offer dried seaweed clipped to the rock and algae-based frozen foods. Many lawnmowers learn to take them."
+  },
+  {
+   "type": "h2",
+   "text": "Adding fish to its territory"
+  },
+  {
+   "type": "p",
+   "text": "A blenny that has been in the tank for months may treat newcomers as intruders. Rearranging the rockwork when adding new fish breaks up old territories."
+  },
+  {
+   "type": "h2",
+   "text": "Bigger than expected"
+  },
+  {
+   "type": "p",
+   "text": "Lawnmower blennies are often sold small but grow into fairly large fish, and a larger blenny claims a larger area. Plan the tank around its adult size."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–27 °C and pH 8.1–8.4. Check salinity too. Stable water keeps algae growing steadily and the blenny fed."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Target",
+    "Why",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "Any fish at its perch",
+     "Territory",
+     "Usually nothing"
+    ],
+    [
+     "Another lawnmower",
+     "Same species",
+     "One per tank"
+    ],
+    [
+     "Similar-shaped grazers",
+     "Food rivals",
+     "More space, more food"
+    ],
+    [
+     "Everyone, at feeding time",
+     "Hunger",
+     "Nori, algae foods"
+    ],
+    [
+     "New arrivals",
+     "Old territory",
+     "Rearrange rockwork"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch where it chases.**",
+    "**Keep one per tank.**",
+    "**Check the algae supply.**",
+    "**Offer nori.**",
+    "**Rearrange rock** for newcomers."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A lawnmower blenny chasing fish away from its perch is defending its food, not fighting for no reason."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive lawnmower blenny FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my lawnmower blenny aggressive?",
+     "a": "Territory and food."
+    },
+    {
+     "q": "Can two lawnmowers live together?",
+     "a": "Rarely, in average tanks."
+    },
+    {
+     "q": "What do lawnmowers eat when algae runs out?",
+     "a": "Nori and algae-based foods."
+    },
+    {
+     "q": "Do they get big?",
+     "a": "Bigger than many expect."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–27 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Lawnmower blenny rapid breathing",
+     "url": "/fish-health/lawnmower-blenny-rapid-breathing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/lawnmower-blenny"
+    }
+   ]
+  }
+ ]
+}

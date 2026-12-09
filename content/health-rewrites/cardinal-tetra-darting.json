@@ -1,0 +1,170 @@
+{
+ "slug": "cardinal-tetra-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Cardinal Tetras Darting: Spooked, Itchy or Water Shock?",
+ "meta_description": "Wild-caught cardinals are nervous and bolt at shadows, but repeated darting can mean parasites or a pH shock. How to read the pattern and settle the school.",
+ "intro": "Cardinal tetras are small, brilliant fish with a blue stripe over a red belly. The species profile on this site notes that most are wild-caught and need soft, acidic water. Wild fish are naturally nervous, so a cardinal school will scatter at sudden movements. The pattern of the darting tells you whether it is fright or something more.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A nervous school"
+  },
+  {
+   "type": "p",
+   "text": "Cardinals bolt together when a shadow passes, a door slams or a hand enters the tank, then regroup within seconds. This is normal, especially in new fish. More fish, plants and a background calm them."
+  },
+  {
+   "type": "h2",
+   "text": "Darting and flashing"
+  },
+  {
+   "type": "p",
+   "text": "A cardinal that darts and then scrapes its side on sand or plants is itching. Wild-caught fish often arrive with skin parasites. Look for white grains or a dusty film. The ich treatment guide covers the most common parasite."
+  },
+  {
+   "type": "h2",
+   "text": "After a water change"
+  },
+  {
+   "type": "p",
+   "text": "Cardinals are sensitive to sudden changes in pH and hardness. If they dart, gasp or lose colour after a water change, the new water was probably different. Match tap water to the tank, and change smaller amounts more often."
+  },
+  {
+   "type": "h2",
+   "text": "When the lights come on"
+  },
+  {
+   "type": "p",
+   "text": "Lights that switch on suddenly can startle the school. A room light turned on first, or a light with a slow ramp, helps."
+  },
+  {
+   "type": "h2",
+   "text": "One fish, erratic"
+  },
+  {
+   "type": "p",
+   "text": "A single cardinal that darts erratically, loses colour and drifts away from the school may be ill. Some slow infections cause this late on. Remove the fish to protect the others."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 4.5–7, nitrate under 15 ppm and an 80 litre minimum. Test the water if darting comes with fast breathing."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Darting pattern",
+    "Likely cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Whole school, then calm",
+     "Fright",
+     "More cover"
+    ],
+    [
+     "Darting and scraping",
+     "Skin parasites",
+     "Look for spots"
+    ],
+    [
+     "After a water change",
+     "pH or hardness shock",
+     "Match the water"
+    ],
+    [
+     "At lights on",
+     "Sudden light",
+     "Gradual light"
+    ],
+    [
+     "One fish, losing colour",
+     "Illness",
+     "Remove the fish"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the pattern.**",
+    "**Look for scraping.**",
+    "**Compare tap water** with the tank.",
+    "**Soften the lighting.**",
+    "**Remove a sick fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Cardinals are naturally nervous. A school that scatters and regroups is usually fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cardinal tetra darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my cardinals dart around?",
+     "a": "Fright, parasites or water changes."
+    },
+    {
+     "q": "Are cardinals wild-caught?",
+     "a": "Most are."
+    },
+    {
+     "q": "Can water changes upset cardinals?",
+     "a": "Yes, if pH or hardness differs."
+    },
+    {
+     "q": "What does flashing mean?",
+     "a": "Itching, often from parasites."
+    },
+    {
+     "q": "What water do cardinals need?",
+     "a": "Soft, acidic water, 23–27 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Cardinal tetra tank size calculator",
+     "url": "/calculators/cardinal-tetra-tank-size/"
+    },
+    {
+     "label": "Cardinal tetra curled body",
+     "url": "/fish-health/cardinal-tetra-curled-body"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cardinal-tetra"
+    }
+   ]
+  }
+ ]
+}

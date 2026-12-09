@@ -1,0 +1,174 @@
+{
+ "slug": "red-bellied-piranha-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Red-Bellied Piranhas: Fin Bites and Group Fights",
+ "meta_description": "Piranhas in a group nip fins and scales from each other, which usually heals fast. When biting turns dangerous, and how group size, space and feeding help.",
+ "intro": "Red-bellied piranhas live in groups, and life in a group involves some biting. Fin nips and missing scales are common in piranha tanks and usually heal quickly, as their fins regrow and their teeth are replaced throughout life. The trouble starts when one fish is singled out, or when piranhas share a tank with fish they see as food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Bites within the group"
+  },
+  {
+   "type": "p",
+   "text": "Piranhas take bites out of each other's fins, especially around feeding time. Small nips heal and regrow within weeks in clean water. Watch for deep wounds, or for one fish that is bitten much more than the rest."
+  },
+  {
+   "type": "h2",
+   "text": "Hunger"
+  },
+  {
+   "type": "p",
+   "text": "Underfed piranhas bite each other more. A regular feeding routine, with enough food for every fish, reduces fin nipping."
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "In a very small group, one fish may take all the aggression. A larger group spreads it out. A single piranha has no one to fight, but it is often nervous. Plan the group with the tank size in mind."
+  },
+  {
+   "type": "h2",
+   "text": "Space and cover"
+  },
+  {
+   "type": "p",
+   "text": "A crowded tank with no cover brings more fights. Plants, wood and rocks break up sight lines and give fish places to retreat."
+  },
+  {
+   "type": "h2",
+   "text": "Not with small fish"
+  },
+  {
+   "type": "p",
+   "text": "Red-bellied piranhas eat fish that fit in their mouths, and bite larger ones. They are not community fish, whatever some guides say. Keep them in a species tank."
+  },
+  {
+   "type": "h2",
+   "text": "A weak or injured fish"
+  },
+  {
+   "type": "p",
+   "text": "A sick or badly injured piranha may be attacked by the rest of the group. Remove it to a separate tank to recover."
+  },
+  {
+   "type": "h2",
+   "text": "Your hands"
+  },
+  {
+   "type": "p",
+   "text": "Use long tools for maintenance and never feed by hand. Piranhas rarely bite people, but their teeth are very sharp."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Damage",
+    "Cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Small fin nips",
+     "Normal group life",
+     "Clean water"
+    ],
+    [
+     "Many nips at feeding time",
+     "Hunger",
+     "Regular feeding"
+    ],
+    [
+     "One fish heavily bitten",
+     "Singled out",
+     "Separate, rethink group size"
+    ],
+    [
+     "Tank mates missing or bitten",
+     "Predation",
+     "Species tank"
+    ],
+    [
+     "Weak fish attacked",
+     "Group targeting",
+     "Remove it"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check every fish** for wounds.",
+    "**Feed on a routine.**",
+    "**Add cover.**",
+    "**Remove weak fish.**",
+    "**Use long tools.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never put your hands in a piranha tank at feeding time. Use long tools for maintenance."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive red-bellied piranha FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do piranhas bite each other?",
+     "a": "Yes, mostly fin nips that heal."
+    },
+    {
+     "q": "Do piranha fins grow back?",
+     "a": "Yes, in clean water."
+    },
+    {
+     "q": "Can piranhas live with other fish?",
+     "a": "Not with smaller fish."
+    },
+    {
+     "q": "Should piranhas be kept alone?",
+     "a": "They live in groups, but plan group size."
+    },
+    {
+     "q": "Will a piranha bite me?",
+     "a": "Rarely, but use long tools."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Red-bellied piranha not eating",
+     "url": "/fish-health/red-bellied-piranha-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/red-bellied-piranha"
+    }
+   ]
+  }
+ ]
+}

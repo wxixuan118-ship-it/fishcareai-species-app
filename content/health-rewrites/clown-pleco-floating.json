@@ -1,0 +1,174 @@
+{
+ "slug": "clown-pleco-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Pleco Floating or Upside Down: What It Means",
+ "meta_description": "A clown pleco clinging high on the glass is resting, but one drifting at the surface or belly-up is in trouble. Low oxygen, a packed gut and water problems.",
+ "intro": "Clown plecos (Panaqolus maccus) are small, banded catfish from South America that rasp at driftwood and spend the day wedged in caves. The species profile on this site notes they are nocturnal and keep to the lower part of the tank. A pleco drifting at the surface is a long way from where it belongs, but a pleco simply sitting high up is a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Clinging, not floating"
+  },
+  {
+   "type": "p",
+   "text": "Plecos hold on with their sucker mouths. A clown pleco stuck to the glass near the top, on the heater or on a floating leaf is clinging and resting. If it is holding on firmly, it is fine."
+  },
+  {
+   "type": "h2",
+   "text": "Upside down under wood"
+  },
+  {
+   "type": "p",
+   "text": "Clown plecos often rest belly-up on the underside of driftwood or the roof of a cave. This looks odd, but it is normal. The fish is attached and will move off when it wants to."
+  },
+  {
+   "type": "h2",
+   "text": "Drifting at the surface"
+  },
+  {
+   "type": "p",
+   "text": "The worry is a pleco that cannot hold on: it drifts at the top, floats on its side or rises when it lets go. That fish needs help."
+  },
+  {
+   "type": "h2",
+   "text": "Low oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Plecos that cannot get enough oxygen often move up toward the surface. Warm water, a still surface or a failed filter can cause this. Add aeration straight away. The pleco care guide covers oxygen needs."
+  },
+  {
+   "type": "h2",
+   "text": "A packed gut"
+  },
+  {
+   "type": "p",
+   "text": "Clown plecos eat wood, and their gut is built for fibre. A diet of mostly protein pellets, with no driftwood, can lead to digestive trouble and swelling that affects buoyancy. Provide driftwood and offer vegetables such as courgette and cucumber."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6–7, GH 3–15 and nitrate under 20 ppm. Wood-eating plecos produce a lot of fine waste. Vacuum the substrate and test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Belly-up and still"
+  },
+  {
+   "type": "p",
+   "text": "A pleco floating belly-up without moving may be dying or dead. Check for gill movement. If it is alive, move it to a hospital tank with clean, well-aerated water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Meaning",
+    "First step"
+   ],
+   "rows": [
+    [
+     "Stuck to the glass near the top",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Belly-up under wood",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Drifting, cannot hold on",
+     "Weak fish",
+     "Check oxygen"
+    ],
+    [
+     "Floating with a swollen belly",
+     "Gut problem",
+     "Driftwood, vegetables"
+    ],
+    [
+     "Belly-up, not moving",
+     "Dying or dead",
+     "Check the gills"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**See if it is holding on.**",
+    "**Add aeration.**",
+    "**Check the belly.**",
+    "**Add driftwood.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A clown pleco upside down under driftwood is resting, not floating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown pleco floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my clown pleco upside down?",
+     "a": "It may be resting under wood."
+    },
+    {
+     "q": "Why is my pleco at the top?",
+     "a": "Clinging, or short of oxygen."
+    },
+    {
+     "q": "Do clown plecos eat wood?",
+     "a": "Yes, they need driftwood."
+    },
+    {
+     "q": "Are clown plecos nocturnal?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-pleco"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "slug": "red-bellied-piranha-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Red-Bellied Piranha Not Eating: Shy, New or Water?",
+ "meta_description": "Red-bellied piranhas are far more timid than their reputation, and a nervous group may refuse food. How to settle them, feed them and rule out water problems.",
+ "intro": "Red-bellied piranhas (Pygocentrus nattereri) are silver fish with red bellies from South American rivers, known for sharp teeth that are replaced throughout their lives. In aquariums they are surprisingly nervous. A piranha that will not eat is more often frightened than ill.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A timid fish"
+  },
+  {
+   "type": "p",
+   "text": "Piranhas in a bright, open tank, with people moving close by, often hide and refuse food. Plants, driftwood, a dark background and lower light help them feel safe. Many keepers feed them and then step away from the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Alone or in a small group"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, red-bellied piranhas live in groups. A single piranha, or two or three, may be more nervous than a larger group. Group size also affects aggression, so plan it carefully."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "New piranhas may not eat for several days. Keep the tank quiet and offer small amounts, removing leftovers."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding routine"
+  },
+  {
+   "type": "p",
+   "text": "Adults do not need large meals every day. Offer fish fillet, prawns, mussels and pellets for carnivores. Remove uneaten food quickly, as it rots fast in warm water."
+  },
+  {
+   "type": "h2",
+   "text": "Live feeders"
+  },
+  {
+   "type": "p",
+   "text": "Feeder fish can carry disease and parasites. Frozen foods and fresh seafood are safer."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 23–27 °C, pH 6–7, GH 5–15 and nitrate under 20 ppm. Piranhas produce a lot of waste. A fish that stops eating and breathes fast or looks dull may be reacting to the water."
+  },
+  {
+   "type": "h2",
+   "text": "Check the law"
+  },
+  {
+   "type": "p",
+   "text": "In some countries and states, keeping piranhas is restricted or banned. Check local rules before buying."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Meaning",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Hides when people are near",
+     "Nervous",
+     "Cover, lower light"
+    ],
+    [
+     "Just arrived",
+     "Settling in",
+     "Quiet, small meals"
+    ],
+    [
+     "Food left uneaten",
+     "Not hungry or stressed",
+     "Remove, try later"
+    ],
+    [
+     "Dull and breathing fast",
+     "Water",
+     "Test, change water"
+    ],
+    [
+     "After live feeders",
+     "Possible illness",
+     "Switch to frozen"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add cover.**",
+    "**Step away** after feeding.",
+    "**Feed smaller meals.**",
+    "**Avoid live feeders.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Piranhas are often too nervous to eat with people watching. Give them cover and space."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red-bellied piranha not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my piranha eat?",
+     "a": "Usually nerves or a new tank."
+    },
+    {
+     "q": "Are piranhas shy?",
+     "a": "In aquariums, often."
+    },
+    {
+     "q": "What do piranhas eat?",
+     "a": "Fish fillet, prawns and carnivore pellets."
+    },
+    {
+     "q": "Are feeder fish safe?",
+     "a": "They can carry disease."
+    },
+    {
+     "q": "Are piranhas legal everywhere?",
+     "a": "No, check local rules."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/red-bellied-piranha"
+    }
+   ]
+  }
+ ]
+}

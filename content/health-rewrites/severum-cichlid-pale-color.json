@@ -1,0 +1,170 @@
+{
+ "slug": "severum-cichlid-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Severum Turning Pale: Fright, Rank, Gold Form or Illness?",
+ "meta_description": "Severums can pale in minutes when frightened or beaten, and gold severums are naturally light. When sudden paleness points to water or illness instead.",
+ "intro": "Severums (Heros efasciatus) are large, round cichlids that can change colour quickly. The species profile on this site notes they are territorial when breeding. Paleness in a severum can last minutes or weeks, and that timing, along with the fish's variety, is the best clue to the cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Gold and other forms"
+  },
+  {
+   "type": "p",
+   "text": "Gold severums are bred to be pale yellow, and red-spotted forms vary. A gold severum that has always been light is not ill. Compare the fish with how it looked when you bought it."
+  },
+  {
+   "type": "h2",
+   "text": "Pale in minutes"
+  },
+  {
+   "type": "p",
+   "text": "A severum frightened by a net, a sudden light or someone tapping the glass may pale within seconds and recover within minutes. The quick return of colour tells you it was fright."
+  },
+  {
+   "type": "h2",
+   "text": "Lost a fight"
+  },
+  {
+   "type": "p",
+   "text": "When severums pair up and claim territory, the losing fish in a dispute often turns pale and hides. If one severum stays washed out while another chases it, rank is the problem. More rockwork or separating them helps."
+  },
+  {
+   "type": "h2",
+   "text": "Night colour"
+  },
+  {
+   "type": "p",
+   "text": "Many cichlids look paler or blotchy at night. This returns to normal when the lights come on."
+  },
+  {
+   "type": "h2",
+   "text": "Water shock"
+  },
+  {
+   "type": "p",
+   "text": "A severum that pales along with fast breathing after a water change, a heater failure or a filter problem may be reacting to the water. The profile gives 24–28 °C and pH 6–7.5. Test ammonia and nitrite."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "Paleness that lasts, along with refusing food, long white droppings or weight loss, may point to an internal problem. Separate the fish and seek advice."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale and",
+    "Likely",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Always light, gold form",
+     "Normal variety",
+     "Nothing"
+    ],
+    [
+     "Recovers in minutes",
+     "Fright",
+     "Nothing"
+    ],
+    [
+     "Chased and hiding",
+     "Lost a fight",
+     "More rockwork"
+    ],
+    [
+     "Fast breathing after a change",
+     "Water shock",
+     "Test, correct"
+    ],
+    [
+     "Not eating, white droppings",
+     "Internal illness",
+     "Separate, get advice"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the variety.**",
+    "**Note how long** it lasts.",
+    "**Watch for chasing.**",
+    "**Test the water.**",
+    "**Watch the droppings.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A severum that pales and recovers within minutes was frightened, not ill."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum pale colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why has my severum turned pale?",
+     "a": "Fright, rank, water or illness."
+    },
+    {
+     "q": "Are gold severums naturally pale?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do severums change colour at night?",
+     "a": "Often."
+    },
+    {
+     "q": "Are severums territorial?",
+     "a": "Yes, when breeding."
+    },
+    {
+     "q": "What water do severums need?",
+     "a": "24–28 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Severum losing colour",
+     "url": "/fish-health/severum-cichlid-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

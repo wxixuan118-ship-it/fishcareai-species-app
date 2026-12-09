@@ -1,0 +1,170 @@
+{
+ "slug": "panda-cory-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Panda Cory Losing Colour: Pale Patches, Stress or Substrate?",
+ "meta_description": "A panda cory's black patches can fade with stress, at night or over pale sand. When fading points to warmth, poor water or illness instead.",
+ "intro": "Panda corys (Corydoras panda) are pale, pinkish-white corys with three black patches: one over the eye, one on the dorsal fin and one near the tail. That contrast is what makes them popular. When the patches fade to grey, the fish is reacting to something, and most causes are easy to fix.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Night and new arrivals"
+  },
+  {
+   "type": "p",
+   "text": "Corys often look paler at night and for a few days after being moved. If the patches come back once the fish settles or the lights come on, there is no problem."
+  },
+  {
+   "type": "h2",
+   "text": "A pale floor"
+  },
+  {
+   "type": "p",
+   "text": "Fish adjust their skin pigment to their surroundings. Over white sand, panda corys often look washed out. A darker sand brings back the contrast without harming the fish."
+  },
+  {
+   "type": "h2",
+   "text": "Small groups and stress"
+  },
+  {
+   "type": "p",
+   "text": "Panda corys are sociable and feel safest in groups of six or more. A lone or paired panda is more nervous, and nervous fish fade."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. Pandas kept in warm tanks alongside heat-loving fish are often paler and less active."
+  },
+  {
+   "type": "h2",
+   "text": "Water and substrate"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm. Waste trapped in the substrate affects bottom-dwellers first. Vacuum regularly and test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A panda that fades along with clamped fins, a reddened belly or fins, or a fish that stops eating may be ill. Separate it and look closely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it fades",
+    "Why",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "At night or after a move",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Over white sand",
+     "Pale background",
+     "Darker sand"
+    ],
+    [
+     "Kept alone or in a pair",
+     "Stress",
+     "Six or more"
+    ],
+    [
+     "In a warm tank",
+     "Too warm",
+     "22–26 °C"
+    ],
+    [
+     "With clamped fins",
+     "Water or illness",
+     "Test, look closely"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check again after lights on.**",
+    "**Look at the substrate.**",
+    "**Count the group.**",
+    "**Check the temperature.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Panda corys look paler over white sand. A darker floor brings back the contrast."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Panda cory losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my panda cory pale?",
+     "a": "Stress, a pale floor or warm water."
+    },
+    {
+     "q": "Does substrate colour matter?",
+     "a": "Yes, fish adjust to it."
+    },
+    {
+     "q": "How many panda corys should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Do pandas like warm water?",
+     "a": "They prefer 22–26 °C."
+    },
+    {
+     "q": "What water do pandas need?",
+     "a": "pH 6.5–7.5, nitrate under 20 ppm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Panda cory swimming sideways",
+     "url": "/fish-health/panda-cory-swimming-sideways"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/panda-cory"
+    }
+   ]
+  }
+ ]
+}

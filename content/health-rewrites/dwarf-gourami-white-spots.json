@@ -1,0 +1,170 @@
+{
+ "slug": "dwarf-gourami-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Dwarf Gourami: Ich, Velvet or Iridovirus?",
+ "meta_description": "Salt-like grains mean ich, a fine gold dust means velvet, and spots with sores or swelling may point to iridovirus. How to tell them apart in a dwarf gourami.",
+ "intro": "Dwarf gouramis (Trichogaster lalius) are small, colourful labyrinth fish that breathe air at the surface. They can pick up several skin parasites, and they are also known for a viral illness. Small white or pale spots on a dwarf gourami need a close look to tell which problem you are facing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Grains or dust?"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as separate, raised white grains, about the size of a grain of salt. Velvet shows as a fine, gold or rust-coloured dust that can be hard to see. Shine a torch at the fish from the side in a darkened room to check for velvet."
+  },
+  {
+   "type": "h2",
+   "text": "Velvet in labyrinth fish"
+  },
+  {
+   "type": "p",
+   "text": "Gouramis and bettas are often affected by velvet. Fish with velvet may clamp their fins, breathe fast and rub against decor. Velvet is often more dangerous than ich and needs prompt treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Darkness helps with velvet"
+  },
+  {
+   "type": "p",
+   "text": "The velvet parasite depends on light. Many keepers keep the tank dark for several days during treatment, which slows it down."
+  },
+  {
+   "type": "h2",
+   "text": "Ich"
+  },
+  {
+   "type": "p",
+   "text": "Ich is treated with medication, and with a modest temperature rise. The species profile on this site gives 22–27 °C. Treat the whole tank, and keep going for several days after the last spot drops off. The ich treatment guide covers this."
+  },
+  {
+   "type": "h2",
+   "text": "Keep the surface open"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf gouramis breathe air from the surface. During treatment, keep a gap below the lid and some open water among floating plants. Gentle aeration helps too."
+  },
+  {
+   "type": "h2",
+   "text": "Spots with sores or swelling"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that dwarf gourami iridovirus causes lethargy, colour loss and swelling, and has no cure. A gourami with spots that turn into sores, or with a swollen belly, may have it. Separate the fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Look",
+    "Likely",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Raised white grains",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Fine gold dust",
+     "Velvet",
+     "Treat, keep dark"
+    ],
+    [
+     "Rubbing and fast breathing",
+     "Parasites",
+     "Check closely"
+    ],
+    [
+     "Spots turning into sores",
+     "Possible iridovirus",
+     "Separate"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in parasite",
+     "Quarantine"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check with a torch.**",
+    "**Decide ich or velvet.**",
+    "**Treat the whole tank.**",
+    "**Keep the surface open.**",
+    "**Separate** a fish with sores."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Velvet looks like fine gold dust and can be more dangerous than ich. Treat promptly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dwarf gourami white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I tell ich from velvet?",
+     "a": "Ich is grains; velvet is a fine dust."
+    },
+    {
+     "q": "Are gouramis prone to velvet?",
+     "a": "Labyrinth fish often are."
+    },
+    {
+     "q": "Does darkness help?",
+     "a": "Yes, with velvet."
+    },
+    {
+     "q": "Do gouramis need surface access?",
+     "a": "Yes, they breathe air."
+    },
+    {
+     "q": "What is iridovirus?",
+     "a": "A viral illness with no cure."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Dwarf gourami tank size calculator",
+     "url": "/calculators/dwarf-gourami-tank-size/"
+    },
+    {
+     "label": "Dwarf gourami hiding",
+     "url": "/fish-health/dwarf-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-gourami"
+    }
+   ]
+  }
+ ]
+}

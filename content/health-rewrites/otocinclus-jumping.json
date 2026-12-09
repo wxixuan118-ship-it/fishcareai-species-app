@@ -1,0 +1,178 @@
+{
+ "slug": "otocinclus-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Otocinclus Jumping Out of the Tank: Why Otos Leave",
+ "meta_description": "Otos rarely jump, so one found on the floor usually points to poor water, low oxygen, a shock or a tank mate. What drives it and how to keep otos safely inside.",
+ "intro": "Otocinclus are tiny, peaceful catfish that spend their days stuck to glass and leaves, grazing algae and biofilm. They are not known as jumpers. When an oto ends up outside the tank, something usually pushed it to leave, and the same problem may be affecting the rest of the group.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "An unusual event"
+  },
+  {
+   "type": "p",
+   "text": "Most otos never leave the water. A single oto on the floor is worth investigating, because the cause may still be in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water problems"
+  },
+  {
+   "type": "p",
+   "text": "Otos are sensitive to ammonia and nitrite. Fish in poor water may try to escape. The species profile on this site gives 21–26 °C, warns against spikes above 28 °C and gives pH 6.0–7.5. Test the water straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Short of oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Otos dash to the surface to gulp air. In a tank short of oxygen, they make more of these trips, and a fish near an open gap may end up outside. Add aeration and check the filter."
+  },
+  {
+   "type": "h2",
+   "text": "Climbing near the waterline"
+  },
+  {
+   "type": "p",
+   "text": "Otos cling to the glass right up to the surface. One that slips through a gap near the waterline, such as a cut-out for a filter or heater, may end up outside. Cover gaps."
+  },
+  {
+   "type": "h2",
+   "text": "New and hungry"
+  },
+  {
+   "type": "p",
+   "text": "New otos are often stressed and underfed. Hungry fish roam the tank searching for food. Offer algae wafers and blanched vegetables, and keep some algae growing."
+  },
+  {
+   "type": "h2",
+   "text": "Chased by tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Larger or boisterous fish may chase otos. Watch for harassment, especially at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "If you find one on the floor"
+  },
+  {
+   "type": "p",
+   "text": "If the oto is still moist, put it straight back in the tank. Some recover within minutes."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Clue",
+    "Remedy"
+   ],
+   "rows": [
+    [
+     "Poor water",
+     "Several otos restless",
+     "Test, change water"
+    ],
+    [
+     "Low oxygen",
+     "Frequent trips to the surface",
+     "Add aeration"
+    ],
+    [
+     "Gaps at the waterline",
+     "Oto found near equipment",
+     "Cover gaps"
+    ],
+    [
+     "Hunger",
+     "Thin, roaming otos",
+     "Wafers, vegetables"
+    ],
+    [
+     "Bullying",
+     "Otos chased",
+     "Rehome the bully"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.**",
+    "**Add aeration.**",
+    "**Cover gaps.**",
+    "**Feed the group.**",
+    "**Watch the tank mates.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "An oto on the floor often means something is wrong in the tank. Test the water first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Otocinclus jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do otos jump?",
+     "a": "Rarely."
+    },
+    {
+     "q": "Why did my oto jump out?",
+     "a": "Often poor water or low oxygen."
+    },
+    {
+     "q": "Can otos climb out?",
+     "a": "They can slip through gaps at the waterline."
+    },
+    {
+     "q": "Can a jumped oto survive?",
+     "a": "Sometimes, if returned quickly."
+    },
+    {
+     "q": "How many otos should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Otocinclus tank size calculator",
+     "url": "/calculators/otocinclus-tank-size/"
+    },
+    {
+     "label": "Otocinclus darting",
+     "url": "/fish-health/otocinclus-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/otocinclus"
+    }
+   ]
+  }
+ ]
+}

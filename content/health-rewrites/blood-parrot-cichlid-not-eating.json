@@ -1,0 +1,170 @@
+{
+ "slug": "blood-parrot-cichlid-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Blood Parrot Not Eating: Mouth Shape, Stress or Water?",
+ "meta_description": "Blood parrots have small, beak-like mouths that cannot close fully, so food size matters. Why a parrot stops eating, and what to change.",
+ "intro": "Blood parrot cichlids are man-made hybrids with round bodies and small, beak-shaped mouths. Their mouths cannot close fully, which affects how they eat. A blood parrot that seems to ignore food may be hungry but unable to get the food in.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A mouth that cannot close"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots pick up food in a pecking motion and struggle with large or hard pellets. Small, soft pellets are easier. Soaking pellets for a minute before feeding softens them."
+  },
+  {
+   "type": "h2",
+   "text": "Food that moves too fast"
+  },
+  {
+   "type": "p",
+   "text": "Parrots feed best in mid-water. Food that sinks quickly to the gravel or floats at the surface may be ignored. Slow-sinking pellets suit them. The guide to what blood parrots eat covers their diet."
+  },
+  {
+   "type": "h2",
+   "text": "New and stressed"
+  },
+  {
+   "type": "p",
+   "text": "A newly added blood parrot may hide and refuse food for several days. Give it caves and a quiet tank."
+  },
+  {
+   "type": "h2",
+   "text": "Guarding eggs"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrot pairs often lay eggs, even though most males are infertile. While guarding the eggs, a pair may eat less and chase tank mates away. Appetite returns when the eggs are gone."
+  },
+  {
+   "type": "h2",
+   "text": "Dyed fish"
+  },
+  {
+   "type": "p",
+   "text": "Some blood parrots are artificially dyed or tattooed before sale. These fish may be stressed and more prone to illness. Avoid buying them."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C, pH 6.5–7.5, nitrate under 30 ppm and a 200 litre minimum. A parrot that stops eating along with clamped fins or fast breathing may be reacting to the water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Problem",
+    "Why",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Spits out pellets",
+     "Food too big or hard",
+     "Small, soaked pellets"
+    ],
+    [
+     "Ignores food on the floor",
+     "Sinks too fast",
+     "Slow-sinking food"
+    ],
+    [
+     "New fish hiding",
+     "Stress",
+     "Caves, quiet tank"
+    ],
+    [
+     "Pair guarding eggs",
+     "Breeding",
+     "Wait"
+    ],
+    [
+     "Clamped fins too",
+     "Water",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it try to eat.**",
+    "**Use smaller pellets.**",
+    "**Soak the food.**",
+    "**Check for eggs.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Blood parrots cannot close their mouths fully. Small, soft food is easier for them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Blood parrot not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my blood parrot eat?",
+     "a": "Food too large, stress or water."
+    },
+    {
+     "q": "Can blood parrots close their mouths?",
+     "a": "Not fully."
+    },
+    {
+     "q": "What do blood parrots eat?",
+     "a": "Small, slow-sinking pellets."
+    },
+    {
+     "q": "Do blood parrots lay eggs?",
+     "a": "Yes, often."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "What blood parrots eat",
+     "url": "/guides/parrot-fish-care/food/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Blood parrot sinking",
+     "url": "/fish-health/blood-parrot-cichlid-sinking"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blood-parrot-cichlid"
+    }
+   ]
+  }
+ ]
+}

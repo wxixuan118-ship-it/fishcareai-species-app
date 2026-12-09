@@ -1,0 +1,170 @@
+{
+ "slug": "panda-cory-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Panda Corys: Finding Ich on a Pale Fish",
+ "meta_description": "Ich is hard to see on a panda cory's pale body, so check the black patches and fins. How to treat corys gently and why the substrate matters during treatment.",
+ "intro": "Panda corys (Corydoras panda) are pale corys with three black patches: one over each eye, one on the dorsal fin and one near the tail. Their light colouring makes white spots hard to see. The best place to look is on the black patches and the clear fins.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where to look"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as raised, white grains about the size of a grain of salt. On a panda's pale body, they blend in. Look at the black eye patch, the black dorsal patch and the tail spot, where grains stand out."
+  },
+  {
+   "type": "h2",
+   "text": "Other clues"
+  },
+  {
+   "type": "p",
+   "text": "Corys with ich may scrape themselves on the substrate, breathe faster and spend more time still. If one panda shows grains, assume all fish in the tank are exposed."
+  },
+  {
+   "type": "h2",
+   "text": "Gentle treatment"
+  },
+  {
+   "type": "p",
+   "text": "Corys are known among keepers to be sensitive to some medications and to salt. Many start at half dose and watch closely. Treat the whole tank and keep going for several days after the last spot is gone. The ich treatment guide explains timing."
+  },
+  {
+   "type": "h2",
+   "text": "Warmth in moderation"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. Panda corys do not like very warm water. A small rise speeds up the ich cycle, but add aeration and avoid pushing far above this range."
+  },
+  {
+   "type": "h2",
+   "text": "The substrate matters"
+  },
+  {
+   "type": "p",
+   "text": "Ich cysts settle on the bottom, where corys spend their time. Vacuum the substrate gently during treatment to remove some of them."
+  },
+  {
+   "type": "h2",
+   "text": "Worn, white barbels"
+  },
+  {
+   "type": "p",
+   "text": "Panda corys with whitish, worn or shortened barbels are not showing ich. Worn barbels usually come from dirty or sharp substrate. Clean, fine sand helps them regrow."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot",
+    "Where",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Raised white grains",
+     "On black patches and fins",
+     "Treat the tank"
+    ],
+    [
+     "Fish scraping on sand",
+     "Itching",
+     "Look closely"
+    ],
+    [
+     "Whitish, worn barbels",
+     "Around the mouth",
+     "Clean, fine sand"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in ich",
+     "Quarantine next time"
+    ],
+    [
+     "Spots returning after treatment",
+     "Treatment stopped early",
+     "Treat again for longer"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the black patches.**",
+    "**Treat at half dose.**",
+    "**Raise the temperature** only slightly.",
+    "**Vacuum the substrate.**",
+    "**Check the barbels.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "On a panda cory, ich shows most clearly on the black patches and fins."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Panda cory white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I spot ich on a panda cory?",
+     "a": "Check the black patches and fins."
+    },
+    {
+     "q": "Are corys sensitive to medication?",
+     "a": "Often. Start at half dose."
+    },
+    {
+     "q": "Can I use salt with corys?",
+     "a": "Many keepers avoid it."
+    },
+    {
+     "q": "Why are my cory's barbels white?",
+     "a": "Usually worn from dirty or sharp substrate."
+    },
+    {
+     "q": "What temperature do pandas need?",
+     "a": "22–26 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Panda cory losing colour",
+     "url": "/fish-health/panda-cory-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/panda-cory"
+    }
+   ]
+  }
+ ]
+}

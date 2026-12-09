@@ -1,0 +1,170 @@
+{
+ "slug": "cardinal-tetra-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Cardinal Tetras Not Eating: Wild Fish, Small Mouths, Water",
+ "meta_description": "Wild-caught cardinals often ignore flakes at first, and they have small mouths. How to get new cardinals eating, and when it points to illness.",
+ "intro": "Cardinal tetras are small, brilliant fish from soft, acidic South American waters. The species profile on this site notes that most are wild-caught. Wild fish may never have seen flake food, and their small mouths limit what they can eat. Many cardinals that refuse food at first simply need the right food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Wild fish and flake"
+  },
+  {
+   "type": "p",
+   "text": "Wild-caught cardinals are used to tiny insects and crustaceans. Many ignore flakes for the first days or weeks. Start with frozen or live baby brine shrimp, daphnia or cyclops, then mix in finely crushed flake."
+  },
+  {
+   "type": "h2",
+   "text": "Small mouths"
+  },
+  {
+   "type": "p",
+   "text": "Cardinals cannot swallow large pieces. Crush flakes finely, use micro pellets and avoid large frozen foods such as whole bloodworm."
+  },
+  {
+   "type": "h2",
+   "text": "Losing out to others"
+  },
+  {
+   "type": "p",
+   "text": "Faster tank mates may grab the food before cardinals reach it. Feed in several places, or feed the cardinals where they gather."
+  },
+  {
+   "type": "h2",
+   "text": "The first week"
+  },
+  {
+   "type": "p",
+   "text": "New cardinals are stressed by transport and a new tank. Keep the lights lower, the tank quiet and the water matched to what they came from."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 4.5–7, nitrate under 15 ppm and an 80 litre minimum. Cardinals in hard, alkaline or dirty water lose their appetite. Test the water."
+  },
+  {
+   "type": "h2",
+   "text": "A slow illness"
+  },
+  {
+   "type": "p",
+   "text": "A cardinal that eats less over weeks, grows thin and loses colour may carry internal parasites or a slow infection. Wild fish arrive with more of these. Separate a fish that keeps declining."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Cause",
+    "What to offer"
+   ],
+   "rows": [
+    [
+     "New fish ignore flakes",
+     "Wild-caught",
+     "Baby brine shrimp, daphnia"
+    ],
+    [
+     "Food too large",
+     "Small mouths",
+     "Crushed flake, micro pellets"
+    ],
+    [
+     "Others eat first",
+     "Competition",
+     "Feed in several places"
+    ],
+    [
+     "Whole group off food",
+     "Water",
+     "Test, change water"
+    ],
+    [
+     "One fish thin and pale",
+     "Illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Offer small frozen foods.**",
+    "**Crush the flakes.**",
+    "**Feed where they gather.**",
+    "**Test the water.**",
+    "**Watch for thin fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Wild-caught cardinals often start eating with frozen baby brine shrimp or daphnia."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cardinal tetra not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my cardinals eat flakes?",
+     "a": "Wild fish may not recognise them yet."
+    },
+    {
+     "q": "What do new cardinals eat?",
+     "a": "Small frozen or live foods."
+    },
+    {
+     "q": "Do cardinals have small mouths?",
+     "a": "Yes."
+    },
+    {
+     "q": "Are cardinals wild-caught?",
+     "a": "Most are."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "Soft, acidic water, 23–27 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Cardinal tetra tank size calculator",
+     "url": "/calculators/cardinal-tetra-tank-size/"
+    },
+    {
+     "label": "Cardinal tetra darting",
+     "url": "/fish-health/cardinal-tetra-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cardinal-tetra"
+    }
+   ]
+  }
+ ]
+}

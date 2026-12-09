@@ -1,0 +1,178 @@
+{
+ "slug": "german-blue-ram-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "German Blue Ram Breathing Fast: Gills, Heat or Stress?",
+ "meta_description": "A ram's gills should move calmly at rest. Fast breathing points to nitrite, a warm tank short on air, gill flukes or a pushy partner. What to check, in order.",
+ "intro": "German blue rams are small, colourful dwarf cichlids that need warm, soft water. The species profile on this site warns that ammonia spikes and temperature drops can be fatal. Fast breathing is often the earliest sign that something is wrong, well before a ram stops eating or starts to gasp at the surface.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Count the beats"
+  },
+  {
+   "type": "p",
+   "text": "Watch the gill covers while the ram is resting, and compare with its tank mates. A ram whose gills pump noticeably faster than the others, or that holds its mouth open, is breathing hard."
+  },
+  {
+   "type": "h2",
+   "text": "Straight after a move"
+  },
+  {
+   "type": "p",
+   "text": "Rams often breathe hard for the first day or two after transport. Keep the lights low, avoid feeding the first day and watch for improvement. If fast breathing lasts longer, look further."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrite and ammonia"
+  },
+  {
+   "type": "p",
+   "text": "Even small readings irritate a ram's gills. Test both first. The profile gives nitrate under 10 ppm, a much stricter target than for most fish."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water, little air"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 26–30 °C. At these temperatures, water holds less oxygen. An air stone or more surface movement often slows a ram's breathing within hours."
+  },
+  {
+   "type": "h2",
+   "text": "A pushy partner"
+  },
+  {
+   "type": "p",
+   "text": "Rams form pairs, and a mismatched pair can mean constant pressure on one fish. The unwanted fish breathes fast, hides and loses colour. Separate them if one is always chased."
+  },
+  {
+   "type": "h2",
+   "text": "During treatment"
+  },
+  {
+   "type": "p",
+   "text": "Some medications reduce oxygen in the water or irritate the gills. Rams are sensitive to them, so add aeration during any treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes"
+  },
+  {
+   "type": "p",
+   "text": "If the water is fine and the ram breathes fast while holding one gill cover open or scraping its head, gill flukes may be the cause. Ask about a treatment that is safe for dwarf cichlids."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Why",
+    "Do"
+   ],
+   "rows": [
+    [
+     "First days after arrival",
+     "Transport stress",
+     "Low light, wait"
+    ],
+    [
+     "Ammonia or nitrite present",
+     "Gill irritation",
+     "Water change"
+    ],
+    [
+     "Warm tank, still surface",
+     "Low oxygen",
+     "Aerate"
+    ],
+    [
+     "One fish always chased",
+     "Pair conflict",
+     "Separate"
+    ],
+    [
+     "One gill held open",
+     "Gill flukes",
+     "Ask about treatment"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with tank mates.**",
+    "**Test ammonia and nitrite.**",
+    "**Add aeration.**",
+    "**Watch the pair.**",
+    "**Look at the gills.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Rams breathe fast before they show other signs. Test the water as soon as you notice it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "German blue ram rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my ram breathing fast?",
+     "a": "Water, low oxygen, stress or flukes."
+    },
+    {
+     "q": "Is fast breathing normal after a move?",
+     "a": "For a day or two."
+    },
+    {
+     "q": "Do rams need extra air?",
+     "a": "Warm water holds less oxygen."
+    },
+    {
+     "q": "Can a partner stress a ram?",
+     "a": "Yes, in a mismatched pair."
+    },
+    {
+     "q": "What nitrate do rams need?",
+     "a": "Under 10 ppm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "German blue ram tank size calculator",
+     "url": "/calculators/german-blue-ram-tank-size/"
+    },
+    {
+     "label": "German blue ram swimming sideways",
+     "url": "/fish-health/german-blue-ram-swimming-sideways"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/german-blue-ram"
+    }
+   ]
+  }
+ ]
+}

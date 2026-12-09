@@ -1,0 +1,170 @@
+{
+ "slug": "fahaka-puffer-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Fahaka Puffer Not Eating: Beak, Mood or Just Full?",
+ "meta_description": "Fahakas are gluttons, so a refusal stands out. How an overgrown beak, a recent big meal, a new tank, cold water or parasites can stop a fahaka eating.",
+ "intro": "The fahaka puffer (Tetraodon lineatus) is a large freshwater puffer from African rivers such as the Nile, with a strong beak and a big personality. The species profile on this site describes it as solitary and sensitive to water quality. Most fahakas beg at the glass whenever someone walks past, so one that turns food down is worth a careful look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Still full"
+  },
+  {
+   "type": "p",
+   "text": "Adult fahakas are often fed every two to three days. A fahaka that ignores food the day after a large meal is probably still digesting. Wait a day and try again."
+  },
+  {
+   "type": "h2",
+   "text": "The beak"
+  },
+  {
+   "type": "p",
+   "text": "Puffer teeth grow throughout life and are worn down by crunching hard foods. A fahaka fed only soft foods can develop a beak so long that it cannot bite properly. Offer snails, crayfish and mussels in the shell. An overgrown beak may need trimming by a vet or experienced keeper. The puffer teeth guide explains this."
+  },
+  {
+   "type": "h2",
+   "text": "New and wild-caught"
+  },
+  {
+   "type": "p",
+   "text": "A newly moved fahaka may refuse food for several days. Many fahakas are wild-caught and may carry internal parasites, which can cause weight loss and poor appetite. A fahaka that stays thin despite eating, or stops eating for weeks, may need treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Cold or dirty water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. A cool tank slows a puffer down, and large puffers produce a lot of waste. Check the heater and test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Picky habits"
+  },
+  {
+   "type": "p",
+   "text": "Puffers that are given only their favourite food may refuse everything else. Mix new foods in gradually and keep the diet varied."
+  },
+  {
+   "type": "h2",
+   "text": "Sulking"
+  },
+  {
+   "type": "p",
+   "text": "Fahakas react to changes in their tank. A move, new decor or rearranged rocks can lead to a few days of hiding and refusing food. This usually passes."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Look at",
+    "You may find",
+    "Try"
+   ],
+   "rows": [
+    [
+     "Last meal",
+     "Large and recent",
+     "Wait a day"
+    ],
+    [
+     "The beak",
+     "Overgrown teeth",
+     "Hard foods, trimming"
+    ],
+    [
+     "Body shape",
+     "Thin despite eating",
+     "Ask about parasites"
+    ],
+    [
+     "Temperature",
+     "Below 22 °C",
+     "Check the heater"
+    ],
+    [
+     "Recent changes",
+     "Moved or new decor",
+     "Give it time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Wait a day** after a big meal.",
+    "**Check the beak.**",
+    "**Offer hard foods.**",
+    "**Test the water.**",
+    "**Vary the diet.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "An overgrown beak is a common reason fahakas stop eating. Hard foods help prevent it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fahaka puffer not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my fahaka eat?",
+     "a": "It may be full, or its beak may be overgrown."
+    },
+    {
+     "q": "How often should I feed an adult fahaka?",
+     "a": "Every two to three days."
+    },
+    {
+     "q": "Do puffers need hard food?",
+     "a": "Yes, to wear down their beak."
+    },
+    {
+     "q": "Can fahakas have parasites?",
+     "a": "Yes, especially wild-caught fish."
+    },
+    {
+     "q": "What water do fahakas need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Puffer fish not eating",
+     "url": "/guides/puffer-fish-care/not-eating/"
+    },
+    {
+     "label": "Puffer fish teeth",
+     "url": "/guides/puffer-fish-care/teeth/"
+    },
+    {
+     "label": "Bloated fahaka puffer",
+     "url": "/fish-health/fahaka-puffer-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/fahaka-puffer"
+    }
+   ]
+  }
+ ]
+}

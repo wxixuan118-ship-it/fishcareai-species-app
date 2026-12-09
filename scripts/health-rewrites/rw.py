@@ -147,6 +147,10 @@ SPECIES_NAMES = {
     'pacu': ['black pacus', 'black pacu', 'tambaquis', 'tambaqui', 'pacus', 'pacu'],
     'bolivian-ram': ['bolivian rams', 'bolivian ram', 'bolivian butterfly cichlids', 'bolivian butterfly cichlid', 'bolivians', 'rams', 'ram', 'cichlids', 'cichlid'],
     'tropheus-cichlid': ['tropheus cichlids', 'tropheus cichlid', 'tropheus moorii', 'moorii', 'tropheus', 'cichlids', 'cichlid'],
+    'clown-pleco': ['clown plecos', 'clown pleco', 'clown plecostomus', 'panaqolus', 'plecos', 'pleco'],
+    'clown-triggerfish': ['clown triggerfishes', 'clown triggerfish', 'clown triggers', 'clown trigger', 'triggerfishes', 'triggerfish', 'triggers', 'trigger'],
+    'red-bellied-piranha': ['red-bellied piranhas', 'red-bellied piranha', 'red bellied piranhas', 'red bellied piranha', 'red-belly piranhas', 'red-belly piranha', 'piranhas', 'piranha'],
+    'red-phantom-tetra': ['red phantom tetras', 'red phantom tetra', 'red phantoms', 'red phantom', 'phantom tetras', 'phantoms', 'tetras', 'tetra'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

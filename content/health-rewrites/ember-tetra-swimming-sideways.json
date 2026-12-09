@@ -1,0 +1,170 @@
+{
+ "slug": "ember-tetra-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Ember Tetra Swimming Sideways or Upside Down: Causes",
+ "meta_description": "Embers are tiny, so small changes hit them hard. Why an ember tilts or rolls, from overfeeding and strong flow to water swings, and how to help.",
+ "intro": "Ember tetras are bright orange fish only about 2 cm long. The species profile on this site recommends groups of eight to ten and a 38 litre minimum. In a fish this small, a little too much food, a little too much current or a small change in the water can tip the balance, quite literally.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A small fish, a small margin"
+  },
+  {
+   "type": "p",
+   "text": "Embers have tiny bodies and tiny swim bladders. What would barely affect a larger fish can leave an ember tilting or rolling. The good news is that many causes are easy to fix."
+  },
+  {
+   "type": "h2",
+   "text": "Too much food"
+  },
+  {
+   "type": "p",
+   "text": "A large flake can fill an ember's stomach. Overfed embers may tilt head-down or float tail-up. Feed crushed flake or micro pellets, a pinch at a time, and fast them for a day if one struggles."
+  },
+  {
+   "type": "h2",
+   "text": "Tossed by the current"
+  },
+  {
+   "type": "p",
+   "text": "Embers are weak swimmers. An ember caught in a strong filter outlet may be spun sideways or tumbled. If the fish looks fine away from the current, turn the flow down or use a sponge filter or spray bar."
+  },
+  {
+   "type": "h2",
+   "text": "Water swings in small tanks"
+  },
+  {
+   "type": "p",
+   "text": "Small tanks heat, cool and change chemistry quickly. The profile gives 22–28 °C, pH 5.5–7 and nitrate under 20 ppm. Test the water and check the heater if embers lose balance."
+  },
+  {
+   "type": "h2",
+   "text": "Side-on displays"
+  },
+  {
+   "type": "p",
+   "text": "Males sometimes turn side-on to each other in brief displays, fins spread. This lasts seconds and ends with both fish swimming normally."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "An ember that loses balance and also grows thin, clamps its fins or loses colour may be ill. Separate it if possible and watch the rest of the group."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Seen",
+    "Cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Tilting after meals",
+     "Overfeeding",
+     "Smaller food, fast a day"
+    ],
+    [
+     "Rolling near the filter",
+     "Strong current",
+     "Reduce flow"
+    ],
+    [
+     "Several fish off balance",
+     "Water swing",
+     "Test, check heater"
+    ],
+    [
+     "Brief side-on pose",
+     "Display",
+     "Nothing"
+    ],
+    [
+     "Thin, clamped, tilting",
+     "Illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it away from the filter.**",
+    "**Feed smaller food.**",
+    "**Test the water.**",
+    "**Check the heater.**",
+    "**Separate** a weak fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Embers are tiny. Crushed food and gentle flow prevent many balance problems."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ember tetra swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my ember swimming sideways?",
+     "a": "Overfeeding, flow or water."
+    },
+    {
+     "q": "Do embers need gentle flow?",
+     "a": "Yes, they are weak swimmers."
+    },
+    {
+     "q": "What should embers eat?",
+     "a": "Crushed flake and micro pellets."
+    },
+    {
+     "q": "Do small tanks change quickly?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do embers need?",
+     "a": "22–28 °C, pH 5.5–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "Ember tetra gasping",
+     "url": "/fish-health/ember-tetra-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}

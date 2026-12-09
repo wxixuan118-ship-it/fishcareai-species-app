@@ -1,0 +1,166 @@
+{
+ "slug": "red-phantom-tetra-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on Red Phantom Tetra Fins: Markings, Ich or Damage?",
+ "meta_description": "Red phantoms carry a dark dorsal fin, often tipped with white, which is normal. When white dots, ragged spots or dark specks point to ich, fin rot or nipping.",
+ "intro": "Red phantom tetras (Hyphessobrycon sweglesi) are small, red-orange tetras from South America with a dark patch behind the gills and a dark dorsal fin, often with a white or pale tip. The species profile on this site notes they prefer schools of six or more. Because their fins carry dark and pale markings, real spots can be hard to judge at first.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The dark dorsal flag"
+  },
+  {
+   "type": "p",
+   "text": "The dorsal fin of a red phantom is largely black, often with a white or pale tip. Males tend to have taller, more pointed dorsal fins. These markings are symmetrical and stay the same day to day."
+  },
+  {
+   "type": "h2",
+   "text": "White grains"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised white dots scattered over the fins and body are usually ich. They look like grains of salt and multiply over days. Treat the whole tank. The ich treatment guide explains how."
+  },
+  {
+   "type": "h2",
+   "text": "White edges that spread"
+  },
+  {
+   "type": "p",
+   "text": "Fins that turn ragged, with white or grey edges that move closer to the body, point to fin rot. Clean water is the main treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Nipped fins"
+  },
+  {
+   "type": "p",
+   "text": "Clean, crescent-shaped bites taken out of the fins point to nipping, either within the school or from tank mates. Keep red phantoms with gentle fish and in a group of six or more."
+  },
+  {
+   "type": "h2",
+   "text": "Dark specks"
+  },
+  {
+   "type": "p",
+   "text": "Small dark specks on the clear fins can be healing bruises or natural pigment. If they do not spread and the fish behaves normally, watch rather than treat."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6–7, GH 5–15 and nitrate under 20 ppm. Poor water makes fin problems more likely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "On the fins",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Black dorsal with pale tip",
+     "Normal marking",
+     "Nothing"
+    ],
+    [
+     "Raised white grains",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Ragged white edges",
+     "Fin rot",
+     "Clean water"
+    ],
+    [
+     "Crescent-shaped bites",
+     "Nipping",
+     "Check tank mates"
+    ],
+    [
+     "Small dark specks",
+     "Bruising or pigment",
+     "Watch"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with the normal markings.**",
+    "**Look for raised grains.**",
+    "**Check fin edges.**",
+    "**Watch for nipping.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A black dorsal fin with a pale tip is normal for red phantoms."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red phantom tetra fin spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is the black dorsal fin normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "What are white dots on the fins?",
+     "a": "Usually ich."
+    },
+    {
+     "q": "What causes ragged fins?",
+     "a": "Fin rot or nipping."
+    },
+    {
+     "q": "How many red phantoms should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/red-phantom-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "electric-yellow-cichlid-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Electric Yellow Cichlids: Normal or Not?",
+ "meta_description": "Electric yellows carry black on their fins, and some develop dark freckles with age. When black patches point to healing burns, rank stress or something else.",
+ "intro": "Electric yellow cichlids (Labidochromis caeruleus) are bright lemon-yellow Lake Malawi cichlids with black-edged fins. Black is part of their colour scheme, and males show more of it. So the first question with any black mark is whether it is part of the fish or something new.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Black where it belongs"
+  },
+  {
+   "type": "p",
+   "text": "Electric yellows have a black band along the dorsal fin and black on the pelvic and anal fins, stronger in males. A fish with sharp black fin edges and a clean yellow body is showing normal colour."
+  },
+  {
+   "type": "h2",
+   "text": "Freckles with age"
+  },
+  {
+   "type": "p",
+   "text": "Some electric yellows develop scattered black spots or small dark patches as they get older. These pigment spots are widely reported by keepers and appear on otherwise healthy, active fish. If the fish eats and behaves normally, they are usually harmless."
+  },
+  {
+   "type": "h2",
+   "text": "Dark shading from stress"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that electric yellows are territorial, especially with their own kind. A fish that loses fights may darken in patches or show faint bars, along with hiding and clamped fins."
+  },
+  {
+   "type": "h2",
+   "text": "Healing skin"
+  },
+  {
+   "type": "p",
+   "text": "Fights and rough rockwork can leave scrapes. As the skin heals, a dark patch may form over the spot and fade over weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia in alkaline water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 7.5–8.5. At this pH, more ammonia is in its toxic form, and ammonia can leave dark, burn-like patches on the skin. If several fish show dark marks after a filter problem, test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, GH 6–15 and nitrate under 20 ppm. Regular water changes keep colour clean."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Black mark",
+    "Likely",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Black fin edges",
+     "Normal colour",
+     "Nothing"
+    ],
+    [
+     "Freckles on an older fish",
+     "Pigment spots",
+     "Watch"
+    ],
+    [
+     "Dark patches on a bullied fish",
+     "Stress",
+     "More rockwork"
+    ],
+    [
+     "Patch over a scrape",
+     "Healing",
+     "Watch it fade"
+    ],
+    [
+     "Marks on several fish",
+     "Ammonia",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the fins** for normal black.",
+    "**Note the fish's age.**",
+    "**Watch for bullying.**",
+    "**Look for scrapes.**",
+    "**Test ammonia.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Electric yellows are meant to have black fin edges. Some also develop harmless freckles with age."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Electric yellow black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are black fins normal on electric yellows?",
+     "a": "Yes."
+    },
+    {
+     "q": "Why does my yellow lab have black spots?",
+     "a": "Often pigment spots with age."
+    },
+    {
+     "q": "Can stress cause dark patches?",
+     "a": "Yes."
+    },
+    {
+     "q": "Is ammonia worse at high pH?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do electric yellows need?",
+     "a": "24–28 °C, pH 7.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Electric yellow losing colour",
+     "url": "/fish-health/electric-yellow-cichlid-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/electric-yellow-cichlid"
+    }
+   ]
+  }
+ ]
+}

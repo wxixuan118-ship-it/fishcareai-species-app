@@ -1,0 +1,170 @@
+{
+ "slug": "clown-loach-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Loach With Cloudy Eyes: Spines, Scrapes or Water?",
+ "meta_description": "Clown loaches carry sharp spines below their eyes and squeeze into tight spots, so eye scrapes are common. When cloudiness points to water, ich or infection.",
+ "intro": "Clown loaches are orange fish with three black bands that love to wedge themselves into caves and gaps. Like other loaches of their family, they have a sharp spine hidden below each eye that they can raise when threatened. These habits make eye injuries more common than in many fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The spine below the eye"
+  },
+  {
+   "type": "p",
+   "text": "When a clown loach is caught in a net, its eye spines snag in the mesh. The struggle to free it can damage the eye. Move loaches with a container rather than a net."
+  },
+  {
+   "type": "h2",
+   "text": "Squeezing into gaps"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches push into tight spaces between rocks and under wood. Rough edges can scrape the eye. A single cloudy eye that appears overnight often points to this. Smooth decor and caves sized for the fish help."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes cloudy"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes cloud, or several loaches are affected, test the water. The species profile on this site gives 25–30 °C, pH 6–7.5 and nitrate under 15 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Ich on the eyes"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are often among the first fish to show ich. Grains on the eye surface can make it look cloudy. Look for white grains on the fins and body as well. The ich treatment guide covers treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "If cloudiness thickens or spreads, or the loach hides and stops eating, a bacterial infection may be involved. The cloudy eye treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Most injury-related cloudiness clears in one to two weeks in clean water. The profile recommends groups of six or more and a 400 litre minimum; a calm, uncrowded tank reduces injuries."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Eye",
+    "Likely",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Cloudy after netting",
+     "Spine snag injury",
+     "Use a container next time"
+    ],
+    [
+     "One eye, overnight",
+     "Scrape",
+     "Smooth decor"
+    ],
+    [
+     "Both eyes cloudy",
+     "Water",
+     "Test, change water"
+    ],
+    [
+     "Cloudy with white grains",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Thick, spreading film",
+     "Infection",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the cloudy eyes.**",
+    "**Move loaches in a container.**",
+    "**Check the decor.**",
+    "**Look for ich.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Clown loach eye spines catch in nets. Use a container to move them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown loach cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my clown loach's eye cloudy?",
+     "a": "An injury, water or ich."
+    },
+    {
+     "q": "Do clown loaches have spines?",
+     "a": "Yes, below each eye."
+    },
+    {
+     "q": "Should I net clown loaches?",
+     "a": "Use a container instead."
+    },
+    {
+     "q": "Will a cloudy eye heal?",
+     "a": "Usually in one to two weeks."
+    },
+    {
+     "q": "What temperature do clowns need?",
+     "a": "25–30 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Clown loach hiding",
+     "url": "/fish-health/clown-loach-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-loach"
+    }
+   ]
+  }
+ ]
+}

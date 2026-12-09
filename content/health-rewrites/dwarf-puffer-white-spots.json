@@ -1,0 +1,178 @@
+{
+ "slug": "dwarf-puffer-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Dwarf Puffer: Ich in a Tiny, Sensitive Fish",
+ "meta_description": "Dwarf puffers have pale bellies by nature, but raised white grains are ich. How to tell the two apart and treat a small, medication-sensitive puffer safely.",
+ "intro": "Dwarf puffers (Carinotetraodon travancoricus), also called pea puffers, are tiny freshwater puffers from south India with yellow-green bodies, dark spots and pale bellies. The species profile on this site notes they change colour with mood. A pale underside is normal. Raised white grains are not.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Pale belly, dark blotches"
+  },
+  {
+   "type": "p",
+   "text": "A healthy dwarf puffer has a pale or white belly. When stressed, it may show dark blotches or a dark line along the belly. Neither of these is ich."
+  },
+  {
+   "type": "h2",
+   "text": "Ich grains"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as raised white grains, like salt, on the body, fins and sometimes the eyes. A puffer with ich may rub against decor, breathe fast and stop eating."
+  },
+  {
+   "type": "h2",
+   "text": "Careful with medication"
+  },
+  {
+   "type": "p",
+   "text": "Puffers have very small scales and are known among keepers to be sensitive to many medications. Many start at half dose and watch closely, or use a gentle, puffer-safe treatment. The puffer diseases guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Using warmth"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C. Some keepers raise the temperature a few degrees above this to speed up the ich cycle. Do this slowly and add aeration, as warm water holds less oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "Wild-caught fish"
+  },
+  {
+   "type": "p",
+   "text": "Many dwarf puffers are wild-caught and may arrive with parasites. Quarantine new puffers before adding them to a display tank."
+  },
+  {
+   "type": "h2",
+   "text": "Keep them eating"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf puffers eat small snails and frozen foods such as bloodworm. Keep offering them during treatment to help the fish keep its strength. The pea puffer care guide covers diet."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5. Puffers produce a lot of waste for their size. Clean water helps them fight off ich."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Pale belly",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Dark belly blotches",
+     "Stress colour",
+     "Check the tank"
+    ],
+    [
+     "Raised white grains",
+     "Ich",
+     "Gentle treatment"
+    ],
+    [
+     "Rubbing on decor",
+     "Itching",
+     "Look for grains"
+    ],
+    [
+     "Spots on a new puffer",
+     "Brought-in parasite",
+     "Quarantine"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for raised grains.**",
+    "**Start medication** at half dose.",
+    "**Raise the temperature** slowly, if at all.",
+    "**Add aeration.**",
+    "**Keep feeding.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Dwarf puffers are sensitive to many medications. Start at half dose and watch closely."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dwarf puffer white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is a white belly normal on dwarf puffers?",
+     "a": "Yes."
+    },
+    {
+     "q": "Are puffers sensitive to medication?",
+     "a": "Often."
+    },
+    {
+     "q": "Can I raise the temperature for ich?",
+     "a": "Slowly, with aeration."
+    },
+    {
+     "q": "What do dwarf puffers eat?",
+     "a": "Snails and small frozen foods."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Puffer fish diseases",
+     "url": "/guides/puffer-fish-care/diseases/"
+    },
+    {
+     "label": "Pea puffer care",
+     "url": "/guides/puffer-fish-care/pea-puffer/"
+    },
+    {
+     "label": "Dwarf puffer cloudy eyes",
+     "url": "/fish-health/dwarf-puffer-cloudy-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-puffer"
+    }
+   ]
+  }
+ ]
+}
