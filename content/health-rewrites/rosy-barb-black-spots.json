@@ -1,0 +1,170 @@
+{
+ "slug": "rosy-barb-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Rosy Barbs: Normal Markings or Disease?",
+ "meta_description": "Every rosy barb has a black spot near the tail, and males get black fin tips when breeding. When new dots mean pond parasites or healing burns.",
+ "intro": "Rosy barbs are gold or rose-red barbs with a dark spot near the tail. That spot is part of the species, and breeding males add black tips to their fins. Black marks that appear on a rosy barb are therefore not always new. Knowing the normal pattern lets you spot what has changed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The tail spot"
+  },
+  {
+   "type": "p",
+   "text": "Both males and females have a dark spot near the base of the tail. It is there from a young age and stays the same size and shape."
+  },
+  {
+   "type": "h2",
+   "text": "Black-tipped fins"
+  },
+  {
+   "type": "p",
+   "text": "Males in breeding condition develop black tips on the dorsal, pelvic and anal fins, along with deeper red colour. These fade when the male is out of breeding condition."
+  },
+  {
+   "type": "h2",
+   "text": "Pond fish and black spot disease"
+  },
+  {
+   "type": "p",
+   "text": "Rosy barbs are tough enough to spend summers in outdoor ponds. There they can pick up a parasite whose larvae form tiny black cysts under the skin. The parasite needs snails and fish-eating birds to complete its life cycle, so it cannot pass from fish to fish in an indoor tank. The black spot disease guide explains more."
+  },
+  {
+   "type": "h2",
+   "text": "Healing marks"
+  },
+  {
+   "type": "p",
+   "text": "Dark patches can appear where skin is healing after an injury or ammonia burn. These stay in one place and fade over weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Pigment patches"
+  },
+  {
+   "type": "p",
+   "text": "Some rosy barbs simply have irregular dark pigment that does not change over time. If the fish is active and the patches stay the same, there is no cause for concern."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. Stable, clean water helps any skin damage heal."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Black mark",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Spot near the tail",
+     "Normal marking",
+     "Nothing"
+    ],
+    [
+     "Black fin tips on a male",
+     "Breeding colour",
+     "Nothing"
+    ],
+    [
+     "Tiny black dots after pond time",
+     "Black spot disease",
+     "Usually harmless indoors"
+    ],
+    [
+     "Patch after an injury",
+     "Healing skin",
+     "Watch it fade"
+    ],
+    [
+     "Patches that never change",
+     "Pigment",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the normal spot.**",
+    "**Check if it is a breeding male.**",
+    "**Think about pond time.**",
+    "**Watch for changes.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Every rosy barb has a black spot near the tail. It is not a disease."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rosy barb black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my rosy barb have a black spot?",
+     "a": "It is a normal marking."
+    },
+    {
+     "q": "Why do males have black fin tips?",
+     "a": "Breeding colour."
+    },
+    {
+     "q": "Can black spot disease spread in a tank?",
+     "a": "No, it needs snails and birds."
+    },
+    {
+     "q": "Do rosy barbs live in ponds?",
+     "a": "They can in summer."
+    },
+    {
+     "q": "What water do rosy barbs need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Bloated rosy barb",
+     "url": "/fish-health/rosy-barb-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rosy-barb"
+    }
+   ]
+  }
+ ]
+}

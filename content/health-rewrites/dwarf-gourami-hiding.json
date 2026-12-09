@@ -1,0 +1,170 @@
+{
+ "slug": "dwarf-gourami-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Dwarf Gourami Hiding: Shy Fish, Bully, Female or Illness?",
+ "meta_description": "Dwarf gouramis are shy and like floating cover, so some hiding is normal. When it points to a harassed female, a bully, bright light or iridovirus.",
+ "intro": "Dwarf gouramis (Trichogaster lalius) are small, colourful labyrinth fish, with males in bright red and blue stripes or solid colour forms, and females in silvery grey. They are naturally a little shy and like to hover under floating plants. Hiding on its own is not always a problem, but a gourami that disappears completely deserves a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Shy by nature"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf gouramis come from slow, heavily planted waters. In a tank with floating plants and calm tank mates, they hover near the surface and explore. In a bare tank, they often stay tucked away. Floating plants are the single biggest help."
+  },
+  {
+   "type": "h2",
+   "text": "A female chased by a male"
+  },
+  {
+   "type": "p",
+   "text": "Males build bubble nests and chase females hard when breeding. A female that hides constantly, with torn fins, is probably being harassed. Keep one male with several females, or a male on his own."
+  },
+  {
+   "type": "h2",
+   "text": "Two males"
+  },
+  {
+   "type": "p",
+   "text": "Male dwarf gouramis are territorial with each other. In a small tank, the weaker male hides. Keep one male per tank unless it is large and densely planted."
+  },
+  {
+   "type": "h2",
+   "text": "Nippy or fast tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf gouramis have long, thread-like feelers that fin nippers such as tiger barbs target. Fast, boisterous fish also outcompete them at feeding time, and a gourami that keeps losing out may stop coming out."
+  },
+  {
+   "type": "h2",
+   "text": "Iridovirus"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that dwarf gourami iridovirus causes lethargy, colour loss and swelling, and has no cure. A gourami that hides, darkens or fades, stops eating and develops sores or a swollen belly may have it. Separate the fish to protect others, and buy future gouramis from sources you trust."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–27 °C, pH 6.0–7.5 and a 60 litre minimum. A gourami that hides along with clamped fins or fast breathing may be reacting to poor water. Test it."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Who hides",
+    "Why",
+    "What to change"
+   ],
+   "rows": [
+    [
+     "Any gourami in a bare tank",
+     "Shy",
+     "Floating plants"
+    ],
+    [
+     "Female with torn fins",
+     "Harassed by a male",
+     "More females"
+    ],
+    [
+     "One of two males",
+     "Territory",
+     "One male per tank"
+    ],
+    [
+     "Gourami with nipped feelers",
+     "Fin nippers",
+     "Change tank mates"
+    ],
+    [
+     "Gourami fading, swelling",
+     "Possible iridovirus",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add floating plants.**",
+    "**Check the sex ratio.**",
+    "**Watch for nippers.**",
+    "**Look for sores** or swelling.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Hiding with colour loss and swelling may be iridovirus. Separate the fish straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dwarf gourami hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my dwarf gourami hiding?",
+     "a": "Shyness, harassment or illness."
+    },
+    {
+     "q": "Do dwarf gouramis like floating plants?",
+     "a": "Yes, very much."
+    },
+    {
+     "q": "Can two males live together?",
+     "a": "Usually not in small tanks."
+    },
+    {
+     "q": "What is dwarf gourami iridovirus?",
+     "a": "A viral illness with no cure."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–27 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Dwarf gourami tank size calculator",
+     "url": "/calculators/dwarf-gourami-tank-size/"
+    },
+    {
+     "label": "Pale dwarf gourami",
+     "url": "/fish-health/dwarf-gourami-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-gourami"
+    }
+   ]
+  }
+ ]
+}

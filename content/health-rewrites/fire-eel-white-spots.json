@@ -1,0 +1,170 @@
+{
+ "slug": "fire-eel-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Fire Eel: Ich, Sand or Something Else?",
+ "meta_description": "Fire eels burrow in sand and can come up dusted with grains, which brush off. Ich stays put. How to tell them apart and treat a sensitive eel safely.",
+ "intro": "Fire eels (Mastacembelus erythrotaenia) are long, dark spiny eels with red lines and spots along the body. The species profile on this site describes them as nocturnal, resting on the bottom. They like to burrow in soft sand, which can leave them dusted with pale grains. Real white spots, from ich, look similar at first glance.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sand on the skin"
+  },
+  {
+   "type": "p",
+   "text": "A fire eel that has just come out of the sand may have grains stuck to its slime. These fall off as it swims and do not reappear in the same places. If the spots are gone an hour later, it was sand."
+  },
+  {
+   "type": "h2",
+   "text": "Ich grains"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as raised, white grains that stay in place on the skin and fins, and new ones appear over days. The fish may scratch against the bottom and breathe faster."
+  },
+  {
+   "type": "h2",
+   "text": "Treating gently"
+  },
+  {
+   "type": "p",
+   "text": "Spiny eels have very small scales and are known among keepers to be sensitive to some medications. Many start at half the recommended dose and watch closely. Treat the whole tank. The ich treatment guide covers timing."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C. A small rise toward the top of the range can speed up the ich life cycle, but add aeration if you raise it."
+  },
+  {
+   "type": "h2",
+   "text": "The substrate"
+  },
+  {
+   "type": "p",
+   "text": "Ich cysts settle in the substrate. Vacuum gently during treatment without disturbing the eel's burrow more than needed."
+  },
+  {
+   "type": "h2",
+   "text": "Scratches and pale patches"
+  },
+  {
+   "type": "p",
+   "text": "Rough gravel can scrape an eel's skin, leaving pale patches that are not ich. Fire eels need soft sand. The profile gives pH 6–7."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Grains that fall off",
+     "Sand",
+     "Nothing"
+    ],
+    [
+     "Raised white grains that stay",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Pale scraped patches",
+     "Gravel injury",
+     "Soft sand"
+    ],
+    [
+     "Spots and fast breathing",
+     "Advanced ich",
+     "Treat now"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in ich",
+     "Quarantine next time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Wait an hour** and look again.",
+    "**Check for raised grains.**",
+    "**Treat at half dose** at first.",
+    "**Add aeration.**",
+    "**Use soft sand.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fire eels are sensitive to some medications. Start at half dose and watch closely."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fire eel white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my fire eel have white spots?",
+     "a": "Sand grains or ich."
+    },
+    {
+     "q": "Are fire eels sensitive to ich medicine?",
+     "a": "Often. Start at half dose."
+    },
+    {
+     "q": "Do fire eels need sand?",
+     "a": "Yes, soft sand."
+    },
+    {
+     "q": "What temperature do fire eels need?",
+     "a": "24–28 °C."
+    },
+    {
+     "q": "Are fire eels nocturnal?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fire eel not eating",
+     "url": "/fish-health/fire-eel-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/fire-eel"
+    }
+   ]
+  }
+ ]
+}

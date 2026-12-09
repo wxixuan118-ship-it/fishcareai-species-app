@@ -1,0 +1,170 @@
+{
+ "slug": "congo-tetra-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Congo Tetra Losing Colour: Age, Light, Stress or Water?",
+ "meta_description": "Congo tetras start grey and colour up over months, and they look washed out in bright, bare tanks. When fading points to stress, a small group or poor water.",
+ "intro": "Congo tetras are large African tetras whose scales flash orange, gold and blue in the right light, with long, white-edged fins in males. The species profile on this site notes that grey juveniles colour up as they mature and that the species is sensitive to water quality. A congo that looks dull may simply be young, or may be telling you about its surroundings.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Young fish start grey"
+  },
+  {
+   "type": "p",
+   "text": "Congos in shops are often small, silvery-grey juveniles. The iridescent colours and long fins develop over months. A young congo that has not coloured up yet has not lost anything."
+  },
+  {
+   "type": "h2",
+   "text": "Males and females"
+  },
+  {
+   "type": "p",
+   "text": "Males are larger, more colourful and grow long, feathery tail and dorsal fins. Females are smaller, plainer and more golden. A group with some brighter and some quieter fish is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Light and background"
+  },
+  {
+   "type": "p",
+   "text": "Congo colour comes from light reflecting off the scales. In a brightly lit tank with a pale floor and no cover, they often look washed out. A dark substrate, floating plants to soften the light and a dark background bring out the colours."
+  },
+  {
+   "type": "h2",
+   "text": "A nervous group"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends groups of six. Small or crowded groups are more nervous, and stressed congos fade. Peaceful tank mates and open swimming space help."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–28 °C, pH 6.0–7.5 and 3–18 dGH. Congos react to nitrate and ammonia with faded colour and clamped fins. Test the water if the whole group dulls."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "A varied diet of quality flake, small pellets, frozen foods and some plant matter supports colour."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Why",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "Small grey fish",
+     "Juvenile",
+     "Time"
+    ],
+    [
+     "Plainer, smaller fish",
+     "Female",
+     "Nothing"
+    ],
+    [
+     "Dull in a bright, bare tank",
+     "Lighting",
+     "Dark floor, floating plants"
+    ],
+    [
+     "Faded and skittish",
+     "Small group",
+     "Six or more"
+    ],
+    [
+     "Whole group dull",
+     "Water",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check age** and sex.",
+    "**Soften the light.**",
+    "**Keep six or more.**",
+    "**Test the water.**",
+    "**Vary the diet.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Congo tetras look brightest under soft light over a dark floor."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Congo tetra losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my congo tetra grey?",
+     "a": "It may be young; colour comes with age."
+    },
+    {
+     "q": "Are female congos less colourful?",
+     "a": "Yes."
+    },
+    {
+     "q": "What light suits congos?",
+     "a": "Soft light with a dark background."
+    },
+    {
+     "q": "How many congos should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "What water do congos need?",
+     "a": "23–28 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Bloated congo tetra",
+     "url": "/fish-health/congo-tetra-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/congo-tetra"
+    }
+   ]
+  }
+ ]
+}

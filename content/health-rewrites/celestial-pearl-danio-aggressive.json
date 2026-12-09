@@ -1,0 +1,166 @@
+{
+ "slug": "celestial-pearl-danio-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Celestial Pearl Danios Chasing Each Other: Normal Sparring?",
+ "meta_description": "Male celestial pearl danios spar constantly, circling and flaring, and it rarely causes harm. When chasing turns into bullying, and how to calm it.",
+ "intro": "Celestial pearl danios (Danio margaritatus) are tiny fish, about 3 cm long, with dark blue bodies, pale spots and orange-striped fins. The species profile on this site notes that males display vivid colours when competing for females. That competition looks dramatic, but it is mostly harmless.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sparring males"
+  },
+  {
+   "type": "p",
+   "text": "Male CPDs circle each other, flare their fins and dart in. Their colours brighten during these contests. Most sparring is brief and causes no damage."
+  },
+  {
+   "type": "h2",
+   "text": "Telling males and females apart"
+  },
+  {
+   "type": "p",
+   "text": "Males are slimmer, with deeper blue bodies, bright red-orange bellies and strong fin colour. Females are plumper and duller, with paler fins. Knowing which is which helps you judge the group."
+  },
+  {
+   "type": "h2",
+   "text": "When it goes too far"
+  },
+  {
+   "type": "p",
+   "text": "Watch for torn fins, a fish that hides all the time or one that stops eating and grows thin. If one male is being targeted, the group or the tank needs to change. A male that loses over and over may also lose his bright colour."
+  },
+  {
+   "type": "h2",
+   "text": "More females"
+  },
+  {
+   "type": "p",
+   "text": "A group with more females than males spreads the males' attention. Two females to each male is a good aim."
+  },
+  {
+   "type": "h2",
+   "text": "Plants and sight lines"
+  },
+  {
+   "type": "p",
+   "text": "Dense plants break up sight lines, so a beaten male can escape. Mosses, stem plants and a few pieces of wood work well in small tanks."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 40 litre minimum. In a larger tank, each male can claim a patch. The profile also gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "You see",
+    "It means",
+    "Try"
+   ],
+   "rows": [
+    [
+     "Males circling, fins flared",
+     "Normal sparring",
+     "Nothing"
+    ],
+    [
+     "Torn fins",
+     "Real fighting",
+     "More plants"
+    ],
+    [
+     "One male always hiding",
+     "Targeted",
+     "More females, more space"
+    ],
+    [
+     "Thin, hiding fish",
+     "Missing meals",
+     "Feed near cover"
+    ],
+    [
+     "Constant sparring",
+     "Too many males",
+     "Change the ratio"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for damage.**",
+    "**Sex the group.**",
+    "**Add females.**",
+    "**Add plants.**",
+    "**Feed near cover.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Male CPDs spar constantly. Without torn fins or hiding, it is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Celestial pearl danio aggression FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my CPDs chase each other?",
+     "a": "Males spar over females."
+    },
+    {
+     "q": "Is sparring harmful?",
+     "a": "Usually not."
+    },
+    {
+     "q": "How do I tell male CPDs?",
+     "a": "Brighter, with red-orange bellies."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "Two is a good aim."
+    },
+    {
+     "q": "Do plants help?",
+     "a": "Yes, they break up sight lines."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "CPD sunken belly",
+     "url": "/fish-health/celestial-pearl-danio-sunken-belly"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/celestial-pearl-danio"
+    }
+   ]
+  }
+ ]
+}

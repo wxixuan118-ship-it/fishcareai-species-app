@@ -1,0 +1,170 @@
+{
+ "slug": "rosy-barb-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Rosy Barb: Greedy Eater, Eggs or Something Worse?",
+ "meta_description": "Rosy barbs push to the front at feeding time and eat more than they need. How overfeeding, egg-filled females, cool water and dropsy each show up.",
+ "intro": "Rosy barbs (Pethia conchonius) are hardy, lively barbs from the rivers of India. Males turn rose-red in breeding condition, while females are golden. They are also among the greediest fish in a community tank, always first to the food, so a rounder rosy barb is very often just a well-fed one.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "First to the food"
+  },
+  {
+   "type": "p",
+   "text": "Rosy barbs rush the surface at feeding time and eat everything they can. Slower tank mates may go hungry while the barbs overeat. Feed small amounts, spread across the surface, and skip a day each week."
+  },
+  {
+   "type": "h2",
+   "text": "Gold and round"
+  },
+  {
+   "type": "p",
+   "text": "Female rosy barbs are plumper than males, and they fill out further when carrying eggs. Rosy barbs scatter their eggs among plants. A golden female that is round but active and feeding is likely full of eggs."
+  },
+  {
+   "type": "h2",
+   "text": "Cool water slows digestion"
+  },
+  {
+   "type": "p",
+   "text": "Rosy barbs are tough and are sometimes kept cooler than most tropical fish, or in outdoor ponds in summer. In cooler water, food moves through the gut more slowly. The species profile on this site gives 22–28 °C; at the cool end, feed less."
+  },
+  {
+   "type": "h2",
+   "text": "Greens help"
+  },
+  {
+   "type": "p",
+   "text": "Rosy barbs graze soft plants and algae as well as eating meaty food. Blanched spinach, peas and vegetable flakes keep digestion moving."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "Seen from above, a fish with dropsy has scales flared outward and a swollen body, often with bulging eyes. It hides, stops eating and may breathe fast. Move it to a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "A whole group"
+  },
+  {
+   "type": "p",
+   "text": "If several rosy barbs look swollen, the problem is likely feeding or water. The profile gives pH 6.5–7.5 and nitrate under 20 ppm. Test the water and cut back on food."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Cause",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Round after feeding",
+     "Overeating",
+     "Smaller meals"
+    ],
+    [
+     "Golden, round and active",
+     "Female with eggs",
+     "Nothing"
+    ],
+    [
+     "Round in a cool tank",
+     "Slow digestion",
+     "Feed less"
+    ],
+    [
+     "Swollen, scales flared",
+     "Dropsy",
+     "Hospital tank"
+    ],
+    [
+     "Whole group swollen",
+     "Food or water",
+     "Test, feed less"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Spread small meals.**",
+    "**Check if it is a female.**",
+    "**Check the temperature.**",
+    "**Add greens.**",
+    "**Look from above** at the scales."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Rosy barbs are greedy. Feed small amounts and let slower fish have a share."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated rosy barb FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my rosy barb fat?",
+     "a": "Usually overeating or eggs."
+    },
+    {
+     "q": "Are female rosy barbs rounder?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do rosy barbs eat plants?",
+     "a": "They graze soft plants and algae."
+    },
+    {
+     "q": "Does cool water affect digestion?",
+     "a": "Yes, it slows it."
+    },
+    {
+     "q": "What water do rosy barbs need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Rosy barb losing colour",
+     "url": "/fish-health/rosy-barb-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rosy-barb"
+    }
+   ]
+  }
+ ]
+}

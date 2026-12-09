@@ -1,0 +1,170 @@
+{
+ "slug": "rainbow-shark-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbow Shark Lying on the Bottom: Resting or Sinking?",
+ "meta_description": "Rainbow sharks rest on the bottom and guard caves, so low swimming is normal. When lying still, pale and listless means bullying, poor water, cold or illness.",
+ "intro": "Rainbow sharks spend their lives near the bottom, guarding caves and grazing surfaces. A rainbow shark resting on the substrate or a rock is usually just resting. The question is whether it can lift off easily, and whether its colour stays strong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A bottom fish"
+  },
+  {
+   "type": "p",
+   "text": "Rainbow sharks often rest on the substrate, a flat rock or inside a cave, then dart off when something catches their attention. A shark that rests low but chases intruders and feeds is behaving normally."
+  },
+  {
+   "type": "h2",
+   "text": "Colour as a gauge"
+  },
+  {
+   "type": "p",
+   "text": "A healthy rainbow shark has a deep black body and bright red fins. A stressed or ill one fades to grey with paler fins. A shark lying still and faded is more worrying than one resting with strong colour."
+  },
+  {
+   "type": "h2",
+   "text": "The loser of a fight"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes they are aggressive to their own kind and lookalikes. In a tank with two rainbow sharks, or a similar fish, the beaten one often lies low, faded and hidden. Keep one rainbow shark per tank."
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C. A shark in cooler water becomes sluggish and spends more time on the bottom. Check the heater."
+  },
+  {
+   "type": "h2",
+   "text": "Waste"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite make fish listless. Test the water. The profile gives pH 6.5–7.5 and a 200 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Sinking that will not stop"
+  },
+  {
+   "type": "p",
+   "text": "A shark that cannot lift off the bottom, or sinks again as soon as it stops swimming, may have a swim bladder problem or a serious illness. Separate it and watch closely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "On the bottom it",
+    "Reason",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Rests, then chases intruders",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Lies faded and hidden",
+     "Lost a fight",
+     "One shark per tank"
+    ],
+    [
+     "Sluggish in cool water",
+     "Too cold",
+     "Check the heater"
+    ],
+    [
+     "Listless, breathing fast",
+     "Poor water",
+     "Test, change water"
+    ],
+    [
+     "Cannot lift off",
+     "Swim bladder or illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the colour.**",
+    "**Watch it lift off.**",
+    "**Count the sharks.**",
+    "**Check the heater.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A rainbow shark resting on the bottom with strong colour is usually fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbow shark sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my rainbow shark on the bottom?",
+     "a": "Often resting, but check its colour."
+    },
+    {
+     "q": "Why has my rainbow shark gone grey?",
+     "a": "Stress or illness."
+    },
+    {
+     "q": "Can two rainbow sharks live together?",
+     "a": "Usually not."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "24–27 °C."
+    },
+    {
+     "q": "How big a tank do they need?",
+     "a": "At least 200 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Rainbow shark jumping",
+     "url": "/fish-health/rainbow-shark-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-shark"
+    }
+   ]
+  }
+ ]
+}

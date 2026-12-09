@@ -1,0 +1,178 @@
+{
+ "slug": "sparkling-gourami-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Sparkling Gourami Curled or Bent: Spawning Wrap or Illness?",
+ "meta_description": "Sparkling gouramis wrap around each other when spawning, which can look like a curled body. When a lasting bend means injury, poor water, TB or a deformity.",
+ "intro": "Sparkling gouramis (Trichopsis pumila) are tiny labyrinth fish from slow streams, ditches and rice paddies of Southeast Asia, with blue eyes and fins edged in red. Males make quiet croaking sounds when they display. Some of their normal behaviour involves curling the body, which is easy to mistake for illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The spawning embrace"
+  },
+  {
+   "type": "p",
+   "text": "When spawning, the male wraps his body around the female beneath a bubble nest, and both curve tightly for a few seconds. This happens again and again during a spawning session. Both fish straighten afterwards."
+  },
+  {
+   "type": "h2",
+   "text": "Display bends"
+  },
+  {
+   "type": "p",
+   "text": "Males curve their bodies and spread their fins toward each other while croaking. These displays are brief."
+  },
+  {
+   "type": "h2",
+   "text": "A bend that stays"
+  },
+  {
+   "type": "p",
+   "text": "The concern is a bend or curl that does not straighten, whether the fish is resting or swimming. How it appeared tells you the likely cause."
+  },
+  {
+   "type": "h2",
+   "text": "Sudden, with twitching"
+  },
+  {
+   "type": "p",
+   "text": "A gourami that bends suddenly and twitches may be reacting to something in the water, such as ammonia, nitrite or medication. Test the water and do a water change. The species profile on this site gives 23–28 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Slow, with weight loss"
+  },
+  {
+   "type": "p",
+   "text": "A bend that develops over weeks, along with weight loss and dull colour, may be fish tuberculosis. It has no reliable cure. Remove the fish to protect others, and wear gloves when working in the tank, as it can infect people through cuts."
+  },
+  {
+   "type": "h2",
+   "text": "Born that way"
+  },
+  {
+   "type": "p",
+   "text": "A gourami that has had a gentle curve since you bought it, and eats and swims normally, may have been born with it. It needs no treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Gentle conditions"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes they prefer gentle flow. Strong current exhausts these tiny fish. Floating plants and calm water suit them best."
+  },
+  {
+   "type": "table",
+   "head": [
+    "How the bend looks",
+    "Cause",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Male wrapped around female",
+     "Spawning",
+     "Nothing"
+    ],
+    [
+     "Brief curve while croaking",
+     "Display",
+     "Nothing"
+    ],
+    [
+     "Sudden, with twitching",
+     "Water problem",
+     "Test, water change"
+    ],
+    [
+     "Slow, with weight loss",
+     "Possible TB",
+     "Remove, wear gloves"
+    ],
+    [
+     "Since you bought it",
+     "Deformity",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch if it straightens.**",
+    "**Look for a bubble nest.**",
+    "**Test the water.**",
+    "**Note how long** it has been bent.",
+    "**Wear gloves** if TB is possible."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fish TB can infect people through cuts. Wear gloves if you suspect it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sparkling gourami curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my sparkling gourami curled?",
+     "a": "Spawning, display or illness."
+    },
+    {
+     "q": "Do sparkling gouramis croak?",
+     "a": "Yes, males do when displaying."
+    },
+    {
+     "q": "What is fish TB?",
+     "a": "A slow bacterial illness with no reliable cure."
+    },
+    {
+     "q": "Do they need gentle flow?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Sparkling gourami hiding",
+     "url": "/fish-health/sparkling-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sparkling-gourami"
+    }
+   ]
+  }
+ ]
+}

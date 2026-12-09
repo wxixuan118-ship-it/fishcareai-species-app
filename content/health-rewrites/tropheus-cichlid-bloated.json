@@ -1,0 +1,166 @@
+{
+ "slug": "tropheus-cichlid-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Tropheus: Bloat, Overfeeding or a Holding Female?",
+ "meta_description": "Tropheus are algae grazers with long guts, and rich food can bring on deadly bloat. How to tell bloat from a full meal or a mouthbrooding female, and act early.",
+ "intro": "Tropheus (Tropheus moorii) are deep-bodied cichlids from the rocky shores of Lake Tanganyika, where they graze algae from bare rock. The species profile on this site notes their complex social hierarchy and many colour forms. Their long gut is built for plant matter, which is why bloat is the illness Tropheus keepers fear most.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What bloat looks like"
+  },
+  {
+   "type": "p",
+   "text": "Bloat is a digestive illness common in plant-eating African cichlids. The first signs are a fish that refuses food, hides and passes white, stringy droppings. The belly then swells and breathing speeds up. Without treatment it can kill within days, so early action matters."
+  },
+  {
+   "type": "h2",
+   "text": "Rich food sets it off"
+  },
+  {
+   "type": "p",
+   "text": "Tropheus fed protein-rich foods such as bloodworm, beef heart or high-protein pellets are much more likely to develop bloat. Feed a spirulina-based, low-protein diet in small amounts, several times a day, rather than one big meal."
+  },
+  {
+   "type": "h2",
+   "text": "Holding females"
+  },
+  {
+   "type": "p",
+   "text": "Tropheus are mouthbrooders. A female carrying eggs or fry in her mouth has a swollen throat and chin, not a swollen belly, and stops eating for weeks. That is normal. Leave her be."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and rank"
+  },
+  {
+   "type": "p",
+   "text": "Tropheus keep a strict pecking order. In small groups, one fish can take all the aggression, and stressed fish are more prone to bloat. Keepers usually keep them in large groups, often a dozen or more, with plenty of rockwork to spread aggression."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 7.5–8.5, GH 8–15 and nitrate under 20 ppm. Large, regular water changes and stable conditions lower the risk."
+  },
+  {
+   "type": "h2",
+   "text": "Acting early"
+  },
+  {
+   "type": "p",
+   "text": "If you see a Tropheus refuse food and pass white droppings, stop feeding the tank and ask a vet or experienced keeper about treatment straight away. Medication aimed at gut infections, such as metronidazole, works best when it is started early."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Likely",
+    "Do now"
+   ],
+   "rows": [
+    [
+     "Refuses food, white droppings",
+     "Early bloat",
+     "Stop feeding, get advice"
+    ],
+    [
+     "Swollen belly, fast breathing",
+     "Advanced bloat",
+     "Treat urgently"
+    ],
+    [
+     "Swollen throat, not eating",
+     "Holding female",
+     "Leave her be"
+    ],
+    [
+     "Round after a big meal",
+     "Overfeeding",
+     "Smaller meals"
+    ],
+    [
+     "One fish chased and hiding",
+     "Low rank",
+     "Larger group, more rocks"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the droppings.**",
+    "**Check the throat** of females.",
+    "**Switch to a low-protein diet.**",
+    "**Feed small meals.**",
+    "**Act fast** if a fish stops eating."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A Tropheus that refuses food and passes white droppings may have early bloat. Act the same day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated Tropheus FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is bloat in Tropheus?",
+     "a": "A digestive illness that can kill quickly."
+    },
+    {
+     "q": "What causes bloat?",
+     "a": "Rich food, stress and poor water."
+    },
+    {
+     "q": "What should Tropheus eat?",
+     "a": "Low-protein, spirulina-based food."
+    },
+    {
+     "q": "Why is my female's throat swollen?",
+     "a": "She is carrying eggs or fry."
+    },
+    {
+     "q": "How many Tropheus should I keep?",
+     "a": "Large groups, often a dozen or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tropheus-cichlid"
+    }
+   ]
+  }
+ ]
+}

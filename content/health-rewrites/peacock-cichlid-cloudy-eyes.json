@@ -1,0 +1,170 @@
+{
+ "slug": "peacock-cichlid-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Peacock Cichlid With Cloudy Eyes: Fights, Water or Age?",
+ "meta_description": "A cloudy eye on a peacock usually follows a fight or a knock, while two cloudy eyes point to the water. Why ammonia hurts more in hard Malawi water.",
+ "intro": "Peacock cichlids (Aulonocara) are colourful cichlids from Lake Malawi. Males are vivid blue, yellow or red, and the species profile on this site notes they are very aggressive when breeding. A milky or grey film over the eye is a sign of irritation or infection, and its cause is usually close at hand.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye, after a scuffle"
+  },
+  {
+   "type": "p",
+   "text": "Males chase and ram each other, and fish dash into rockwork when chased. A single cloudy eye that appears after a fight, in an otherwise healthy fish, is usually an injury. Clean water lets it heal over one to two weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: the water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes cloud, or several fish are affected, test ammonia, nitrite and nitrate. The profile gives 24–27 °C, pH 7.5–8.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia is harsher in hard water"
+  },
+  {
+   "type": "p",
+   "text": "In alkaline water, more of the ammonia is in its toxic form. A reading that would be mild in soft, acidic water does more damage in a Malawi tank at pH 8. Treat any reading above zero as urgent."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrate creep"
+  },
+  {
+   "type": "p",
+   "text": "Malawi tanks are often heavily stocked to spread aggression, and nitrate climbs quickly. Weekly large water changes keep it in check."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "If the cloudiness thickens, spreads or comes with a fish that hides and stops eating, a bacterial infection may be involved. The cloudy eye treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Older fish"
+  },
+  {
+   "type": "p",
+   "text": "In older peacocks, a cloudy patch deep inside the eye, rather than a film on the surface, may be a cataract. It does not need treatment."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Eye looks",
+    "Points to",
+    "Step"
+   ],
+   "rows": [
+    [
+     "One eye cloudy after a fight",
+     "Injury",
+     "Clean water"
+    ],
+    [
+     "Both eyes cloudy",
+     "Water",
+     "Test, water change"
+    ],
+    [
+     "Several fish affected",
+     "Ammonia or nitrate",
+     "Test, change water"
+    ],
+    [
+     "Thick, spreading film",
+     "Infection",
+     "Treat, hospital tank"
+    ],
+    [
+     "Cloud deep in the eye",
+     "Cataract",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the cloudy eyes.**",
+    "**Watch for fights.**",
+    "**Test ammonia.**",
+    "**Keep up water changes.**",
+    "**Treat if it spreads.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "At high pH, ammonia is more toxic. Treat any reading above zero as urgent."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peacock cichlid cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my peacock's eye cloudy?",
+     "a": "Usually a fight or poor water."
+    },
+    {
+     "q": "Will a cloudy eye heal?",
+     "a": "Usually, in one to two weeks."
+    },
+    {
+     "q": "Is ammonia worse at high pH?",
+     "a": "Yes, more is in the toxic form."
+    },
+    {
+     "q": "Are peacocks aggressive?",
+     "a": "Males are, especially when breeding."
+    },
+    {
+     "q": "What water do peacocks need?",
+     "a": "24–27 °C, pH 7.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Peacock cichlid bulging eyes",
+     "url": "/fish-health/peacock-cichlid-bulging-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peacock-cichlid"
+    }
+   ]
+  }
+ ]
+}

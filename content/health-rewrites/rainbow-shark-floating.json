@@ -1,0 +1,166 @@
+{
+ "slug": "rainbow-shark-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbow Shark Floating at the Top: What Is Going On?",
+ "meta_description": "Rainbow sharks live near the bottom, so one hanging at the surface stands out. How swim bladder trouble, low oxygen, poor water and injury each look.",
+ "intro": "Rainbow sharks (Epalzeorhynchos frenatum) are dark fish with bright red fins that patrol the bottom of the tank and guard a favourite cave. Because they spend so little time near the surface, a rainbow shark drifting or hanging at the top is out of place, and the way it floats tells you a lot.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Gasping or floating?"
+  },
+  {
+   "type": "p",
+   "text": "A shark that swims up and gulps at the surface is short of oxygen. A shark that floats without trying, tail up or tilted, has a buoyancy problem. The first needs aeration straight away. The second needs a look at diet and swim bladder."
+  },
+  {
+   "type": "h2",
+   "text": "Low oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Warm water, a still surface or a failed filter can leave the tank short of oxygen. Rainbow sharks normally stay low, so seeing one gasp at the top is a strong signal. Add an air stone and check the filter."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder"
+  },
+  {
+   "type": "p",
+   "text": "A rainbow shark that floats tail-up or on its side after meals may have gulped air with floating food, or have constipation pressing on the swim bladder. Fast it for two days, then feed sinking pellets and blanched vegetables."
+  },
+  {
+   "type": "h2",
+   "text": "Swollen and buoyant"
+  },
+  {
+   "type": "p",
+   "text": "A swollen belly can make a fish float. If the belly is large and the scales stand out, see the [bloated rainbow shark page](/fish-health/rainbow-shark-bloated) for causes such as dropsy."
+  },
+  {
+   "type": "h2",
+   "text": "Knocked about"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes rainbow sharks are aggressive to their own kind and lookalikes. A shark beaten in a fight, or one that jumped and hit the lid, may struggle to swim properly for a while. Keep one rainbow shark per tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 6.5–7.5 and a 200 litre minimum. Ammonia, nitrite or a sudden temperature change can leave a fish weak and drifting. Test straight away."
+  },
+  {
+   "type": "table",
+   "head": [
+    "At the surface it",
+    "Probably",
+    "First step"
+   ],
+   "rows": [
+    [
+     "Gulps air",
+     "Low oxygen",
+     "Add aeration"
+    ],
+    [
+     "Floats tail-up after meals",
+     "Swim bladder",
+     "Fast, then sinking food"
+    ],
+    [
+     "Floats with a swollen belly",
+     "Bloat or dropsy",
+     "Check the scales"
+    ],
+    [
+     "Drifts after a fight",
+     "Injury",
+     "Separate"
+    ],
+    [
+     "Weak, pale and drifting",
+     "Poor water",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide gasping or floating.**",
+    "**Add aeration** if gasping.",
+    "**Fast for two days.**",
+    "**Check the belly.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Rainbow sharks belong near the bottom. Any time spent at the surface is worth checking."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbow shark floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my rainbow shark at the surface?",
+     "a": "Low oxygen or buoyancy trouble."
+    },
+    {
+     "q": "Can floating food cause floating?",
+     "a": "It can lead to swallowed air."
+    },
+    {
+     "q": "Do rainbow sharks fight?",
+     "a": "Yes, with their own kind."
+    },
+    {
+     "q": "What do rainbow sharks eat?",
+     "a": "Sinking pellets and vegetables."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-shark"
+    }
+   ]
+  }
+ ]
+}

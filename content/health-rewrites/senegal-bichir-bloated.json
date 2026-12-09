@@ -1,0 +1,166 @@
+{
+ "slug": "senegal-bichir-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Senegal Bichir: Big Meal, Swallowed Fish or Illness?",
+ "meta_description": "Bichirs hunt by smell at night and swallow sleeping tank mates. How to tell a meal lump from constipation or dropsy, and feed this slow predator well.",
+ "intro": "Senegal bichirs (Polypterus senegalus) are long, grey fish with a row of small finlets along the back and thick, armoured scales. The species profile on this site notes that they breathe air. They hunt mostly by smell, often after dark, and will eat almost anything that fits in their mouths. A bichir with a swollen middle has usually eaten well, but not always.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A lump after the night"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs search the bottom at night and swallow small fish that are resting. If a small tank mate has gone missing and the bichir has a lump in its middle the next morning, the mystery is solved. The lump shrinks over a few days. Keep bichirs only with fish too large to swallow."
+  },
+  {
+   "type": "h2",
+   "text": "Driven by smell"
+  },
+  {
+   "type": "p",
+   "text": "Because bichirs find food by smell, they search out every scrap and keep eating while there is food in the tank. Feed amounts they finish within a few minutes, and remove leftovers. Adults do not need large meals every day."
+  },
+  {
+   "type": "h2",
+   "text": "Sticks that swell"
+  },
+  {
+   "type": "p",
+   "text": "Dry pellet sticks soak up water and swell inside the gut. A bichir that gulps several dry sticks may look bloated soon after. Soak dry food before feeding, and mix in frozen prawn, bloodworm and earthworm."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "If the belly stays swollen for days and you see little waste, stop feeding for three or four days. Then offer smaller meals of soft, meaty food."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy on an armoured fish"
+  },
+  {
+   "type": "p",
+   "text": "Bichir scales are thick and interlocking, so dropsy may not show as the usual raised scales. Look instead for a body that looks stretched and puffy along its length, bulging eyes and a fish that hides and stops eating. Ask a vet for help."
+  },
+  {
+   "type": "h2",
+   "text": "Air and buoyancy"
+  },
+  {
+   "type": "p",
+   "text": "Because bichirs gulp air, a swollen fish may also float awkwardly. The [bichir floating page](/fish-health/senegal-bichir-floating) covers buoyancy problems. The profile gives 22–28 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Lump and a missing fish",
+     "Swallowed tank mate",
+     "Wait; bigger tank mates"
+    ],
+    [
+     "Round soon after dry food",
+     "Swollen sticks",
+     "Soak food first"
+    ],
+    [
+     "Swollen for days, little waste",
+     "Constipation",
+     "Fast, then soft food"
+    ],
+    [
+     "Puffy all over, bulging eyes",
+     "Possible dropsy",
+     "Vet advice"
+    ],
+    [
+     "Swollen and floating",
+     "Buoyancy problem",
+     "See the floating page"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count your small fish.**",
+    "**Feed what it finishes in minutes.**",
+    "**Soak dry sticks.**",
+    "**Fast for a few days** if it stays swollen.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Bichirs eat sleeping fish at night. Only keep tank mates too large to swallow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated Senegal bichir FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bichir fat?",
+     "a": "A big meal, a swallowed fish or constipation."
+    },
+    {
+     "q": "Do bichirs eat other fish?",
+     "a": "Yes, any that fit in their mouths."
+    },
+    {
+     "q": "Should I soak pellet sticks?",
+     "a": "Yes, they swell in the gut."
+    },
+    {
+     "q": "Do bichirs breathe air?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do bichirs need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/senegal-bichir"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "tiger-barb-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on Tiger Barbs: Normal Red or a Warning Sign?",
+ "meta_description": "Tiger barbs have red fin edges and males get a red snout when breeding. Red lines in the fins or patches on the body are different. How to tell and fix it.",
+ "intro": "Tiger barbs (Puntigrus tetrazona) are gold with four bold black bands and red on their fins. Red is part of their normal look, so new owners can easily mistake it for illness, or miss real red streaks among the normal colour. Knowing where red belongs makes the difference.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Red that belongs"
+  },
+  {
+   "type": "p",
+   "text": "Healthy tiger barbs have red edges on the dorsal and tail fins and red on the pelvic fins. Males in breeding condition develop a bright red snout. Albino and green varieties also show red fin edges. This red is even, symmetrical and present on both sides."
+  },
+  {
+   "type": "h2",
+   "text": "Red that does not"
+  },
+  {
+   "type": "p",
+   "text": "Streaks are thin red lines running along the fin rays, red blotches on the gold or black of the body or redness around the gills or vent. They appear on one fish or several, and they come and go with conditions in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Nipping wars"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs nip each other, especially in small groups. Bitten fins can look red and ragged at the edges. The species profile on this site recommends groups of six or more, and ten or more is better, as it spreads the nipping."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite are the most common causes of red streaks. Test both. The profile gives 20–26 °C, pH 6–8, nitrate under 20 ppm and an 80 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "Streaks that spread into sores, or a fish that becomes listless and stops eating, may point to a bacterial infection. Move it to a hospital tank and ask about treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Red streaks caused by water usually fade within days once the water is fixed. Bitten fins regrow over weeks in clean water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Red appears",
+    "Meaning",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Fin edges and snout",
+     "Normal colour",
+     "Nothing"
+    ],
+    [
+     "Lines in the fin rays",
+     "Water irritation",
+     "Test, change water"
+    ],
+    [
+     "Ragged, red fin edges",
+     "Nipping",
+     "Bigger group"
+    ],
+    [
+     "Red sores",
+     "Infection",
+     "Hospital tank"
+    ],
+    [
+     "Fading after water change",
+     "Healing",
+     "Keep water clean"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with normal red.**",
+    "**Test the water.**",
+    "**Count the group.**",
+    "**Separate fish with sores.**",
+    "**Keep the water clean.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Tiger barbs are meant to have red fin edges. Look for lines and patches instead."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tiger barb red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is red on tiger barbs normal?",
+     "a": "Yes, on fin edges and the snout."
+    },
+    {
+     "q": "What causes red streaks?",
+     "a": "Usually ammonia or nitrite."
+    },
+    {
+     "q": "Why are my tiger barbs' fins red and ragged?",
+     "a": "They may be nipping each other."
+    },
+    {
+     "q": "How many tiger barbs should I keep?",
+     "a": "Six or more, ideally ten."
+    },
+    {
+     "q": "What water do tiger barbs need?",
+     "a": "20–26 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Tiger barb tank size calculator",
+     "url": "/calculators/tiger-barb-tank-size/"
+    },
+    {
+     "label": "Aggressive tiger barbs",
+     "url": "/fish-health/tiger-barb-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tiger-barb"
+    }
+   ]
+  }
+ ]
+}

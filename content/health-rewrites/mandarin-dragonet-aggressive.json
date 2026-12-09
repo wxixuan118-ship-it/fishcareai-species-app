@@ -1,0 +1,170 @@
+{
+ "slug": "mandarin-dragonet-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Mandarin Dragonet: Two Males or Pod Rivals?",
+ "meta_description": "Mandarins are peaceful with most fish, but two males fight hard, and other pod-eaters compete for the same food. How to spot the cause and keep the peace.",
+ "intro": "Mandarin dragonets (Synchiropus splendidus) are slow, brightly patterned reef fish that hop over rock picking off copepods and amphipods. The species profile on this site notes they need an established tank. They are among the most peaceful fish on a reef, so when a mandarin turns aggressive, there is usually a clear reason.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Two males"
+  },
+  {
+   "type": "p",
+   "text": "Male mandarins fight each other. They raise their tall first dorsal fin, circle and bite, and the loser may be harassed until it dies. Males have a tall, spiny first dorsal fin, while females have a short one. Keep only one male per tank."
+  },
+  {
+   "type": "h2",
+   "text": "A male and a female"
+  },
+  {
+   "type": "p",
+   "text": "A male and female usually live together peacefully. At dusk, the male may display to the female, and the pair rises into the water together to spawn. This is courtship, not aggression."
+  },
+  {
+   "type": "h2",
+   "text": "Rivals for pods"
+  },
+  {
+   "type": "p",
+   "text": "Other dragonets, such as scooter dragonets, and some small blennies feed on the same copepods. In a tank without enough pods, mandarins may chase these rivals. A large, mature tank with plenty of live rock supports more pod-eaters."
+  },
+  {
+   "type": "h2",
+   "text": "Hunger"
+  },
+  {
+   "type": "p",
+   "text": "A hungry mandarin may become more active and pushy. Many can be trained to eat frozen foods such as brine shrimp and mysis, which takes pressure off the pod population."
+  },
+  {
+   "type": "h2",
+   "text": "Being bullied"
+  },
+  {
+   "type": "p",
+   "text": "Mandarins are slow and easily outcompeted. Aggressive tank mates such as some dottybacks or large wrasses may chase them. A mandarin that hides and grows thin may be the victim, not the aggressor."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C and pH 8.1–8.4. Stable water supports the pod population as well as the fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Who is fighting",
+    "Why",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Two males",
+     "Rivalry",
+     "One male per tank"
+    ],
+    [
+     "Male and female at dusk",
+     "Courtship",
+     "Nothing"
+    ],
+    [
+     "Mandarin and scooter",
+     "Pod competition",
+     "More live rock or fewer pod-eaters"
+    ],
+    [
+     "Mandarin chasing at feeding",
+     "Hunger",
+     "Train to frozen food"
+    ],
+    [
+     "Others chasing the mandarin",
+     "Bullying",
+     "Rehome the bully"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the fins** for males.",
+    "**Watch at dusk.**",
+    "**Count the pod-eaters.**",
+    "**Offer frozen food.**",
+    "**Watch for bullies.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Two male mandarins fight. A male and a female usually get along."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive mandarin dragonet FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my mandarins fighting?",
+     "a": "Usually two males."
+    },
+    {
+     "q": "How do I tell males from females?",
+     "a": "Males have a tall first dorsal fin."
+    },
+    {
+     "q": "Can mandarins live with scooters?",
+     "a": "Only with plenty of pods."
+    },
+    {
+     "q": "Can mandarins eat frozen food?",
+     "a": "Many can be trained to."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "Mandarin dragonet jumping",
+     "url": "/fish-health/mandarin-dragonet-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/mandarin-dragonet"
+    }
+   ]
+  }
+ ]
+}

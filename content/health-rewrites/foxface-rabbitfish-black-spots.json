@@ -1,0 +1,166 @@
+{
+ "slug": "foxface-rabbitfish-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on a Foxface Rabbitfish: Mood Marks or Disease?",
+ "meta_description": "Foxfaces wear a black face mask and turn dark-blotched when scared or asleep. When dark marks are healing injuries, ammonia burns or parasites, and what to do.",
+ "intro": "The foxface rabbitfish (Siganus vulpinus) is bright yellow with a striking black and white face. The species profile on this site notes that it changes colour with mood. Dark markings on a foxface are therefore not always a problem. Where they appear, how long they last and what they look like tell you which kind you are seeing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The mask"
+  },
+  {
+   "type": "p",
+   "text": "Every foxface has a dark band through the eye and a dark throat and chest, set against white. This mask is part of the species and stays the same day to day."
+  },
+  {
+   "type": "h2",
+   "text": "Night and fear patterns"
+  },
+  {
+   "type": "p",
+   "text": "When resting at night or after a fright, a foxface turns blotchy, with dark brown patches over the body. These vanish within minutes once the fish calms or the lights come on. The [foxface pale colour page](/fish-health/foxface-rabbitfish-pale-color) covers this colour change."
+  },
+  {
+   "type": "h2",
+   "text": "Healing skin"
+  },
+  {
+   "type": "p",
+   "text": "A foxface that scraped itself on rock or got its spines caught in a net may show a dark patch where the skin is healing. These marks stay in one place and slowly fade over a week or two."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia burns"
+  },
+  {
+   "type": "p",
+   "text": "After an ammonia spike, some fish show dark patches as the skin recovers. If several fish develop dark marks after a problem with the filter or a crash in the tank, this is the likely cause. Test the water and keep it stable."
+  },
+  {
+   "type": "h2",
+   "text": "Tiny black dots"
+  },
+  {
+   "type": "p",
+   "text": "Pepper-sized black dots scattered over the body, which do not fade with mood, may be a parasite known as black ich. It is best known on tangs, so if you keep tangs, check them too. Treatment is done in a separate tank, and the tang diseases guide describes it."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 8–8.3 and nitrate under 20 ppm. Stable water helps both colour and skin healing."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Dark mark",
+    "Most likely",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Black band through the eye",
+     "Normal mask",
+     "Nothing"
+    ],
+    [
+     "Brown blotches at night",
+     "Mood colour",
+     "Nothing"
+    ],
+    [
+     "One patch after a scrape",
+     "Healing skin",
+     "Watch it fade"
+    ],
+    [
+     "Patches after an ammonia spike",
+     "Burns",
+     "Stable water"
+    ],
+    [
+     "Pepper-like dots",
+     "Possible black ich",
+     "Separate tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check in daylight.**",
+    "**Look for a scrape** or net injury.",
+    "**Test ammonia.**",
+    "**Look closely for dots.**",
+    "**Check any tangs.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Foxface spines are venomous. Use a container, not your hands, if you need to move one."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Foxface black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is the black face mask normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "Why does my foxface turn blotchy?",
+     "a": "At night or when frightened."
+    },
+    {
+     "q": "Can ammonia cause dark patches?",
+     "a": "Yes, as the skin heals."
+    },
+    {
+     "q": "What is black ich?",
+     "a": "A parasite seen mostly on tangs."
+    },
+    {
+     "q": "What water do foxfaces need?",
+     "a": "23–27 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Tang diseases",
+     "url": "/guides/tang-fish-care/diseases/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/foxface-rabbitfish"
+    }
+   ]
+  }
+ ]
+}

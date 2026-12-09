@@ -1,0 +1,170 @@
+{
+ "slug": "royal-gramma-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Royal Gramma Swimming Sideways or Upside Down: Is It Normal?",
+ "meta_description": "Royal grammas keep their belly toward the nearest rock, so they often hang sideways or upside down under ledges. When tilting means trouble instead.",
+ "intro": "The royal gramma (Gramma loreto) is a small Caribbean reef fish, violet at the front and yellow at the back. The species profile on this site describes it as a solitary fish that keeps to the middle levels of the tank. It also has a habit that alarms new owners: it lines its belly up with the nearest surface rather than with the floor.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Belly to the rock"
+  },
+  {
+   "type": "p",
+   "text": "Grammas orient themselves to the rock beside or above them, not to the light. Under an overhang, a gramma swims upside down. Beside a steep rock wall, it may hang on its side. If it turns upright as soon as it swims out into open water, this is normal behaviour, not illness."
+  },
+  {
+   "type": "h2",
+   "text": "At the mouth of its cave"
+  },
+  {
+   "type": "p",
+   "text": "A gramma claims a cave or crevice and spends much of the day near its entrance, sometimes at odd angles. Males may stuff the cave with bits of algae as a nest. A fish that hovers sideways at its own doorway is at home."
+  },
+  {
+   "type": "h2",
+   "text": "Tilted in open water"
+  },
+  {
+   "type": "p",
+   "text": "The warning sign is a gramma that tilts, rolls or drifts in open water, away from any rock, and struggles to hold its position. That fish has lost control of its balance and needs a closer look."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder and diet"
+  },
+  {
+   "type": "p",
+   "text": "A gramma that tips over after meals may have eaten too much, especially of dry food. Feed small portions of frozen mysis and brine shrimp once or twice a day, and fast it for a day if it struggles after eating."
+  },
+  {
+   "type": "h2",
+   "text": "After a jump"
+  },
+  {
+   "type": "p",
+   "text": "Grammas are known jumpers. A fish that hit the lid or landed outside the tank may swim crookedly for a while as it recovers. A tight lid or mesh cover prevents this."
+  },
+  {
+   "type": "h2",
+   "text": "Water and parasites"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 8–8.5 and nitrate under 20 ppm. Check salinity as well. A gramma that loses its balance while breathing fast, scratching or showing spots or a dusty film may have a marine parasite in its late stages and needs treatment in a separate tank."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Position",
+    "Normal or not",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Upside down under a ledge",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Sideways by its cave",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Rolling in open water",
+     "Not normal",
+     "Check water and diet"
+    ],
+    [
+     "Crooked after a jump",
+     "Injury",
+     "Quiet tank, fit a lid"
+    ],
+    [
+     "Tilting with fast breathing",
+     "Possible parasite",
+     "Separate tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**See where it is** when it tilts.",
+    "**Watch it in open water.**",
+    "**Feed smaller frozen meals.**",
+    "**Test the water** and salinity.",
+    "**Cover the tank.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A royal gramma upside down under a rock is behaving normally. It orients to the rock, not the floor."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Royal gramma swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my royal gramma upside down?",
+     "a": "It keeps its belly toward the nearest rock."
+    },
+    {
+     "q": "When is sideways swimming a problem?",
+     "a": "When it happens in open water."
+    },
+    {
+     "q": "Do royal grammas jump?",
+     "a": "Yes. Use a lid."
+    },
+    {
+     "q": "What do grammas eat?",
+     "a": "Small frozen foods such as mysis."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 8–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Royal gramma hiding",
+     "url": "/fish-health/royal-gramma-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/royal-gramma"
+    }
+   ]
+  }
+ ]
+}

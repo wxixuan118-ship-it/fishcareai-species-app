@@ -1,0 +1,166 @@
+{
+ "slug": "peppered-cory-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Peppered Corys Chasing Each Other: Aggression or Courtship?",
+ "meta_description": "Peppered corys rarely fight. Chasing and nudging is usually males courting females or fish jostling for food. When it is real bullying and what to change.",
+ "intro": "Peppered corys (Corydoras paleatus) are among the most peaceful fish in the hobby. They have small mouths, no real teeth and spend their days sifting sand. When owners see corys chasing, bumping or crowding each other, it is almost always courtship or competition for food, not real aggression.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Courtship chases"
+  },
+  {
+   "type": "p",
+   "text": "Males follow females closely, nudging their sides and heads. This often starts after a cool water change, which can trigger spawning. A pair may form the \"T-position\", with the male across the female's head, before she places sticky eggs on the glass or leaves."
+  },
+  {
+   "type": "h2",
+   "text": "Food scrums"
+  },
+  {
+   "type": "p",
+   "text": "When a wafer lands in one spot, the whole group crowds onto it, pushing and jostling. Spread food across the tank so every cory can eat."
+  },
+  {
+   "type": "h2",
+   "text": "Bumping is not biting"
+  },
+  {
+   "type": "p",
+   "text": "Corys bump and push, but they cannot bite hard. A cory that seems harassed by another cory is rarely injured."
+  },
+  {
+   "type": "h2",
+   "text": "Who is really aggressive?"
+  },
+  {
+   "type": "p",
+   "text": "More often, corys are the victims. Larger fish, cichlids or fin nippers may chase them or steal their food. A cory with torn fins was probably attacked by something else."
+  },
+  {
+   "type": "h2",
+   "text": "A group of six"
+  },
+  {
+   "type": "p",
+   "text": "Corys are happier in groups of six or more. In larger groups, courtship and feeding are spread across more fish."
+  },
+  {
+   "type": "h2",
+   "text": "Stressed corys"
+  },
+  {
+   "type": "p",
+   "text": "Corys that dash wildly around the tank may be reacting to water problems rather than to each other. The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm. The [peppered cory darting page](/fish-health/peppered-cory-darting) covers this."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Explanation",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Male nudging a female",
+     "Courtship",
+     "Nothing"
+    ],
+    [
+     "T-position, eggs on glass",
+     "Spawning",
+     "Nothing"
+    ],
+    [
+     "Crowding a wafer",
+     "Feeding",
+     "Spread the food"
+    ],
+    [
+     "Torn fins on a cory",
+     "Another species",
+     "Find the bully"
+    ],
+    [
+     "Wild dashing",
+     "Water problem",
+     "Test the water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for courtship.**",
+    "**Spread the food.**",
+    "**Check the fins.**",
+    "**Look for bullies.**",
+    "**Keep six or more.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Corys chasing each other are usually courting. Real fights are very rare."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peppered cory aggression FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are peppered corys aggressive?",
+     "a": "Very rarely."
+    },
+    {
+     "q": "Why do corys chase each other?",
+     "a": "Usually courtship."
+    },
+    {
+     "q": "What is the T-position?",
+     "a": "A spawning position."
+    },
+    {
+     "q": "Can corys hurt each other?",
+     "a": "Rarely."
+    },
+    {
+     "q": "How many corys should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

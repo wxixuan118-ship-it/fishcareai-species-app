@@ -1,0 +1,174 @@
+{
+ "slug": "bolivian-ram-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Bolivian Ram Swimming Sideways: Fanning Eggs or Unwell?",
+ "meta_description": "Bolivian rams tilt to fan eggs, dip head-down to sift sand and turn side-on to rivals. When a ram on its side means bullying, swim bladder trouble or bad water.",
+ "intro": "The Bolivian ram (Mikrogeophagus altispinosus) is a peaceful dwarf cichlid from Bolivia and western Brazil, growing to about 8 cm. It is hardier than its cousin, the German blue ram, but the species profile on this site still warns against immature tanks and very large water changes. Several normal ram behaviours involve tilting, so the first job is to rule those out.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Head-down at the sand"
+  },
+  {
+   "type": "p",
+   "text": "Bolivian rams feed by taking mouthfuls of sand and sifting out food. They tip head-down to do it, then spit the sand out through the gills. The profile recommends fine sand for exactly this reason."
+  },
+  {
+   "type": "h2",
+   "text": "Angled over eggs"
+  },
+  {
+   "type": "p",
+   "text": "Both parents guard eggs laid on a flat stone, wood or a broad leaf. While guarding, they hover at an angle over the clutch and fan it with their fins to keep water moving. A pair tilted over a stone is doing its job."
+  },
+  {
+   "type": "h2",
+   "text": "Side-on to a rival"
+  },
+  {
+   "type": "p",
+   "text": "Rams turn side-on to each other with fins spread, as a display. It lasts seconds and ends with one fish leaving."
+  },
+  {
+   "type": "h2",
+   "text": "The chased fish"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that three or four rams in a small tank usually ends with one fish being chased constantly. That fish may end up exhausted, lying on its side in a corner. Keep one fish, a pair or a group of six to eight, and give a bullied ram its own space."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder"
+  },
+  {
+   "type": "p",
+   "text": "A ram that tips sideways after meals, or cannot stay level, may have a swim bladder problem. Fast it for two days, then feed small amounts of soaked or frozen food."
+  },
+  {
+   "type": "h2",
+   "text": "Water swings"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 6.0–7.5 and GH 1–10. A sudden swing after a very large water change or in a new tank can leave a ram listing and breathing fast. Change smaller amounts more often."
+  },
+  {
+   "type": "h2",
+   "text": "Late illness"
+  },
+  {
+   "type": "p",
+   "text": "A ram that lies on its side for days, grows thin and stops eating may have an internal infection. Move it to a quiet hospital tank and seek advice."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Posture",
+    "Likely",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Head-down at the sand",
+     "Feeding",
+     "Nothing"
+    ],
+    [
+     "Tilted over eggs, fanning",
+     "Guarding",
+     "Nothing"
+    ],
+    [
+     "On its side in a corner",
+     "Bullied and exhausted",
+     "Separate"
+    ],
+    [
+     "Tips after meals",
+     "Swim bladder",
+     "Fast, then small meals"
+    ],
+    [
+     "Listing after a big water change",
+     "Water swing",
+     "Smaller changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Rule out feeding** and fanning.",
+    "**Count the rams.**",
+    "**Fast for two days.**",
+    "**Test the water.**",
+    "**Change water in smaller amounts.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bolivian rams tilt over eggs to fan them. That is parenting, not illness."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bolivian ram swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Bolivian ram tilting?",
+     "a": "It may be feeding, fanning eggs or displaying."
+    },
+    {
+     "q": "How many Bolivian rams should I keep?",
+     "a": "One, a pair or six to eight."
+    },
+    {
+     "q": "Do both parents guard eggs?",
+     "a": "Yes."
+    },
+    {
+     "q": "Why fine sand?",
+     "a": "They sift it for food."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bolivian-ram"
+    }
+   ]
+  }
+ ]
+}

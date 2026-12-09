@@ -1,0 +1,170 @@
+{
+ "slug": "pygmy-cory-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Pygmy Cory: Eggs, Big Wafers or Dropsy?",
+ "meta_description": "Pygmy corys are tiny, so a wafer meant for bigger fish can overstuff them. How to tell a female with eggs from overfeeding, constipation or dropsy.",
+ "intro": "Pygmy corys (Corydoras pygmaeus) are among the smallest catfish in the hobby, adults only a couple of centimetres long. They often school in mid-water rather than staying on the bottom. The species profile on this site recommends quiet, well-planted tanks. In a fish this small, even a modest meal shows in the belly.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "How a female looks"
+  },
+  {
+   "type": "p",
+   "text": "Female pygmy corys are a little larger and fuller than males. A female carrying eggs looks broad when seen from above, yet swims and feeds normally. Corys stick their eggs to glass and leaves, often after a cool water change. A plump female that slims down after a few days is healthy."
+  },
+  {
+   "type": "h2",
+   "text": "Food sized for bigger catfish"
+  },
+  {
+   "type": "p",
+   "text": "Algae wafers and catfish pellets are made for bigger fish. Pygmy corys gather around the pieces and can stuff themselves. Crush food into small crumbs, and use micro pellets and small frozen foods such as daphnia and cyclops."
+  },
+  {
+   "type": "h2",
+   "text": "Leftovers"
+  },
+  {
+   "type": "p",
+   "text": "In a small tank, uneaten wafers break down quickly and foul the water. Remove anything left after a couple of hours."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "If a pygmy cory stays swollen and you see little waste, stop feeding for two days, then offer daphnia."
+  },
+  {
+   "type": "h2",
+   "text": "Swelling all over"
+  },
+  {
+   "type": "p",
+   "text": "Corys have bony plates instead of normal scales. Dropsy shows as a puffy body that pushes the plates apart, often with bulging eyes and a fish that sits alone and stops eating. Move it to a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm. Small tanks change quickly. Test the water if more than one fish looks swollen. The Corydoras care guide covers feeding and setup."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Shape",
+    "Reason",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Broad from above, active",
+     "Female with eggs",
+     "Nothing"
+    ],
+    [
+     "Round after wafers",
+     "Overeating",
+     "Crush food smaller"
+    ],
+    [
+     "Swollen, little waste",
+     "Constipation",
+     "Fast, then daphnia"
+    ],
+    [
+     "Puffy, plates pushed apart",
+     "Dropsy",
+     "Hospital tank"
+    ],
+    [
+     "Several swollen",
+     "Water or food",
+     "Test, feed less"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look from above.**",
+    "**Crush the food.**",
+    "**Remove leftovers.**",
+    "**Fast for two days** if needed.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pygmy corys are tiny. Crush wafers and pellets before feeding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated pygmy cory FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pygmy cory fat?",
+     "a": "Eggs, overeating or constipation."
+    },
+    {
+     "q": "Are female corys rounder?",
+     "a": "Yes, especially with eggs."
+    },
+    {
+     "q": "What should pygmy corys eat?",
+     "a": "Small crumbs, micro pellets and small frozen foods."
+    },
+    {
+     "q": "What does dropsy look like on a cory?",
+     "a": "A puffy body with plates pushed apart."
+    },
+    {
+     "q": "What water do pygmy corys need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Pygmy cory rapid breathing",
+     "url": "/fish-health/pygmy-cory-rapid-breathing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

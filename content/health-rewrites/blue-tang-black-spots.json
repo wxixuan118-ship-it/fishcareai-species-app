@@ -1,0 +1,170 @@
+{
+ "slug": "blue-tang-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on a Blue Tang: Black Ich or Normal Pattern?",
+ "meta_description": "Blue tangs have a bold black pattern and can darken under stress. Tiny pepper-like dots are a different matter: black ich. How to spot it and treat it.",
+ "intro": "Blue tangs (Paracanthurus hepatus) have bright blue bodies with a bold black pattern and yellow tails. That black pattern is their signature. But tangs are also the main hosts of a parasite called black ich, which shows as tiny black dots. Telling the two apart is the first step.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The palette pattern"
+  },
+  {
+   "type": "p",
+   "text": "Every blue tang has a black shape running from the eye to the tail, said to look like a painter's palette. It is fixed, sharp-edged and the same on both sides."
+  },
+  {
+   "type": "h2",
+   "text": "Darker or paler with mood"
+  },
+  {
+   "type": "p",
+   "text": "Blue tangs can darken or fade under stress, at night or when frightened. These changes affect large areas of colour and pass within hours."
+  },
+  {
+   "type": "h2",
+   "text": "Pepper dots"
+  },
+  {
+   "type": "p",
+   "text": "Black ich shows as tiny black dots, like ground pepper, scattered over the body and fins. The tang may scratch against rock, become lethargic and lose its appetite. The dots are small flatworms living on the skin."
+  },
+  {
+   "type": "h2",
+   "text": "Treating away from the display"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers use a short freshwater dip, with the water matched for temperature and pH, to dislodge the worms, followed by medication in a separate tank. Follow guidance closely, as dips stress fish. The tang diseases guide describes the process."
+  },
+  {
+   "type": "h2",
+   "text": "Back in the display"
+  },
+  {
+   "type": "p",
+   "text": "The worms lay eggs in the display tank. Keeping the display free of tangs for several weeks lets the cycle die out."
+  },
+  {
+   "type": "h2",
+   "text": "Water and quarantine"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–27 °C and pH 8.1–8.4. Quarantine new tangs, as most black ich arrives with them."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Mark",
+    "What it is",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Black palette shape",
+     "Normal pattern",
+     "Nothing"
+    ],
+    [
+     "Darker overall at night",
+     "Mood colour",
+     "Nothing"
+    ],
+    [
+     "Pepper-like dots",
+     "Black ich",
+     "Dip and treat"
+    ],
+    [
+     "Dots and scratching",
+     "Black ich",
+     "Separate tank"
+    ],
+    [
+     "Dots on new tang",
+     "Brought-in parasite",
+     "Quarantine next time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with the normal pattern.**",
+    "**Look closely for dots.**",
+    "**Watch for scratching.**",
+    "**Treat in a separate tank.**",
+    "**Quarantine new tangs.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Black ich spreads between tangs. Treat all affected fish and quarantine new ones."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Blue tang black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is the black pattern normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "What is black ich?",
+     "a": "Tiny flatworms on the skin."
+    },
+    {
+     "q": "How is black ich treated?",
+     "a": "Often a freshwater dip and medication."
+    },
+    {
+     "q": "Do tangs get black ich more often?",
+     "a": "Yes, they are the main hosts."
+    },
+    {
+     "q": "What water do blue tangs need?",
+     "a": "24–27 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Tang diseases",
+     "url": "/guides/tang-fish-care/diseases/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Blue tang white spots",
+     "url": "/fish-health/blue-tang-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blue-tang"
+    }
+   ]
+  }
+ ]
+}

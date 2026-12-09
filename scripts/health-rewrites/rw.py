@@ -145,6 +145,8 @@ SPECIES_NAMES = {
     'black-phantom-tetra': ['black phantom tetras', 'black phantom tetra', 'black phantoms', 'black phantom', 'phantom tetras', 'phantoms', 'tetras', 'tetra'],
     'pacific-blue-tang': ['pacific blue tangs', 'pacific blue tang', 'regal blue tangs', 'regal blue tang', 'regal tangs', 'regal tang', 'hippo tangs', 'hippo tang', 'blue tangs', 'blue tang', 'tangs', 'tang'],
     'pacu': ['black pacus', 'black pacu', 'tambaquis', 'tambaqui', 'pacus', 'pacu'],
+    'bolivian-ram': ['bolivian rams', 'bolivian ram', 'bolivian butterfly cichlids', 'bolivian butterfly cichlid', 'bolivians', 'rams', 'ram', 'cichlids', 'cichlid'],
+    'tropheus-cichlid': ['tropheus cichlids', 'tropheus cichlid', 'tropheus moorii', 'moorii', 'tropheus', 'cichlids', 'cichlid'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

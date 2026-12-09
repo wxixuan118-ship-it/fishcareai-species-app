@@ -1,0 +1,166 @@
+{
+ "slug": "black-ghost-knifefish-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Black Ghost Knifefish Hiding All Day: Normal or Not?",
+ "meta_description": "Black ghosts are nocturnal and spend the day in a tube or cave, so daytime hiding is normal. When hiding at night, not eating or pale skin signals a problem.",
+ "intro": "Black ghost knifefish (Apteronotus albifrons) are long, velvet-black fish with a white stripe on the nose and white bands near the tail. They come from the Amazon and Orinoco basins. The species profile on this site describes them as nocturnal and solitary. They find their way and their food with a weak electric field rather than their eyes, which is why bright light matters so little to them and cover matters so much.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A daytime sleeper"
+  },
+  {
+   "type": "p",
+   "text": "A black ghost spends most of the day hidden in a tube, cave or under wood. That is its normal routine. Many keepers use a clear glass or acrylic tube, which gives the fish the snug feeling it needs while still letting you see it."
+  },
+  {
+   "type": "h2",
+   "text": "Out at night"
+  },
+  {
+   "type": "p",
+   "text": "Black ghosts come out after dark to hunt. Watch the tank with the room lights low an hour after the tank lights go out. A fish that swims, feeds and explores at night is healthy."
+  },
+  {
+   "type": "h2",
+   "text": "Not coming out at all"
+  },
+  {
+   "type": "p",
+   "text": "A newly added black ghost may hide day and night for a week or more. Offer frozen bloodworm or other small meaty foods near its hiding place just after the lights go out. If an established fish stops coming out, look for illness or a change in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Another knifefish"
+  },
+  {
+   "type": "p",
+   "text": "The profile describes black ghosts as solitary. Two black ghosts, or other electric fish, may fight, and the loser hides. Keep one per tank."
+  },
+  {
+   "type": "h2",
+   "text": "Too little cover"
+  },
+  {
+   "type": "p",
+   "text": "A black ghost without a proper hiding place is stressed and may hide in corners or behind equipment. Give it a tube or cave just big enough for its body."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C and pH 6–7. Black ghosts have very small scales and are known among keepers to be sensitive to some medications and to poor water. A fish that hides, refuses food and shows pale or cloudy skin needs a water test and careful treatment."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hiding pattern",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Hidden by day, out at night",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "New fish hiding all the time",
+     "Settling in",
+     "Feed near cover after dark"
+    ],
+    [
+     "Hiding and losing a fight",
+     "Another knifefish",
+     "One per tank"
+    ],
+    [
+     "Hiding in corners",
+     "No proper cover",
+     "Add a tube"
+    ],
+    [
+     "Hiding, pale skin, not eating",
+     "Illness or water",
+     "Test, treat carefully"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch at night.**",
+    "**Give it a tube.**",
+    "**Feed after dark.**",
+    "**Keep one per tank.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A black ghost hiding by day is normal. Check it at night instead."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black ghost knifefish hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my black ghost always hiding?",
+     "a": "It is nocturnal."
+    },
+    {
+     "q": "When do black ghosts come out?",
+     "a": "After dark."
+    },
+    {
+     "q": "Do black ghosts need a tube?",
+     "a": "A tube or cave helps them settle."
+    },
+    {
+     "q": "Can two black ghosts live together?",
+     "a": "Usually not."
+    },
+    {
+     "q": "Are black ghosts sensitive to medication?",
+     "a": "Many keepers find them so."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Bloated black ghost knifefish",
+     "url": "/fish-health/black-ghost-knifefish-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-ghost-knifefish"
+    }
+   ]
+  }
+ ]
+}

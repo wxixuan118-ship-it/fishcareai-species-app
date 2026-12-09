@@ -1,0 +1,170 @@
+{
+ "slug": "silver-arowana-coughing",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Arowana Coughing: Gills, Flukes or Gill Curl?",
+ "meta_description": "An occasional cough clears an arowana's gills. Frequent coughing points to dirty water, gill flukes or the start of gill curl. What each looks like.",
+ "intro": "Fish cough. A cough is a quick reverse flush of water through the gills, often with the mouth thrown wide open, which clears particles and mucus. A silver arowana that coughs once in a while is clearing its gills. One that coughs repeatedly is telling you its gills are irritated.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Once in a while"
+  },
+  {
+   "type": "p",
+   "text": "An occasional cough, especially after feeding or when the tank has been stirred up, is normal. If the arowana swims, eats and breathes normally, there is nothing to do."
+  },
+  {
+   "type": "h2",
+   "text": "Coughing a lot"
+  },
+  {
+   "type": "p",
+   "text": "Frequent coughing, especially with faster breathing, flashing against surfaces or gills held open, points to irritation. Start with the water, then look for parasites."
+  },
+  {
+   "type": "h2",
+   "text": "Dirty water"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia, nitrite and high nitrate irritate the gills. The species profile on this site gives nitrate under 20 ppm, pH 6–7.5 and 22–30 °C. Large predators produce a lot of waste, and a tank that is too small for the fish makes it worse. The profile lists a 2,000 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes"
+  },
+  {
+   "type": "p",
+   "text": "Gill flukes are tiny parasites that cling to the gills. Arowanas with flukes cough, flash and may hold one gill cover open. Treatment is available from fish shops and vets; follow the instructions closely."
+  },
+  {
+   "type": "h2",
+   "text": "Gill curl"
+  },
+  {
+   "type": "p",
+   "text": "Gill curl, where the edges of the gill covers begin to curl outward, is a well-known arowana problem. Keepers link it to poor water, high nitrate, low oxygen and cramped tanks. Caught early, better water often stops it getting worse. Advanced cases may need a vet."
+  },
+  {
+   "type": "h2",
+   "text": "Low oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Warm water holds less oxygen. An arowana that coughs and breathes fast in warm water needs more surface movement and aeration."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Coughing with",
+    "Points to",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Nothing else",
+     "Normal clearing",
+     "Nothing"
+    ],
+    [
+     "Fast breathing",
+     "Water or oxygen",
+     "Test, aerate"
+    ],
+    [
+     "Flashing, gill held open",
+     "Gill flukes",
+     "Treat"
+    ],
+    [
+     "Gill covers curling",
+     "Gill curl",
+     "Better water, vet"
+    ],
+    [
+     "High nitrate",
+     "Waste",
+     "More water changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the coughs.**",
+    "**Test the water.**",
+    "**Look for flashing.**",
+    "**Check the gill covers.**",
+    "**Add aeration.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Curling gill covers are an early sign of gill curl. Fix the water straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver arowana coughing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my arowana cough?",
+     "a": "To clear its gills."
+    },
+    {
+     "q": "When is coughing a problem?",
+     "a": "When it happens often."
+    },
+    {
+     "q": "What are gill flukes?",
+     "a": "Tiny parasites on the gills."
+    },
+    {
+     "q": "What is gill curl?",
+     "a": "Gill covers curling outward."
+    },
+    {
+     "q": "What nitrate do arowanas need?",
+     "a": "Under 20 ppm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Silver arowana curled body",
+     "url": "/fish-health/silver-arowana-curled-body"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

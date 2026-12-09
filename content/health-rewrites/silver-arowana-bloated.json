@@ -1,0 +1,170 @@
+{
+ "slug": "silver-arowana-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Silver Arowana: Overfed, Constipated or Ill?",
+ "meta_description": "Arowanas are surface hunters that rarely refuse food, so overfeeding is common. How to tell a full belly from constipation or dropsy, and feed it safely.",
+ "intro": "Silver arowanas are long, silver predators that cruise just below the surface, waiting for insects and small fish. The species profile on this site lists an adult size of 50–80 cm and a minimum tank of 2,000 litres, and notes that they are shy and sensitive to changes. They are also eager eaters, and a bloated arowana is very often a well-fed one.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A full belly"
+  },
+  {
+   "type": "p",
+   "text": "After a big meal, an arowana's belly may look round for a day. It slims down as the food is digested. If the fish is active and eats again normally, this is just a full stomach."
+  },
+  {
+   "type": "h2",
+   "text": "Too much, too often"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas will take food whenever it is offered. Adults do not need large meals every day. Many keepers feed adults smaller meals and skip days, watching body shape rather than appetite."
+  },
+  {
+   "type": "h2",
+   "text": "Feeder fish"
+  },
+  {
+   "type": "p",
+   "text": "Live feeder fish can carry parasites and disease, and fatty feeders can lead to digestive problems. A diet based on quality pellets, insects, prawns and frozen foods is safer."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "If the belly stays swollen and the fish passes little waste, stop feeding for a few days, then offer smaller meals with more variety."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas have large scales, so dropsy is easy to see: the scales lift and stand out from the body. Bulging eyes and a fish that stops eating are also warning signs. Move it to a hospital tank if possible and ask a vet."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–30 °C, pH 6–7.5 and nitrate under 20 ppm. Large predators produce a lot of waste. Large, frequent water changes help prevent internal problems."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Belly looks",
+    "Cause",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Round after a meal",
+     "Full stomach",
+     "Wait a day"
+    ],
+    [
+     "Always round",
+     "Overfeeding",
+     "Smaller meals, skip days"
+    ],
+    [
+     "Swollen, little waste",
+     "Constipation",
+     "Fast, then variety"
+    ],
+    [
+     "Scales lifting",
+     "Dropsy",
+     "Hospital tank, vet"
+    ],
+    [
+     "Swollen after feeder fish",
+     "Possible infection",
+     "Switch to safer foods"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Wait a day** after big meals.",
+    "**Feed less often.**",
+    "**Avoid live feeders.**",
+    "**Check the scales.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Arowanas rarely refuse food. Feed by body shape, not by appetite."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated silver arowana FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my arowana bloated?",
+     "a": "Usually overfeeding."
+    },
+    {
+     "q": "How often should I feed an adult arowana?",
+     "a": "Smaller meals, not every day."
+    },
+    {
+     "q": "Are feeder fish safe?",
+     "a": "They can carry disease."
+    },
+    {
+     "q": "What does dropsy look like?",
+     "a": "Scales lifting from the body."
+    },
+    {
+     "q": "How big a tank does an arowana need?",
+     "a": "At least 2,000 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Silver arowana cloudy eyes",
+     "url": "/fish-health/silver-arowana-cloudy-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}
