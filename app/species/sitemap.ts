@@ -17,7 +17,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const encyclopediaUrls: MetadataRoute.Sitemap = speciesRows.map((r) => ({
     url: `${SITE_URL}/species/${r.slug}`,
-    lastModified: r.updated_at ?? new Date(),
+    // No date is better than "now": a lastmod that changes on every fetch
+    // teaches Google to ignore the field.
+    lastModified: r.updated_at ?? undefined,
     changeFrequency: 'monthly',
     priority: 0.8,
   }))

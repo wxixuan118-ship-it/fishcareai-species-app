@@ -93,7 +93,7 @@ export default function SpeciesGrid({ species }: { species: SpeciesRow[] }) {
         maxWidth: 1200, margin: '24px auto 70px',
         padding: '0 24px',
       }}>
-        {filtered.map(sp => (
+        {filtered.map((sp, i) => (
           <a
             key={sp.slug}
             href={`/species/${sp.slug}`}
@@ -124,6 +124,10 @@ export default function SpeciesGrid({ species }: { species: SpeciesRow[] }) {
                 src={`/assets/encyclopedia/real/${sp.slug}-wikimedia-real.jpg`}
                 alt={sp.common_name}
                 width={400} height={260}
+                // 2026-12-10: the A–Z grid renders 257 cards; only the first
+                // rows are above the fold, so the rest load as they scroll in.
+                loading={i < 8 ? 'eager' : 'lazy'}
+                decoding="async"
                 style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover', objectPosition: 'center' }}
                 onError={e => {
                   ;(e.currentTarget as HTMLImageElement).style.display = 'none'

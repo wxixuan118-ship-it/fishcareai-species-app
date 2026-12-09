@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises'
+import { readdir, readFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import { isSectionBlockArray, type SectionBlock } from '@/lib/health-sections'
 import type { FishHealthContent } from '@/types/fish-health'
@@ -36,6 +36,44 @@ export async function getHealthRewrite(slug: string): Promise<HealthRewrite | nu
   } catch {
     return null
   }
+}
+
+const DATE = /^\d{4}-\d{2}-\d{2}$/
+let updatedIndex: Promise<Map<string, Date>> | null = null
+
+/**
+ * slug → `updated` date of every rewrite file, for the sitemap's lastmod.
+ * 2026-12-10: the sitemap took lastmod from the DB row only, so the ~800
+ * rewritten pages still said 2026-09-19 and gave Google no reason to recrawl.
+ * The files ship inside the image and never change while the process runs,
+ * so they are read once.
+ */
+export function rewriteUpdatedDates(): Promise<Map<string, Date>> {
+  updatedIndex ??= (async () => {
+    const map = new Map<string, Date>()
+    let files: string[]
+    try {
+      files = (await readdir(DIR)).filter((f) => f.endsWith('.json'))
+    } catch {
+      return map
+    }
+    await Promise.all(
+      files.map(async (file) => {
+        try {
+          const data = JSON.parse(await readFile(join(DIR, file), 'utf8')) as Partial<HealthRewrite>
+          // Same acceptance rule as getHealthRewrite(), so only pages that
+          // actually render the rewrite get its date.
+          if (data.slug + '.json' !== file || !isSectionBlockArray(data.sections) || data.sections.length === 0) return
+          if (typeof data.updated !== 'string' || !DATE.test(data.updated)) return
+          map.set(data.slug as string, new Date(data.updated + 'T00:00:00Z'))
+        } catch {
+          // An unreadable file is skipped here, as getHealthRewrite() skips it.
+        }
+      }),
+    )
+    return map
+  })()
+  return updatedIndex
 }
 
 /** The DB row with the rewrite's body and text fields laid over it. */
