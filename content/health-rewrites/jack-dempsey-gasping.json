@@ -1,0 +1,166 @@
+{
+ "slug": "jack-dempsey-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Jack Dempsey Gasping at the Surface: What to Do Now",
+ "meta_description": "A big cichlid gasping at the top is short of oxygen or has damaged gills. The usual causes in a Jack Dempsey tank, from waste and nitrite to fights and heat.",
+ "intro": "Jack Dempseys (Rocio octofasciata) are powerful Central American cichlids, named after a boxer for their fighting habits. The species profile on this site gives an adult size of 20–25 cm and a lifespan of 8–10 years. A Jack Dempsey hanging at the surface with its mouth working is in distress. In a tank holding a fish this size, oxygen can run short quickly.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "First, more air"
+  },
+  {
+   "type": "p",
+   "text": "Whatever the cause, a gasping fish needs oxygen now. Add an air stone, lower the water level slightly so the filter splashes, or point the outlet at the surface. Then look for the reason."
+  },
+  {
+   "type": "h2",
+   "text": "Big fish, big waste"
+  },
+  {
+   "type": "p",
+   "text": "A large cichlid eats a lot and produces a lot of waste. Ammonia and nitrite damage the gills, so the fish struggles even when oxygen is normal. Test the water. The profile gives 22–28 °C, pH 6.5–8, GH 9–20, nitrate under 30 ppm and a 200 litre minimum. A large water change with temperature-matched, dechlorinated water helps quickly."
+  },
+  {
+   "type": "h2",
+   "text": "A failed filter or power cut"
+  },
+  {
+   "type": "p",
+   "text": "If the filter stops, water stops moving and oxygen falls, especially at night. Check that the filter and heater are running. A filter that has been off for hours may release a burst of waste when restarted; rinse it in tank water first. The guide to keeping fish alive without power explains what to do."
+  },
+  {
+   "type": "h2",
+   "text": "Hot weather"
+  },
+  {
+   "type": "p",
+   "text": "Warm water holds less oxygen. On hot days a tank can creep above the profile range, and large fish feel it first. Lower the room temperature, open the lid a little and add aeration."
+  },
+  {
+   "type": "h2",
+   "text": "After a fight"
+  },
+  {
+   "type": "p",
+   "text": "Jack Dempseys fight hard. A fish that has just lost a battle may breathe heavily and hang near the surface. Look for torn fins and missing scales, and separate the fish if the fighting continues."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "If the water tests fine and gasping continues, look for flashing, clamped fins and one gill cover held open. Gill flukes are a common cause in large cichlids."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Ammonia or nitrite above zero",
+     "Waste",
+     "Large water change"
+    ],
+    [
+     "Filter stopped",
+     "No oxygen",
+     "Restore flow"
+    ],
+    [
+     "Hot day, warm tank",
+     "Low oxygen",
+     "Cool, aerate"
+    ],
+    [
+     "Torn fins, hanging at the top",
+     "Lost a fight",
+     "Separate"
+    ],
+    [
+     "Water fine, flashing",
+     "Gill parasites",
+     "Ask about treatment"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration** straight away.",
+    "**Check the filter** and heater.",
+    "**Test the water.**",
+    "**Look for injuries.**",
+    "**Change water** if anything is off."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A gasping Jack Dempsey needs oxygen first. Add aeration before anything else."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Jack Dempsey gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Jack Dempsey gasping?",
+     "a": "Low oxygen, waste, a fight or gill parasites."
+    },
+    {
+     "q": "How big do Jack Dempseys get?",
+     "a": "20–25 cm."
+    },
+    {
+     "q": "What size tank do they need?",
+     "a": "At least 200 litres."
+    },
+    {
+     "q": "Are Jack Dempseys aggressive?",
+     "a": "Yes, and territorial."
+    },
+    {
+     "q": "What should I do first?",
+     "a": "Add aeration."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/jack-dempsey"
+    }
+   ]
+  }
+ ]
+}

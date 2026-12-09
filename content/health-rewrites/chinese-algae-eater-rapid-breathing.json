@@ -1,0 +1,170 @@
+{
+ "slug": "chinese-algae-eater-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Chinese Algae Eater Breathing Fast: Oxygen, Water or Stress?",
+ "meta_description": "Chinese algae eaters breathe through a special gill opening while clinging to glass, so fast breathing is easy to see. What it means and what to check first.",
+ "intro": "The Chinese algae eater (Gyrinocheilus aymonieri) spends much of its time stuck to glass, rock and wood with its sucker mouth. Because its mouth is busy holding on, it has an unusual extra opening at the top of each gill cover that lets water in while it clings. Watching those gill covers pump is the easiest way to judge its breathing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Reading the gill covers"
+  },
+  {
+   "type": "p",
+   "text": "A relaxed algae eater clinging to the glass pumps its gill covers at a steady, moderate pace. Fast, deep pumping that does not slow down, especially in a fish that has stopped grazing, is a sign of trouble. Compare it with the rest of the day: fish breathe faster right after a burst of activity."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water, less oxygen"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 25–28 °C. Warm water holds less oxygen, and Chinese algae eaters come from flowing rivers where oxygen is plentiful. If several fish are breathing fast, add an air stone or point the filter outlet at the surface."
+  },
+  {
+   "type": "h2",
+   "text": "The water"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite damage the gills. Test the water if fast breathing starts after adding fish, cleaning the filter or overfeeding. The profile gives pH 6–8."
+  },
+  {
+   "type": "h2",
+   "text": "Adults that stop grazing"
+  },
+  {
+   "type": "p",
+   "text": "Young Chinese algae eaters eat algae, but adults often switch to other foods and can become thin if they are not fed. A hungry, weak adult may breathe hard and rest more. Offer sinking pellets, algae wafers and some meaty food."
+  },
+  {
+   "type": "h2",
+   "text": "Fights and chasing"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that adults become aggressive. An algae eater that has been chasing other fish, or has been chased, may breathe fast for a while. If it is always fighting, it may need more space; the profile gives 150 litres."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "Fast breathing along with flashing against surfaces or clamped fins can mean gill flukes. They are invisible without a microscope. If the water tests fine and the breathing stays fast, ask a shop about a fluke treatment."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Fast pumping after chasing",
+     "Exertion",
+     "Wait a few minutes"
+    ],
+    [
+     "Several fish breathing fast",
+     "Low oxygen",
+     "Aerate"
+    ],
+    [
+     "Fast breathing after new fish",
+     "Ammonia or nitrite",
+     "Test, change water"
+    ],
+    [
+     "Thin adult, resting",
+     "Hunger",
+     "Pellets and wafers"
+    ],
+    [
+     "Fast breathing and flashing",
+     "Gill flukes",
+     "Ask about treatment"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the gill covers** while it clings.",
+    "**Add aeration.**",
+    "**Test the water.**",
+    "**Feed adults properly.**",
+    "**Look for flashing.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Chinese algae eaters breathe through an extra gill opening while clinging. Fast pumping there is easy to spot."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Chinese algae eater rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Chinese algae eater breathing fast?",
+     "a": "Low oxygen, water problems, hunger or parasites."
+    },
+    {
+     "q": "Do Chinese algae eaters eat algae as adults?",
+     "a": "Often less; feed them other foods too."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "25–28 °C."
+    },
+    {
+     "q": "Are Chinese algae eaters aggressive?",
+     "a": "Adults often are."
+    },
+    {
+     "q": "How big a tank do they need?",
+     "a": "About 150 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Algae eater fish",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Aggressive Chinese algae eater",
+     "url": "/fish-health/chinese-algae-eater-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chinese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

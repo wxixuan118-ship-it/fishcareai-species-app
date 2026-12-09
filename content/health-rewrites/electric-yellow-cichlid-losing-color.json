@@ -1,0 +1,166 @@
+{
+ "slug": "electric-yellow-cichlid-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Electric Yellow Cichlid Losing Colour: Diet, Rank or pH?",
+ "meta_description": "A fading electric yellow is often short of pigment in its diet, losing a rank battle or living in water that has drifted. How to bring back the yellow.",
+ "intro": "Electric yellow cichlids (Labidochromis caeruleus) come from the rocky shores of Lake Malawi and are kept for their bright lemon-yellow colour and black-edged fins. When that yellow fades to cream or a dull mustard, something in the tank has changed. Most causes are slow and fixable.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Yellow comes partly from food"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that colour depends partly on diet. Yellow and orange pigments come from foods rich in carotenoids, such as krill, spirulina and quality cichlid pellets. A diet of cheap flake leaves the fish pale. Many keepers see the colour improve within weeks of a better diet."
+  },
+  {
+   "type": "h2",
+   "text": "The loser fades"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes electric yellows are territorial, especially with their own kind. In a group, the dominant fish keeps the strongest colour, while those lower down fade and hide. More rockwork and more fish spread the aggression."
+  },
+  {
+   "type": "h2",
+   "text": "pH drifting down"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 7.5–8.5 and GH 6–15. In a Malawi tank, pH can slowly fall between water changes as buffers are used up. Fish in water that has drifted soft and acidic often lose colour. Test pH and hardness regularly, and use a buffer or crushed coral if needed."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrate"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives nitrate under 20 ppm. High nitrate over weeks dulls colour and appetite. Regular water changes keep it down."
+  },
+  {
+   "type": "h2",
+   "text": "Age and breeding stock"
+  },
+  {
+   "type": "p",
+   "text": "Older fish may fade slightly. Some fish sold as electric yellows come from paler lines or are crossed with other cichlids, and never reach the full colour. If a fish has always been pale, it may simply be the way it was bred."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and illness"
+  },
+  {
+   "type": "p",
+   "text": "A sudden fade along with hiding, not eating or fast breathing points to stress or illness. Check the water and look for bullying. The profile gives 24–28 °C and a 100 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Over weeks you notice",
+    "Likely cause",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Dull on cheap flake",
+     "Diet",
+     "Carotenoid-rich foods"
+    ],
+    [
+     "One fish fades, hides",
+     "Low rank",
+     "More rocks and fish"
+    ],
+    [
+     "Whole group fading",
+     "pH drift",
+     "Test pH, buffer"
+    ],
+    [
+     "Fading as nitrate rises",
+     "Water quality",
+     "More water changes"
+    ],
+    [
+     "Always pale",
+     "Breeding line",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Upgrade the diet.**",
+    "**Watch the pecking order.**",
+    "**Test pH and hardness.**",
+    "**Test nitrate.**",
+    "**Add rockwork.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Electric yellows need carotenoid-rich food to keep their colour."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Electric yellow losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my electric yellow fading?",
+     "a": "Diet, rank, pH or nitrate."
+    },
+    {
+     "q": "Where are electric yellows from?",
+     "a": "Lake Malawi."
+    },
+    {
+     "q": "What do electric yellows eat?",
+     "a": "Quality cichlid pellets, spirulina and krill."
+    },
+    {
+     "q": "What pH do they need?",
+     "a": "7.5–8.5."
+    },
+    {
+     "q": "Are electric yellows aggressive?",
+     "a": "Territorial, especially with their own kind."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/electric-yellow-cichlid"
+    }
+   ]
+  }
+ ]
+}

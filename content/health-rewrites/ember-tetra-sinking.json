@@ -1,0 +1,170 @@
+{
+ "slug": "ember-tetra-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Ember Tetra Sinking or Resting on the Bottom: Causes",
+ "meta_description": "Ember tetras are tiny and rest low at night, so a fish near the bottom is not always ill. When sinking means overfeeding, strong current, water or illness.",
+ "intro": "Ember tetras are tiny orange fish, about 2 cm long, that school in the middle of planted tanks. The species profile on this site recommends groups of eight to ten. Because they are so small, a single ember on the bottom is easy to spot, and many owners worry. Here is how to tell resting from real trouble.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting at night"
+  },
+  {
+   "type": "p",
+   "text": "At night, embers settle low among plants and on leaves. If you turn on the room light in the evening, you may see them near the bottom. They should rise and school once the tank lights have been on for a while."
+  },
+  {
+   "type": "h2",
+   "text": "Pushed down by flow"
+  },
+  {
+   "type": "p",
+   "text": "Embers are weak swimmers. In a tank with a strong filter outlet, a tired fish may get pushed down and struggle to rise. Reduce flow, or use a spray bar or sponge filter."
+  },
+  {
+   "type": "h2",
+   "text": "A full belly"
+  },
+  {
+   "type": "p",
+   "text": "Tiny fish fed large flakes can overeat, and a swollen gut can upset buoyancy. Feed small amounts of crushed flake or micro pellets, and skip a day each week. A fish that sinks after meals may recover after a short fast."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 5.5–7, nitrate under 20 ppm and a 38 litre minimum. In small tanks, water changes fast. If several embers sit low and look pale, test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "An ember that stays on the bottom, will not rise, looks thin or has clamped fins may be ill. Separate it if possible and watch the rest of the group."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "Embers live a few years. An old fish may slow down and rest more. If there are no other signs, keep it comfortable."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Most likely",
+    "First move"
+   ],
+   "rows": [
+    [
+     "Low at night, fine by day",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Struggling near the filter",
+     "Strong flow",
+     "Reduce flow"
+    ],
+    [
+     "Sinks after meals",
+     "Full gut",
+     "Short fast"
+    ],
+    [
+     "Several fish low and pale",
+     "Water",
+     "Test, change water"
+    ],
+    [
+     "Thin, clamped fins",
+     "Illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the time** of day.",
+    "**Reduce strong flow.**",
+    "**Feed smaller meals.**",
+    "**Test the water.**",
+    "**Separate** a fish that cannot rise."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Embers rest low at night. Check them again after the lights have been on."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ember tetra sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my ember tetra on the bottom?",
+     "a": "Resting, strong flow or illness."
+    },
+    {
+     "q": "Do embers need gentle flow?",
+     "a": "Yes, they are weak swimmers."
+    },
+    {
+     "q": "How many embers should I keep?",
+     "a": "Eight to ten or more."
+    },
+    {
+     "q": "What do embers eat?",
+     "a": "Crushed flake and micro pellets."
+    },
+    {
+     "q": "What water do embers need?",
+     "a": "22–28 °C, pH 5.5–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "Ember tetra hiding",
+     "url": "/fish-health/ember-tetra-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "celestial-pearl-danio-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Celestial Pearl Danio With a Sunken Belly: Feeding Tiny Fish",
+ "meta_description": "Celestial pearl danios are shy, small-mouthed feeders that easily go hungry. How to get food into them, and when a hollow belly means parasites or illness.",
+ "intro": "Celestial pearl danios (Danio margaritatus) are tiny fish, about 3 cm long, with dark blue bodies, pale spots and orange-striped fins. They are shy, often hiding among plants, and have small mouths. A hollow or pinched belly in a CPD usually means it is not eating enough, and getting food into it takes a little care.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Shy feeders"
+  },
+  {
+   "type": "p",
+   "text": "CPDs often hang back at feeding time, especially in tanks with bolder fish. Food may be gone before they come out. Feed near the plants where they hide, or feed twice: once for the other fish, then again for the CPDs."
+  },
+  {
+   "type": "h2",
+   "text": "Small mouths"
+  },
+  {
+   "type": "p",
+   "text": "Normal flakes and pellets are often too big for CPDs. Crush flakes finely, use micro pellets, and offer frozen cyclops, daphnia and baby brine shrimp. Small, frequent meals work best."
+  },
+  {
+   "type": "h2",
+   "text": "Males sparring"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that males display vivid colours when competing for females. Males can spend so much time sparring that they eat less. A thin male that is always fighting may need more space or more females to spread his attention."
+  },
+  {
+   "type": "h2",
+   "text": "New fish"
+  },
+  {
+   "type": "p",
+   "text": "CPDs from shops are often thin. With good feeding, they usually fill out within a few weeks. Quarantine helps you feed them without competition."
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "A CPD that eats well but stays thin, or passes white, stringy droppings, may have internal parasites. Ask about a treatment that is safe for small fish, and dose carefully."
+  },
+  {
+   "type": "h2",
+   "text": "Planted tanks help"
+  },
+  {
+   "type": "p",
+   "text": "Mature, planted tanks grow tiny creatures that CPDs graze between meals. The profile gives 22–26 °C, pH 6.5–7.5, nitrate under 20 ppm and a 40 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Points to",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Hangs back at feeding",
+     "Shy feeder",
+     "Feed near cover"
+    ],
+    [
+     "Ignores flakes",
+     "Food too big",
+     "Crushed flake, frozen foods"
+    ],
+    [
+     "Thin male, always sparring",
+     "Fighting",
+     "More females, more space"
+    ],
+    [
+     "Thin new fish",
+     "Shop condition",
+     "Small, frequent meals"
+    ],
+    [
+     "Eats but stays thin",
+     "Internal parasites",
+     "Ask about treatment"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch who eats.**",
+    "**Use small foods.**",
+    "**Feed near cover.**",
+    "**Watch the males.**",
+    "**Look at the droppings.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "CPDs need tiny food. Crushed flake and frozen cyclops are good choices."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Celestial pearl danio sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my CPD thin?",
+     "a": "Usually it is not getting enough small food."
+    },
+    {
+     "q": "What do CPDs eat?",
+     "a": "Crushed flake, micro pellets and small frozen foods."
+    },
+    {
+     "q": "Are CPDs shy?",
+     "a": "Yes, often."
+    },
+    {
+     "q": "Do male CPDs fight?",
+     "a": "They spar constantly."
+    },
+    {
+     "q": "Can CPDs have parasites?",
+     "a": "Yes, internal parasites can cause thinness."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "CPD curled body",
+     "url": "/fish-health/celestial-pearl-danio-curled-body"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/celestial-pearl-danio"
+    }
+   ]
+  }
+ ]
+}

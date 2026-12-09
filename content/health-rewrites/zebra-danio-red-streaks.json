@@ -1,0 +1,170 @@
+{
+ "slug": "zebra-danio-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on Zebra Danios: What the Red Lines Mean",
+ "meta_description": "Red streaks in a zebra danio's fins or body usually mean poor water or an infection. How to tell them from red strains and what to change in the tank.",
+ "intro": "Zebra danios (Danio rerio) are hardy, striped fish that are often among the first in a new tank. The species profile on this site notes that selective breeding has produced long-finned, albino, golden and fluorescent strains. Red streaks in the fins or on the body are not part of any of these looks. They mean blood vessels are inflamed or damaged.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Red strains are red all over"
+  },
+  {
+   "type": "p",
+   "text": "Some fluorescent strains are bright red or pink across the whole body. That even colour is genetic. Red streaks are thin lines along the fin rays, blotches on the body or redness at the base of the fins. They appear in a fish that did not have them before."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "The most common cause of red streaks is ammonia or nitrite. Zebras are often used to start new tanks, and they may survive the cycling period but show red streaks while it happens. Test the water and change some if needed."
+  },
+  {
+   "type": "h2",
+   "text": "Bacterial infection"
+  },
+  {
+   "type": "p",
+   "text": "If streaks spread, the fish becomes listless, stops eating or develops red sores, a bacterial infection may have set in. Move it to a hospital tank and seek advice."
+  },
+  {
+   "type": "h2",
+   "text": "Long fins, more damage"
+  },
+  {
+   "type": "p",
+   "text": "Long-finned zebras have fins that tear more easily. Damaged fins can show red at the edges while healing. Clean water helps them regrow."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 18–24 °C and notes that most homes do not need a heater. Zebras kept too warm are more stressed and more prone to infection."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "Red streaks from water problems usually fade within days once the water improves. The profile gives pH 6.5–7.5 and a 60 litre minimum. The zebra danio care guide covers tank setup."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Even red colour all over",
+     "Fluorescent strain",
+     "Nothing"
+    ],
+    [
+     "Red lines in the fins",
+     "Ammonia or nitrite",
+     "Test, change water"
+    ],
+    [
+     "Red sores, listless fish",
+     "Infection",
+     "Hospital tank"
+    ],
+    [
+     "Red edges on torn long fins",
+     "Healing damage",
+     "Clean water"
+    ],
+    [
+     "Streaks in a warm tank",
+     "Heat stress",
+     "Cool the tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if it is a red strain.**",
+    "**Test the water.**",
+    "**Change water** if needed.",
+    "**Check the temperature.**",
+    "**Separate** fish with sores."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Red streaks from poor water usually fade within days once the water is fixed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Zebra danio red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my zebra danio have red streaks?",
+     "a": "Usually ammonia or nitrite."
+    },
+    {
+     "q": "Are red zebra danios normal?",
+     "a": "Fluorescent strains are red all over."
+    },
+    {
+     "q": "Can red streaks heal?",
+     "a": "Yes, once the water is fixed."
+    },
+    {
+     "q": "Do zebras need a heater?",
+     "a": "Usually not."
+    },
+    {
+     "q": "What water do zebras need?",
+     "a": "18–24 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Zebra danio care guide",
+     "url": "/guides/zebra-danio-fish-care/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Bloated zebra danio",
+     "url": "/fish-health/zebra-danio-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/zebra-danio"
+    }
+   ]
+  }
+ ]
+}

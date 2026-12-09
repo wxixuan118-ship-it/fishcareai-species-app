@@ -1,0 +1,170 @@
+{
+ "slug": "julii-cory-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Julii Cory With Bulging Eyes: Injury, Water or Infection?",
+ "meta_description": "Corys roll their eyes downward as a normal habit, which is not popeye. When a julii cory's eye really swells, and how injury, water and nets play a part.",
+ "intro": "Julii corys (Corydoras julii) are small, spotted catfish with eyes set high on the head. Corys have a habit that surprises new owners: they can roll their eyes downward, which looks like a wink. That is normal. A true bulging eye, pushed out from the socket and often cloudy, is different.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The cory wink"
+  },
+  {
+   "type": "p",
+   "text": "Corys can swivel their eyes down to look at the substrate. For a moment the eye may look white or rolled back. It returns to normal within a second or two. This is not popeye."
+  },
+  {
+   "type": "h2",
+   "text": "One eye: injury"
+  },
+  {
+   "type": "p",
+   "text": "A single swollen eye usually follows an injury. Corys squeeze into tight caves and under wood, and rough edges can scrape the eye. Check the decor for sharp points."
+  },
+  {
+   "type": "h2",
+   "text": "Netting injuries"
+  },
+  {
+   "type": "p",
+   "text": "Corys have sharp, locking fin spines that catch in nets. A struggling cory can damage an eye while being freed. Move corys with a container or a cup rather than a net."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes swell, test ammonia, nitrite and nitrate. The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm. Dirty substrate is a common source of waste in cory tanks; vacuum it regularly."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "If the eye clouds, the swelling grows or the cory stops eating, a bacterial infection may be involved. Move it to a hospital tank and ask about suitable treatment. Corys are sensitive to some medications, so check labels carefully."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers use Epsom salt to reduce swelling; the pop-eye treatment guide explains dosing. Most injury-related cases clear within a few weeks in clean water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What is going on",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Eye rolls down briefly",
+     "Normal cory wink",
+     "Nothing"
+    ],
+    [
+     "One eye swollen",
+     "Injury",
+     "Check decor"
+    ],
+    [
+     "Swollen after netting",
+     "Net injury",
+     "Use a container"
+    ],
+    [
+     "Both eyes swollen",
+     "Water quality",
+     "Test, vacuum substrate"
+    ],
+    [
+     "Eye cloudy and growing",
+     "Infection",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch if the eye returns** to normal.",
+    "**Check decor** for sharp edges.",
+    "**Move corys in a container.**",
+    "**Test the water.**",
+    "**Use Epsom salt** if advised."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Corys roll their eyes down as a normal habit. A brief white eye is not popeye."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Julii cory bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my cory's eye look white for a moment?",
+     "a": "Corys roll their eyes down."
+    },
+    {
+     "q": "What causes popeye in corys?",
+     "a": "Injury or poor water."
+    },
+    {
+     "q": "Should I net corys?",
+     "a": "Better to use a container."
+    },
+    {
+     "q": "Will popeye heal?",
+     "a": "Usually, in a few weeks."
+    },
+    {
+     "q": "What water do julii need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Julii cory pale",
+     "url": "/fish-health/julii-cory-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/julii-cory"
+    }
+   ]
+  }
+ ]
+}

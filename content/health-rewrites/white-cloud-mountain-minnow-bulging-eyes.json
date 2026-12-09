@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "White Cloud Minnow With Popeye: Knocks, Water or Warmth?",
+ "meta_description": "Bulging eyes in white clouds usually follow a knock, poor water or a tank kept too warm. How to tell which, and how to treat a very small fish gently.",
+ "intro": "White cloud mountain minnows are small, quick cool-water fish, and their eyes are large for their size. When one eye or both start to bulge, the cause is usually a physical knock or something in the water. Small fish can recover well from popeye, but they need careful, gentle treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye: a knock"
+  },
+  {
+   "type": "p",
+   "text": "White clouds dart and spar, and a fish that hits the glass, decor or the lid can damage one eye. If a single eye swells suddenly and the fish still eats, an injury is likely. Look for sharp decor and check that the lid has no rough edges."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: the water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes bulge together, test ammonia, nitrite and nitrate. The species profile on this site gives pH 6–8, nitrate under 20 ppm and a 40 litre minimum. Small tanks change fast, so test whenever something seems off."
+  },
+  {
+   "type": "h2",
+   "text": "Kept too warm"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 16–22 °C. White clouds kept in warm tropical tanks are stressed and more prone to infection. If your tank runs warm, that may be part of the problem. Many keepers keep white clouds unheated in a cool room."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "If the eye turns cloudy, the swelling grows or the fish stops eating, a bacterial infection may be involved. Move the fish to a small hospital tank and ask about suitable treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Gentle treatment"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers use Epsom salt to reduce swelling; the pop-eye treatment guide explains dosing. In a small hospital tank, measure the water volume carefully so you do not overdose a fish this size."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Most cases of popeye from a knock clear in two to four weeks of clean water. Some eyes stay slightly enlarged or cloudy. A white cloud with one damaged eye usually copes well."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What is going on",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "One eye, fish eating",
+     "Knock",
+     "Clean water, check decor"
+    ],
+    [
+     "Both eyes swollen",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Swelling in a warm tank",
+     "Heat stress",
+     "Cool the tank"
+    ],
+    [
+     "Eye cloudy and growing",
+     "Infection",
+     "Hospital tank"
+    ],
+    [
+     "Eye down but cloudy",
+     "Healing scar",
+     "Time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide if it is one eye or both.**",
+    "**Test the water.**",
+    "**Check the temperature.**",
+    "**Check decor** for sharp edges.",
+    "**Measure carefully** before dosing."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "White clouds prefer cool water. A warm tank makes them more prone to infections like popeye."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud popeye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my white cloud have a bulging eye?",
+     "a": "Usually a knock or poor water."
+    },
+    {
+     "q": "What temperature do white clouds need?",
+     "a": "16–22 °C."
+    },
+    {
+     "q": "Can I use Epsom salt?",
+     "a": "Yes, carefully measured."
+    },
+    {
+     "q": "How long does popeye take to heal?",
+     "a": "Two to four weeks."
+    },
+    {
+     "q": "Is popeye contagious?",
+     "a": "The cause may affect other fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "White cloud minnows darting",
+     "url": "/fish-health/white-cloud-mountain-minnow-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

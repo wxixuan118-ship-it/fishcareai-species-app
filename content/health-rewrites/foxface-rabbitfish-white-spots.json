@@ -1,0 +1,166 @@
+{
+ "slug": "foxface-rabbitfish-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Foxface: Night Colours or Marine Ich?",
+ "meta_description": "Foxfaces turn blotchy and pale at night or when scared, which can look like disease. How to tell that from marine ich, and handle this venomous fish safely.",
+ "intro": "The foxface rabbitfish (Siganus vulpinus) is a bright yellow reef fish with a black and white face and a pointed snout. The species profile on this site notes it changes colour with mood. Owners who see white patches on a foxface sometimes fear the worst, but its night and fright colours are often the explanation.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Night and fright colours"
+  },
+  {
+   "type": "p",
+   "text": "When the lights go out, or when a foxface is frightened, it often turns mottled, with dark and pale blotches over the yellow body. It may also raise its spines and hide head-down among rocks. These large, irregular patches are not disease. The fish returns to bright yellow once it calms down or the lights have been on for a while."
+  },
+  {
+   "type": "h2",
+   "text": "What marine ich looks like"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich shows as small, raised white grains, each about the size of a grain of salt, scattered over the fins and body. Unlike night blotches, they stay when the fish calms down and increase over days. The fish may scratch against rock or breathe faster."
+  },
+  {
+   "type": "h2",
+   "text": "Treating away from the reef"
+  },
+  {
+   "type": "p",
+   "text": "Foxfaces are often kept in reef tanks, and copper and many ich treatments harm corals and invertebrates. Fish need to be treated in a separate tank while the display is left without fish for several weeks. The saltwater ich guide explains the process."
+  },
+  {
+   "type": "h2",
+   "text": "Careful with the spines"
+  },
+  {
+   "type": "p",
+   "text": "Rabbitfish have venomous spines in their fins. A sting is very painful. Never handle a foxface with bare hands; use a container rather than a net when moving it, as the spines tangle in netting."
+  },
+  {
+   "type": "h2",
+   "text": "Grazers need greens"
+  },
+  {
+   "type": "p",
+   "text": "Foxfaces are grazers. The profile notes they eat algae and may nip corals. During treatment, offer nori and algae-based foods daily to keep their strength up."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 8–8.3 and nitrate under 20 ppm. Quarantine new fish before adding them to the display, as most ich arrives with them."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Mottled blotches at night",
+     "Night colour",
+     "Nothing"
+    ],
+    [
+     "Blotches when frightened",
+     "Fright colour",
+     "Calm the tank"
+    ],
+    [
+     "Raised white grains",
+     "Marine ich",
+     "Separate treatment tank"
+    ],
+    [
+     "Scratching on rock",
+     "Parasites",
+     "Look closely"
+    ],
+    [
+     "Spines raised, hiding",
+     "Stress",
+     "Leave it alone"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check again** after the lights have been on.",
+    "**Look for raised grains.**",
+    "**Treat in a separate tank.**",
+    "**Use a container**, not bare hands.",
+    "**Feed nori.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Foxface spines are venomous. Never handle the fish with bare hands."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Foxface white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my foxface have white patches at night?",
+     "a": "Night colours are normal."
+    },
+    {
+     "q": "What does marine ich look like?",
+     "a": "Small, raised white grains."
+    },
+    {
+     "q": "Are foxface spines venomous?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can I treat ich in my reef tank?",
+     "a": "Not with copper; move the fish."
+    },
+    {
+     "q": "What do foxfaces eat?",
+     "a": "Mainly algae and nori."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/foxface-rabbitfish"
+    }
+   ]
+  }
+ ]
+}

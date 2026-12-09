@@ -1,0 +1,166 @@
+{
+ "slug": "giant-gourami-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Giant Gourami Gasping: When Air Breathing Is Not Enough",
+ "meta_description": "Giant gouramis gulp air all day, so gasping is easy to confuse with normal breathing. When it is an emergency, from nitrite and heat to a power cut.",
+ "intro": "Giant gouramis are big, air-breathing fish that rise to gulp air many times an hour. That is normal, and it is covered on the [giant gourami rapid breathing page](/fish-health/giant-gourami-rapid-breathing). Gasping is different: a fish that stays at the surface, mouth open, struggling for long periods. Air breathing does not protect a gourami from everything, and some problems can kill even an air-breather.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Gulping or gasping?"
+  },
+  {
+   "type": "p",
+   "text": "A normal gulp is quick: the fish rises, takes air and sinks again. A gasping fish hangs at the surface, breathes repeatedly without leaving and may tilt or rest against the glass. If your gourami stays up there for minutes at a time, treat it as an emergency."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrite and ammonia"
+  },
+  {
+   "type": "p",
+   "text": "These damage the gills and also the blood's ability to carry oxygen. A fish with nitrite poisoning may gasp even with plenty of air. Test the water straight away. A large water change with temperature-matched, dechlorinated water is the fastest help."
+  },
+  {
+   "type": "h2",
+   "text": "A power cut or failed filter"
+  },
+  {
+   "type": "p",
+   "text": "When the filter stops, waste and heat build up. Giant gouramis can breathe air, but the water around them still poisons them as waste rises. Restore flow as soon as you can. The guide to keeping fish alive without power covers emergency steps."
+  },
+  {
+   "type": "h2",
+   "text": "Overheating"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 20–30 °C. On hot days a tank can rise further. Warm water holds less oxygen, and the fish's needs rise. Cool the room and add aeration."
+  },
+  {
+   "type": "h2",
+   "text": "A blocked surface"
+  },
+  {
+   "type": "p",
+   "text": "Thick floating plants or a lid resting on the water can stop a giant gourami from getting air. Keep a clear patch of surface and a gap under the lid."
+  },
+  {
+   "type": "h2",
+   "text": "Gill disease"
+  },
+  {
+   "type": "p",
+   "text": "If the water is fine and the gourami keeps gasping, look for flashing, one gill cover held open or white spots. Gill parasites or infection may be involved. The profile gives pH 6.5–8.0."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Most likely",
+    "First move"
+   ],
+   "rows": [
+    [
+     "Quick trips up and back",
+     "Normal gulping",
+     "Nothing"
+    ],
+    [
+     "Stuck at the surface, nitrite present",
+     "Poisoning",
+     "Large water change"
+    ],
+    [
+     "Filter off, water warming",
+     "Power cut",
+     "Restore flow"
+    ],
+    [
+     "Hot day, gasping",
+     "Overheating",
+     "Cool, aerate"
+    ],
+    [
+     "Surface covered",
+     "No air access",
+     "Clear the surface"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch how long** it stays up.",
+    "**Test nitrite** and ammonia.",
+    "**Check the filter.**",
+    "**Check the temperature.**",
+    "**Clear the surface.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A giant gourami stuck at the surface for minutes at a time needs help now."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Giant gourami gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my giant gourami gasping or just breathing?",
+     "a": "Normal gulps are quick; gasping fish stay at the top."
+    },
+    {
+     "q": "Can nitrite make an air-breather gasp?",
+     "a": "Yes, it affects the blood."
+    },
+    {
+     "q": "What temperature do giant gouramis need?",
+     "a": "20–30 °C."
+    },
+    {
+     "q": "Do giant gouramis need surface access?",
+     "a": "Yes, always."
+    },
+    {
+     "q": "What should I do first?",
+     "a": "Test the water and check the filter."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-gourami"
+    }
+   ]
+  }
+ ]
+}

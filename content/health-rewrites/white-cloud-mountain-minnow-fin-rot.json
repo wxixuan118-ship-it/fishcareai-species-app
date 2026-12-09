@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Fin Rot in White Cloud Minnows: Nippers, Heat and Water",
+ "meta_description": "Ragged fins on a white cloud usually mean nipping tank mates, a tank kept too warm or poor water. How to tell nipping from rot and help the fins grow back.",
+ "intro": "White cloud mountain minnows are small cool-water fish with red-edged fins that males spread wide when displaying. Long-finned varieties are also sold. When those fins turn ragged, it can be fin rot, a bacterial infection of the fin edges, or damage from other fish that may lead to it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Nipped or rotting?"
+  },
+  {
+   "type": "p",
+   "text": "Nipped fins have clean, crescent-shaped bites taken out of them. Fin rot shows as fins that look ragged, with white, grey or reddish edges that slowly move closer to the body. Nips can become infected if the water is poor, so both need clean water."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates that nip"
+  },
+  {
+   "type": "p",
+   "text": "White clouds are often kept with tropical community fish. Barbs and some tetras nip fins, especially the flowing fins of long-finned white clouds. If you see chasing and bites, the tank mates need to change."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 16–22 °C. White clouds kept in warm tropical tanks are stressed, and bacteria that cause fin rot grow faster in warm water. A cooler tank helps both the fish and its fins."
+  },
+  {
+   "type": "h2",
+   "text": "The water"
+  },
+  {
+   "type": "p",
+   "text": "Fin rot is most often linked to waste build-up. Test ammonia, nitrite and nitrate. The profile gives nitrate under 20 ppm, pH 6–8 and a 40 litre minimum. Regular water changes are the main treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Cotton-like edges"
+  },
+  {
+   "type": "p",
+   "text": "If the fin edges turn white and fluffy, or the rot spreads fast, a more aggressive bacterial infection such as columnaris may be involved. Move the fish to a hospital tank and ask about treatment. The fin rot treatment guide explains options."
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Once the cause is fixed, fins usually grow back over several weeks. New growth is often clear at first. Cool water slows regrowth a little, so be patient."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Crescent bites",
+     "Nipping",
+     "Change tank mates"
+    ],
+    [
+     "Ragged, white edges",
+     "Fin rot",
+     "Clean water"
+    ],
+    [
+     "Rot in a warm tank",
+     "Heat stress",
+     "Cool the tank"
+    ],
+    [
+     "Fluffy white edges",
+     "Possible columnaris",
+     "Hospital tank"
+    ],
+    [
+     "Clear new edges",
+     "Regrowth",
+     "Keep water clean"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for bite marks.**",
+    "**Check tank mates.**",
+    "**Check the temperature.**",
+    "**Test the water.**",
+    "**Watch for regrowth.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "White clouds heal best in cool, clean water. Warm tanks slow recovery."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my white cloud's fins ragged?",
+     "a": "Nipping, fin rot or poor water."
+    },
+    {
+     "q": "Do white clouds need cool water?",
+     "a": "Yes, 16–22 °C."
+    },
+    {
+     "q": "Will the fins grow back?",
+     "a": "Usually, over several weeks."
+    },
+    {
+     "q": "What fish nip white clouds?",
+     "a": "Barbs and some tetras."
+    },
+    {
+     "q": "What is columnaris?",
+     "a": "A fast-spreading bacterial infection."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "White cloud minnow popeye",
+     "url": "/fish-health/white-cloud-mountain-minnow-bulging-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

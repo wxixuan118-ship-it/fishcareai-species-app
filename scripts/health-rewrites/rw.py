@@ -137,6 +137,11 @@ SPECIES_NAMES = {
     'sterbai-cory': ['sterbai corydoras', 'sterbai corys', 'sterbai cory', 'sterbai cories', 'sterbais', 'sterbai', 'corydoras', 'corys', 'cory', 'cories'],
     'swordtail': ['green swordtails', 'green swordtail', 'swordtails', 'swordtail', 'swords'],
     'zebra-danio': ['zebra danios', 'zebra danio', 'zebrafish', 'zebras', 'danios', 'danio'],
+    'electric-yellow-cichlid': ['electric yellow cichlids', 'electric yellow cichlid', 'electric yellow labs', 'electric yellow lab', 'yellow labs', 'yellow lab', 'electric yellows', 'labidochromis', 'labs', 'cichlids', 'cichlid'],
+    'fahaka-puffer': ['fahaka puffers', 'fahaka puffer', 'nile puffers', 'nile puffer', 'fahakas', 'fahaka', 'puffers', 'puffer'],
+    'foxface-rabbitfish': ['foxface rabbitfishes', 'foxface rabbitfish', 'foxfaces', 'foxface', 'rabbitfishes', 'rabbitfish'],
+    'jack-dempsey': ['jack dempsey cichlids', 'jack dempsey cichlid', 'jack dempseys', 'jack dempsey', 'dempseys', 'dempsey', 'cichlids', 'cichlid'],
+    'reticulated-hillstream-loach': ['reticulated hillstream loaches', 'reticulated hillstream loach', 'hillstream loaches', 'hillstream loach', 'hillstreams', 'loaches', 'loach'],
 }
 
 

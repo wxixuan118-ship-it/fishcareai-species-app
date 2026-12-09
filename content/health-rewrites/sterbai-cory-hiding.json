@@ -1,0 +1,170 @@
+{
+ "slug": "sterbai-cory-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Sterbai Cory Hiding All the Time: Shy Fish or a Problem?",
+ "meta_description": "Sterbai corys hide when their group is small, the tank is bright or the sand is rough. How to bring them out, and when hiding points to illness or bullying.",
+ "intro": "Sterbai corys (Corydoras sterbai) are dark catfish with pale spots and orange pectoral fins, often kept with discus and other warm-water fish. They are sociable and usually forage in plain view. A sterbai that spends all day hidden under wood or plants is uncomfortable, and the reason is usually in how the tank is set up.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A small group"
+  },
+  {
+   "type": "p",
+   "text": "Corys feel safe in numbers. One or two sterbai on their own often hide constantly. A group of six or more forages more openly and with more confidence."
+  },
+  {
+   "type": "h2",
+   "text": "Bright, open tanks"
+  },
+  {
+   "type": "p",
+   "text": "Corys are often more active in dim light, at dusk and after the lights go out. In a brightly lit tank with no shade, they hide. Floating plants, driftwood and broad-leaved plants give shade and cover."
+  },
+  {
+   "type": "h2",
+   "text": "Rough substrate"
+  },
+  {
+   "type": "p",
+   "text": "Sterbai feed by sifting sand through their barbels. On sharp gravel they cannot forage comfortably and may stay in hiding. Fine, soft sand brings them out."
+  },
+  {
+   "type": "h2",
+   "text": "New fish"
+  },
+  {
+   "type": "p",
+   "text": "New corys often hide for days. Feed sinking food near their hiding places at first, and they will usually start exploring within a week."
+  },
+  {
+   "type": "h2",
+   "text": "Bullied or outcompeted"
+  },
+  {
+   "type": "p",
+   "text": "Large or boisterous tank mates may chase corys or take their food. A cory that hides and grows thin may be losing out. Feed after lights out, and watch for fish that harass the bottom."
+  },
+  {
+   "type": "h2",
+   "text": "Illness and water"
+  },
+  {
+   "type": "p",
+   "text": "A sterbai that hides, refuses food and shows clamped fins, red patches or fast breathing may be ill. Test the water. The species profile on this site gives 22–26 °C, pH 6–7 and soft water, GH 2–10."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "One or two fish hiding",
+     "Small group",
+     "Six or more"
+    ],
+    [
+     "Hiding in a bright tank",
+     "Too much light",
+     "Shade and cover"
+    ],
+    [
+     "Hiding on gravel",
+     "Rough substrate",
+     "Fine sand"
+    ],
+    [
+     "New fish hiding",
+     "Settling in",
+     "Feed near cover"
+    ],
+    [
+     "Hiding, thin",
+     "Outcompeted",
+     "Feed after lights out"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the group.**",
+    "**Add shade** and cover.",
+    "**Switch to fine sand.**",
+    "**Feed after lights out.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Corys hide much less in larger groups with shade and soft sand."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sterbai cory hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my sterbai cory hiding?",
+     "a": "A small group, bright light or rough substrate."
+    },
+    {
+     "q": "How many sterbai should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Do corys like dim light?",
+     "a": "They are often more active in it."
+    },
+    {
+     "q": "Can sterbai live with discus?",
+     "a": "Often, as they cope with warmer water."
+    },
+    {
+     "q": "What water do sterbai need?",
+     "a": "Soft water, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Sterbai cory rapid breathing",
+     "url": "/fish-health/sterbai-cory-rapid-breathing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sterbai-cory"
+    }
+   ]
+  }
+ ]
+}

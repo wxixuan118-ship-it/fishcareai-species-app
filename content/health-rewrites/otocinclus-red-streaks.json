@@ -1,0 +1,170 @@
+{
+ "slug": "otocinclus-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on Otocinclus: New Tanks, Water and Infection",
+ "meta_description": "Red streaks in an oto's fins or body usually mean the water is hurting it. Why otos are so vulnerable in new tanks and what to do when red lines appear.",
+ "intro": "Otocinclus are tiny algae-eating catfish that spend their days grazing on glass, leaves and wood. Most in the trade are collected from the wild and arrive thin and stressed. Red streaks in the fins, red patches on the belly or red at the gills are a sign that something is hurting the fish, and otos have little reserve to cope.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "New tanks are dangerous for otos"
+  },
+  {
+   "type": "p",
+   "text": "Many otos are added to new tanks to deal with early algae. A tank that has not finished cycling may have ammonia or nitrite, and otos are very sensitive to both. Red streaks in a new tank point strongly to the water. Test straight away and change water if needed. The new tank syndrome guide explains cycling."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Even in an established tank, a filter clean, overfeeding or a dead fish can cause a spike. Red streaks along the fins and redness at the gills are typical signs of ammonia or nitrite damage."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "If streaks spread, the belly turns red or the oto becomes listless and stops grazing, a bacterial infection may have set in. Move it to a hospital tank with clean, mature water and seek advice. Otos are delicate, so be careful with medications."
+  },
+  {
+   "type": "h2",
+   "text": "A starved fish"
+  },
+  {
+   "type": "p",
+   "text": "Otos need constant grazing. In a clean tank without much algae or biofilm, they slowly starve, and weak fish fall ill more easily. Offer blanched courgette, algae wafers and let some biofilm grow."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature spikes"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 21–26 °C and warns against spikes above 28 °C. Overheating stresses otos and lowers oxygen. Check the heater and the room temperature."
+  },
+  {
+   "type": "h2",
+   "text": "Groups and calm"
+  },
+  {
+   "type": "p",
+   "text": "Otos feel safest in groups of six or more. A single oto is more stressed and more likely to fall ill. The profile gives pH 6–7.5."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Red streaks in a new tank",
+     "Ammonia or nitrite",
+     "Test, change water"
+    ],
+    [
+     "Red gills after a filter clean",
+     "Spike",
+     "Test, change water"
+    ],
+    [
+     "Red belly, listless",
+     "Infection",
+     "Hospital tank"
+    ],
+    [
+     "Thin oto with streaks",
+     "Starvation",
+     "Wafers and vegetables"
+    ],
+    [
+     "Streaks after a hot day",
+     "Overheating",
+     "Check the heater"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite.**",
+    "**Change water** if needed.",
+    "**Check the belly** for thinness.",
+    "**Feed vegetables.**",
+    "**Check the temperature.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Otos often die in new tanks. Add them only to a mature tank with plenty of algae."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Otocinclus red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my oto have red streaks?",
+     "a": "Usually ammonia or nitrite."
+    },
+    {
+     "q": "Can otos go in a new tank?",
+     "a": "Better to wait until the tank is mature."
+    },
+    {
+     "q": "What do otos eat?",
+     "a": "Algae, biofilm, wafers and vegetables."
+    },
+    {
+     "q": "How many otos should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "What temperature do otos need?",
+     "a": "21–26 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Otocinclus tank size calculator",
+     "url": "/calculators/otocinclus-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/otocinclus"
+    }
+   ]
+  }
+ ]
+}

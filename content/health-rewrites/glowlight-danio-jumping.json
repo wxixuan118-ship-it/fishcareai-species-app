@@ -1,0 +1,170 @@
+{
+ "slug": "glowlight-danio-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Glowlight Danios Jumping Out: Why and How to Stop It",
+ "meta_description": "Glowlight danios are fast stream fish that leap when startled, chased or spawning. How to cut down jumping, find the gaps they escape through and check water.",
+ "intro": "Glowlight danios (Danio choprae) are small, fast fish with a coppery-gold body crossed by bright stripes. The species profile on this site describes them as very active and recommends groups of six or more. They come from clear, flowing hill streams, and like most danios they are strong jumpers. Finding one on the floor is a common and avoidable loss.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Built to leap"
+  },
+  {
+   "type": "p",
+   "text": "In a stream, jumping is a way to escape a predator or clear an obstacle. Glowlight danios keep that reflex in the aquarium. A sudden shadow, a hand over the tank or lights snapping on can send one straight up and out. An open-topped tank will lose fish sooner or later."
+  },
+  {
+   "type": "h2",
+   "text": "Morning chases"
+  },
+  {
+   "type": "p",
+   "text": "Danios usually spawn early in the day. Males chase females hard through the plants, and a fish at full speed near the surface can overshoot. If jumping happens mostly in the morning, spawning chases are a likely trigger. Dense plants near the surface slow the chases down."
+  },
+  {
+   "type": "h2",
+   "text": "Too few fish"
+  },
+  {
+   "type": "p",
+   "text": "A small group is nervous and bolts more often. A larger group of eight or more spreads the chasing and feels safer, and the fish school calmly in open water instead of scattering."
+  },
+  {
+   "type": "h2",
+   "text": "Gaps you did not notice"
+  },
+  {
+   "type": "p",
+   "text": "Glowlights are slim and can squeeze through surprisingly small spaces. Cable cut-outs, filter slots and the gap behind a hang-on filter are common escape routes. Cover them with mesh, sponge or a strip of plastic."
+  },
+  {
+   "type": "h2",
+   "text": "Water problems"
+  },
+  {
+   "type": "p",
+   "text": "A settled group that suddenly starts jumping may be reacting to the water. Ammonia, nitrite and a sudden temperature change irritate the gills and skin. Test the water. The profile gives 22–28 °C and pH 6–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "If you find one on the floor"
+  },
+  {
+   "type": "p",
+   "text": "If a fish has only just jumped and is still moist, put it back straight away. Some recover within hours. Keep the lights dim, watch for damage to the fins and skin over the following days, and keep the water very clean."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Why",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Lights snapping on",
+     "Startle",
+     "Gradual lighting"
+    ],
+    [
+     "Early morning",
+     "Spawning chases",
+     "Plants near the surface"
+    ],
+    [
+     "Small group bolting",
+     "Too few fish",
+     "Eight or more"
+    ],
+    [
+     "Fish found by the filter",
+     "Gap in the lid",
+     "Cover cut-outs"
+    ],
+    [
+     "Sudden jumping in a settled tank",
+     "Water problem",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Cover the tank** completely.",
+    "**Block cable and filter gaps.**",
+    "**Use gradual lighting.**",
+    "**Keep a bigger group.**",
+    "**Test the water** if jumping starts suddenly."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Glowlight danios are strong jumpers. Any gap in the lid is a risk."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Glowlight danio jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my glowlight danios jump?",
+     "a": "Startle, spawning chases or water problems."
+    },
+    {
+     "q": "Do danios need a lid?",
+     "a": "Yes, with every gap covered."
+    },
+    {
+     "q": "How many glowlight danios should I keep?",
+     "a": "Six or more; eight is better."
+    },
+    {
+     "q": "Can a fish survive jumping out?",
+     "a": "Sometimes, if returned quickly."
+    },
+    {
+     "q": "What water do glowlight danios need?",
+     "a": "22–28 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Bloated glowlight danio",
+     "url": "/fish-health/glowlight-danio-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glowlight-danio"
+    }
+   ]
+  }
+ ]
+}

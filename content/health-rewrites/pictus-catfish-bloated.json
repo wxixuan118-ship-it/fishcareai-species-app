@@ -1,0 +1,170 @@
+{
+ "slug": "pictus-catfish-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Pictus Catfish: Overfed, Swallowed a Fish or Ill?",
+ "meta_description": "Pictus catfish hunt at night and swallow small tank mates whole. How to tell a full stomach from constipation or dropsy, and treat this sensitive catfish.",
+ "intro": "Pictus catfish (Pimelodus pictus) are silver, black-spotted catfish with very long whiskers. They are active, especially at night, and the species profile on this site recommends groups of three or more. They are also greedy eaters, and a pictus with a swollen belly has usually eaten too much, or eaten something it should not.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A missing tank mate"
+  },
+  {
+   "type": "p",
+   "text": "Pictus catfish hunt after dark and will swallow small fish such as neon tetras whole. If a small fish has disappeared and a pictus looks bloated in the morning, it has probably eaten it. The swelling goes down over a day or two. Keep pictus only with fish too large to fit in their mouths."
+  },
+  {
+   "type": "h2",
+   "text": "Greedy feeding"
+  },
+  {
+   "type": "p",
+   "text": "Pictus eat whatever they find and will overeat if given the chance. Large meals of frozen food or pellets can leave them swollen. Feed measured amounts, mostly after lights out, and skip a day each week."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "If the swelling stays and the fish passes little waste, fast it for two days, then offer daphnia. A varied diet of sinking pellets, frozen bloodworm and brine shrimp keeps digestion moving."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "Raised scales are hard to see on a smooth catfish, so look for a very round, firm belly, bulging eyes and a fish that hides and refuses food. Pictus have no scales and are sensitive to many medications; ask before treating."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 6–7 and a 200 litre minimum. Active catfish in groups produce a lot of waste. Test the water if a pictus looks swollen."
+  },
+  {
+   "type": "h2",
+   "text": "Moving a pictus"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that pictus spines tangle in nets. If you need to move a bloated fish, use a container to avoid injury."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Points to",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Bloated and a small fish missing",
+     "Swallowed a tank mate",
+     "Wait; choose bigger tank mates"
+    ],
+    [
+     "Swollen after feeding",
+     "Overfeeding",
+     "Measured meals"
+    ],
+    [
+     "Swelling stays, little waste",
+     "Constipation",
+     "Fast, then daphnia"
+    ],
+    [
+     "Firm belly, bulging eyes",
+     "Dropsy",
+     "Ask before treating"
+    ],
+    [
+     "Several fish swollen",
+     "Water",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count your small fish.**",
+    "**Feed measured meals.**",
+    "**Fast for two days.**",
+    "**Look for bulging eyes.**",
+    "**Move with a container.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Pictus catfish eat small fish at night. Keep them only with tank mates too big to swallow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated pictus catfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pictus catfish bloated?",
+     "a": "Overfeeding, a swallowed fish or illness."
+    },
+    {
+     "q": "Do pictus eat small fish?",
+     "a": "Yes, at night."
+    },
+    {
+     "q": "Are pictus sensitive to medication?",
+     "a": "Yes, they have no scales."
+    },
+    {
+     "q": "How many pictus should I keep?",
+     "a": "Three or more."
+    },
+    {
+     "q": "How do I move a pictus?",
+     "a": "With a container, not a net."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Pictus catfish white spots",
+     "url": "/fish-health/pictus-catfish-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pictus-catfish"
+    }
+   ]
+  }
+ ]
+}

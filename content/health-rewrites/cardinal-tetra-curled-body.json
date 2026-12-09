@@ -1,0 +1,170 @@
+{
+ "slug": "cardinal-tetra-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Cardinal Tetra With a Curled or Bent Body: Causes",
+ "meta_description": "Most cardinals are wild-caught and sensitive to shocks. When a curved cardinal points to a sudden water change, a slow infection or a bend from birth.",
+ "intro": "Cardinal tetras are small, brilliant fish with a blue stripe above a red belly. The species profile on this site notes that most are wild-caught and need soft, acidic water. A cardinal with a curled or bent body may have been shocked, may be ill, or may have been that way since birth. When the curve appeared is the most useful clue.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Right after you bought it"
+  },
+  {
+   "type": "p",
+   "text": "Wild cardinals travel a long way before reaching the shop. A sudden change in pH or hardness during transport or acclimation can shock them. A fish that curls or twitches in the first days may be reacting to the move. Acclimate slowly, adding small amounts of tank water to the bag over time."
+  },
+  {
+   "type": "h2",
+   "text": "Suddenly, with twitching"
+  },
+  {
+   "type": "p",
+   "text": "In an established tank, a cardinal that suddenly bends and twitches is reacting to something in the water. Test ammonia and nitrite, and think about anything added recently, such as medication or untreated water. The profile gives nitrate under 15 ppm, a strict target."
+  },
+  {
+   "type": "h2",
+   "text": "Slowly, over weeks"
+  },
+  {
+   "type": "p",
+   "text": "A curve that develops slowly, along with weight loss or patches of lost colour, may be a slow infection. Neon tetra disease and fish tuberculosis can both cause this. Neither has a reliable cure, and both can spread when fish eat dead tankmates. Remove affected and dead fish promptly."
+  },
+  {
+   "type": "h2",
+   "text": "Always been that way"
+  },
+  {
+   "type": "p",
+   "text": "A cardinal that has had a gentle bend since you bought it, and swims and eats normally, may have been born with it or injured young. It does not need treatment."
+  },
+  {
+   "type": "h2",
+   "text": "One fish or several?"
+  },
+  {
+   "type": "p",
+   "text": "One curved fish is often an individual problem. Several fish bending at once points to the water or a spreading infection."
+  },
+  {
+   "type": "h2",
+   "text": "Soft, stable water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 4.5–7 and an 80 litre minimum. Cardinals do best in soft, acidic, very stable water. Avoid large swings during water changes."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Timing",
+    "Likely cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "First days after purchase",
+     "Transport shock",
+     "Slow acclimation"
+    ],
+    [
+     "Sudden, with twitching",
+     "Water problem",
+     "Test, change water"
+    ],
+    [
+     "Slowly, with weight loss",
+     "Slow infection",
+     "Remove the fish"
+    ],
+    [
+     "Always been that way",
+     "Birth defect or old injury",
+     "Nothing"
+    ],
+    [
+     "Several fish at once",
+     "Water or spreading illness",
+     "Test, watch closely"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note when the bend appeared.**",
+    "**Test the water.**",
+    "**Acclimate new fish slowly.**",
+    "**Remove dead fish** promptly.",
+    "**Keep the water stable.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Remove dead cardinals quickly. Some infections spread when fish eat dead tankmates."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cardinal tetra curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my cardinal tetra bent?",
+     "a": "Shock, water problems, infection or a birth defect."
+    },
+    {
+     "q": "Are cardinals wild-caught?",
+     "a": "Most are."
+    },
+    {
+     "q": "Can cardinals get neon tetra disease?",
+     "a": "Yes, it can affect them."
+    },
+    {
+     "q": "How do I acclimate cardinals?",
+     "a": "Slowly, over time."
+    },
+    {
+     "q": "What water do cardinals need?",
+     "a": "Soft, acidic water, 23–27 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Cardinal tetra tank size calculator",
+     "url": "/calculators/cardinal-tetra-tank-size/"
+    },
+    {
+     "label": "Bloated cardinal tetra",
+     "url": "/fish-health/cardinal-tetra-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cardinal-tetra"
+    }
+   ]
+  }
+ ]
+}

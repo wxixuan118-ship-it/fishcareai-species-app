@@ -1,0 +1,170 @@
+{
+ "slug": "rainbow-fish-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbowfish Gasping at the Surface: Oxygen, CO2 or Gills?",
+ "meta_description": "Rainbowfish are active swimmers with high oxygen needs. Why a school gasps at dawn in planted tanks, how CO2 and warm water play a part, and what to do first.",
+ "intro": "Rainbowfish are long-bodied, fast swimmers that patrol open water all day. That activity uses a lot of oxygen. The species profile on this site describes the lake rainbowfish (Melanotaenia lacustris), but the same applies to most rainbows. When a school hangs at the surface with mouths working, oxygen is short or the gills are in trouble.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Act first"
+  },
+  {
+   "type": "p",
+   "text": "Add aeration straight away: an air stone, or point the filter outlet at the surface so it breaks the water. Then work out why."
+  },
+  {
+   "type": "h2",
+   "text": "Gasping at dawn"
+  },
+  {
+   "type": "p",
+   "text": "Planted tanks are popular for rainbows. During the day, plants produce oxygen, but at night they use it, as do the fish and bacteria. By dawn, a heavily planted tank can be low on oxygen. If rainbows gasp in the early morning and recover after the lights have been on for a while, add aeration at night."
+  },
+  {
+   "type": "h2",
+   "text": "Too much CO2"
+  },
+  {
+   "type": "p",
+   "text": "If you add carbon dioxide for plants, an overdose will make fish gasp, even though oxygen may be fine. Turn off the CO2, increase surface movement and check the drop checker or controller. Rainbows are often among the first fish to show it."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–27 °C. Warmer water holds less oxygen. On hot days, check the thermometer and add aeration."
+  },
+  {
+   "type": "h2",
+   "text": "Waste and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "A large, active school produces a lot of waste. Ammonia and nitrite damage the gills. Test the water. The profile gives pH 7–8, nitrate under 30 ppm and a 150 litre minimum. The rainbowfish water parameters guide covers ideal conditions."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "If the water and oxygen are fine and fish still gasp, flash against decor or hold their gill covers open, gill flukes may be the cause. Ask a shop about treatment."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Most likely",
+    "First move"
+   ],
+   "rows": [
+    [
+     "Gasping at dawn in a planted tank",
+     "Night oxygen drop",
+     "Aerate at night"
+    ],
+    [
+     "Gasping with CO2 running",
+     "CO2 overdose",
+     "Turn CO2 off"
+    ],
+    [
+     "Gasping on a hot day",
+     "Warm water",
+     "Cool, aerate"
+    ],
+    [
+     "Gasping after new fish",
+     "Waste",
+     "Test, change water"
+    ],
+    [
+     "Water fine, flashing",
+     "Gill flukes",
+     "Ask about treatment"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration** now.",
+    "**Check the CO2.**",
+    "**Check the temperature.**",
+    "**Test the water.**",
+    "**Look for flashing.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If you inject CO2 and your rainbows gasp, turn the CO2 off first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbowfish gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my rainbows gasping?",
+     "a": "Low oxygen, too much CO2, waste or gill parasites."
+    },
+    {
+     "q": "Why do fish gasp in the morning?",
+     "a": "Plants use oxygen at night."
+    },
+    {
+     "q": "Can CO2 make fish gasp?",
+     "a": "Yes, an overdose can."
+    },
+    {
+     "q": "What temperature do rainbows need?",
+     "a": "22–27 °C."
+    },
+    {
+     "q": "How big a tank do rainbows need?",
+     "a": "At least 150 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Rainbowfish water parameters",
+     "url": "/guides/rainbow-fish-care/water-parameters/"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Rainbowfish tank size calculator",
+     "url": "/calculators/rainbow-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-fish"
+    }
+   ]
+  }
+ ]
+}

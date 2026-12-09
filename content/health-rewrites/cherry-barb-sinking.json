@@ -1,0 +1,170 @@
+{
+ "slug": "cherry-barb-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Cherry Barb Sinking or Staying Low: Normal or a Problem?",
+ "meta_description": "Cherry barbs naturally swim low in shaded, planted water. When staying low is normal behaviour, and when sinking points to swim bladder trouble or illness.",
+ "intro": "Cherry barbs are small, peaceful barbs. Males turn deep cherry red in breeding condition, as the species profile on this site notes. Unlike many barbs, cherry barbs spend a lot of time in the lower half of the tank, among plants and shade. That makes it easy to confuse normal behaviour with sinking.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A low-swimming barb"
+  },
+  {
+   "type": "p",
+   "text": "Cherry barbs like the shaded lower and middle levels of planted tanks. A group that swims low, forages and moves freely is normal. Sinking is different: a fish that drops when it stops swimming, rests on the bottom and struggles to rise."
+  },
+  {
+   "type": "h2",
+   "text": "Males showing off"
+  },
+  {
+   "type": "p",
+   "text": "Male cherry barbs display to females near the bottom and among plants, fins spread and colours bright. This can look like hovering low. It is courtship."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "p",
+   "text": "A cherry barb that sinks after meals, or rests head-down on the substrate, may have a swim bladder problem. Overfeeding dry flake is a common cause. Fast it for two days, then feed small amounts of crushed peas or soaked food."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 6–8 and nitrate under 30 ppm. If several barbs sit low, look pale or breathe fast, test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy and illness"
+  },
+  {
+   "type": "p",
+   "text": "A sinking barb with a swollen belly and raised scales may have dropsy. One that is thin and listless may have an internal infection. Separate it and seek advice."
+  },
+  {
+   "type": "h2",
+   "text": "Older fish"
+  },
+  {
+   "type": "p",
+   "text": "Cherry barbs can live several years. An older fish may rest more and swim less. If it eats and has no other signs, it may simply be slowing down."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Group swimming low, active",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Male displaying near the bottom",
+     "Courtship",
+     "Nothing"
+    ],
+    [
+     "Sinks after meals",
+     "Swim bladder",
+     "Fast, then peas"
+    ],
+    [
+     "Several fish low and pale",
+     "Water",
+     "Test"
+    ],
+    [
+     "Sinking with raised scales",
+     "Dropsy",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch if it can rise.**",
+    "**Check for courtship.**",
+    "**Fast for two days.**",
+    "**Test the water.**",
+    "**Check the scales.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Cherry barbs naturally swim low in shaded, planted water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cherry barb sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my cherry barb at the bottom?",
+     "a": "It may be normal, or swim bladder trouble."
+    },
+    {
+     "q": "Do cherry barbs swim low?",
+     "a": "Yes, often."
+    },
+    {
+     "q": "Why are male cherry barbs so red?",
+     "a": "They are in breeding condition."
+    },
+    {
+     "q": "Can overfeeding cause sinking?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do cherry barbs need?",
+     "a": "23–27 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Cherry barb tank size calculator",
+     "url": "/calculators/cherry-barb-tank-size/"
+    },
+    {
+     "label": "Pale cherry barb",
+     "url": "/fish-health/cherry-barb-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cherry-barb"
+    }
+   ]
+  }
+ ]
+}

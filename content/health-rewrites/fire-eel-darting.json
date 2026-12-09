@@ -1,0 +1,170 @@
+{
+ "slug": "fire-eel-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Fire Eel Darting Around the Tank: Hunting, Escaping or Ill?",
+ "meta_description": "Fire eels hunt at night and look for escape routes, so sudden darting is often normal. When it means irritated skin, poor water, parasites or a frightened eel.",
+ "intro": "Fire eels (Mastacembelus erythrotaenia) spend most of the day buried in sand or tucked into a cave. The species profile on this site describes them as nocturnal bottom dwellers. When one starts darting around, it stands out. Some darting is part of normal night life; some means the eel is uncomfortable.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Night hunting"
+  },
+  {
+   "type": "p",
+   "text": "After dark, fire eels hunt. They move quickly along the bottom and up the glass, chasing worms and small prey. If darting happens mostly at night and the eel settles again by morning, it is probably hunting. Feeding after lights out can calm this."
+  },
+  {
+   "type": "h2",
+   "text": "Looking for a way out"
+  },
+  {
+   "type": "p",
+   "text": "Spiny eels are known escape artists. An eel that repeatedly darts up the glass and along the top edge is often exploring for gaps. Close every opening, including cable holes, and weigh down the lid. Escapes often happen at night."
+  },
+  {
+   "type": "h2",
+   "text": "Rough substrate"
+  },
+  {
+   "type": "p",
+   "text": "Fire eels like to burrow. On gravel they cannot dig in, and rough edges scratch their skin. An irritated eel may dart, rub and twist. Fine sand lets it burrow and settle."
+  },
+  {
+   "type": "h2",
+   "text": "Water and skin"
+  },
+  {
+   "type": "p",
+   "text": "Spiny eels have delicate skin with tiny scales, and poor water irritates it. Darting along with rubbing, pale patches or red marks points to the water or a skin infection. Test ammonia, nitrite and nitrate. The profile gives 24–28 °C and pH 6–7."
+  },
+  {
+   "type": "h2",
+   "text": "Startled"
+  },
+  {
+   "type": "p",
+   "text": "Bright lights coming on suddenly, or decor being moved, can frighten a resting eel into bolting. Use gradual lighting and keep cover in place."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "Wild-caught eels may carry skin or gill parasites. If darting comes with flashing and fast breathing and the water tests fine, ask about suitable treatment. Many keepers find spiny eels sensitive to some medications."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Why",
+    "Do"
+   ],
+   "rows": [
+    [
+     "At night, settles by morning",
+     "Hunting",
+     "Feed after dark"
+    ],
+    [
+     "Up the glass to the lid",
+     "Escape attempts",
+     "Seal every gap"
+    ],
+    [
+     "On gravel, twisting",
+     "Irritated skin",
+     "Fine sand"
+    ],
+    [
+     "With pale or red patches",
+     "Water or infection",
+     "Test, clean water"
+    ],
+    [
+     "When lights switch on",
+     "Startled",
+     "Gradual lighting"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note the time** of the darting.",
+    "**Seal every gap.**",
+    "**Use fine sand.**",
+    "**Test the water.**",
+    "**Check the skin.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fire eels are escape artists. Seal the lid, including cable holes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fire eel darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my fire eel darting around?",
+     "a": "Hunting at night, escaping or irritation."
+    },
+    {
+     "q": "Do fire eels escape?",
+     "a": "Yes. Seal every gap."
+    },
+    {
+     "q": "Do fire eels need sand?",
+     "a": "Yes, to burrow."
+    },
+    {
+     "q": "Are fire eels nocturnal?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do fire eels need?",
+     "a": "24–28 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fire eel not eating",
+     "url": "/fish-health/fire-eel-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/fire-eel"
+    }
+   ]
+  }
+ ]
+}

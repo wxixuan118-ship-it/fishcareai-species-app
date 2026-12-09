@@ -1,0 +1,166 @@
+{
+ "slug": "reticulated-hillstream-loach-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Hillstream Loach: Ich in a Cool-Water Fish",
+ "meta_description": "Hillstream loaches need cool, oxygen-rich water, so the usual heat treatment for ich is risky. How to spot ich on them and treat it without cooking them.",
+ "intro": "Reticulated hillstream loaches are flat, sucker-bodied fish with a netted pattern of light and dark lines. They cling to rocks in fast, clear streams and graze algae and biofilm. The species profile on this site describes them as shy and sensitive to water quality and temperature changes. That sensitivity matters when white spots appear.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Pattern or ich?"
+  },
+  {
+   "type": "p",
+   "text": "The netted pattern includes pale lines and patches, and these are part of the fish. Ich shows as small, raised white grains about the size of a grain of salt, sitting on the skin and fins. Look at the clear fin edges, where grains stand out, and check whether new dots appear each day."
+  },
+  {
+   "type": "h2",
+   "text": "Why heat is risky"
+  },
+  {
+   "type": "p",
+   "text": "A common ich treatment is to raise the temperature to speed up the parasite's life cycle. The profile gives 18–24 °C for hillstream loaches, much cooler than many tropical fish. Raising the temperature reduces oxygen, which these stream fish need in abundance. If you raise it at all, do so only slightly and add strong flow and aeration."
+  },
+  {
+   "type": "h2",
+   "text": "Medication"
+  },
+  {
+   "type": "p",
+   "text": "Loaches are known among keepers to be sensitive to some ich medications. Many start at half the recommended dose and watch closely. Treat the whole tank, as all fish are exposed. The ich treatment guide covers the life cycle and timing."
+  },
+  {
+   "type": "h2",
+   "text": "Keep the flow"
+  },
+  {
+   "type": "p",
+   "text": "Hillstream loaches depend on fast, oxygen-rich water. During treatment, keep powerheads and filters running, and add an air stone. A loach that leaves the rocks and sits on the sand or at the surface needs more oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "Where ich comes from"
+  },
+  {
+   "type": "p",
+   "text": "Most outbreaks arrive with new fish or follow a temperature swing. Quarantine new loaches, and avoid large temperature changes during water changes. The profile gives pH 6.5–7.5, GH 4–12 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding during treatment"
+  },
+  {
+   "type": "p",
+   "text": "Keep biofilm on rocks and offer algae wafers and small frozen foods, so the loaches keep their strength."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Observation",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Pale lines in a net pattern",
+     "Normal markings",
+     "Nothing"
+    ],
+    [
+     "Raised grains on fin edges",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Loach off the rocks, gasping",
+     "Low oxygen",
+     "More flow and air"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in ich",
+     "Quarantine next time"
+    ],
+    [
+     "Spots after a warm spell",
+     "Temperature swing",
+     "Keep it cool and steady"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for raised grains.**",
+    "**Keep the flow strong.**",
+    "**Start medication** at half dose.",
+    "**Raise heat only slightly**, if at all.",
+    "**Quarantine new fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Hillstream loaches need cool, oxygen-rich water. Be careful raising the temperature for ich."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hillstream loach white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can I raise the temperature for ich?",
+     "a": "Only slightly, with strong aeration."
+    },
+    {
+     "q": "Are hillstream loaches sensitive to medication?",
+     "a": "Often. Start at half dose."
+    },
+    {
+     "q": "What temperature do hillstream loaches need?",
+     "a": "18–24 °C."
+    },
+    {
+     "q": "What do hillstream loaches eat?",
+     "a": "Algae, biofilm and small foods."
+    },
+    {
+     "q": "Do they need strong flow?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/reticulated-hillstream-loach"
+    }
+   ]
+  }
+ ]
+}

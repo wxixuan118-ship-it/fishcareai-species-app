@@ -1,0 +1,170 @@
+{
+ "slug": "german-blue-ram-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "German Blue Ram Gasping: Warm Water, Waste or Gills?",
+ "meta_description": "Rams live in warm, soft water that holds little oxygen, and they react badly to tiny ammonia readings. Why a ram gasps and what to do in the first hour.",
+ "intro": "German blue rams are small, jewel-like dwarf cichlids from South America. The species profile on this site gives a warm range of 26–30 °C, a low pH and a very strict nitrate target, and warns that ammonia spikes and temperature drops can be fatal. A ram gasping at the surface is in a fragile state, and quick action matters.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Warm water holds less oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Rams need warmer water than most community fish, and warm water holds less dissolved oxygen. A ram tank with calm surface water and a slow filter can run short, especially at night. Add an air stone or point the filter outlet upwards straight away. The guide to keeping fish alive without oxygen covers emergency steps."
+  },
+  {
+   "type": "h2",
+   "text": "Small readings, big effects"
+  },
+  {
+   "type": "p",
+   "text": "Rams are much less tolerant of ammonia and nitrite than hardy fish. A small reading that other fish would ignore can damage a ram's gills. Test the water and do a water change with temperature-matched, dechlorinated water if anything shows. The profile gives nitrate under 10 ppm, far lower than most fish."
+  },
+  {
+   "type": "h2",
+   "text": "New tanks"
+  },
+  {
+   "type": "p",
+   "text": "Rams often die when added to tanks that have not matured. A new tank may swing in ammonia and nitrite from day to day. Rams do best in a tank that has run steadily for months."
+  },
+  {
+   "type": "h2",
+   "text": "A heater failure"
+  },
+  {
+   "type": "p",
+   "text": "The profile warns that temperature drops can be fatal. A ram tank that cools overnight stresses the fish, and a stressed ram breathes hard and stops eating. Check the heater and use a thermometer you trust. The aquarium heater guide covers choosing one."
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes"
+  },
+  {
+   "type": "p",
+   "text": "Many rams are farm-bred in large numbers, and gill flukes are common. A ram that gasps, flashes and holds one gill cover open, with clean water, may have flukes. Ask about a treatment that is safe for dwarf cichlids."
+  },
+  {
+   "type": "h2",
+   "text": "Soft, acidic water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 5.5–7. Rams kept in hard, alkaline water are more stressed and more prone to illness. Stability matters more than chasing an exact number."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What is going on",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Calm surface, warm tank",
+     "Low oxygen",
+     "Aerate now"
+    ],
+    [
+     "Small ammonia reading",
+     "Gill damage",
+     "Water change"
+    ],
+    [
+     "Tank less than a few months old",
+     "Unstable water",
+     "Test daily"
+    ],
+    [
+     "Tank cooler than usual",
+     "Heater fault",
+     "Fix the heater"
+    ],
+    [
+     "Clean water, flashing",
+     "Gill flukes",
+     "Ask about treatment"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration** straight away.",
+    "**Test ammonia and nitrite.**",
+    "**Check the heater.**",
+    "**Change water** if needed.",
+    "**Look for flashing.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Rams are very sensitive to ammonia. Treat any reading above zero as urgent."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "German blue ram gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my ram gasping?",
+     "a": "Low oxygen, ammonia or gill parasites."
+    },
+    {
+     "q": "What temperature do rams need?",
+     "a": "26–30 °C."
+    },
+    {
+     "q": "Are rams sensitive to ammonia?",
+     "a": "Very."
+    },
+    {
+     "q": "Can rams go in a new tank?",
+     "a": "Better to wait until it is mature."
+    },
+    {
+     "q": "What nitrate level do rams need?",
+     "a": "Under 10 ppm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "German blue ram tank size calculator",
+     "url": "/calculators/german-blue-ram-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/german-blue-ram"
+    }
+   ]
+  }
+ ]
+}

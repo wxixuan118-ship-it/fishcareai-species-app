@@ -1,0 +1,170 @@
+{
+ "slug": "peppered-cory-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Peppered Cory With a Sunken Belly: Is It Getting Food?",
+ "meta_description": "A hollow belly in a peppered cory usually means food is not reaching the bottom. How to feed corys properly, and when thinness points to parasites or illness.",
+ "intro": "Peppered corys (Corydoras paleatus) are bottom-feeding catfish that sift through sand for food all day. A healthy cory has a gently rounded belly when seen from below or the side. A belly that looks hollow or pinched, especially behind the front fins, means the fish is not getting enough nourishment, and the usual reason is simple: the food never reaches it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fast fish eat first"
+  },
+  {
+   "type": "p",
+   "text": "In a community tank, tetras, barbs and other mid-water fish snap up food before it sinks. Corys searching the bottom find almost nothing. Drop sinking pellets or wafers after the other fish have eaten, or feed just after lights out when corys are active and the others are settling."
+  },
+  {
+   "type": "h2",
+   "text": "Males are slimmer"
+  },
+  {
+   "type": "p",
+   "text": "Male peppered corys are smaller and slimmer than females, which are broader and rounder, especially when carrying eggs. A slim male beside a plump female is normal. Compare fish of the same sex before deciding one is thin."
+  },
+  {
+   "type": "h2",
+   "text": "Substrate and foraging"
+  },
+  {
+   "type": "p",
+   "text": "Corys feed by pushing their barbels into the substrate. On coarse or sharp gravel, they find food less easily and can damage their barbels, which makes feeding harder still. Fine sand lets them sift properly."
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "A cory that eats well but stays thin, or passes white, stringy droppings, may have internal parasites. Ask a shop or fish vet about a treatment that is safe for catfish, and treat the group together."
+  },
+  {
+   "type": "h2",
+   "text": "Wasting illness"
+  },
+  {
+   "type": "p",
+   "text": "A single cory that keeps losing weight, with a bent spine or dull colour, may have a slow bacterial infection. Separate it and watch the others. The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "A better menu"
+  },
+  {
+   "type": "p",
+   "text": "Offer sinking pellets made for bottom feeders, along with frozen bloodworm, brine shrimp and daphnia. Feed small amounts once or twice a day, and make sure each cory gets a share."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Points to",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Thin while tank mates are fat",
+     "Food not reaching the bottom",
+     "Feed after lights out"
+    ],
+    [
+     "Slim, smaller fish",
+     "Male",
+     "Nothing"
+    ],
+    [
+     "Worn barbels, thin",
+     "Coarse gravel",
+     "Fine sand"
+    ],
+    [
+     "Eats but stays thin",
+     "Internal parasites",
+     "Ask about treatment"
+    ],
+    [
+     "Thin, bent spine",
+     "Wasting illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch at feeding time.**",
+    "**Feed sinking food** after lights out.",
+    "**Compare males** with males.",
+    "**Check the barbels.**",
+    "**Look at the droppings.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Most thin corys are simply not getting food. Feeding after lights out often fixes it within weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peppered cory sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my cory have a sunken belly?",
+     "a": "Usually it is not getting enough food."
+    },
+    {
+     "q": "When should I feed corys?",
+     "a": "After lights out, or after other fish have eaten."
+    },
+    {
+     "q": "Are male corys thinner?",
+     "a": "Yes, males are slimmer."
+    },
+    {
+     "q": "What do corys eat?",
+     "a": "Sinking pellets and frozen foods."
+    },
+    {
+     "q": "Can corys have parasites?",
+     "a": "Yes, internal parasites can cause thinness."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Peppered cory white spots",
+     "url": "/fish-health/peppered-cory-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

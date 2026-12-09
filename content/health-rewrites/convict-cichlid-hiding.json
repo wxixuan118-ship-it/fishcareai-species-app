@@ -1,0 +1,170 @@
+{
+ "slug": "convict-cichlid-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Convict Cichlid Hiding in a Cave: Eggs, Rank or Illness?",
+ "meta_description": "Convicts spawn in caves and guard them hard, so a hiding convict often has eggs. When hiding means a beaten fish, a new arrival or a sick one instead.",
+ "intro": "Convict cichlids (Amatitlania nigrofasciata) are famous for breeding in almost any tank, using flowerpots, coconut shells, gaps under rocks or the space behind the heater. The species profile on this site notes that pairs bond for the long term and defend their young fiercely. Because of that, most questions about a hiding convict come down to one thing: is there a brood?",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Days one to three: eggs"
+  },
+  {
+   "type": "p",
+   "text": "A pair often spends a day or two cleaning a cave surface before spawning. Afterwards the female sits inside, fanning the eggs with her fins to keep water moving over them, and darts out only to chase intruders. The male stands guard outside. If you see this pattern, there is a clutch in there. Do not move the decor."
+  },
+  {
+   "type": "h2",
+   "text": "Days three to six: wrigglers"
+  },
+  {
+   "type": "p",
+   "text": "Once the eggs hatch, the parents carry the wriggling young in their mouths and drop them into shallow pits dug in the gravel, often moving them several times. Both adults may now spend long periods out of sight behind rocks."
+  },
+  {
+   "type": "h2",
+   "text": "After a week: a cloud of fry"
+  },
+  {
+   "type": "p",
+   "text": "When the fry can swim, the family leaves the cave and moves around the tank as a group. At this stage it is usually the other fish in the tank that hide, because the parents attack anything that comes near. Feed the fry crushed flake or baby brine shrimp."
+  },
+  {
+   "type": "h2",
+   "text": "When the pair falls out"
+  },
+  {
+   "type": "p",
+   "text": "Sometimes the male turns on the female after spawning, or one parent drives the other off. The rejected fish hides in a corner with torn fins and stops eating. A divider or a separate tank may be needed until things calm down."
+  },
+  {
+   "type": "h2",
+   "text": "Outside of breeding"
+  },
+  {
+   "type": "p",
+   "text": "A convict that hides with no brood in sight may be new to the tank, bullied by a larger fish, or unwell. Look for clamped fins, white patches, a swollen belly or fast breathing. The profile gives 24–28 °C, pH 6.5–8, nitrate under 30 ppm and a 120 litre minimum. Test the water if a settled fish starts hiding."
+  },
+  {
+   "type": "h2",
+   "text": "So many fry"
+  },
+  {
+   "type": "p",
+   "text": "Convicts can spawn every few weeks. Many keepers remove spare fry, or separate the pair for a while, so the female is not worn out and the tank is not overrun."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Stage",
+    "Who hides",
+    "Your move"
+   ],
+   "rows": [
+    [
+     "Eggs in a cave",
+     "The female, fanning",
+     "Leave the cave alone"
+    ],
+    [
+     "Wrigglers in pits",
+     "Both parents, near the pits",
+     "Keep the tank calm"
+    ],
+    [
+     "Free-swimming fry",
+     "The other fish",
+     "Watch for injuries"
+    ],
+    [
+     "Pair falling out",
+     "The rejected parent",
+     "Divider or separate"
+    ],
+    [
+     "No brood",
+     "A new, bullied or sick fish",
+     "Test, look closely"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look inside the cave** with a torch.",
+    "**Check the gravel** for pits.",
+    "**Watch how the pair behaves** together.",
+    "**Look for torn fins.**",
+    "**Test the water** if there is no brood."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A convict hiding in a cave with its partner standing guard outside usually has eggs."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Convict cichlid hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my convict hiding?",
+     "a": "Usually guarding eggs; sometimes beaten or ill."
+    },
+    {
+     "q": "Where do convicts lay eggs?",
+     "a": "In caves, pots and under rocks."
+    },
+    {
+     "q": "Why do convicts dig pits?",
+     "a": "To hold their wriggling young."
+    },
+    {
+     "q": "Can a male attack the female after spawning?",
+     "a": "Yes, sometimes."
+    },
+    {
+     "q": "How often do convicts breed?",
+     "a": "Often every few weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Convict cichlid on the bottom",
+     "url": "/fish-health/convict-cichlid-sinking"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/convict-cichlid"
+    }
+   ]
+  }
+ ]
+}

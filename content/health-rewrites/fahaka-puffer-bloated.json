@@ -1,0 +1,166 @@
+{
+ "slug": "fahaka-puffer-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Fahaka Puffer: Puffed Up, Overfed or Ill?",
+ "meta_description": "A fahaka that is suddenly round may have puffed up in defence, eaten too much or be ill. How to tell which, and why overfeeding is the most common cause.",
+ "intro": "The fahaka puffer (Tetraodon lineatus) is a large, striking freshwater puffer from African rivers such as the Nile. It can grow to around 40 cm, and it has a big appetite and a strong beak. The species profile on this site describes it as solitary and sensitive to water quality. A round fahaka is not always a bloated one: puffers can inflate on purpose.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Puffed up"
+  },
+  {
+   "type": "p",
+   "text": "Puffers swallow water to inflate when frightened. A fahaka that has puffed up is very round and stiff, with spines raised. It usually deflates within minutes. Repeated puffing is stressful, so find out what startled it. Never lift a puffer out of the water; it may swallow air, which is harder to release."
+  },
+  {
+   "type": "h2",
+   "text": "Overfeeding"
+  },
+  {
+   "type": "p",
+   "text": "Fahakas beg for food and will eat far more than they need. Overfeeding is the most common cause of a fat, sluggish fahaka. Adult fahakas are often fed every two to three days rather than daily. Feed measured portions."
+  },
+  {
+   "type": "h2",
+   "text": "Hard foods for the beak"
+  },
+  {
+   "type": "p",
+   "text": "Puffer teeth grow constantly. Snails, crayfish and shellfish in their shells help keep the beak trim. A puffer with an overgrown beak may struggle to eat. The fahaka puffer care guide covers diet."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "If the belly stays swollen and you see little waste, fast the fish for a few days, then offer smaller meals."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy and internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "Many fahakas are wild-caught and may carry internal parasites, which can cause swelling or wasting. A fahaka with a firm, swollen belly that refuses food may have dropsy or an infection. Puffers are sensitive to many medications, so ask before treating."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. Large puffers produce a lot of waste; frequent large water changes are needed."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Why",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Round, stiff, spines raised",
+     "Puffed up",
+     "Leave it calm"
+    ],
+    [
+     "Fat, begging for food",
+     "Overfeeding",
+     "Feed every two to three days"
+    ],
+    [
+     "Struggles to eat",
+     "Overgrown beak",
+     "Hard foods"
+    ],
+    [
+     "Swollen, little waste",
+     "Constipation",
+     "Fast"
+    ],
+    [
+     "Swollen and refusing food",
+     "Infection or parasites",
+     "Ask before treating"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if it has puffed up.**",
+    "**Feed less often.**",
+    "**Offer hard foods.**",
+    "**Watch for waste.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never lift a puffer out of the water. It may swallow air."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated fahaka puffer FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my fahaka bloated?",
+     "a": "Overfeeding, puffing up or illness."
+    },
+    {
+     "q": "How often should I feed a fahaka?",
+     "a": "Adults every two to three days."
+    },
+    {
+     "q": "How big do fahakas get?",
+     "a": "Around 40 cm."
+    },
+    {
+     "q": "Why do puffers need hard food?",
+     "a": "To wear down their beak."
+    },
+    {
+     "q": "Can fahakas live with other fish?",
+     "a": "They are solitary and aggressive."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fahaka puffer care",
+     "url": "/guides/puffer-fish-care/fahaka-puffer/"
+    },
+    {
+     "label": "Puffer fish diseases",
+     "url": "/guides/puffer-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/fahaka-puffer"
+    }
+   ]
+  }
+ ]
+}
