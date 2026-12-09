@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on White Cloud Minnow Fins: Colour, Ich or Cysts?",
+ "meta_description": "White cloud minnows have red and white fin edges by nature. How to tell those from ich in a cool tank, black cysts after summer outdoors, gold dust or bruises.",
+ "intro": "White cloud mountain minnows are small, hardy fish from cool streams in southern China. Their fins are naturally colourful: red in the middle, with white or yellow edges, brightest in displaying males. That makes spots easy to miss and easy to imagine. Start by comparing several fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fin colours first"
+  },
+  {
+   "type": "p",
+   "text": "Males display with fins fully spread, showing bright red and white. Long-finned and golden varieties have different patterns again. If every fish carries the same colour in the same place, it is normal."
+  },
+  {
+   "type": "h2",
+   "text": "White grains in a cool tank"
+  },
+  {
+   "type": "p",
+   "text": "Raised white grains that multiply over days are ich. The species profile on this site gives 16–22 °C. The high-temperature method often suggested for tropical fish is not suitable for white clouds. In cool water the parasite develops more slowly, so treatment takes longer. The ich treatment guide explains the options."
+  },
+  {
+   "type": "h2",
+   "text": "Black dots after a summer outdoors"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers move white clouds to outdoor tubs or ponds in summer. Birds and snails there can pass on black spot, small black cysts in the skin and fins. They do not spread in an indoor tank. The black spot disease guide covers them."
+  },
+  {
+   "type": "h2",
+   "text": "Gold dust"
+  },
+  {
+   "type": "p",
+   "text": "A fine, yellowish dust on the fins and body, best seen with a torch from the side, points to velvet. Fish may scratch and breathe fast. Treat promptly."
+  },
+  {
+   "type": "h2",
+   "text": "Red marks"
+  },
+  {
+   "type": "p",
+   "text": "Red patches on the fins after chasing or a jump are usually bruises. Red streaks in several fish point to ammonia or nitrite. Test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–8, nitrate under 20 ppm and a 40 litre minimum. The tank size calculator helps with group size."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot",
+    "Probable cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Red and white fin edges, all fish",
+     "Natural colour",
+     "Nothing"
+    ],
+    [
+     "White grains, multiplying",
+     "Ich",
+     "Treat, no high heat"
+    ],
+    [
+     "Black dots after an outdoor summer",
+     "Black spot cysts",
+     "Usually leave"
+    ],
+    [
+     "Fine gold dust",
+     "Velvet",
+     "Treat promptly"
+    ],
+    [
+     "Red patches or streaks",
+     "Bruise or water",
+     "Test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare several fish.**",
+    "**Shine a torch from the side.**",
+    "**Think about time outdoors.**",
+    "**Test the water.**",
+    "**Treat within their temperature range.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "White cloud minnows are cool-water fish. Do not use high-heat ich treatment on them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud minnow spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my white clouds have red fins?",
+     "a": "That is their natural colour."
+    },
+    {
+     "q": "Can I treat ich with heat?",
+     "a": "Not for white clouds."
+    },
+    {
+     "q": "Where do black dots come from?",
+     "a": "Often outdoor ponds."
+    },
+    {
+     "q": "What is gold dust?",
+     "a": "Velvet."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "16–22 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "White cloud minnow tank size calculator",
+     "url": "/calculators/white-cloud-minnow-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "panda-cory-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Panda Cory With Cloudy Eyes: Substrate, Water or Infection?",
+ "meta_description": "Panda corys live where waste settles, so cloudy eyes often start at the bottom of the tank. How dirty substrate, ammonia, scratches and warmth cause it.",
+ "intro": "Panda corys (Corydoras panda) are small, pale catfish with black patches over the eyes. That black patch makes the eyes easy to miss at first. When one or both eyes turn milky, it is worth looking at the bottom of the tank, where pandas spend their lives.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Dirty substrate"
+  },
+  {
+   "type": "p",
+   "text": "Corys forage through the substrate all day. If waste and leftover food build up in the sand, bacteria thrive where the corys feed, and their eyes and barbels take the brunt. Vacuum the substrate regularly, especially under decor."
+  },
+  {
+   "type": "h2",
+   "text": "Hidden decay"
+  },
+  {
+   "type": "p",
+   "text": "A dead snail or fish hidden behind rocks can release ammonia, which clouds eyes and burns skin. Look behind decor and test ammonia."
+  },
+  {
+   "type": "h2",
+   "text": "Scratches"
+  },
+  {
+   "type": "p",
+   "text": "Sharp gravel or rough decor can scratch an eye as a panda digs. A single cloudy eye on one fish points to this. Fine sand is safer. The corydoras care guide covers substrate."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. In a warm tank, pandas are more stressed and infections take hold more easily."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "A cloudy eye that spreads to the other eye, or comes with clamped fins and lost appetite, may be a bacterial infection. Treat in a hospital tank with a bare floor or a thin layer of sand, so the cory is not sitting in waste while it recovers. The cloudy eye treatment guide covers the options."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Probable cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Several pandas, dirty sand",
+     "Substrate bacteria",
+     "Vacuum, water change"
+    ],
+    [
+     "Sudden, ammonia present",
+     "Hidden decay",
+     "Search, test"
+    ],
+    [
+     "One eye, sharp gravel",
+     "Scratch",
+     "Fine sand"
+    ],
+    [
+     "Warm tank",
+     "Stress",
+     "Aim for 22–26 °C"
+    ],
+    [
+     "Spreading, not eating",
+     "Infection",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Vacuum the substrate.**",
+    "**Look behind decor.**",
+    "**Test ammonia.**",
+    "**Check the substrate texture.**",
+    "**Check the temperature.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Panda corys feed in the substrate. Keeping it clean protects their eyes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Panda cory cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my panda cory have cloudy eyes?",
+     "a": "Often dirty substrate or water."
+    },
+    {
+     "q": "Can sharp gravel hurt corys?",
+     "a": "Yes, eyes and barbels."
+    },
+    {
+     "q": "What temperature do pandas need?",
+     "a": "22–26 °C."
+    },
+    {
+     "q": "Is a cloudy eye contagious?",
+     "a": "An infection can spread."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "pH 6.5–7.5, nitrate under 20 ppm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Panda cory hiding",
+     "url": "/fish-health/panda-cory-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/panda-cory"
+    }
+   ]
+  }
+ ]
+}

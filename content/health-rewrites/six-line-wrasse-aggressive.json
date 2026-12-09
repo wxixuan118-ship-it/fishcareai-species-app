@@ -1,0 +1,170 @@
+{
+ "slug": "six-line-wrasse-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Six Line Wrasse: From Pest Hunter to Bully",
+ "meta_description": "Six line wrasses arrive shy and busy hunting pests, then often turn on newcomers once settled. How the change happens, who it targets and how to manage it.",
+ "intro": "Six line wrasses (Pseudocheilinus hexataenia) are small, busy reef fish that weave through rockwork hunting tiny snails, flatworms and other pests. Many reef keepers buy one for exactly that job. The species profile on this site notes they are territorial towards other wrasses, and over time many six lines become the bully of the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The first weeks"
+  },
+  {
+   "type": "p",
+   "text": "A new six line usually spends its first days hiding in the rock, darting out to feed. It rarely bothers anyone at this stage. Owners often decide it is peaceful."
+  },
+  {
+   "type": "h2",
+   "text": "After a few months"
+  },
+  {
+   "type": "p",
+   "text": "As it settles in and grows, the six line claims the rockwork as its own. It may begin chasing fish that swim close to its favourite crevices, especially at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "When a new fish arrives"
+  },
+  {
+   "type": "p",
+   "text": "This is when most trouble happens. A settled six line often harasses a newcomer relentlessly, nipping fins and chasing it into corners. Small, peaceful fish such as firefish, gobies and other small wrasses suffer most."
+  },
+  {
+   "type": "h2",
+   "text": "Who it picks on"
+  },
+  {
+   "type": "p",
+   "text": "Other wrasses are the main targets. Fish of similar size and shape come next. Larger, robust fish are usually ignored."
+  },
+  {
+   "type": "h2",
+   "text": "Ways to calm it down"
+  },
+  {
+   "type": "p",
+   "text": "Add the six line last, after the peaceful fish are established. If you must add a new fish later, rearrange the rockwork first so that everyone has to find a new territory. A mirror or a clear divider for a few days can help a newcomer settle. Some keepers simply rehome the six line when it becomes a problem."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 8.1–8.4 and nitrate under 20 ppm. The saltwater quarantine guide covers adding fish safely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Stage",
+    "What happens",
+    "How to manage"
+   ],
+   "rows": [
+    [
+     "First weeks",
+     "Shy, hunting pests",
+     "Nothing"
+    ],
+    [
+     "A few months in",
+     "Claims the rock",
+     "Watch feeding time"
+    ],
+    [
+     "New fish added",
+     "Harasses newcomer",
+     "Rearrange rock first"
+    ],
+    [
+     "Other wrasse present",
+     "Main target",
+     "Avoid mixing"
+    ],
+    [
+     "Fins torn, fish hiding",
+     "Bullying",
+     "Separate or rehome"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add the six line last.**",
+    "**Avoid other small wrasses.**",
+    "**Rearrange rock before new fish.**",
+    "**Watch the first week closely.**",
+    "**Rehome if it keeps bullying.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A settled six line wrasse often harasses new fish. Add it last, not first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive six line wrasse FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are six line wrasses aggressive?",
+     "a": "Often, once settled."
+    },
+    {
+     "q": "Who do they attack?",
+     "a": "Mostly other wrasses and small fish."
+    },
+    {
+     "q": "Should I add it last?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do they eat pests?",
+     "a": "Yes, small snails and flatworms."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Six line wrasse white spots",
+     "url": "/fish-health/six-line-wrasse-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/six-line-wrasse"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "congo-tetra-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Congo Tetra Swimming Sideways: Five Questions to Ask",
+ "meta_description": "A congo tetra tilting or rolling onto its side needs a quick look. Five questions about meals, water, injuries and age point you to the cause and the fix.",
+ "intro": "Congo tetras are large, shimmering African tetras with long, flowing fins in mature males. They are nervous fish, and the species profile on this site notes they are sensitive to water quality. A congo that tilts, rolls or swims on its side is struggling to control its balance. Working through a few questions usually narrows down the reason.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Question one: did it start after a meal?"
+  },
+  {
+   "type": "p",
+   "text": "Congos are greedy eaters. A fish that tilts or floats tail-up after a large meal of dry food may have a swollen gut pressing on its swim bladder. Skip feeding for a day or two, then offer smaller meals with some frozen or soaked food."
+  },
+  {
+   "type": "h2",
+   "text": "Question two: are other fish struggling?"
+  },
+  {
+   "type": "p",
+   "text": "If more than one congo is tilting, breathing fast or hanging in the current, test the water at once. Ammonia, nitrite and sudden swings in temperature or pH can all knock fish off balance. The profile gives 23–28 °C, pH 6.0–7.5 and 3–18 dGH."
+  },
+  {
+   "type": "h2",
+   "text": "Question three: has something frightened it?"
+  },
+  {
+   "type": "p",
+   "text": "Congos panic when the lights come on suddenly or when someone moves quickly near the tank. A fish that has hit the glass or jumped against the lid may swim lopsided for a while. Look for a damaged fin or scrape."
+  },
+  {
+   "type": "h2",
+   "text": "Question four: is it caught in the flow?"
+  },
+  {
+   "type": "p",
+   "text": "A weak or tired congo may be pushed around by a strong filter outlet and look as if it is swimming sideways. Watch it in a calmer corner."
+  },
+  {
+   "type": "h2",
+   "text": "Question five: how old is it?"
+  },
+  {
+   "type": "p",
+   "text": "Congo tetras can live for several years. An old fish that has slowed down over weeks, and now leans, may be near the end of its life. Keep it comfortable."
+  },
+  {
+   "type": "h2",
+   "text": "A fish that rolls and does not recover"
+  },
+  {
+   "type": "p",
+   "text": "A congo that lies on its side, cannot right itself and stops eating needs a hospital tank with clean, still water. Keeping a group of six or more lowers stress for the rest of the school."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Question",
+    "If yes",
+    "Do next"
+   ],
+   "rows": [
+    [
+     "After a big meal?",
+     "Gut pressure",
+     "Fast, then small meals"
+    ],
+    [
+     "Others struggling too?",
+     "Water",
+     "Test, water change"
+    ],
+    [
+     "Recent fright?",
+     "Injury",
+     "Dim lights, watch"
+    ],
+    [
+     "Strong current?",
+     "Tired fish",
+     "Calmer spot"
+    ],
+    [
+     "Old and slowing?",
+     "Age",
+     "Keep comfortable"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think back to the last meal.**",
+    "**Check the other fish.**",
+    "**Test the water.**",
+    "**Look for injuries.**",
+    "**Move a weak fish to calm water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Several congos tilting at once points to the water. Test before anything else."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Congo tetra swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my congo tetra swimming sideways?",
+     "a": "Often overfeeding or water."
+    },
+    {
+     "q": "Can a fright cause it?",
+     "a": "Yes, through injury."
+    },
+    {
+     "q": "Should I stop feeding?",
+     "a": "For a day or two."
+    },
+    {
+     "q": "Are congos sensitive to water?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–28 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Bloated congo tetra",
+     "url": "/fish-health/congo-tetra-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/congo-tetra"
+    }
+   ]
+  }
+ ]
+}

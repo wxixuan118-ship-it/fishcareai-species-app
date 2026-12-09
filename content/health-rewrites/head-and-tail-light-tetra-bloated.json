@@ -1,0 +1,170 @@
+{
+ "slug": "head-and-tail-light-tetra-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Head and Tail Light Tetra: Eggs, Food or Dropsy?",
+ "meta_description": "A head and tail light tetra with a round belly may be full of eggs, full of food or ill. How to read the shape from the side and above, and when to separate it.",
+ "intro": "Head and tail light tetras (Hemigrammus ocellifer) are small, silvery tetras with a glowing spot near the eye and another at the base of the tail. Their slim bodies make a swollen belly easy to spot. Before reaching for medicine, look carefully at the shape and at how the fish behaves.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Round in the belly, slim elsewhere"
+  },
+  {
+   "type": "p",
+   "text": "Females carrying eggs develop a rounded belly while the rest of the body stays normal. They keep swimming with the group and feed eagerly. Males are slimmer. In a group with several round fish, eggs are the most likely explanation."
+  },
+  {
+   "type": "h2",
+   "text": "Before or after feeding"
+  },
+  {
+   "type": "p",
+   "text": "Tetras gorge themselves. A belly that is round after a meal and slimmer the next morning is food. If it stays round for days and the fish stops producing waste, it may be constipated. Skip a day of feeding, then offer small meals including some frozen food."
+  },
+  {
+   "type": "h2",
+   "text": "Look from above"
+  },
+  {
+   "type": "p",
+   "text": "From above, a fish full of eggs or food bulges evenly. A fish with fluid build-up often swells so much that the scales lift away from the body, giving a pine-cone look. That is dropsy, a sign of serious internal illness."
+  },
+  {
+   "type": "h2",
+   "text": "Behaviour matters"
+  },
+  {
+   "type": "p",
+   "text": "A bloated tetra that still schools and eats is less worrying than one that hangs alone near the surface or the bottom, breathes fast and ignores food."
+  },
+  {
+   "type": "h2",
+   "text": "When to separate"
+  },
+  {
+   "type": "p",
+   "text": "Move a fish with raised scales, fast breathing or no appetite to a hospital tank, both to watch it and to protect the rest of the group. Keep the water clean."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C, pH 6–7 and nitrate under 20 ppm. Poor water makes internal problems more likely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Shape",
+    "Most likely",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Rounded belly, female, active",
+     "Eggs",
+     "Nothing"
+    ],
+    [
+     "Round after meals only",
+     "Food",
+     "Smaller meals"
+    ],
+    [
+     "Round for days, no waste",
+     "Constipation",
+     "Fast, then varied food"
+    ],
+    [
+     "Scales lifting",
+     "Dropsy",
+     "Hospital tank"
+    ],
+    [
+     "Swollen, alone, not eating",
+     "Illness",
+     "Separate, test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look from the side and above.**",
+    "**Check before and after feeding.**",
+    "**Watch for raised scales.**",
+    "**Check behaviour and appetite.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Scales standing out like a pine cone mean dropsy. Separate the fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated head and tail light tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my tetra bloated?",
+     "a": "Eggs, food or illness."
+    },
+    {
+     "q": "How do I tell eggs from dropsy?",
+     "a": "Check whether the scales lift."
+    },
+    {
+     "q": "Do tetras overeat?",
+     "a": "Yes."
+    },
+    {
+     "q": "Is dropsy contagious?",
+     "a": "The underlying cause can be."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Head and tail light tetra red streaks",
+     "url": "/fish-health/head-and-tail-light-tetra-red-streaks"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/head-and-tail-light-tetra"
+    }
+   ]
+  }
+ ]
+}

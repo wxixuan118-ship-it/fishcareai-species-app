@@ -1,0 +1,170 @@
+{
+ "slug": "rainbow-fish-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbowfish With a Curled Body: Display or Deformity?",
+ "meta_description": "Male rainbowfish curve their bodies while displaying. When a lasting bend points instead to a spinal deformity, injury, poor diet or a long-term infection.",
+ "intro": "Rainbowfish such as Melanotaenia lacustris are deep-bodied, active fish. Males display to each other and to females by spreading their fins and curving their bodies. That can look like a curled spine for a moment. A bend that stays when the fish is swimming normally is a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A curved display"
+  },
+  {
+   "type": "p",
+   "text": "Displaying males swim side by side, fins spread, bodies flexed, colours at their brightest. This lasts seconds. The species profile on this site notes that males display, and this is part of it."
+  },
+  {
+   "type": "h2",
+   "text": "A bend from birth"
+  },
+  {
+   "type": "p",
+   "text": "Some rainbowfish have a bent spine from birth or develop one as they grow. This is common in fish bred in large numbers. They often live normally despite the bend."
+  },
+  {
+   "type": "h2",
+   "text": "An injury"
+  },
+  {
+   "type": "p",
+   "text": "Rainbowfish are fast swimmers and jumpers. A fish that has hit the lid or landed on the floor may develop a kink in the spine."
+  },
+  {
+   "type": "h2",
+   "text": "Diet in young fish"
+  },
+  {
+   "type": "p",
+   "text": "Young rainbowfish fed a poor diet may grow with a curved spine. A varied diet of flakes, frozen and live foods supports healthy growth."
+  },
+  {
+   "type": "h2",
+   "text": "A slowly worsening bend"
+  },
+  {
+   "type": "p",
+   "text": "A fish whose bend gets worse over weeks, while it loses weight and colour, may have a long-term infection such as fish tuberculosis. This is hard to treat. Separate the fish to protect the group."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–27 °C, pH 7–8, nitrate under 30 ppm and a 150 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Bend",
+    "What it is",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Brief, during displays",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Present since young, fish healthy",
+     "Deformity",
+     "Nothing"
+    ],
+    [
+     "After a jump or crash",
+     "Injury",
+     "Calm tank, lid"
+    ],
+    [
+     "Young fish, poor diet",
+     "Nutrition",
+     "Varied diet"
+    ],
+    [
+     "Getting worse, fish thin",
+     "Infection",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch outside of displays.**",
+    "**Think about its history.**",
+    "**Check the lid.**",
+    "**Vary the diet.**",
+    "**Separate a fish that gets worse.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Male rainbowfish curve their bodies while displaying. A bend that disappears afterwards is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbowfish curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my rainbowfish bent?",
+     "a": "Display, deformity or injury."
+    },
+    {
+     "q": "Do rainbowfish curve when displaying?",
+     "a": "Yes, briefly."
+    },
+    {
+     "q": "Can a bent rainbowfish live normally?",
+     "a": "Often."
+    },
+    {
+     "q": "When is a bend serious?",
+     "a": "When it worsens and the fish thins."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–27 °C, pH 7–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Rainbowfish care",
+     "url": "/guides/rainbow-fish-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Rainbowfish jumping",
+     "url": "/fish-health/rainbow-fish-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-fish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "peacock-cichlid-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Peacock Cichlid: Rank, Lights Off or Something Wrong?",
+ "meta_description": "Peacock cichlids switch colour fast. Why a male goes pale when he loses rank, when lights go out or after a move, and when paling points to water or illness.",
+ "intro": "Peacock cichlids (Aulonocara) from Lake Malawi are famous for the electric blues, yellows and reds of their males. That colour is not fixed. A male can turn from vivid to washed out in minutes, and back again. Short-term paling usually has a simple explanation; the trick is spotting the ones that do not.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it a female or a youngster?"
+  },
+  {
+   "type": "p",
+   "text": "Female and young peacocks are silvery grey or brown with faint bars. They are not pale males. Males start to colour up as they mature, so a young male may look dull for months before his colour arrives."
+  },
+  {
+   "type": "h2",
+   "text": "Did he lose a fight?"
+  },
+  {
+   "type": "p",
+   "text": "In a group, the top male shows the strongest colour. A male that loses a contest often fades within minutes and keeps out of the way. The species profile on this site notes that males are very aggressive when breeding. Watch for chasing and a fish that keeps to the corners."
+  },
+  {
+   "type": "h2",
+   "text": "Did the lights just change?"
+  },
+  {
+   "type": "p",
+   "text": "Many peacocks look pale at night or when the lights first come on, then colour up within an hour. That is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Has he just moved?"
+  },
+  {
+   "type": "p",
+   "text": "A peacock moved to a new tank, or one that has just been caught in a net, often goes pale for a day or more. Fish kept in shops on colour-enhancing foods may also look a little less bright once their diet changes."
+  },
+  {
+   "type": "h2",
+   "text": "Could it be the water?"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 7.5–8.5 and nitrate under 20 ppm. Peacocks kept in soft, acidic water, or in water with rising nitrate, often lose their shine. Test, and check that the pH has not drifted down."
+  },
+  {
+   "type": "h2",
+   "text": "Is he ill?"
+  },
+  {
+   "type": "p",
+   "text": "A pale peacock that also hides, breathes fast, refuses food or has a swollen belly needs a closer look and possibly a hospital tank."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Question",
+    "Yes means",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Grey with faint bars?",
+     "Female or young",
+     "Nothing"
+    ],
+    [
+     "Chased by another male?",
+     "Lost rank",
+     "More rockwork, more fish"
+    ],
+    [
+     "Just after lights on?",
+     "Waking up",
+     "Wait an hour"
+    ],
+    [
+     "Recently moved?",
+     "Stress",
+     "Time, quiet"
+    ],
+    [
+     "pH below 7.5?",
+     "Wrong water",
+     "Raise hardness and pH"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is a male.**",
+    "**Watch for chasing.**",
+    "**Look again an hour after lights on.**",
+    "**Test pH and nitrate.**",
+    "**Check appetite and breathing.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A peacock male that loses rank can fade in minutes. Watch the tank before assuming illness."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale peacock cichlid FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my peacock cichlid pale?",
+     "a": "Often rank or lighting."
+    },
+    {
+     "q": "Are female peacocks colourful?",
+     "a": "No, they are grey or brown."
+    },
+    {
+     "q": "Do peacocks lose colour when stressed?",
+     "a": "Yes, quickly."
+    },
+    {
+     "q": "Can soft water make them pale?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 7.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Peacock cichlid hiding",
+     "url": "/fish-health/peacock-cichlid-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peacock-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "watchman-goby-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Watchman Goby: Guarding the Burrow",
+ "meta_description": "Yellow watchman gobies defend their burrow against other gobies and bottom fish, with gaping mouths and short chases. How to keep the peace on the sand.",
+ "intro": "Yellow watchman gobies (Cryptocentrus cinctus) spend their days perched at the entrance to a burrow, watching the tank. The species profile on this site describes them as territorial. That territory is the burrow and the patch of sand around it, and they defend it with surprising energy for a small fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Mouth gaping"
+  },
+  {
+   "type": "p",
+   "text": "A watchman goby that opens its mouth wide at another fish is warning it off. Two gobies may face each other with mouths wide open and even lock jaws briefly. These contests usually end quickly."
+  },
+  {
+   "type": "h2",
+   "text": "Other gobies and bottom fish"
+  },
+  {
+   "type": "p",
+   "text": "Watchman gobies are most aggressive to other gobies and fish that live on the sand. Small, shy fish of similar shape may be chased away from the burrow area."
+  },
+  {
+   "type": "h2",
+   "text": "Two watchmen"
+  },
+  {
+   "type": "p",
+   "text": "Two watchman gobies in a small tank may fight constantly. A mated pair can share a burrow, but two random gobies often cannot."
+  },
+  {
+   "type": "h2",
+   "text": "A pistol shrimp partner"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, watchman gobies share burrows with pistol shrimp. A goby with a shrimp partner has a well-kept burrow and may be calmer. The shrimp digs while the goby watches."
+  },
+  {
+   "type": "h2",
+   "text": "Enough sand"
+  },
+  {
+   "type": "p",
+   "text": "A deep sand bed and rocks to dig under give each bottom fish a place of its own. With room to spread out, disputes become rarer."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 8–8.3 and nitrate under 20 ppm. The saltwater quarantine guide covers adding new fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Explanation",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Mouth wide open at a fish",
+     "Warning",
+     "Nothing"
+    ],
+    [
+     "Chasing another goby",
+     "Rival",
+     "More sand, more rocks"
+    ],
+    [
+     "Two watchmen fighting",
+     "No room",
+     "Keep one or a pair"
+    ],
+    [
+     "Calm goby with a shrimp",
+     "Partnership",
+     "Nothing"
+    ],
+    [
+     "Shy fish chased off sand",
+     "Territory",
+     "Watch, rehome if needed"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the burrow area.**",
+    "**Check for other gobies.**",
+    "**Deepen the sand bed.**",
+    "**Add rocks to dig under.**",
+    "**Consider a pistol shrimp.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Watchman gobies defend their burrow. Rival gobies are the usual targets."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive watchman goby FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are watchman gobies aggressive?",
+     "a": "Territorial around their burrow."
+    },
+    {
+     "q": "Why does my goby open its mouth wide?",
+     "a": "It is warning another fish."
+    },
+    {
+     "q": "Can two watchmen live together?",
+     "a": "A mated pair can."
+    },
+    {
+     "q": "Do they live with pistol shrimp?",
+     "a": "Often, in the wild."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Pale watchman goby",
+     "url": "/fish-health/watchman-goby-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/watchman-goby"
+    }
+   ]
+  }
+ ]
+}

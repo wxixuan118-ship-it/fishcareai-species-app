@@ -1,0 +1,170 @@
+{
+ "slug": "pearl-gourami-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Pearl Gourami Gasping at the Surface: Normal Air or Trouble?",
+ "meta_description": "Pearl gouramis breathe air, so trips to the surface are normal. How to tell those from real gasping caused by heat, ammonia, cold air above the water or gills.",
+ "intro": "Pearl gouramis are labyrinth fish. They have an extra breathing organ that lets them take air from the surface, and every so often they rise, take a gulp and swim back down. New owners often mistake this for gasping. Real gasping looks different, and it is worth knowing both.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What normal looks like"
+  },
+  {
+   "type": "p",
+   "text": "A healthy pearl gourami rises calmly, takes a quick gulp, perhaps releases a small bubble, and returns to what it was doing. It does this every few minutes, more often after activity and in warm water. Its gills move steadily and its fins are open."
+  },
+  {
+   "type": "h2",
+   "text": "What gasping looks like"
+  },
+  {
+   "type": "p",
+   "text": "A pearl gourami in trouble stays at the surface, mouth working fast, gill covers flaring, often with clamped fins. It may also rest near the bottom with heavy breathing between trips. If several fish in the tank do the same, the problem is in the water."
+  },
+  {
+   "type": "h2",
+   "text": "The air above the water"
+  },
+  {
+   "type": "p",
+   "text": "Labyrinth fish breathe the air just above the surface. A tight lid keeps that air warm and moist. In a cold room with an open top, the air they gulp is chilly, which many keepers believe harms the labyrinth organ. Keep a lid on, with a small gap for air exchange."
+  },
+  {
+   "type": "h2",
+   "text": "Heat and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C. A tank that runs hotter holds less oxygen, and even an air breather becomes uncomfortable. Check that the heater is not stuck on. The guide on keeping fish without an air pump covers surface movement."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Burned gills make every breath harder. Test ammonia and nitrite, especially after a new fish, a missed water change or a dead snail. The profile gives nitrate under 30 ppm, pH 6.5–8.5 and a 120 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "A gourami that breathes heavily, scratches against decor and holds one gill cover open, in water that tests fine, may have gill flukes. These often arrive with new fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Normal or not",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Quick gulp, back down",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Stays at the top, fast gills",
+     "Not normal",
+     "Test the water"
+    ],
+    [
+     "Open top, cold room",
+     "Risky",
+     "Fit a lid"
+    ],
+    [
+     "Tank above 28 °C",
+     "Not normal",
+     "Check the heater"
+    ],
+    [
+     "Scratching, water fine",
+     "Not normal",
+     "Check for gill parasites"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch how long it stays up.**",
+    "**Test ammonia and nitrite.**",
+    "**Check the thermometer.**",
+    "**Cover the tank.**",
+    "**Look for scratching.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pearl gouramis breathe air. A quick gulp at the surface is normal; staying there with fast gills is not."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pearl gourami gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my pearl gourami go to the surface?",
+     "a": "It breathes air."
+    },
+    {
+     "q": "When is it real gasping?",
+     "a": "When it stays there breathing fast."
+    },
+    {
+     "q": "Do gouramis need a lid?",
+     "a": "Yes, it keeps the air warm."
+    },
+    {
+     "q": "Can heat cause gasping?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Pearl gourami hiding",
+     "url": "/fish-health/pearl-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pearl-gourami"
+    }
+   ]
+  }
+ ]
+}

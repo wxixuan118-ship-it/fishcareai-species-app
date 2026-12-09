@@ -1,0 +1,158 @@
+{
+ "slug": "sailfin-molly-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Sailfin Molly Jumping: Chasing Males, Soft Water or Gaps?",
+ "meta_description": "Sailfin mollies jump when chased, when the water does not suit them and when the lid has gaps. How to find the trigger and keep them in the tank.",
+ "intro": "Sailfin mollies (Poecilia velifera) are big, deep-bodied livebearers. Males raise a huge, sail-like dorsal fin to show off, and both sexes spend much of the day grazing algae off the glass and plants just below the waterline. A molly that keeps launching itself out of the water, or turns up on the floor, is usually telling you about one of three things: the company it keeps, the water it lives in or the lid.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Start with the company"
+  },
+  {
+   "type": "p",
+   "text": "A male courts by swimming alongside a female with his sail raised, then follows her everywhere. With one male and one female, she gets no rest. With several males, she is pursued all day, and a female cornered near the top may leap clear to get away. Count the fish. Two or three females for every male spreads the attention, and a mat of floating plants gives females somewhere to sit out of sight."
+  },
+  {
+   "type": "h2",
+   "text": "Then the water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives pH 7–8 and 23–27 °C, and notes that sailfins cope with varying salinity. In soft, acidic water, mollies often start \"shimmying\": they stay in one spot and rock from side to side with their fins pressed in. A shimmying molly that also jumps is uncomfortable in its water. Check pH and hardness, and raise them slowly if they are low."
+  },
+  {
+   "type": "p",
+   "text": "A sudden burst of jumping in a tank that was calm points somewhere else: ammonia, nitrite or nitrate above 20 ppm. Test before changing anything else."
+  },
+  {
+   "type": "h2",
+   "text": "Then the lid"
+  },
+  {
+   "type": "p",
+   "text": "Even content mollies brush the surface constantly while grazing, and a startled one can clear the water by several centimetres. Cut-outs for the filter, heater cable and feeding hatch are the usual escape routes. A lid that covers every gap is the one fix that works whatever the cause."
+  },
+  {
+   "type": "h2",
+   "text": "If one has already jumped"
+  },
+  {
+   "type": "p",
+   "text": "Put it back at once, even if it looks lifeless, since livebearers sometimes recover after a short time out of water. Dim the lights for the rest of the day, then watch the following week for torn fins, lost scales or fungus on scraped skin."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Female hounded by males",
+     "Courtship pressure",
+     "More females, floating plants"
+    ],
+    [
+     "Rocking on the spot",
+     "Soft, acidic water",
+     "Raise pH and hardness slowly"
+    ],
+    [
+     "Sudden jumping, calm before",
+     "Water quality",
+     "Test ammonia, nitrite, nitrate"
+    ],
+    [
+     "Found on the floor",
+     "Gap in the lid",
+     "Cover every opening"
+    ],
+    [
+     "Warm tank, crowding at top",
+     "Low oxygen",
+     "Check the heater, more surface movement"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count males and females.**",
+    "**Watch for shimmying.**",
+    "**Test pH, hardness and nitrate.**",
+    "**Close every gap in the lid.**",
+    "**Add floating plants.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Sailfin mollies graze right at the surface. Whatever the cause, a lid with no gaps keeps them in the tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sailfin molly jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my molly jumping?",
+     "a": "Chasing males, water or gaps."
+    },
+    {
+     "q": "What pH do sailfin mollies need?",
+     "a": "pH 7–8."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "Two or three."
+    },
+    {
+     "q": "What is shimmying?",
+     "a": "Rocking on the spot, a stress sign."
+    },
+    {
+     "q": "Do mollies need a lid?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aggressive sailfin mollies",
+     "url": "/fish-health/sailfin-molly-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sailfin-molly"
+    }
+   ]
+  }
+ ]
+}

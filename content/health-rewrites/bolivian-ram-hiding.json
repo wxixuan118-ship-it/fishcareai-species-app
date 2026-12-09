@@ -1,0 +1,170 @@
+{
+ "slug": "bolivian-ram-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Bolivian Ram Hiding: Odd One Out, Unsettled Tank or Eggs?",
+ "meta_description": "Bolivian rams are calm dwarf cichlids, so one that lives under the wood has a reason. How group size, a young tank, big water changes and spawning matter.",
+ "intro": "Bolivian rams (Mikrogeophagus altispinosus) are peaceful dwarf cichlids that spend their day picking through sand in the lower half of the tank. They are not showy fish, and they do rest under cover now and then. A ram that is never seen in the open, though, is responding to something in its tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting or hiding?"
+  },
+  {
+   "type": "p",
+   "text": "A ram that sits under a leaf or beside wood for a while and then comes out to sift sand is resting. A ram that only appears at feeding time, darts back and keeps its colours dull is hiding. Watch for an hour on a quiet day before deciding."
+  },
+  {
+   "type": "h2",
+   "text": "The odd one out"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site suggests keeping one ram, a pair or a group of six to eight. A trio or a group of four often ends with two fish pairing up and chasing the third into a corner. If one ram is always tucked away with ragged fins, it is probably the odd one out."
+  },
+  {
+   "type": "h2",
+   "text": "A tank that has not settled"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that Bolivian rams are not suited to immature tanks. In a tank only weeks old, small swings in water quality keep them nervous. Many rams hide in a new tank and come out once it matures. The cycling guide explains what a settled tank looks like."
+  },
+  {
+   "type": "h2",
+   "text": "After a large water change"
+  },
+  {
+   "type": "p",
+   "text": "The profile also warns against very large water changes. A ram that disappears after a big change, especially one with water of a different temperature or hardness, is reacting to the shock. Smaller, regular changes avoid it."
+  },
+  {
+   "type": "h2",
+   "text": "Eggs on a stone"
+  },
+  {
+   "type": "p",
+   "text": "A pair that has laid eggs on a flat stone or leaf spends much of its time close by, often behind decor. Look for a small patch of eggs before worrying about the pair."
+  },
+  {
+   "type": "h2",
+   "text": "Water and sand"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 6.0–7.5 and GH 1–10. Rams feel safer over fine sand they can sift, with wood and plants nearby to retreat to."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Why it hides",
+    "What to change"
+   ],
+   "rows": [
+    [
+     "Three or four rams",
+     "Odd one out",
+     "One, a pair or six to eight"
+    ],
+    [
+     "Tank only weeks old",
+     "Unsettled water",
+     "Patience, small changes"
+    ],
+    [
+     "Straight after a big change",
+     "Shock",
+     "Smaller, matched changes"
+    ],
+    [
+     "Pair near a flat stone",
+     "Eggs",
+     "Leave them"
+    ],
+    [
+     "Coarse gravel, little cover",
+     "Feels exposed",
+     "Sand, wood, plants"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for an hour.**",
+    "**Count the rams.**",
+    "**Think about the tank's age.**",
+    "**Check the size of recent water changes.**",
+    "**Look for eggs.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A trio of Bolivian rams often ends with one fish hiding. One, a pair or a larger group works better."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bolivian ram hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Bolivian ram hiding?",
+     "a": "Group trouble, a new tank or eggs."
+    },
+    {
+     "q": "How many Bolivian rams should I keep?",
+     "a": "One, a pair or six to eight."
+    },
+    {
+     "q": "Do big water changes upset them?",
+     "a": "Very large ones can."
+    },
+    {
+     "q": "Do Bolivian rams like sand?",
+     "a": "Yes, they sift it."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to cycle a fish tank",
+     "url": "/guides/how-to-cycle-a-fish-tank/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Bolivian ram losing colour",
+     "url": "/fish-health/bolivian-ram-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bolivian-ram"
+    }
+   ]
+  }
+ ]
+}

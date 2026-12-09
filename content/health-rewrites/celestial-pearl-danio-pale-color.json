@@ -1,0 +1,170 @@
+{
+ "slug": "celestial-pearl-danio-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Celestial Pearl Danios: Females, Shyness or Rivalry?",
+ "meta_description": "Celestial pearl danios are shy, and males only show full colour when they feel secure or rival other males. Why a CPD looks pale and how to bring colour out.",
+ "intro": "Celestial pearl danios are tiny fish, about 3 cm long, with pearly spots on a blue-grey body and orange-red fins. They are also very shy. A pale CPD is often one that does not yet feel safe, or one that was never meant to be bright.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males and females"
+  },
+  {
+   "type": "p",
+   "text": "Males have deep red-orange on the fins and belly. Females are duller, with paler fins and a rounder body. A tank of mostly females looks pale compared with photos of displaying males."
+  },
+  {
+   "type": "h2",
+   "text": "Shy fish in an open tank"
+  },
+  {
+   "type": "p",
+   "text": "CPDs hide in plants and come out more when they feel secure. In a bare, bright tank, they stay pale and tucked away. Dense planting, floating plants and a dark substrate help. The plant care guide covers planted setups."
+  },
+  {
+   "type": "h2",
+   "text": "Male rivalry"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that males display vivid colours when competing for females. Males spar in short displays. The winner colours up, and a male that keeps losing may stay pale and hide."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "New CPDs may hide and look washed out for a week or two. Feed small foods near the plants and keep the tank quiet."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C. CPDs kept warmer than this for long periods may be stressed."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5, nitrate under 20 ppm and a 40 litre minimum. A pale CPD that clamps its fins or stops eating may be reacting to the water or ill."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale CPD",
+    "Explanation",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "Rounder, duller fins",
+     "Female",
+     "Nothing"
+    ],
+    [
+     "Hiding in a bright tank",
+     "Feels exposed",
+     "Dense plants"
+    ],
+    [
+     "Male that keeps losing",
+     "Rivalry",
+     "More plants, more females"
+    ],
+    [
+     "New arrival",
+     "Settling in",
+     "Time, quiet"
+    ],
+    [
+     "Clamped fins, not eating",
+     "Water or illness",
+     "Test, watch"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check males and females.**",
+    "**Add plants.**",
+    "**Watch male displays.**",
+    "**Check the temperature.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Celestial pearl danios colour up in densely planted tanks where they feel secure."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale celestial pearl danio FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my CPDs pale?",
+     "a": "Often females or shyness."
+    },
+    {
+     "q": "Are female CPDs duller?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do CPDs need plants?",
+     "a": "Dense plants help them colour up."
+    },
+    {
+     "q": "Do males compete?",
+     "a": "Yes, with short displays."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Aggressive celestial pearl danios",
+     "url": "/fish-health/celestial-pearl-danio-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/celestial-pearl-danio"
+    }
+   ]
+  }
+ ]
+}

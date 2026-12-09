@@ -1,0 +1,170 @@
+{
+ "slug": "foxface-rabbitfish-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Foxface Rabbitfish: Spines Up, Food Down",
+ "meta_description": "Foxfaces are calm grazers that raise venomous spines when threatened and squabble with other herbivores at feeding. What sets them off and how to keep peace.",
+ "intro": "Foxface rabbitfish are yellow reef grazers with a black and white face. They are usually calm, spending the day picking at algae. They also carry venomous spines in their fins, and a foxface that feels threatened raises them. Most \"aggression\" in foxfaces is either that defence or competition for food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spines up"
+  },
+  {
+   "type": "p",
+   "text": "A foxface that turns side-on with its dorsal fin spines raised, often while changing colour, is warning off a threat. The species profile on this site notes that foxfaces change colour with mood. This is defensive. It rarely leads to an attack."
+  },
+  {
+   "type": "h2",
+   "text": "Rivals at the food"
+  },
+  {
+   "type": "p",
+   "text": "Foxfaces may chase other rabbitfish and other herbivores, such as tangs, at feeding time. Feeding seaweed in two or more places at once reduces the competition."
+  },
+  {
+   "type": "h2",
+   "text": "Another foxface"
+  },
+  {
+   "type": "p",
+   "text": "Two foxfaces in one tank may fight, especially in a smaller tank. One per tank is usually best unless the tank is very large."
+  },
+  {
+   "type": "h2",
+   "text": "A new arrival"
+  },
+  {
+   "type": "p",
+   "text": "A foxface that has had the tank to itself may chase a new herbivore for a few days. Watch closely and separate if fins are damaged. Adding the foxface after other herbivores, rather than before, often avoids the problem altogether."
+  },
+  {
+   "type": "h2",
+   "text": "Handle with care"
+  },
+  {
+   "type": "p",
+   "text": "Foxface spines can deliver a painful sting. Never handle one with bare hands, and be careful when working in the tank. Move it in a container."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 8–8.3 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Meaning",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Spines raised, side-on",
+     "Defence",
+     "Remove the threat"
+    ],
+    [
+     "Chasing at feeding",
+     "Food competition",
+     "Feed in several places"
+    ],
+    [
+     "Two foxfaces fighting",
+     "Rivals",
+     "Keep one"
+    ],
+    [
+     "Chasing a new tang",
+     "Resident advantage",
+     "Watch, separate if needed"
+    ],
+    [
+     "Blotchy colour",
+     "Stress",
+     "Check the cause"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for spine displays.**",
+    "**Spread the seaweed.**",
+    "**Keep one foxface.**",
+    "**Watch new arrivals.**",
+    "**Never handle bare-handed.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Foxface spines are venomous. Keep your hands clear and use a container to move one."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive foxface FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are foxfaces aggressive?",
+     "a": "Mostly defensive."
+    },
+    {
+     "q": "Why does my foxface raise its spines?",
+     "a": "It feels threatened."
+    },
+    {
+     "q": "Can two foxfaces live together?",
+     "a": "Usually not in smaller tanks."
+    },
+    {
+     "q": "Are foxface spines venomous?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Pale foxface rabbitfish",
+     "url": "/fish-health/foxface-rabbitfish-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/foxface-rabbitfish"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "silver-dollar-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on Silver Dollar Fins: Colour, Ich or Bruises?",
+ "meta_description": "Silver dollars often carry red or dark fin edges by nature. How to tell those from white ich grains, black cysts, red bruises from panics or fungus.",
+ "intro": "Silver dollars are round, silvery schooling fish from South America. Several fish sold as silver dollars have coloured fins: some have a red or dark edge on the anal fin, and males of the red hook form have a bright red, hooked anal fin. Before treating spots on the fins, rule out the colouring the fish was born with.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Built-in colour"
+  },
+  {
+   "type": "p",
+   "text": "Compare several fish. A red or dark band along the edge of the anal fin, in the same place on similar fish, is normal colouring. In red hooks, the red is strongest in mature males."
+  },
+  {
+   "type": "h2",
+   "text": "White grains"
+  },
+  {
+   "type": "p",
+   "text": "Raised white grains on the fins and body that multiply over a few days point to ich. The ich treatment guide covers it. Treat the whole school."
+  },
+  {
+   "type": "h2",
+   "text": "Black dots"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised black dots point to black spot cysts, which usually arrive with the fish and cannot spread in an aquarium. The black spot disease guide explains them."
+  },
+  {
+   "type": "h2",
+   "text": "Red spots after a panic"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars panic easily and race around the tank, striking decor and glass. Red spots or blotches on the fins after a fright are usually bruises. They fade over days in clean water."
+  },
+  {
+   "type": "h2",
+   "text": "White fuzz"
+  },
+  {
+   "type": "p",
+   "text": "Cotton-like tufts on a damaged fin are fungus. Clean water and treatment usually clear them."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6–7, nitrate under 20 ppm and a 200 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot",
+    "What it is",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Red or dark fin edge, every fish",
+     "Natural colour",
+     "Nothing"
+    ],
+    [
+     "White grains, multiplying",
+     "Ich",
+     "Treat the school"
+    ],
+    [
+     "Raised black dots",
+     "Black spot cysts",
+     "Usually leave"
+    ],
+    [
+     "Red blotches after a fright",
+     "Bruises",
+     "Clean water"
+    ],
+    [
+     "White cotton tufts",
+     "Fungus",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare several fish.**",
+    "**Check whether spots are raised.**",
+    "**Watch whether they multiply.**",
+    "**Think about recent panics.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Many silver dollars have red or dark fin edges by nature. Compare the school before treating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver dollar spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my silver dollar have red fins?",
+     "a": "Often natural colouring."
+    },
+    {
+     "q": "What are white grains on the fins?",
+     "a": "Usually ich."
+    },
+    {
+     "q": "What are black dots?",
+     "a": "Often black spot cysts."
+    },
+    {
+     "q": "Do silver dollars bruise?",
+     "a": "Yes, after panics."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Silver dollar fin rot",
+     "url": "/fish-health/silver-dollar-fin-rot"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-dollar"
+    }
+   ]
+  }
+ ]
+}

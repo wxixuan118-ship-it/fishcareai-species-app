@@ -1,0 +1,166 @@
+{
+ "slug": "croaking-gourami-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Croaking Gourami Not Eating: Shy, Nesting or Wrong Food?",
+ "meta_description": "Croaking gouramis are small, shy surface feeders. Why one ignores food, from a new tank and boisterous tank mates to bubble nests, cold water or illness.",
+ "intro": "Croaking gouramis (Trichopsis vittata) are small labyrinth fish from slow, densely planted waters in South and Southeast Asia. They breathe air at the surface, and males make audible croaking sounds when they display. They are gentle, slightly shy fish, and a croaking gourami that stops eating is often reacting to its surroundings.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "New and nervous"
+  },
+  {
+   "type": "p",
+   "text": "A new croaking gourami may not eat for a few days. Floating plants and a calm tank help it settle. Offer small foods near the surface."
+  },
+  {
+   "type": "h2",
+   "text": "Food that is too big"
+  },
+  {
+   "type": "p",
+   "text": "These are small fish with small mouths. Large flakes and pellets may be ignored. Crushed flakes, micro pellets and small frozen foods such as daphnia and baby brine shrimp suit them better."
+  },
+  {
+   "type": "h2",
+   "text": "Faster tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Quick tetras and barbs can take all the food before a croaking gourami gets any. A gourami that hangs back at feeding time may be losing out. Feed in more than one spot."
+  },
+  {
+   "type": "h2",
+   "text": "A male with a nest"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that males become territorial when breeding. A male guarding a bubble nest under a leaf may eat less for a few days."
+  },
+  {
+   "type": "h2",
+   "text": "Too cool"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C. A cool tank slows feeding. Check the heater."
+  },
+  {
+   "type": "h2",
+   "text": "Water and illness"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5, GH 5–15 and nitrate under 20 ppm. A gourami that refuses food and also clamps its fins, gasps or shows white spots may be ill. Test the water and look closely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Just added",
+     "Settling in",
+     "Floating plants, patience"
+    ],
+    [
+     "Ignores large food",
+     "Food too big",
+     "Smaller foods"
+    ],
+    [
+     "Hangs back at feeding",
+     "Outcompeted",
+     "Feed in several spots"
+    ],
+    [
+     "Male near a bubble nest",
+     "Guarding",
+     "Wait"
+    ],
+    [
+     "Clamped fins or spots",
+     "Illness or water",
+     "Test, inspect"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Offer smaller food.**",
+    "**Watch feeding time.**",
+    "**Look for a bubble nest.**",
+    "**Check the temperature.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Croaking gouramis have small mouths and feed near the surface. Small foods help."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Croaking gourami not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my croaking gourami not eating?",
+     "a": "Often shyness or food size."
+    },
+    {
+     "q": "Do croaking gouramis really croak?",
+     "a": "Yes, males do."
+    },
+    {
+     "q": "Do they breathe air?",
+     "a": "Yes, at the surface."
+    },
+    {
+     "q": "Do males build nests?",
+     "a": "Yes, bubble nests."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/croaking-gourami"
+    }
+   ]
+  }
+ ]
+}

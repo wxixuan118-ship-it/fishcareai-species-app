@@ -1,0 +1,178 @@
+{
+ "slug": "senegal-bichir-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Senegal Bichir Losing Colour: Albino, Sand or Slow Decline?",
+ "meta_description": "Senegal bichirs come in grey and albino forms and shift shade with their substrate. When a bichir that has faded over weeks points to diet, nitrate or age.",
+ "intro": "Senegal bichirs (Polypterus senegalus) are grey or olive above with a paler belly, and an albino form, pinkish-white with red eyes, is widely sold. They are long-lived fish that change little day to day. When a bichir has slowly faded over weeks, there is usually a reason in the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Albino or grey?"
+  },
+  {
+   "type": "p",
+   "text": "Albino Senegal bichirs are pale by nature. They are not losing colour. If you are unsure which form you have, look at the eyes: albinos have pink or red eyes."
+  },
+  {
+   "type": "h2",
+   "text": "The substrate"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs lighten over pale sand and darken over dark substrate. A bichir moved to a tank with lighter sand may look faded without anything being wrong."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are predators that do best on a varied, meaty diet. A bichir fed only one type of pellet for months may lose condition and colour. Add frozen bloodworm, shrimp and fish pieces."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrate building up"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are large, messy eaters. The species profile on this site gives nitrate under 20 ppm. Slowly rising nitrate can dull the skin over time. Test it."
+  },
+  {
+   "type": "h2",
+   "text": "Age"
+  },
+  {
+   "type": "p",
+   "text": "Senegal bichirs can live for many years. Older fish may look a little duller."
+  },
+  {
+   "type": "h2",
+   "text": "Skin problems"
+  },
+  {
+   "type": "p",
+   "text": "A bichir with patchy, cloudy or peeling skin, rather than an even fade, may have a skin infection or be reacting to poor water. Look closely and test."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6.5–7.5 and a 200 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "What is going on",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Pink-white, red eyes",
+     "Albino form",
+     "Nothing"
+    ],
+    [
+     "Lighter after moving to pale sand",
+     "Matching the substrate",
+     "Nothing"
+    ],
+    [
+     "Duller on one food",
+     "Diet",
+     "Varied meaty foods"
+    ],
+    [
+     "Dull, nitrate high",
+     "Water",
+     "Regular changes"
+    ],
+    [
+     "Patchy or peeling skin",
+     "Skin problem",
+     "Test, inspect"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the eye colour.**",
+    "**Look at the substrate.**",
+    "**Vary the diet.**",
+    "**Test nitrate.**",
+    "**Look closely at the skin.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Albino Senegal bichirs are pale by nature. Check the eyes before worrying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Senegal bichir losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bichir losing colour?",
+     "a": "Substrate, diet, nitrate or age."
+    },
+    {
+     "q": "Are albino bichirs healthy?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do bichirs change shade?",
+     "a": "Yes, with the substrate."
+    },
+    {
+     "q": "What do bichirs eat?",
+     "a": "Varied meaty foods."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Lethargic Senegal bichir",
+     "url": "/fish-health/senegal-bichir-lethargic"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/senegal-bichir"
+    }
+   ]
+  }
+ ]
+}

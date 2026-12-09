@@ -1,0 +1,166 @@
+{
+ "slug": "french-angelfish-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "French Angelfish Losing Colour: Growing Up or Unwell?",
+ "meta_description": "Young French angels lose their yellow bands as they mature. When fading points to diet, stress, a small tank, water or head and lateral line pits instead.",
+ "intro": "French angelfish (Pomacanthus paru) are large marine angelfish from the western Atlantic and Caribbean. They change appearance dramatically as they grow, and the species profile on this site notes that their colour also shifts with stress and mood. So a French angel that looks different from the day you bought it may be perfectly healthy.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Juvenile bands disappearing"
+  },
+  {
+   "type": "p",
+   "text": "Young French angels are black with bright yellow vertical bands. As they grow, the bands fade and the fish turns dark grey to black, with each scale edged in yellow and a yellow ring around the eye. Owners who bought a banded juvenile often think it is losing colour. It is growing up."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, French angels graze heavily on sponges as well as algae. The profile says their diet should include both meaty and vegetable foods. A fish fed only one type of food may fade over months. Offer angelfish foods that contain sponge, along with seaweed and frozen marine foods."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and space"
+  },
+  {
+   "type": "p",
+   "text": "French angels grow large. A cramped tank, or one with aggressive tank mates, can keep one stressed and dull. Watch for chasing and check whether the fish has outgrown its tank."
+  },
+  {
+   "type": "h2",
+   "text": "Pits and pale patches on the head"
+  },
+  {
+   "type": "p",
+   "text": "Pale, pitted patches spreading around the face and along the side line are a condition called head and lateral line erosion, seen in large angelfish and tangs. Diet and water quality are thought to play a part. Improving both often stops it getting worse."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24.4–27.8 °C, pH 8.1–8.4 and nitrate under 20 ppm. Large angels are messy eaters, so keep up with water changes."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "A newly imported French angel may look washed out for a while. Quarantine it and let it settle. The saltwater quarantine guide explains how."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Change",
+    "Meaning",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Yellow bands fading in a growing fish",
+     "Adult colours",
+     "Nothing"
+    ],
+    [
+     "Dull over months, one food",
+     "Diet",
+     "Sponge-based and varied foods"
+    ],
+    [
+     "Dull with chasing",
+     "Stress",
+     "Check tank mates and space"
+    ],
+    [
+     "Pitted pale patches on the head",
+     "Head and lateral line erosion",
+     "Diet and water"
+    ],
+    [
+     "Washed out after arrival",
+     "Settling",
+     "Quarantine, time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check its age and stage.**",
+    "**Review the diet.**",
+    "**Watch tank mates.**",
+    "**Look at the head for pits.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "French angelfish lose their juvenile yellow bands as they mature. That change is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "French angelfish losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my French angel losing its bands?",
+     "a": "It is turning into an adult."
+    },
+    {
+     "q": "What do French angels eat?",
+     "a": "Sponge-based foods, seaweed and meaty foods."
+    },
+    {
+     "q": "What are pits on the head?",
+     "a": "Head and lateral line erosion."
+    },
+    {
+     "q": "Do French angels change colour with stress?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24.4–27.8 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/french-angelfish"
+    }
+   ]
+  }
+ ]
+}

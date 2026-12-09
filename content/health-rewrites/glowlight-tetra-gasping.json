@@ -1,0 +1,170 @@
+{
+ "slug": "glowlight-tetra-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Glowlight Tetras Gasping at the Top: What to Check First",
+ "meta_description": "A school of glowlights hanging at the surface needs quick action. How a stuck heater, an overfed weekend, medication or gill parasites can cause it.",
+ "intro": "Glowlight tetras (Hemigrammus erythrozonus) are small, peaceful tetras with a glowing orange-red line along the body. They school in the middle of the tank. When they gather just under the surface with their mouths working, the water is short of oxygen or something is irritating their gills.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A heater stuck on"
+  },
+  {
+   "type": "p",
+   "text": "Heaters can fail in the on position. The species profile on this site gives 22–26 °C. A tank that has crept to 30 °C or more holds much less oxygen, and small fish struggle. Check the thermometer first, and unplug a heater that is running too hot."
+  },
+  {
+   "type": "h2",
+   "text": "A weekend of overfeeding"
+  },
+  {
+   "type": "p",
+   "text": "Holiday feeders, a well-meaning helper or a big feed before a trip can leave food rotting in the tank. Ammonia rises and gills are damaged. Test ammonia and nitrite, remove leftovers and change some water."
+  },
+  {
+   "type": "h2",
+   "text": "Medication"
+  },
+  {
+   "type": "p",
+   "text": "Some treatments lower oxygen or irritate gills. If the gasping started after dosing, add aeration straight away and check the label."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "Glowlights that gasp, scratch against plants and hold their gill covers open, while the water tests fine, may have gill flukes. These often arrive with new fish. Watch for scratching."
+  },
+  {
+   "type": "h2",
+   "text": "A still surface"
+  },
+  {
+   "type": "p",
+   "text": "A blocked filter or a surface covered with floating plants reduces gas exchange. Make sure the filter outlet ripples the surface. The guide on keeping fish without an air pump covers oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–7. Several fish gasping at once usually means the whole tank is affected."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Check",
+    "If you find",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Thermometer",
+     "Above 28 °C",
+     "Unplug, cool slowly"
+    ],
+    [
+     "Recent feeding",
+     "Leftovers rotting",
+     "Remove, water change"
+    ],
+    [
+     "Recent dosing",
+     "Medication",
+     "Aerate"
+    ],
+    [
+     "Scratching, water fine",
+     "Gill parasites",
+     "Treat"
+    ],
+    [
+     "Surface",
+     "Still or covered",
+     "More movement"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the thermometer.**",
+    "**Test ammonia and nitrite.**",
+    "**Add aeration.**",
+    "**Watch for scratching.**",
+    "**Clear the surface.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Glowlights gasping at the surface need help now. Add aeration and test the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Glowlight tetra gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my glowlights gasping?",
+     "a": "Low oxygen or gill irritation."
+    },
+    {
+     "q": "Can a heater cause gasping?",
+     "a": "Yes, if it sticks on."
+    },
+    {
+     "q": "Can overfeeding cause it?",
+     "a": "Yes, through ammonia."
+    },
+    {
+     "q": "What are gill flukes?",
+     "a": "Tiny parasites on the gills."
+    },
+    {
+     "q": "What water do glowlights need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Glowlight tetra swimming sideways",
+     "url": "/fish-health/glowlight-tetra-swimming-sideways"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glowlight-tetra"
+    }
+   ]
+  }
+ ]
+}

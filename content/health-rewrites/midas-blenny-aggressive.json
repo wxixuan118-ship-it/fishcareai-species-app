@@ -1,0 +1,166 @@
+{
+ "slug": "midas-blenny-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Midas Blenny: Hole Owner, Blenny Hater",
+ "meta_description": "Midas blennies are calm open-water swimmers that still defend a hole in the rock and chase other blennies. Who they target and how to add one safely.",
+ "intro": "Most blennies spend the day perched on rock, grazing. The Midas blenny (Ecsenius midas) breaks that rule: it swims up into open water to snap plankton from the current, and on Indo-Pacific reefs it often mixes with orange schools of anthias, which it closely resembles. Owners who see it chasing another fish are often puzzled, because most of the time it ignores everything around it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Two lives in one fish"
+  },
+  {
+   "type": "p",
+   "text": "By day, a Midas blenny cruises mid-water with the other plankton pickers and rarely bothers anyone there. At dusk, and whenever it feels threatened, it heads back to a favourite hole in the rock and backs in tail first, leaving only its head showing. Almost all of its quarrels happen close to that hole, not out in open water."
+  },
+  {
+   "type": "h2",
+   "text": "Who it actually chases"
+  },
+  {
+   "type": "p",
+   "text": "Watch for a few evenings. The targets are usually other blennies, small gobies or slim fish looking for a hole of their own. Anthias, chromis and other mid-water fish are mostly left alone. If a fish of a very different shape is being chased all day, something else may be going on, such as a blenny that has run out of food or space."
+  },
+  {
+   "type": "h2",
+   "text": "Why two blennies rarely work"
+  },
+  {
+   "type": "p",
+   "text": "Two Midas blennies, or a Midas blenny and another Ecsenius, often end up in a long-running dispute over the best holes. One fish may stop feeding and hide. In most home tanks, one blenny is the safer plan."
+  },
+  {
+   "type": "h2",
+   "text": "Eggs in the hole"
+  },
+  {
+   "type": "p",
+   "text": "A blenny that has spawned guards the eggs inside its hole and is much quicker to chase fish that swim close. This passes once the eggs hatch."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding the plankton picker"
+  },
+  {
+   "type": "p",
+   "text": "Because it feeds from the water column, a Midas blenny needs small frozen foods such as mysis, copepods and enriched brine shrimp, offered more than once a day. A hungry blenny is a pushier one."
+  },
+  {
+   "type": "h2",
+   "text": "Water and setup"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 8–8.3 and nitrate under 20 ppm. Rockwork drilled with plenty of small holes gives every bottom-dwelling fish a refuge. The saltwater quarantine guide covers adding new fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Question",
+    "If the answer is yes",
+    "Then"
+   ],
+   "rows": [
+    [
+     "Does it happen near one hole?",
+     "Defending its retreat",
+     "Add more holes"
+    ],
+    [
+     "Is the target another blenny?",
+     "Rival",
+     "Keep one blenny"
+    ],
+    [
+     "Are mid-water fish left alone?",
+     "Normal behaviour",
+     "Nothing"
+    ],
+    [
+     "Are there eggs in the hole?",
+     "Guarding",
+     "Wait for hatching"
+    ],
+    [
+     "Is it fed once a day or less?",
+     "Hungry",
+     "Small meals more often"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it at dusk.**",
+    "**Note which fish it chases.**",
+    "**Keep one blenny per tank.**",
+    "**Add more holes to the rock.**",
+    "**Feed small frozen foods often.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Midas blennies are calm in open water. Nearly all their disputes happen around their hole in the rock."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive Midas blenny FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are Midas blennies aggressive?",
+     "a": "Mostly to other blennies near their hole."
+    },
+    {
+     "q": "Can two Midas blennies live together?",
+     "a": "Usually not."
+    },
+    {
+     "q": "Why does it swim with my anthias?",
+     "a": "It feeds in open water like them."
+    },
+    {
+     "q": "Do they need a hole in the rock?",
+     "a": "Yes, to sleep and hide."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/midas-blenny"
+    }
+   ]
+  }
+ ]
+}

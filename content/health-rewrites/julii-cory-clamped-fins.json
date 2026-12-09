@@ -1,0 +1,170 @@
+{
+ "slug": "julii-cory-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Julii Cory With Clamped Fins: Water, Cold or Parasites?",
+ "meta_description": "A healthy cory carries its dorsal fin upright. When a julii cory folds its fins tight to its body, the cause is usually the water, the temperature or parasites.",
+ "intro": "Julii corys (Corydoras julii) are spotted catfish that forage in groups across the bottom of the tank. A healthy cory carries its dorsal fin raised like a small sail and its tail spread. A cory with its fins folded tight against its body, and often sitting still, is telling you something is wrong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Water first"
+  },
+  {
+   "type": "p",
+   "text": "Clamped fins in several corys at once usually point to the water. Ammonia, nitrite and high nitrate all cause it. The species profile on this site gives nitrate under 20 ppm. Test straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C. A tank that has cooled after a heater failure, or one that runs too warm, can leave corys clamped and sluggish."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "Corys with clamped fins that also scratch against the substrate, or show white grains, may have ich or other parasites. The ich treatment guide covers treatment for corys, which can be sensitive to some medications."
+  },
+  {
+   "type": "h2",
+   "text": "A lone cory"
+  },
+  {
+   "type": "p",
+   "text": "A julii kept alone or in a pair may be stressed and clamp its fins. Corys are calmer in groups of six or more."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "New corys often clamp their fins for a day or two. If the fins open as they settle in, there is nothing to worry about."
+  },
+  {
+   "type": "h2",
+   "text": "pH"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–7. A sudden pH swing, often after a large water change, can cause clamped fins."
+  },
+  {
+   "type": "table",
+   "head": [
+    "With clamped fins",
+    "Likely cause",
+    "First step"
+   ],
+   "rows": [
+    [
+     "Several corys",
+     "Water",
+     "Test ammonia, nitrite, nitrate"
+    ],
+    [
+     "After a heater problem",
+     "Temperature",
+     "Check the thermometer"
+    ],
+    [
+     "Scratching or white grains",
+     "Parasites",
+     "Treat carefully"
+    ],
+    [
+     "Single cory",
+     "Lonely",
+     "A group of six"
+    ],
+    [
+     "After a big water change",
+     "pH swing",
+     "Smaller changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.**",
+    "**Check the temperature.**",
+    "**Look for spots and scratching.**",
+    "**Count the corys.**",
+    "**Keep water changes small.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A healthy julii cory carries its dorsal fin upright. Clamped fins in several fish point to the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Julii cory clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my cory's fins clamped?",
+     "a": "Often water or temperature."
+    },
+    {
+     "q": "What does a healthy cory look like?",
+     "a": "Dorsal fin up, tail spread."
+    },
+    {
+     "q": "Are corys sensitive to medication?",
+     "a": "Some can be."
+    },
+    {
+     "q": "How many corys should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "What water do julii corys need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Julii cory torn fins",
+     "url": "/fish-health/julii-cory-torn-fins"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/julii-cory"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "siamese-algae-eater-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Siamese Algae Eater: Grown Up, Cold or Unwell?",
+ "meta_description": "Young SAEs dart about all day; adults slow down and rest on leaves. How to tell that change from a sluggish fish that is cold, bullied, hungry or ill.",
+ "intro": "Siamese algae eaters are slim, striped grazers sold as tiny, restless fish that dart over every surface. Many owners are surprised when, a year later, the same fish spends long spells lying on a leaf or the substrate. Some of that slowdown is simply growing up. Some of it is a warning.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Growing up"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives an adult size of 12–15 cm. Large adults graze less than juveniles and rest more, often propped on a leaf or a piece of wood with fins spread. If the fish moves off normally and feeds well, this is adult behaviour."
+  },
+  {
+   "type": "h2",
+   "text": "A chilly tank"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–26 °C. A heater that is too small for the tank, or one that has failed in winter, leaves SAEs sluggish and slow to feed. Check the thermometer against a second one."
+  },
+  {
+   "type": "h2",
+   "text": "Pushed around"
+  },
+  {
+   "type": "p",
+   "text": "Rainbow sharks, red-tailed sharks and larger SAEs often chase smaller ones away from food and cover. A fish that has given up competing may sit motionless in a corner. Watch the tank for chasing."
+  },
+  {
+   "type": "h2",
+   "text": "Not enough to eat"
+  },
+  {
+   "type": "p",
+   "text": "Adults cannot live on algae alone. An adult that is lethargic and thin may be hungry. Offer sinking wafers, pellets and blanched vegetables. The algae eater guide covers feeding."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7, nitrate under 20 ppm and a 110 litre minimum. A whole group of SAEs going quiet together, especially with faster breathing, points to the water."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A sluggish SAE with clamped fins, white spots, a hollow belly or no interest in food is unwell. Separate it so you can watch it and treat if needed."
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it acts",
+    "Likely reason",
+    "What to try"
+   ],
+   "rows": [
+    [
+     "Rests, then feeds normally",
+     "Adult behaviour",
+     "Nothing"
+    ],
+    [
+     "Slow in the morning, cool room",
+     "Too cold",
+     "Check the heater"
+    ],
+    [
+     "Hides after being chased",
+     "Bullied",
+     "Separate the bully"
+    ],
+    [
+     "Sluggish and thin",
+     "Hungry",
+     "Wafers, vegetables"
+    ],
+    [
+     "Clamped fins, not eating",
+     "Unwell",
+     "Separate, inspect"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it at feeding time.**",
+    "**Check the temperature.**",
+    "**Look for chasing.**",
+    "**Feed beyond algae.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Adult SAEs rest far more than juveniles. A fish that rests and still eats well is usually fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic Siamese algae eater FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my SAE so inactive?",
+     "a": "Often age; also cold or bullying."
+    },
+    {
+     "q": "Do adult SAEs rest a lot?",
+     "a": "Yes, more than juveniles."
+    },
+    {
+     "q": "Can SAEs live on algae alone?",
+     "a": "Adults need extra food."
+    },
+    {
+     "q": "What temperature do SAEs need?",
+     "a": "24–26 °C."
+    },
+    {
+     "q": "How big do SAEs get?",
+     "a": "12–15 cm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Algae eater fish",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Siamese algae eater not eating",
+     "url": "/fish-health/siamese-algae-eater-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/siamese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

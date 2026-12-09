@@ -166,6 +166,10 @@ SPECIES_NAMES = {
     'dwarf-chain-loach': ['dwarf chain loaches', 'dwarf chain loach', 'chain loaches', 'chain loach', 'loaches', 'loach'],
     'lionfish': ['lionfishes', 'lionfish'],
     'x-ray-tetra': ['x-ray tetras', 'x-ray tetra', 'pristella tetras', 'pristella tetra', 'x-rays', 'pristellas', 'pristella', 'tetras', 'tetra'],
+    'croaking-gourami': ['croaking gouramis', 'croaking gourami', 'croakers', 'gouramis', 'gourami'],
+    'french-angelfish': ['french angelfish', 'french angels', 'french angel', 'angelfish', 'angels'],
+    'midas-blenny': ['midas blennies', 'midas blenny', 'blennies', 'blenny'],
+    'thick-lipped-gourami': ['thick-lipped gouramis', 'thick-lipped gourami', 'thick lipped gouramis', 'thick lipped gourami', 'gouramis', 'gourami'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

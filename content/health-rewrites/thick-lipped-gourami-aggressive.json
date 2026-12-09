@@ -1,0 +1,166 @@
+{
+ "slug": "thick-lipped-gourami-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Thick-Lipped Gourami? Check Who Is Chasing Whom",
+ "meta_description": "Thick-lipped gouramis are shy and gentle, so trouble near one is often aimed at it. When a male turns pushy over a bubble nest, and when it is the victim.",
+ "intro": "Thick-lipped gouramis (Trichogaster labiosa) are quiet, slightly shy labyrinth fish from slow, weedy waters in Southeast Asia. The species profile on this site describes them as sensitive to water quality and to aggressive tank mates. When there is fighting around a thick-lipped gourami, the first job is to work out whether it is the aggressor or the target.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Not a kissing gourami"
+  },
+  {
+   "type": "p",
+   "text": "The name causes confusion. The large kissing gourami locks lips with rivals in a trial of strength. Thick-lipped gouramis are a smaller, different fish, and they do not do this. If you see lip-locking, check which species you have."
+  },
+  {
+   "type": "h2",
+   "text": "A male with a bubble nest"
+  },
+  {
+   "type": "p",
+   "text": "Males build bubble nests among floating plants when ready to breed. A nesting male turns darker and chases other fish, including the female if she is not ready, away from the nest. This usually calms down once breeding is over."
+  },
+  {
+   "type": "h2",
+   "text": "Two males"
+  },
+  {
+   "type": "p",
+   "text": "Two males in a small tank may spar constantly. A larger tank with plenty of plants, or one male with two or more females, works better."
+  },
+  {
+   "type": "h2",
+   "text": "The gourami as victim"
+  },
+  {
+   "type": "p",
+   "text": "Because they are shy and slow, thick-lipped gouramis are easy targets for fin-nipping barbs and boisterous tetras. A gourami with torn fins that hides all day is being bullied, not causing trouble."
+  },
+  {
+   "type": "h2",
+   "text": "Plants make peace"
+  },
+  {
+   "type": "p",
+   "text": "Dense planting and floating plants break up sight lines and give a shy gourami places to rest. The plant care guide covers planted tanks."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6–7.5, GH 5–15 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fish involved",
+    "Likely story",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Male near a bubble nest",
+     "Guarding",
+     "Floating plants, wait"
+    ],
+    [
+     "Two males",
+     "Rivals",
+     "More space, one male"
+    ],
+    [
+     "Female chased constantly",
+     "Not ready to breed",
+     "More cover, more females"
+    ],
+    [
+     "Gourami with torn fins",
+     "Victim",
+     "Remove nippers"
+    ],
+    [
+     "Lips locked",
+     "Different species",
+     "Check identity"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch who starts the chasing.**",
+    "**Look for a bubble nest.**",
+    "**Count the males.**",
+    "**Check for nippy tank mates.**",
+    "**Add dense plants.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Thick-lipped gouramis are shy. Torn fins usually mean it is the one being chased."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive thick-lipped gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are thick-lipped gouramis aggressive?",
+     "a": "Rarely, except nesting males."
+    },
+    {
+     "q": "Do they kiss like kissing gouramis?",
+     "a": "No, that is another fish."
+    },
+    {
+     "q": "Can two males live together?",
+     "a": "In a large, planted tank."
+    },
+    {
+     "q": "Do they build bubble nests?",
+     "a": "Yes, the males do."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/thick-lipped-gourami"
+    }
+   ]
+  }
+ ]
+}

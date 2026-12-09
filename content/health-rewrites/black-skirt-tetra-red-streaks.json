@@ -1,0 +1,162 @@
+{
+ "slug": "black-skirt-tetra-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on Black Skirt Tetras: Fins, Water or Infection?",
+ "meta_description": "Red lines in a black skirt tetra's clear fins mean irritated blood vessels. How ammonia, nipping, long-fin injuries and infection cause them, and red forms.",
+ "intro": "Black skirt tetras (Gymnocorymbus ternetzi) are deep-bodied tetras with a dark rear half and large, partly clear fins. Because the fins are thin and pale, any reddening shows up clearly. Red streaks running through the fins, or red patches at their base, mean the small blood vessels there are inflamed. The question is what irritated them.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is the red supposed to be there?"
+  },
+  {
+   "type": "p",
+   "text": "Genetically modified fluorescent forms of the black skirt are sold in bright red, pink and other colours. Their red is even and covers the whole body. That is very different from thin, dark red lines running along the fin rays of a normally coloured fish."
+  },
+  {
+   "type": "h2",
+   "text": "Streaks in several fish"
+  },
+  {
+   "type": "p",
+   "text": "When more than one black skirt shows red in the fins, look at the water first. Ammonia and nitrite burn delicate tissue, and fins redden before the body does. Test straight away, change some water and look for the cause, such as overfeeding or a filter that was cleaned too hard. The ammonia guide covers the steps."
+  },
+  {
+   "type": "h2",
+   "text": "Streaks on one fish"
+  },
+  {
+   "type": "p",
+   "text": "Black skirts nip each other, especially in small groups, and long-finned forms are frequent targets. A fin that has been bitten often reddens along the torn edge while it heals. If the red stays at the damaged edge and fades within a week in clean water, it was an injury."
+  },
+  {
+   "type": "h2",
+   "text": "Streaks that spread"
+  },
+  {
+   "type": "p",
+   "text": "Red lines that creep towards the body, ragged edges that keep receding, or red blotches on the skin point to a bacterial infection. A fish that also hides, clamps its fins and refuses food needs treatment in a hospital tank. The fin rot treatment guide covers the options."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping them safe"
+  },
+  {
+   "type": "p",
+   "text": "A group of six or more spreads the nipping around. Avoid keeping long-finned black skirts with fast, nippy fish. Keep the water clean and stable: the species profile on this site gives 20–26 °C and pH 5.8–7.5."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where the red is",
+    "What it suggests",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Whole body, even colour",
+     "Coloured variety",
+     "Nothing"
+    ],
+    [
+     "Fins of several fish",
+     "Ammonia or nitrite",
+     "Test, water change"
+    ],
+    [
+     "Along a torn edge, one fish",
+     "Nipping injury",
+     "Clean water, watch"
+    ],
+    [
+     "Spreading towards the body",
+     "Infection",
+     "Hospital tank, treat"
+    ],
+    [
+     "Long fins, nippy tank mates",
+     "Repeated injury",
+     "Rethink the group"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is a coloured variety.**",
+    "**Count the fish with red fins.**",
+    "**Test ammonia and nitrite.**",
+    "**Watch for nipping.**",
+    "**Separate a fish that gets worse.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Red streaks in several black skirts at once usually mean a water problem. Test before anything else."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black skirt tetra red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my black skirt have red fins?",
+     "a": "Water, nipping or infection."
+    },
+    {
+     "q": "Are red black skirt tetras natural?",
+     "a": "Bright red ones are a modified variety."
+    },
+    {
+     "q": "Can ammonia cause red streaks?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do black skirts nip each other?",
+     "a": "Yes, more in small groups."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "20–26 °C, pH 5.8–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Black skirt tetra hiding",
+     "url": "/fish-health/black-skirt-tetra-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-skirt-tetra"
+    }
+   ]
+  }
+ ]
+}
