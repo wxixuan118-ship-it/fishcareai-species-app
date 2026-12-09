@@ -68,6 +68,19 @@ SPECIES_NAMES = {
     'silver-arowana': ['silver arowanas', 'silver arowana', 'arowanas', 'arowana', 'arows'],
     'cardinal-tetra': ['cardinal tetras', 'cardinal tetra', 'cardinals', 'tetras', 'tetra'],
     'peppered-cory': ['peppered corydoras', 'peppered cories', 'peppered corys', 'peppered cory', 'corydoras', 'cories', 'corys', 'cory'],
+    'rummy-nose-tetra': ['rummy nose tetras', 'rummy nose tetra', 'rummy noses', 'rummynose', 'rummies', 'rummy', 'tetras', 'tetra'],
+    'firefish-goby': ['firefish gobies', 'firefish goby', 'firefishes', 'firefish', 'gobies', 'goby'],
+    'pictus-catfish': ['pictus catfishes', 'pictus catfish', 'pictus cats', 'pictus', 'catfishes', 'catfish'],
+    'hillstream-loach': ['hillstream loaches', 'hillstream loach', 'hillstreams', 'hillstream', 'sewellia', 'loaches', 'loach'],
+    'rainbow-shark': ['rainbow sharks', 'rainbow shark', 'sharks', 'shark'],
+    'silver-dollar': ['silver dollars', 'silver dollar', 'dollars', 'dollar'],
+    'black-skirt-tetra': ['black skirt tetras', 'black skirt tetra', 'black skirts', 'black skirt', 'skirt tetras', 'tetras', 'tetra'],
+    'gardneri-killifish': ['gardneri killifish', 'gardneri killies', 'gardneri', 'killifish', 'killies', 'killie'],
+    'glowlight-tetra': ['glowlight tetras', 'glowlight tetra', 'glowlights', 'glowlight', 'tetras', 'tetra'],
+    'pearl-gourami': ['pearl gouramis', 'pearl gourami', 'pearls', 'gouramis', 'gourami'],
+    'senegal-bichir': ['senegal bichirs', 'senegal bichir', 'bichirs', 'bichir'],
+    'blood-parrot-cichlid': ['blood parrot cichlids', 'blood parrot cichlid', 'blood parrots', 'blood parrot', 'parrots', 'parrot'],
+    'rope-fish': ['rope fishes', 'rope fish', 'ropefish', 'reedfish'],
 }
 
 

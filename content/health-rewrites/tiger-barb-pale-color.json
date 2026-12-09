@@ -1,0 +1,169 @@
+{
+ "slug": "tiger-barb-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Tiger Barbs: Losing Rank, Stress or Something Worse?",
+ "meta_description": "Tiger barbs fade when stressed, at night and when they lose a fight. How to tell mood from illness, and why green and albino tigers look pale anyway.",
+ "intro": "Tiger barbs have bold black stripes, a golden body and red noses and fins. Their colour changes with mood and rank. The top fish in a group is usually the brightest. A barb that loses a squabble, is new or is stressed can fade quickly. Fading that lasts for days, or comes with other signs, needs a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Varieties"
+  },
+  {
+   "type": "p",
+   "text": "Not every pale tiger barb is ill. Albino tiger barbs have pale bodies and white stripes, and green or moss tiger barbs are dark green, not golden. Check which variety you have before worrying."
+  },
+  {
+   "type": "h2",
+   "text": "Mood and rank"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Losing a chase:** the loser often pales for a while.",
+    "**At night:** colours are duller.",
+    "**New fish:** pale until they settle.",
+    "**Dominant fish:** brighter red noses and fins."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale plus…",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Clamped fins, hiding",
+     "Bullying or poor water"
+    ],
+    [
+     "Fast breathing",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "Thin body",
+     "Not getting food"
+    ],
+    [
+     "Spots or sores",
+     "Illness"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site recommends groups of 6 or more and notes that 10 or more redirects nipping within the school. In a small group, one barb can be bullied constantly and stay pale. A bigger group spreads out the chasing."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 20–26 °C and pH 6–8. Test ammonia, nitrite and nitrate. Poor water dulls colour across the whole group."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Feed a mix of flakes or pellets with frozen or live foods. Foods with natural colour boosters can help."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the variety.**",
+    "**Watch for bullying.**",
+    "**Increase the group size** if it is small.",
+    "**Test and change water.**",
+    "**Vary the diet.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A pale barb that regains colour within an hour or two is usually fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The red nose as a gauge"
+  },
+  {
+   "type": "p",
+   "text": "In a healthy group, most tiger barbs show a red snout and red edges on the fins, brightest in the top fish. If the whole school loses its red over a few days, look at the water or the diet first. If only one fish fades while the others stay bright, look at that fish: it is being bullied, is new or is unwell."
+  },
+  {
+   "type": "h2",
+   "text": "Pale tiger barb FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my tiger barb pale?",
+     "a": "Stress, rank or poor water."
+    },
+    {
+     "q": "Are albino tiger barbs pale?",
+     "a": "Yes, that is normal."
+    },
+    {
+     "q": "How many tiger barbs should I keep?",
+     "a": "At least six; ten or more is better."
+    },
+    {
+     "q": "Do tiger barbs change colour?",
+     "a": "Yes, with mood and rank."
+    },
+    {
+     "q": "Why are some barbs redder?",
+     "a": "Dominant fish are usually brighter."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Tiger barb tank size calculator",
+     "url": "/calculators/tiger-barb-tank-size/"
+    },
+    {
+     "label": "Bloated tiger barb",
+     "url": "/fish-health/tiger-barb-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tiger-barb"
+    }
+   ]
+  }
+ ]
+}

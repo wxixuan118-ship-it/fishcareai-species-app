@@ -1,0 +1,148 @@
+{
+ "slug": "black-skirt-tetra-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Skirt Tetra White Spots: Ich on a Dark Fish",
+ "meta_description": "White spots stand out on a black skirt tetra. How to confirm ich, what to do in a tank with long-fin or GloFish varieties, and how to stop it coming back.",
+ "intro": "Black skirt tetras have dark bodies and big black fins, so white spots are easy to see. Small, raised white dots like grains of salt are almost always ich. On pale varieties such as white skirts, albino and GloFish tetras, the spots are harder to see, so look closely at the fins.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Raised white dots, spreading",
+     "Ich"
+    ],
+    [
+     "Fuzzy white tufts",
+     "Fungus"
+    ],
+    [
+     "White patches on fins after nipping",
+     "Injury or bacterial infection"
+    ],
+    [
+     "Grey body in older fish",
+     "Normal fading with age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why black skirts get ich"
+  },
+  {
+   "type": "p",
+   "text": "Ich comes in with new fish and spreads when fish are stressed. Black skirts are hardy and tolerate a wide temperature range, 20–26 °C in the species profile, but sudden drops still trigger outbreaks. Fin-nipping between fish also stresses them."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Treat the whole tank.**",
+    "**Raise the temperature slowly** to about 28 °C, with aeration.",
+    "**Use an ich medicine** at the label dose.",
+    "**Change water and vacuum** before each dose.",
+    "**Continue for several days** after the last spot."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Long-finned varieties have more fin surface for ich and are slower swimmers. Watch them closely during treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Nipped fins let infections in"
+  },
+  {
+   "type": "p",
+   "text": "Black skirts can nip each other, especially in small groups, and the species profile notes they are occasional fin nippers. Torn fin edges are an easy way in for parasites and bacteria. During an ich outbreak, look for fins that are also fraying or turning white at the edges: that suggests a bacterial infection as well, and the fish may need an antibacterial after the ich is gone."
+  },
+  {
+   "type": "h2",
+   "text": "Salt for a hardy tetra"
+  },
+  {
+   "type": "p",
+   "text": "Black skirts tolerate salt better than many soft-water tetras. If the tank has no salt-sensitive fish, plants or invertebrates, aquarium salt at about 1 gram per litre, added in stages, can be used alongside heat. Remove it with water changes afterwards."
+  },
+  {
+   "type": "h2",
+   "text": "After treatment"
+  },
+  {
+   "type": "p",
+   "text": "Bring the temperature back down slowly. Keep the water clean and quarantine new fish. Keep black skirts in a group of six or more to reduce nipping and stress. No new spots for three days and normal feeding mean the outbreak is over."
+  },
+  {
+   "type": "h2",
+   "text": "Black skirt white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do black skirt tetras get ich?",
+     "a": "Yes, like most tetras."
+    },
+    {
+     "q": "Is ich harder to see on white skirts?",
+     "a": "Yes. Check the fins."
+    },
+    {
+     "q": "Can GloFish tetras get ich?",
+     "a": "Yes. They are black skirts."
+    },
+    {
+     "q": "How long does treatment take?",
+     "a": "About 10–14 days."
+    },
+    {
+     "q": "Why are my black skirts turning grey?",
+     "a": "Fading with age is normal."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Bloated black skirt tetra",
+     "url": "/fish-health/black-skirt-tetra-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-skirt-tetra"
+    }
+   ]
+  }
+ ]
+}

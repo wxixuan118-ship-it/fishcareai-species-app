@@ -1,0 +1,167 @@
+{
+ "slug": "gardneri-killifish-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Gardneri Killifish: Males, Females and Space",
+ "meta_description": "Male gardneri killifish fight each other and chase females hard. How many to keep, how to set up the tank, and when aggression needs action.",
+ "intro": "Gardneri killifish (Fundulopanchax gardneri) are small, colourful fish from West Africa. Males are brightly coloured and territorial; females are plainer. Most aggression in a gardneri tank comes from males fighting each other or chasing females. It is normal behaviour, but it can cause injuries in a small or bare tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Male against male"
+  },
+  {
+   "type": "p",
+   "text": "Male gardneri display and fight for territory and females. Two males in a small tank often fight until one is injured. Keep one male per small tank, or several males only in a larger, well-planted tank with plenty of hiding spots."
+  },
+  {
+   "type": "h2",
+   "text": "Males chasing females"
+  },
+  {
+   "type": "p",
+   "text": "Males chase females to spawn. With only one female, she gets all the attention and can be stressed or injured. Keep two or three females per male so the chasing is shared."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Setup",
+    "Result"
+   ],
+   "rows": [
+    [
+     "One male, one female",
+     "Female often harassed"
+    ],
+    [
+     "One male, two or three females",
+     "Usually balanced"
+    ],
+    [
+     "Two males, small tank",
+     "Fighting"
+    ],
+    [
+     "Several males, large planted tank",
+     "Displays, fewer injuries"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank setup"
+  },
+  {
+   "type": "p",
+   "text": "The species profile gives 20 litres as a minimum. Use plenty of plants, floating plants and spawning mops. Gardneri like dim light and cover. They are good jumpers, so use a lid."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Gardneri are best kept on their own or with very peaceful fish that will not compete with them. They may chase small fish and eat very small shrimp."
+  },
+  {
+   "type": "h2",
+   "text": "When aggression needs action"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Torn fins or missing scales on any fish.",
+    "A female hiding all the time.",
+    "One male constantly chasing another."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fixes"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add more females** or remove extra males.",
+    "**Add plants and cover.**",
+    "**Separate a fighting male.**",
+    "**Check water quality:** the profile gives 22–28 °C and pH 6–8."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Males show their strongest colours when displaying. Bright colours and fin-flaring are not a problem on their own."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Locality strains"
+  },
+  {
+   "type": "p",
+   "text": "Gardneri are sold as named forms, such as gold strains and wild locality types named after the place they were collected. Breeders keep each form separate. Males of different forms still fight each other, and mixing them in one tank adds to the aggression and blurs the strains."
+  },
+  {
+   "type": "h2",
+   "text": "Eggs and fry"
+  },
+  {
+   "type": "p",
+   "text": "Gardneri lay eggs on mops or fine plants every day, and the adults eat eggs and fry they find. If you want young, pick the eggs off the mop and hatch them in a separate container; they take about two to three weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Gardneri killifish aggression FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are gardneri killifish aggressive?",
+     "a": "Males are territorial; females are calmer."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "Two or three."
+    },
+    {
+     "q": "Can two males live together?",
+     "a": "Only in a large planted tank."
+    },
+    {
+     "q": "Do gardneri jump?",
+     "a": "Yes. Use a lid."
+    },
+    {
+     "q": "What size tank do they need?",
+     "a": "The profile gives 20 litres as a minimum."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/gardneri-killifish"
+    }
+   ]
+  }
+ ]
+}

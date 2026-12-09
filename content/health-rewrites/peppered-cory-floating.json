@@ -1,0 +1,156 @@
+{
+ "slug": "peppered-cory-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Peppered Cory Floating: Air Gulps, Swim Bladder or Worse?",
+ "meta_description": "A peppered cory at the surface may just be gulping air. When floating is normal, when it means low oxygen or swim bladder trouble, and what to do.",
+ "intro": "Peppered corydoras normally live on the bottom, so seeing one at the surface can be alarming. Corys gulp air at the surface and absorb oxygen through their gut, and a quick trip up is normal. A cory that floats, struggles to swim down or hangs at the surface for long periods has a problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal surface trips"
+  },
+  {
+   "type": "p",
+   "text": "A healthy cory darts up, takes a gulp of air and swims back down within a second or two. This happens now and then throughout the day. More frequent trips mean the cory is not getting enough oxygen from the water."
+  },
+  {
+   "type": "h2",
+   "text": "When floating is a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Frequent dashes to the surface",
+     "Low oxygen or warm water"
+    ],
+    [
+     "Floating, struggling to swim down",
+     "Swim bladder problem or swallowed air"
+    ],
+    [
+     "Floating on its side, not moving",
+     "Severe illness or dying fish"
+    ],
+    [
+     "Floating after a medicine dose",
+     "Medicine reaction"
+    ],
+    [
+     "Resting on a leaf near the top",
+     "Usually normal"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oxygen and temperature"
+  },
+  {
+   "type": "p",
+   "text": "Peppered corys come from cooler water than many tropical fish. The species profile gives 22–26 °C. Warm water holds less oxygen, so a cory kept warm makes more trips to the surface. Add surface movement or an air stone and check the heater."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "p",
+   "text": "A cory that has gulped too much air or has a swim bladder problem may float and struggle to stay down. Skip food for a day, then feed small amounts of sinking food. If the problem lasts or the cory is bloated, check for constipation or infection."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "Corys live on the bottom, where waste collects. Ammonia and nitrite from dirty substrate stress them and make them breathe harder. Test the water and vacuum the substrate."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for a few minutes.** Quick trips are normal.",
+    "**Add aeration** if trips are frequent.",
+    "**Test the water** for ammonia, nitrite and nitrate.",
+    "**Fast the fish for a day** if it floats after eating.",
+    "**Move a floating, weak cory** to a hospital tank with shallow water."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "In a hospital tank, lowering the water level helps a weak cory reach the surface for air without effort."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peppered cory floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my cory swimming to the top?",
+     "a": "To gulp air. Frequent trips mean low oxygen."
+    },
+    {
+     "q": "Is a floating cory dying?",
+     "a": "Not always; it may have swallowed air or have swim bladder trouble."
+    },
+    {
+     "q": "Do corys need an air stone?",
+     "a": "Not always, but it helps in warm or crowded tanks."
+    },
+    {
+     "q": "What temperature do peppered corys need?",
+     "a": "22–26 °C."
+    },
+    {
+     "q": "Can corys get swim bladder disease?",
+     "a": "Yes, though it is less common than in some fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Bloated peppered cory",
+     "url": "/fish-health/peppered-cory-bloated"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "slug": "firefish-goby-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Firefish Goby Hiding: New Tank Nerves, Bullies or Sickness?",
+ "meta_description": "Firefish gobies dart into rockwork when scared. When hiding is normal, how to tell a bullied or sick firefish, and how to coax it out to feed.",
+ "intro": "Firefish gobies hover in front of their bolt hole, flicking their tall dorsal fin, and dive into the rocks at the first sign of danger. Some hiding is part of their nature. A firefish that stays hidden for days, misses feeds or shows torn fins needs a closer look, because a goby that does not eat weakens quickly.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal hiding"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**First week in the tank:** new firefish often stay in the rock until they learn the tank.",
+    "**At night:** they retreat to a hole or burrow to sleep.",
+    "**When a hand or shadow appears:** a dash into cover is normal.",
+    "**After lights come on:** they may wait before coming out."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hiding that needs attention"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "What to check"
+   ],
+   "rows": [
+    [
+     "Torn fins, hiding from one fish",
+     "Bullying by dottybacks, damsels or another firefish"
+    ],
+    [
+     "Fast breathing, pale colour",
+     "Water quality or parasites"
+    ],
+    [
+     "Not eating for days",
+     "Stress, competition at feeding time or illness"
+    ],
+    [
+     "White spots or dusty skin",
+     "Marine ich or velvet"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Firefish and other firefish"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site describes them as best in pairs or small groups, but two unrelated firefish can fight, especially in a small tank. A mated pair usually gets along. If one firefish keeps chasing the other, the loser hides and starves. Separate them or rehome one."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a shy goby"
+  },
+  {
+   "type": "p",
+   "text": "Firefish pick food from the water column. Faster fish can take it all before a nervous goby leaves the rocks. Target-feed mysis or brine shrimp near its hole with a pipette or turkey baster, or feed at two spots at once to distract the bolder fish."
+  },
+  {
+   "type": "h2",
+   "text": "Jumping risk"
+  },
+  {
+   "type": "p",
+   "text": "A frightened firefish often jumps. Many are found on the floor after a scare. Use a mesh lid, especially while a new goby settles or if there are bullies in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water:** the profile gives 22–27 °C and pH 8.1–8.4.",
+    "**Watch the tank for bullies** at feeding time.",
+    "**Target-feed** near the firefish's hiding spot.",
+    "**Add a mesh lid** to stop jumping.",
+    "**Move a bullied or sick firefish** to a quarantine tank with a hiding tube."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Firefish settle better when added before more aggressive fish, so they can claim a hole before others claim the tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Firefish hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my firefish hiding all the time?",
+     "a": "Often a new tank, a bully or not enough cover."
+    },
+    {
+     "q": "How long until a new firefish comes out?",
+     "a": "Often a few days to a week."
+    },
+    {
+     "q": "Can firefish live together?",
+     "a": "Mated pairs can; unrelated fish may fight."
+    },
+    {
+     "q": "Do firefish jump?",
+     "a": "Yes. Use a lid."
+    },
+    {
+     "q": "What do firefish eat?",
+     "a": "Mysis, brine shrimp and other small meaty foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/firefish-goby"
+    }
+   ]
+  }
+ ]
+}

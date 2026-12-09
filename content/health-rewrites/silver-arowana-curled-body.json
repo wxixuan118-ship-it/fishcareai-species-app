@@ -1,0 +1,144 @@
+{
+ "slug": "silver-arowana-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Arowana Bent or Curled Body: Causes and Care",
+ "meta_description": "A silver arowana with a bent body or curled tail may have hit the lid, outgrown its tank or lack nutrients. How to tell the cause and what can be fixed.",
+ "intro": "Silver arowanas are long, powerful fish that cruise near the surface and leap for food. A bent back, a kinked tail or a body that holds a curve when the fish rests is a sign that something has gone wrong. Injuries from jumping, a tank that is too small, poor diet and long-term illness are the usual suspects. Some damage is permanent; catching it early gives the best chance.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sudden or slow?"
+  },
+  {
+   "type": "p",
+   "text": "A bend that appears overnight, often after a crash against the lid, points to injury. A curve that develops over weeks or months points to growth problems, nutrition or chronic disease. Note when you first saw it and whether it is getting worse."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Possible cause"
+   ],
+   "rows": [
+    [
+     "Sudden kink after a loud bang from the tank",
+     "Jumping injury"
+    ],
+    [
+     "Slow curve while the fish grows",
+     "Tank too small, poor diet"
+    ],
+    [
+     "Curve with weight loss or sores",
+     "Chronic infection such as fish TB"
+    ],
+    [
+     "Twitching or spasms",
+     "Toxin, ammonia or a faulty heater"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank size"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 2,000 litres as the minimum for an adult. Arowanas grow fast and long. A fish that cannot turn comfortably or swim in a straight line for long stretches is under constant stress, and growing in a cramped space can affect its body shape. If your arowana is outgrowing its tank, plan an upgrade early."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas fed only one type of food, especially feeder fish, may lack vitamins and minerals. Offer a varied diet: quality pellets, insects, shrimp and occasional fish. Avoid relying on goldfish feeders, which are fatty and can carry disease."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for injury:** look for scale damage or bruising.",
+    "**Test the water** for ammonia, nitrite and nitrate.",
+    "**Check the heater** and other electrical equipment for faults.",
+    "**Improve the diet** with varied foods.",
+    "**Plan a bigger tank** if the fish is cramped."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If the arowana twitches or curls suddenly after equipment changes, unplug devices one at a time to rule out stray current."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Living with a bend"
+  },
+  {
+   "type": "p",
+   "text": "A mild bend from an old injury may stay for life but does not always affect the fish. An arowana that eats, swims and grows normally can do well. A worsening curve, weight loss or trouble swimming needs a vet."
+  },
+  {
+   "type": "h2",
+   "text": "Arowana curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my arowana bent?",
+     "a": "Often injury, a small tank or poor diet."
+    },
+    {
+     "q": "Can a bent arowana recover?",
+     "a": "Sometimes; injuries may heal partly. Genetic or old bends usually stay."
+    },
+    {
+     "q": "How big a tank does an arowana need?",
+     "a": "The profile gives 2,000 litres for an adult."
+    },
+    {
+     "q": "Do feeder fish cause problems?",
+     "a": "They can bring disease and lack nutrients."
+    },
+    {
+     "q": "Should I see a vet?",
+     "a": "Yes, if the bend gets worse or the fish loses weight."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Silver arowana black spots",
+     "url": "/fish-health/silver-arowana-black-spots"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

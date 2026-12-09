@@ -1,0 +1,156 @@
+{
+ "slug": "chili-rasbora-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Chili Rasbora Losing Colour Over Weeks: What Changed?",
+ "meta_description": "When chili rasboras slowly fade over weeks, diet, water, age or chronic stress is usually behind it. How to find the cause and bring the red back.",
+ "intro": "A chili rasbora that fades for an hour after a water change is just reacting to stress. A group that slowly loses its red over weeks is different. Something in the tank or the diet has changed, and the fish are telling you. This page covers that slow fade; the [pale chili rasbora page](/fish-health/chili-rasbora-pale-color) covers short-term paling.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Things that slowly fade colour"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "What to check"
+   ],
+   "rows": [
+    [
+     "Diet lacking variety",
+     "Only one dry food for months"
+    ],
+    [
+     "Rising nitrate",
+     "Water changes skipped or tank overstocked"
+    ],
+    [
+     "Hard, alkaline water",
+     "Tap water changes, crushed coral, limestone"
+    ],
+    [
+     "Too warm for too long",
+     "Heater set above 26 °C"
+    ],
+    [
+     "Chronic stress",
+     "Bold tank mates, strong flow, few plants"
+    ],
+    [
+     "Age",
+     "Older fish are often paler"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Wild chili rasboras eat tiny insects, worms and zooplankton. In tanks, a varied diet of micro pellets, crushed flakes and frozen or live foods such as baby brine shrimp and daphnia supports colour. Foods with natural pigments, such as those containing krill or spirulina, can help."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Chili rasboras prefer soft, slightly acidic water. The species profile gives 22–26 °C. Slow changes, such as nitrate creeping up or hardness rising, can dull colour over time. Test regularly and change water weekly."
+  },
+  {
+   "type": "h2",
+   "text": "Environment"
+  },
+  {
+   "type": "p",
+   "text": "Chilis colour best in planted tanks with dark substrate, leaf litter and floating plants. A bare tank with bright light makes them feel exposed. Strong filter flow also stresses them."
+  },
+  {
+   "type": "h2",
+   "text": "A plan to bring colour back"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test nitrate, pH and hardness.**",
+    "**Vary the diet** with live and frozen foods.",
+    "**Add plants, leaves and floating cover.**",
+    "**Lower the temperature** if it is above 26 °C.",
+    "**Give it a few weeks.** Colour returns slowly."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Keep males and females together. Males show their best red when displaying to females."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Losing colour versus illness"
+  },
+  {
+   "type": "p",
+   "text": "If fading comes with weight loss, clamped fins or hiding, look for illness, such as internal parasites or bacterial infection, rather than a care issue."
+  },
+  {
+   "type": "h2",
+   "text": "Chili rasbora losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my chili rasboras losing colour?",
+     "a": "Usually diet, water quality or stress over time."
+    },
+    {
+     "q": "Do chili rasboras need special food?",
+     "a": "They benefit from a varied diet with live or frozen foods."
+    },
+    {
+     "q": "Does water hardness affect colour?",
+     "a": "Yes. They prefer soft, slightly acidic water."
+    },
+    {
+     "q": "Do chili rasboras lose colour with age?",
+     "a": "Older fish can be paler."
+    },
+    {
+     "q": "How long until colour returns?",
+     "a": "Often a few weeks after changes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chili-rasbora"
+    }
+   ]
+  }
+ ]
+}

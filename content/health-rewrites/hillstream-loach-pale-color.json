@@ -1,0 +1,148 @@
+{
+ "slug": "hillstream-loach-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Hillstream Loach: Warm Water, Low Flow or Hunger?",
+ "meta_description": "Hillstream loaches fade when the water is too warm, too still or short of food. What their colour is telling you and how to fix the tank.",
+ "intro": "Hillstream loaches (Sewellia lineolata) look like tiny stingrays stuck to the rocks. They come from fast, cool, oxygen-rich streams and graze on algae and biofilm. A pale hillstream is often telling you the tank is too warm, the flow is too weak or there is not enough to graze on.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal colour changes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**At night:** many fish look paler when resting.",
+    "**On light surfaces:** they may lighten to match the background.",
+    "**When new:** colour usually returns once they settle."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Warm water and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 18–23 °C, cooler than most tropical tanks. Warm water holds less oxygen, and hillstreams need plenty of it. A pale loach that breathes fast or sits near the filter outlet is likely short of oxygen. Lower the temperature if you can and add strong surface movement."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale plus…",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fast breathing, near the outlet",
+     "Low oxygen or warm water"
+    ],
+    [
+     "Thin body",
+     "Not enough food"
+    ],
+    [
+     "Clamped fins, hiding",
+     "Poor water quality"
+    ],
+    [
+     "Spots or sores",
+     "Illness"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Flow and grazing"
+  },
+  {
+   "type": "p",
+   "text": "Hillstreams need flow. A powerhead or strong filter outlet across smooth rocks creates the stream conditions they like. They also need surfaces to graze. In a new or very clean tank there is little biofilm, and they starve slowly. Leave algae on rocks and offer algae wafers or gel foods."
+  },
+  {
+   "type": "h2",
+   "text": "Clean water"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that hillstreams are sensitive and need pristine water. Test ammonia and nitrite, which should be zero, and keep nitrate low. Change water regularly."
+  },
+  {
+   "type": "h2",
+   "text": "A simple fix list"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature** and keep it in the 18–23 °C range.",
+    "**Add flow and surface movement.**",
+    "**Feed algae-based foods** and leave some algae on rocks.",
+    "**Test and change water.**",
+    "**Watch the loach for a week.** Colour should return."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Hillstream loaches suit tanks without heavy heating. In summer, a fan blowing across the surface can help keep the water cool."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale hillstream loach FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my hillstream loach pale?",
+     "a": "Often warm water, low flow or hunger."
+    },
+    {
+     "q": "What temperature do hillstreams need?",
+     "a": "18–23 °C."
+    },
+    {
+     "q": "Do hillstream loaches need strong flow?",
+     "a": "Yes. They come from fast streams."
+    },
+    {
+     "q": "What do hillstream loaches eat?",
+     "a": "Algae, biofilm and algae-based foods."
+    },
+    {
+     "q": "Can hillstreams live in a tropical tank?",
+     "a": "Only if it is kept at the cooler end and well oxygenated."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/hillstream-loach"
+    }
+   ]
+  }
+ ]
+}

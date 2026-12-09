@@ -1,0 +1,160 @@
+{
+ "slug": "glowlight-tetra-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Glowlight Tetra White Spots: Fin Tips or Ich?",
+ "meta_description": "Glowlight tetras have white fin tips that are normal. How to tell them from ich, a day-by-day treatment plan, and how to protect shrimp in the same tank.",
+ "intro": "Glowlight tetras (Hemigrammus erythrozonus) are slim, almost see-through fish with a glowing orange-red line from nose to tail. Two features catch new owners out: the fins have milky white tips, and the top of the eye is red. Both are normal. Ich is different. It shows as hard, raised white grains on the body and fins, and their number grows every day.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A quick check under the light"
+  },
+  {
+   "type": "p",
+   "text": "Turn off the room lights and look at the fish with the tank light on. On a glowlight, the clear body makes ich easy to see against the orange stripe. White fin tips are smooth, sit only on the edges, and look the same on every fish. Ich grains sit anywhere on the body, stand proud of the skin, and differ from fish to fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Feature",
+    "Normal glowlight",
+    "Ich"
+   ],
+   "rows": [
+    [
+     "Where",
+     "Edges of dorsal, anal and pelvic fins",
+     "Anywhere, including body and gills"
+    ],
+    [
+     "Texture",
+     "Flat, part of the fin",
+     "Raised grain, like salt"
+    ],
+    [
+     "Change",
+     "Stays the same",
+     "More grains each day"
+    ],
+    [
+     "Behaviour",
+     "Normal shoaling",
+     "Flicking against plants, clamped fins"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Where it comes from"
+  },
+  {
+   "type": "p",
+   "text": "Glowlights originally come from the Essequibo River in Guyana, but almost all fish in shops are now farm-bred. Ich usually comes in with new stock from shared shop systems, or flares up after a chilly night. The species profile on this site gives 22–26 °C; a heater that sticks off is a common trigger."
+  },
+  {
+   "type": "h2",
+   "text": "Day-by-day plan"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Days",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "1–3",
+     "Raise heat about 1 °C a day towards 28 °C; add an air stone; start an ich medicine at the label dose"
+    ],
+    [
+     "4–10",
+     "Change 25% of the water and vacuum the gravel before each dose; keep the heat steady"
+    ],
+    [
+     "11–14",
+     "Keep dosing for three days after the last grain drops; then cool back to normal slowly"
+    ]
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Glowlights are often kept with cherry shrimp and snails. Copper and many dye-based ich medicines kill them. Move the fish to a bare hospital tank, or choose a product the label says is invertebrate-safe."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ich on the gills"
+  },
+  {
+   "type": "p",
+   "text": "Sometimes the parasite settles on the gills before any spots appear on the body. Fish breathe fast, flick and hang back from the school. If several glowlights do this in a tank that recently had new fish, start treating even before spots show."
+  },
+  {
+   "type": "h2",
+   "text": "After the outbreak"
+  },
+  {
+   "type": "p",
+   "text": "Once the fish are clear, keep the pH in the 6–7 range from the profile and keep up weekly water changes. Quarantine every new fish for two weeks, and keep a group of at least six, so the school stays calm."
+  },
+  {
+   "type": "h2",
+   "text": "Glowlight white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are white fin tips normal on glowlight tetras?",
+     "a": "Yes. They are part of the normal colouring."
+    },
+    {
+     "q": "Why is the top of my glowlight's eye red?",
+     "a": "That is normal for the species."
+    },
+    {
+     "q": "How long does ich treatment take?",
+     "a": "About two weeks, including three days after the last spot."
+    },
+    {
+     "q": "Will ich medicine kill my shrimp?",
+     "a": "Many will. Treat the fish in a separate tank."
+    },
+    {
+     "q": "Can ich be on the gills only?",
+     "a": "Yes, at first. Fast breathing and flicking are the clues."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Neon tetra white spots",
+     "url": "/fish-health/neon-tetra-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glowlight-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "slug": "siamese-algae-eater-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Siamese Algae Eater Jumping: Rivals, Water or Gaps?",
+ "meta_description": "Siamese algae eaters jump when chased, stressed or startled. How to find the cause, close the gaps they slip through, and help one that landed outside.",
+ "intro": "Siamese algae eaters are strong, fast swimmers, and they can launch themselves out of a tank through surprisingly small gaps. Most jumps happen when one SAE is being chased by another, when the water is poor or when the fish is startled. The fix is partly about the fish and partly about the lid.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Who is chasing whom?"
+  },
+  {
+   "type": "p",
+   "text": "Adult SAEs can become territorial, especially in smaller tanks. A dominant fish chases a rival around the tank, and the rival may jump to escape. Watch your tank for a while. If one SAE is constantly harassed, rehome one or give the tank more space and cover. The species profile gives 110 litres as a minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Other triggers"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Poor water:** ammonia or low oxygen makes fish restless.",
+    "**Sudden light:** lights snapping on in a dark room cause panic.",
+    "**New tank:** fish are more jumpy when unsettled.",
+    "**Tank mates:** larger or aggressive fish chase them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Close the gaps"
+  },
+  {
+   "type": "p",
+   "text": "SAEs fit through gaps around filters, heaters and cords. Many lids have a cut-out at the back. Cover it with mesh or foam. Floating plants near the surface give the fish something to hit instead of open air."
+  },
+  {
+   "type": "h2",
+   "text": "If you find an SAE on the floor"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Pick it up with wet hands** and return it to the tank.",
+    "**Dim the lights** and keep the room calm.",
+    "**Watch for injuries** or fungus.",
+    "**Keep the water clean** while it recovers."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Check the water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–26 °C and pH 6.5–7. Test ammonia, nitrite and nitrate. Jumping can be a sign that something in the water is wrong, especially if more than one fish is restless."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Flying foxes, which are often mistaken for SAEs, are even more territorial and also jump. Check which species you have."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "SAE jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my Siamese algae eater jump?",
+     "a": "Usually chasing, poor water or a scare."
+    },
+    {
+     "q": "Do SAEs need a lid?",
+     "a": "Yes, with all gaps covered."
+    },
+    {
+     "q": "Can two SAEs live together?",
+     "a": "Often, in a large enough tank; adults may fight."
+    },
+    {
+     "q": "Can a fish survive jumping out?",
+     "a": "Sometimes, if found quickly."
+    },
+    {
+     "q": "How big a tank do SAEs need?",
+     "a": "At least 110 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Siamese algae eater guide",
+     "url": "/guides/algae-eater-fish/siamese-algae-eaters/"
+    },
+    {
+     "label": "Siamese algae eater hiding",
+     "url": "/fish-health/siamese-algae-eater-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/siamese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

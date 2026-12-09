@@ -1,0 +1,148 @@
+{
+ "slug": "white-cloud-mountain-minnow-floating",
+ "updated": "2026-12-09",
+ "meta_title": "White Cloud Minnow at the Surface: Heat, Air or Bladder?",
+ "meta_description": "White clouds kept too warm often hang at the surface. How to tell heat and oxygen problems from swim bladder trouble, and what to change in the tank.",
+ "intro": "White cloud mountain minnows are cool-water fish that normally swim actively in the upper half of the tank. A white cloud that hangs motionless at the surface, floats on its side or struggles to swim down has a problem. The most common causes are water that is too warm, low oxygen and swim bladder trouble.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 16–22 °C and warns that white clouds become lethargic above 22 °C. Many are kept in heated tropical tanks or in rooms that get hot in summer. Warm water holds less oxygen, so fish hang at the surface where oxygen is highest."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several fish at the surface, breathing fast",
+     "Warm water or low oxygen"
+    ],
+    [
+     "One fish floating, belly up or tilted",
+     "Swim bladder problem"
+    ],
+    [
+     "Floating after a heavy meal",
+     "Swallowed air or overeating"
+    ],
+    [
+     "Floating with pinecone scales",
+     "Dropsy"
+    ],
+    [
+     "Floating and not moving",
+     "Very sick or dying"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Add an air stone or point the filter outlet at the surface. In summer, a fan across the surface can cool the water by a few degrees. Unheated tanks near windows can overheat in sun."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "p",
+   "text": "A white cloud that floats on its side or cannot swim down may have swim bladder trouble. This can follow overeating or gulping air with dry food. Fast the fish for a day, then feed small amounts of soaked food."
+  },
+  {
+   "type": "h2",
+   "text": "Outdoor tubs and ponds"
+  },
+  {
+   "type": "p",
+   "text": "White clouds kept outside in summer may sit at the surface on hot afternoons. Shade part of the tub and add plants so the water stays cooler."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature** and cool the tank if needed.",
+    "**Add aeration.**",
+    "**Test the water:** the profile gives nitrate under 20 ppm.",
+    "**Fast a floating fish** for a day.",
+    "**Isolate a fish with pinecone scales.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "White clouds often rest just under the surface among floating plants. If they swim away when disturbed, they are fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my white cloud minnow at the top?",
+     "a": "Often warm water or low oxygen."
+    },
+    {
+     "q": "What temperature do white clouds need?",
+     "a": "16–22 °C."
+    },
+    {
+     "q": "Can white clouds get swim bladder disease?",
+     "a": "Yes, often after overeating."
+    },
+    {
+     "q": "Do white clouds need a heater?",
+     "a": "Usually not."
+    },
+    {
+     "q": "Is floating always serious?",
+     "a": "Not always; check the temperature first."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Bloated white cloud minnow",
+     "url": "/fish-health/white-cloud-mountain-minnow-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

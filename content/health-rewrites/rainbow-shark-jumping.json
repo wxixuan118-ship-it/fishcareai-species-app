@@ -1,0 +1,149 @@
+{
+ "slug": "rainbow-shark-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbow Shark Jumping Out: Why It Happens and How to Stop It",
+ "meta_description": "Rainbow sharks jump when chased, startled or stressed. Why yours leaps, how to help one found on the floor, and how to make the tank escape-proof.",
+ "intro": "Rainbow sharks are fast, territorial fish, and they are well known for jumping out of open tanks. A shark that jumps is usually escaping something: another fish, a sudden scare or poor water. Knowing why helps you stop it, but a tight lid is the first fix.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common reasons for jumping"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Reason",
+    "What to look for"
+   ],
+   "rows": [
+    [
+     "Chased by another shark or lookalike",
+     "Two red-finned bottom fish fighting"
+    ],
+    [
+     "Startled",
+     "Lights switched on suddenly or a knock on the glass"
+    ],
+    [
+     "Poor water",
+     "Fast breathing, pale colour"
+    ],
+    [
+     "New tank",
+     "Jumping in the first days"
+    ],
+    [
+     "Small tank",
+     "No room to escape a chase"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Territory and rivals"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site describes rainbow sharks as highly aggressive toward their own kind and similar-looking fish, such as red-tailed sharks. Two sharks in one tank often fight until one jumps or dies. Keep one rainbow shark per tank and avoid lookalikes. The profile gives 200 litres as a minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Rescuing a shark on the floor"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Pick it up gently** with wet hands.",
+    "**Put it back** in the tank or a container of tank water.",
+    "**Turn the lights down** and keep the room quiet.",
+    "**Watch for injuries** and fungus over the next few days.",
+    "**Keep the water very clean** while it heals."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A fish that has been out for a long time may not recover, but some survive surprisingly long. Always try."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Making the tank escape-proof"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Use a lid with no large gaps.",
+    "Cover holes for cords and filter pipes.",
+    "Lower the water level slightly so the shark cannot reach gaps easily.",
+    "Avoid sudden light changes: use a timer or room light first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water and stress"
+  },
+  {
+   "type": "p",
+   "text": "Test the water if jumping continues. The profile gives 24–27 °C and pH 6.5–7.5. Poor water makes fish restless and more likely to jump."
+  },
+  {
+   "type": "h2",
+   "text": "Rainbow shark jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my rainbow shark jump out?",
+     "a": "Usually a chase, a scare or poor water."
+    },
+    {
+     "q": "Can rainbow sharks live together?",
+     "a": "Usually not. Keep one per tank."
+    },
+    {
+     "q": "How long can a rainbow shark survive out of water?",
+     "a": "Not long, but rescue it anyway."
+    },
+    {
+     "q": "Do I need a lid?",
+     "a": "Yes. Rainbow sharks are known jumpers."
+    },
+    {
+     "q": "What tank size do they need?",
+     "a": "The profile gives 200 litres as a minimum."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-shark"
+    }
+   ]
+  }
+ ]
+}

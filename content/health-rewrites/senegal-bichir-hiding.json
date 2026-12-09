@@ -1,0 +1,165 @@
+{
+ "slug": "senegal-bichir-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Senegal Bichir Hiding All Day: Normal or a Warning Sign?",
+ "meta_description": "Senegal bichirs are night hunters, so daytime hiding is normal. When hiding means poor water, bullying or illness, and how to see your bichir more.",
+ "intro": "Senegal bichirs (Polypterus senegalus) look like small dinosaurs: long bodies, a row of little dorsal finlets and paddle-like pectoral fins. They are night hunters that spend much of the day lying in caves or under wood. A bichir that hides in daylight is usually behaving normally. Hiding becomes a concern when the fish stops coming out at night, stops eating or stays near the surface breathing hard.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A normal bichir day"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Daytime:** resting in a cave, under driftwood or in plants.",
+    "**Evening and night:** patrolling the bottom and sniffing for food.",
+    "**Regular trips to the surface:** bichirs have lungs and gulp air. This is normal.",
+    "**New fish:** may hide for a week or more."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When hiding is a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Not eating at night either",
+     "Stress, water quality or illness"
+    ],
+    [
+     "Frequent, frantic air gulps",
+     "Poor water or warm, oxygen-poor tank"
+    ],
+    [
+     "Bite marks on fins",
+     "Bullying by cichlids or fin-nippers"
+    ],
+    [
+     "Pale, blotchy skin or sores",
+     "Infection or ammonia burns"
+    ],
+    [
+     "Can't reach the surface easily",
+     "Lid too low or surface blocked"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Air access"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that bichirs breathe air directly from the surface. Leave a gap between the water and the lid and keep the surface clear enough for the fish to come up. A bichir that cannot reach air easily is stressed and may hide more."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are generally tolerant but are slow and nocturnal. Fast, nippy fish can bite their fins and take their food. Large aggressive cichlids may bully them. Small fish that fit in a bichir's mouth will be eaten at night."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a shy bichir"
+  },
+  {
+   "type": "p",
+   "text": "Feed after lights out. Sinking pellets, frozen bloodworms, shrimp and fish pieces suit them. Place food near the bichir's hiding spot so it does not have to compete."
+  },
+  {
+   "type": "h2",
+   "text": "Escape risk"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs can push through gaps and climb out of tanks. A missing bichir may have escaped. Keep the lid tight and cover holes for cords."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch at night** with a dim light.",
+    "**Test the water:** the profile gives 22–28 °C and pH 6.5–7.5.",
+    "**Check tank mates** for bullying.",
+    "**Feed after dark.**",
+    "**Check the lid** and air gap."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bichirs often recognise their owners and learn feeding times. A settled bichir may come out during the day for food."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Senegal bichir hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it normal for a bichir to hide?",
+     "a": "Yes, especially during the day."
+    },
+    {
+     "q": "Do bichirs need air?",
+     "a": "Yes. They gulp air from the surface."
+    },
+    {
+     "q": "When should I feed a bichir?",
+     "a": "After lights out."
+    },
+    {
+     "q": "Can bichirs escape?",
+     "a": "Yes. Use a tight lid."
+    },
+    {
+     "q": "What size tank do they need?",
+     "a": "The profile gives 200 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/senegal-bichir"
+    }
+   ]
+  }
+ ]
+}

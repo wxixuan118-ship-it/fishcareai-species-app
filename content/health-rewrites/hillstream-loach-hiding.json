@@ -1,0 +1,159 @@
+{
+ "slug": "hillstream-loach-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Hillstream Loach Hiding: Settling In or Something Wrong?",
+ "meta_description": "Hillstream loaches often vanish under rocks at first. When hiding is normal, when it signals warm water, low flow or rivals, and how to help.",
+ "intro": "Hillstream loaches spend much of their time stuck to rocks, glass and décor in fast-flowing water. New fish often disappear under stones for days. Long-term hiding, especially with weight loss or pale colour, suggests the tank is not right for them.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal hiding"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**New fish:** hiding for the first days to a week.",
+    "**Lights on:** some loaches wait before grazing.",
+    "**After cleaning:** rearranged rocks unsettle them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Signs of a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "What to check"
+   ],
+   "rows": [
+    [
+     "Thin belly",
+     "Food supply"
+    ],
+    [
+     "Fast breathing",
+     "Temperature and oxygen"
+    ],
+    [
+     "Chasing between loaches",
+     "Territory"
+    ],
+    [
+     "Pale colour, clamped fins",
+     "Water quality"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Temperature and flow"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 18–23 °C. Hillstreams need cool, oxygen-rich water with strong flow. In warm, still water they hide and weaken. Add a powerhead or direct the filter outlet across smooth rocks."
+  },
+  {
+   "type": "h2",
+   "text": "Food"
+  },
+  {
+   "type": "p",
+   "text": "Hillstreams graze biofilm and algae. In a new or very clean tank, there is little to eat, and hungry loaches hide and fade. Leave algae on rocks and offer algae wafers or gel foods."
+  },
+  {
+   "type": "h2",
+   "text": "Other hillstreams"
+  },
+  {
+   "type": "p",
+   "text": "Hillstream loaches can push each other off grazing spots. In a small tank, one may hide from another. Give enough space and plenty of smooth rocks so each fish has room."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check temperature and flow.**",
+    "**Test the water:** the profile gives pH 6.5–7.5.",
+    "**Add grazing surfaces** and feed algae foods.",
+    "**Add rocks and space** if several loaches compete."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Hillstreams look like they are hiding when they rest flat under a ledge. If they come out to graze when lights dim, they are usually fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Is it hiding, or has it escaped?"
+  },
+  {
+   "type": "p",
+   "text": "Hillstream loaches climb glass with ease and can slip into a hang-on filter, behind a background or through a gap in the lid. A loach that has not been seen for days may be in the filter box. Check there, cover intakes with a sponge, and close gaps at the back of the lid before assuming it is hiding."
+  },
+  {
+   "type": "h2",
+   "text": "Hillstream loach hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my hillstream loach hiding?",
+     "a": "New tank, warm water, low flow or rivals."
+    },
+    {
+     "q": "How long until a new hillstream comes out?",
+     "a": "Often a few days to a week."
+    },
+    {
+     "q": "Do hillstreams need strong flow?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can several hillstreams live together?",
+     "a": "Yes, with enough space and rocks."
+    },
+    {
+     "q": "What do hillstreams eat?",
+     "a": "Biofilm, algae and algae foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pale hillstream loach",
+     "url": "/fish-health/hillstream-loach-pale-color"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/hillstream-loach"
+    }
+   ]
+  }
+ ]
+}

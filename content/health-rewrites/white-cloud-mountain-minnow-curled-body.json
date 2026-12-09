@@ -1,0 +1,147 @@
+{
+ "slug": "white-cloud-mountain-minnow-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "White Cloud Minnow with a Bent Spine: Causes and Care",
+ "meta_description": "A white cloud minnow with a curved or bent body may have a birth defect, an injury or fish TB. How to tell which and what to do for the group.",
+ "intro": "White cloud mountain minnows breed readily in home tanks, and colonies can carry on for years without new fish. That is one reason bent or curled bodies show up in this species. A curved spine can also come from injury, poor nutrition, toxins or fish TB. Some causes are harmless to the rest of the group; others are not.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Born bent or bent later?"
+  },
+  {
+   "type": "p",
+   "text": "A fish that has had a crooked spine since it was small, and still eats and swims well, probably has a developmental defect. These are more common in colonies that have bred among themselves for generations, and in some long-finned or gold strains. A fish that was straight and becomes bent is more worrying."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Bent since young, fish active",
+     "Genetic or developmental defect"
+    ],
+    [
+     "Bent suddenly after a scare or crash",
+     "Injury"
+    ],
+    [
+     "Curling with spasms after a dose or water change",
+     "Toxins or medicine reaction"
+    ],
+    [
+     "Slow bending with weight loss",
+     "Fish TB or another chronic illness"
+    ],
+    [
+     "Several young fish bent",
+     "Inbreeding or poor nutrition in fry"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fish TB"
+  },
+  {
+   "type": "p",
+   "text": "Mycobacterial infection, often called fish TB, causes slow wasting, sores and spinal curvature. It spreads slowly and has no reliable cure. If several fish develop bent spines and lose weight over weeks, remove them and ask a vet for advice. Wear gloves when working in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Fresh blood for a colony"
+  },
+  {
+   "type": "p",
+   "text": "If many fry from your colony are born bent, add new, unrelated white clouds from a different source. This reduces inbreeding. Remove obviously deformed fry so they do not breed."
+  },
+  {
+   "type": "h2",
+   "text": "Nutrition"
+  },
+  {
+   "type": "p",
+   "text": "Feed fry and adults a varied diet with small live or frozen foods as well as flakes. Poor nutrition, especially in growing fish, can affect bone development."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish:** is it eating and swimming normally?",
+    "**Test the water:** the profile gives 16–22 °C and nitrate under 20 ppm.",
+    "**Remove the fish** if it is wasting or has sores.",
+    "**Add new stock** if many fry are deformed."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A white cloud with a mild bend that eats and swims well can live a normal life."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Curled white cloud FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my white cloud minnow bent?",
+     "a": "Often a birth defect; sometimes injury or illness."
+    },
+    {
+     "q": "Is a bent spine contagious?",
+     "a": "Not if it is genetic. Fish TB can spread."
+    },
+    {
+     "q": "Can a bent fish live a normal life?",
+     "a": "Yes, if it eats and swims well."
+    },
+    {
+     "q": "Should I breed bent fish?",
+     "a": "No. Remove them from the breeding group."
+    },
+    {
+     "q": "What is fish TB?",
+     "a": "A slow bacterial infection that causes wasting and curved spines."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Bloated white cloud minnow",
+     "url": "/fish-health/white-cloud-mountain-minnow-bloated"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

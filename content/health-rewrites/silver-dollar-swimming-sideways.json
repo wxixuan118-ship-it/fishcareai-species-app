@@ -1,0 +1,144 @@
+{
+ "slug": "silver-dollar-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Dollar Swimming Sideways: Swim Bladder or Shock?",
+ "meta_description": "A silver dollar tilting or swimming on its side may have swim bladder trouble, an injury from panicking or a water problem. How to tell and what helps.",
+ "intro": "Silver dollars are tall, flat, disc-shaped fish that normally glide upright in a school. A fish that tilts, lies on its side or struggles to stay level has a problem. The usual causes are swim bladder trouble after overeating, injury after a panic, or poor water. Act quickly, because a silver dollar that cannot swim properly is stressed and can be bullied.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Possible causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Tilting after a big meal",
+     "Swim bladder pressure from overeating or swallowed air"
+    ],
+    [
+     "Sideways after a fright or crash",
+     "Injury from bolting into glass or décor"
+    ],
+    [
+     "Whole school gasping and tilting",
+     "Poor water or low oxygen"
+    ],
+    [
+     "Swollen belly and raised scales",
+     "Dropsy or internal infection"
+    ],
+    [
+     "Gradual loss of balance with weight loss",
+     "Chronic illness"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Panic and injury"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that silver dollars leap out of the water when startled. In a tank, they may hit the lid or glass. A blow to the body can damage the swim bladder and make the fish swim at an angle. Keep the tank calm and covered."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars are mostly herbivores and eat plants, vegetables and plant-based foods. Large amounts of dry flake, especially when gulped at the surface, can cause bloating and balance problems. Soak dry foods before feeding and include vegetables such as blanched lettuce or zucchini."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars grow to about 20–25 cm and need a large tank. The profile gives 200 litres as a minimum. They are schooling fish and feel safer in a group. Test the water: the profile gives 22–26 °C and pH 6–7."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fast the fish for a day or two.**",
+    "**Feed soaked, plant-based foods** afterwards.",
+    "**Test the water** and change it if needed.",
+    "**Move a badly affected fish** to a hospital tank with shallow water.",
+    "**Watch for improvement** over a week."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If the fish is on its side, not eating and getting worse, consider a vet or a broad-spectrum treatment for internal infection."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver dollar swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my silver dollar swimming sideways?",
+     "a": "Often swim bladder trouble, injury or poor water."
+    },
+    {
+     "q": "Can swim bladder problems heal?",
+     "a": "Often, especially if caused by overeating."
+    },
+    {
+     "q": "What do silver dollars eat?",
+     "a": "Mostly plants and plant-based foods."
+    },
+    {
+     "q": "Do silver dollars jump?",
+     "a": "Yes, when startled. Use a lid."
+    },
+    {
+     "q": "How big do silver dollars get?",
+     "a": "About 20–25 cm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-dollar"
+    }
+   ]
+  }
+ ]
+}

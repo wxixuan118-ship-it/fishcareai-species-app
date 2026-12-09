@@ -1,0 +1,153 @@
+{
+ "slug": "rope-fish-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Rope Fish Escaping the Tank: How to Stop It and Save One",
+ "meta_description": "Rope fish squeeze through tiny gaps and climb out of tanks. Why they escape, how to rescue one found on the floor, and how to seal the tank properly.",
+ "intro": "Rope fish (Erpetoichthys calabaricus) are long, eel-like fish that hunt at night. The species profile on this site describes them as escape artists, and many owners find one on the floor. Rope fish do not leap like barbs; they climb out through gaps around filters, cords and lids. They can breathe air and survive for a while out of water, so a rescue is often possible.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why rope fish escape"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Exploring at night:** they search every gap.",
+    "**Poor water:** fish try to leave bad conditions.",
+    "**Small tank:** less space to roam.",
+    "**Bullying:** chased by other fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rescuing a rope fish"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Pick it up gently** with wet hands.",
+    "**Put it back** in the tank, even if it looks dry.",
+    "**Dim the lights** and leave it to recover.",
+    "**Watch for injuries** and infection over the next days.",
+    "**Keep the water very clean.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Rope fish can breathe air and have survived hours out of water in damp places. Always try to save a fish that has escaped."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sealing the tank"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Gap",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Filter and heater cut-outs",
+     "Cover with mesh or foam"
+    ],
+    [
+     "Cable holes",
+     "Plug with sponge"
+    ],
+    [
+     "Lid edges",
+     "Use a tight-fitting lid or clips"
+    ],
+    [
+     "Hang-on filters",
+     "Cover intakes and gaps"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Air access"
+  },
+  {
+   "type": "p",
+   "text": "Rope fish breathe air from the surface. Leave a small air gap under the lid, but make sure there is no way out."
+  },
+  {
+   "type": "h2",
+   "text": "Tank and water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 200 litres, 24–28 °C and pH 6.5–7.5. Rope fish are peaceful but will eat small fish that fit in their mouths. Keep them with medium-sized, peaceful tank mates."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding"
+  },
+  {
+   "type": "p",
+   "text": "Feed after dark with frozen bloodworms, shrimp and other meaty foods. Rope fish have poor eyesight and find food by smell, so feed near their hiding spot."
+  },
+  {
+   "type": "h2",
+   "text": "Rope fish escaping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my rope fish escape?",
+     "a": "It explores gaps at night."
+    },
+    {
+     "q": "Can rope fish survive out of water?",
+     "a": "For a while, because they breathe air."
+    },
+    {
+     "q": "How do I stop my rope fish escaping?",
+     "a": "Seal all gaps and use a tight lid."
+    },
+    {
+     "q": "Do rope fish need air?",
+     "a": "Yes. Leave a small air gap."
+    },
+    {
+     "q": "What do rope fish eat?",
+     "a": "Meaty foods like bloodworms and shrimp."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rope-fish"
+    }
+   ]
+  }
+ ]
+}

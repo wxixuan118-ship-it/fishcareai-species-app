@@ -1,0 +1,144 @@
+{
+ "slug": "rummy-nose-tetra-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Rummy Nose Tetra White Spots: Ich or Tail Stripes?",
+ "meta_description": "Rummy nose tetras have white tail stripes that are normal. How to spot real ich, why a fading red nose matters, and how to treat these sensitive tetras.",
+ "intro": "Rummy nose tetras have a red head, a silver body and a black-and-white striped tail. The white bands on the tail are normal and are sometimes mistaken for disease. Real ich looks different: small, raised white dots, like grains of salt, that appear on the body and fins and multiply over a few days. Rummy noses are sensitive fish, so treat ich early and gently.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal markings or ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Neat white bands across the tail fin",
+     "Normal tail pattern"
+    ],
+    [
+     "Raised white dots on body and fins, increasing daily",
+     "Ich"
+    ],
+    [
+     "Fuzzy white tufts on a wound",
+     "Fungus"
+    ],
+    [
+     "Pale patches under the skin, fish wasting",
+     "Possible neon tetra disease or another chronic illness"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Watch the nose"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site points out that the red blush on a rummy nose fades when the fish is stressed, so it works as a water-quality alarm. A school with pale noses and new white spots is telling you something has gone wrong, often a temperature drop, an ammonia spike or newly added fish carrying ich."
+  },
+  {
+   "type": "h2",
+   "text": "Treating a sensitive tetra"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Treat the whole tank.** Ich spreads through the school quickly.",
+    "**Raise the temperature slowly** from the usual 24–26 °C to about 28 °C, a degree a day, with extra aeration.",
+    "**Start medicines at half the label dose** if the label warns about sensitive tetras, and step up if the fish cope.",
+    "**Vacuum the substrate and change about 25% of the water** before each dose.",
+    "**Keep going for several days after the last spot,** usually 10–14 days in total."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Avoid adding salt to a rummy nose tank at high doses. These fish come from very soft water, and large salt doses stress them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water to come back to"
+  },
+  {
+   "type": "p",
+   "text": "Rummy noses do best in soft, acidic water: the profile gives pH 5.5–6.5 and nitrate under 10 ppm. That nitrate target is strict, so a heavily stocked tank needs frequent water changes. Once the ich has cleared, bring the temperature back down slowly and keep the water stable."
+  },
+  {
+   "type": "h2",
+   "text": "Signs of recovery"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "No new spots for three days.",
+    "Red noses come back.",
+    "The school swims tightly again and feeds normally."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rummy nose white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are the white stripes on a rummy nose tail normal?",
+     "a": "Yes. They are part of the normal pattern."
+    },
+    {
+     "q": "Why has my rummy nose lost its red nose?",
+     "a": "Stress, often from water quality or illness."
+    },
+    {
+     "q": "Can rummy noses survive ich?",
+     "a": "Yes, with early, careful treatment."
+    },
+    {
+     "q": "What temperature should I use?",
+     "a": "About 28 °C, raised slowly."
+    },
+    {
+     "q": "Do I need to quarantine new rummies?",
+     "a": "Yes. New fish are the most common source of ich."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rummy-nose-tetra"
+    }
+   ]
+  }
+ ]
+}

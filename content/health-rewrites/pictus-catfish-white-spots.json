@@ -1,0 +1,144 @@
+{
+ "slug": "pictus-catfish-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Pictus Catfish White Spots: Ich on a Scaleless Fish",
+ "meta_description": "Pictus catfish have no scales and react badly to many ich medicines. How to spot ich among their black spots, and how to treat it safely.",
+ "intro": "Pictus catfish are silver with black spots, long whiskers and a fast, restless swimming style. They have no scales, only skin, which makes them prone to ich and sensitive to many of the medicines used to treat it. White spots on a pictus usually mean ich. Treat it promptly but carefully.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spotting ich on a pictus"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as small, raised white dots on the skin, fins and whiskers. On the silver body they can be hard to see at first. Look at the dark spots and the fins, where white dots stand out. A pictus with ich may also scratch, swim more frantically than usual or breathe faster."
+  },
+  {
+   "type": "h2",
+   "text": "Why medicines are risky"
+  },
+  {
+   "type": "p",
+   "text": "Scaleless fish absorb chemicals through their skin more readily. Many ich treatments contain malachite green, formalin or copper, which can harm or kill a pictus at full strength. Use a medicine labelled as safe for scaleless fish, or start at half the label dose and increase only if the fish cope."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Option",
+    "Notes for pictus"
+   ],
+   "rows": [
+    [
+     "Heat to about 28 °C",
+     "Speeds up the parasite's cycle; add aeration"
+    ],
+    [
+     "Half-dose ich medicine",
+     "Common approach for scaleless fish"
+    ],
+    [
+     "Low-dose salt",
+     "Some keepers use it; avoid high doses"
+    ],
+    [
+     "Frequent water changes",
+     "Remove free-swimming parasites"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Handling a pictus"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site warns that pictus spines tangle in nets. If you need to move one to a hospital tank, guide it into a container instead of netting it. A tangled pictus can be injured and stressed, which makes ich worse."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment plan"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Raise the temperature slowly** from the usual 24–27 °C to about 28 °C.",
+    "**Add an air stone.** Warm water holds less oxygen.",
+    "**Use a scaleless-safe or half-strength medicine** and follow the label schedule.",
+    "**Change water and vacuum** before each dose.",
+    "**Continue for several days** after the last spot."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Watch pictus closely during treatment. Rapid breathing or erratic swimming after a dose can mean a reaction. Change water and stop the medicine if so."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Quarantine new fish, keep the temperature steady and keep pictus in a group of three or more. The profile notes that lone pictus become stressed and reclusive, and stressed fish catch ich more easily."
+  },
+  {
+   "type": "h2",
+   "text": "Pictus white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can pictus catfish get ich?",
+     "a": "Yes, and they are sensitive to many treatments."
+    },
+    {
+     "q": "Is malachite green safe for pictus?",
+     "a": "At full strength it can be risky. Use half doses or a scaleless-safe product."
+    },
+    {
+     "q": "Should I use salt?",
+     "a": "Low doses are sometimes used; avoid high doses."
+    },
+    {
+     "q": "How do I move a pictus?",
+     "a": "Use a container, not a net."
+    },
+    {
+     "q": "How many pictus should I keep?",
+     "a": "At least three."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pictus-catfish"
+    }
+   ]
+  }
+ ]
+}

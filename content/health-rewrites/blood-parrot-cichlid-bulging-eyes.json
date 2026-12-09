@@ -1,0 +1,148 @@
+{
+ "slug": "blood-parrot-cichlid-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Blood Parrot Bulging Eyes: Normal Shape or Popeye?",
+ "meta_description": "Blood parrots have large, round eyes by design. How to tell their normal look from popeye, what causes real swelling, and how to treat it.",
+ "intro": "Blood parrot cichlids are man-made hybrids with a round body, a small mouth and large, round eyes. Their eyes already look prominent, so it can be hard to tell when something is wrong. Popeye, where one or both eyes swell outward, makes the eye bulge more than usual and often comes with cloudiness or redness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal eyes or popeye?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Both eyes large and equal, clear",
+     "Normal for a blood parrot"
+    ],
+    [
+     "One eye bulging more than the other",
+     "Likely injury"
+    ],
+    [
+     "Both eyes bulging more than usual",
+     "Water quality or infection"
+    ],
+    [
+     "Eye cloudy or red around it",
+     "Infection"
+    ],
+    [
+     "Eye swelling with raised scales",
+     "Dropsy"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why parrots get popeye"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots are clumsy swimmers because of their body shape and can bump into décor. They are also kept in big tanks with heavy feeding, and waste builds up. The species profile on this site gives 200 litres and nitrate under 30 ppm. Poor water quality is the most common cause of both-eye popeye."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water** and change 30–50% if needed.",
+    "**Remove sharp décor.**",
+    "**Add Epsom salt** at about 1 tablespoon per 5 gallons in a hospital tank.",
+    "**Use an antibiotic** if the eye is cloudy or does not improve.",
+    "**Feed well** with sinking pellets they can eat."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Blood parrots have small mouths and can struggle to eat. A sick parrot that stops eating weakens quickly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "Popeye from injury usually improves in one to three weeks. Infection may take longer. The eye may stay slightly larger or cloudy afterwards."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Keep the water clean, avoid sharp décor and choose calm tank mates. Aggressive fish can cause injuries and stress."
+  },
+  {
+   "type": "h2",
+   "text": "Blood parrot popeye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are blood parrot eyes supposed to bulge?",
+     "a": "They are large and round, but both should be equal and clear."
+    },
+    {
+     "q": "What causes popeye in blood parrots?",
+     "a": "Injury, poor water or infection."
+    },
+    {
+     "q": "Is popeye contagious?",
+     "a": "Not on its own, but the cause can affect other fish."
+    },
+    {
+     "q": "How long does popeye take to heal?",
+     "a": "One to three weeks, longer with infection."
+    },
+    {
+     "q": "What do blood parrots eat?",
+     "a": "Sinking pellets suited to their small mouths."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "What blood parrots eat",
+     "url": "/guides/parrot-fish-care/food/"
+    },
+    {
+     "label": "Blood parrot tank mates",
+     "url": "/guides/parrot-fish-care/tank-mates/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blood-parrot-cichlid"
+    }
+   ]
+  }
+ ]
+}

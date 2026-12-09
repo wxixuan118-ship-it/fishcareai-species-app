@@ -1,0 +1,161 @@
+{
+ "slug": "pearl-gourami-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pearl Gourami Losing Colour: Mood, Water or Illness?",
+ "meta_description": "Pearl gouramis fade when stressed, and males lose their orange throat outside breeding. How to tell normal from a problem and restore colour.",
+ "intro": "Pearl gouramis (Trichopodus leerii) are covered in tiny pearl-like spots, and breeding males develop a bright orange-red throat and chest. Colour changes a lot with mood. A pearl that fades for a day is usually just stressed. A fish that loses colour over weeks, or fades with other symptoms, needs a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal changes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Males lose their orange throat** outside breeding or when not displaying.",
+    "**New fish** are often pale at first.",
+    "**At night,** colours are duller.",
+    "**After a fright,** colour fades and returns."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Problems that fade colour"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "What to look for"
+   ],
+   "rows": [
+    [
+     "Poor water",
+     "High nitrate, ammonia or nitrite"
+    ],
+    [
+     "Bullying",
+     "Torn fins, hiding"
+    ],
+    [
+     "Poor diet",
+     "Only one dry food"
+    ],
+    [
+     "Illness",
+     "Spots, sores, weight loss"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C, pH 6.5–8.5 and nitrate under 30 ppm. Pearl gouramis are labyrinth fish and breathe air from the surface. Keep the air above the water warm with a lid, and leave the surface open enough for them to reach it."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Pearls are peaceful and can be pushed around by fin-nippers or aggressive fish. Bullied fish lose colour and hide. Choose calm tank mates."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Feed a varied diet: flakes or small pellets plus frozen or live foods like bloodworms, brine shrimp and daphnia. Variety helps colour."
+  },
+  {
+   "type": "h2",
+   "text": "Restoring colour"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.**",
+    "**Check for bullies.**",
+    "**Add plants and floating cover.**",
+    "**Vary the diet.**",
+    "**Give it a few weeks.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Males show their best colour when females are present and the tank is calm. A male building a bubble nest is usually healthy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Male or female?"
+  },
+  {
+   "type": "p",
+   "text": "Males have a longer, pointed dorsal fin, longer rays on the anal fin and, in breeding condition, a deep orange throat. Females have a rounded dorsal fin and no orange. A female that looks paler than a male is simply a female."
+  },
+  {
+   "type": "h2",
+   "text": "Pearl gourami losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pearl gourami pale?",
+     "a": "Stress, water, diet or illness."
+    },
+    {
+     "q": "Why did my male lose his orange throat?",
+     "a": "He may not be in breeding mode."
+    },
+    {
+     "q": "Do pearl gouramis need a lid?",
+     "a": "Yes, to keep warm air above the water."
+    },
+    {
+     "q": "What do pearl gouramis eat?",
+     "a": "Flakes, pellets and frozen or live foods."
+    },
+    {
+     "q": "How big a tank do they need?",
+     "a": "The profile gives 120 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Dwarf gourami tank size calculator",
+     "url": "/calculators/dwarf-gourami-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pearl-gourami"
+    }
+   ]
+  }
+ ]
+}
