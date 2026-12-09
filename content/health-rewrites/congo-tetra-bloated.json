@@ -1,0 +1,170 @@
+{
+ "slug": "congo-tetra-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Congo Tetra: Female Full of Eggs or Dropsy?",
+ "meta_description": "Female congo tetras are deeper in the belly and can carry hundreds of eggs. How to tell a ripe female from a bloated, sick fish, and what to do about it.",
+ "intro": "Congo tetras are large, peaceful African tetras. The species profile on this site gives about 8 cm for males and 6 cm for females, and notes that females are smaller, deeper in the belly and have short, rounded fins. A round congo tetra is very often just a mature female. The questions to ask are whether the swelling is new, whether it is getting worse, and whether the fish is behaving normally.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males and females"
+  },
+  {
+   "type": "p",
+   "text": "Young congo tetras are plain grey, and the sexes only become clear as they mature. Males grow larger and develop a long dorsal fin and feathery tail. Females stay shorter, with short fins and a fuller belly. If the round fish in your group is the one with short, rounded fins, it is probably a female, and her shape is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Females full of eggs"
+  },
+  {
+   "type": "p",
+   "text": "According to the profile, a female congo tetra can lay up to 300 large eggs over several days, though 100–200 is more typical. Before spawning she swells noticeably. Congo tetras scatter their eggs and give no care, and in a community tank the eggs are usually eaten. A ripe female that is eating and swimming normally does not need treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Overfeeding"
+  },
+  {
+   "type": "p",
+   "text": "The profile describes congo tetras as omnivores that do best with plenty of live or frozen food plus some plant-based food. A shoal that is fed heavily can look puffed up after meals. Feed small portions once or twice a day, include a spirulina flake, and fast the fish one day a week. Swelling from food goes down within a day."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "A congo tetra whose scales stand out like a pine cone, whose eyes bulge or whose swelling keeps growing has dropsy, a build-up of fluid from infection or organ damage. Males can get it too, which helps rule out eggs. Move the fish to a hospital tank and ask a fish vet or experienced shop about an antibacterial treatment. Advanced cases rarely recover."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality and stress"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that congo tetras are sensitive to water quality, and that in poorly kept tanks males do not develop their fins properly. Stress and poor water also make internal infections more likely. The profile gives 23–28 °C, pH 6.0–7.5 and 3–18 dGH. Keep ammonia and nitrite at zero and nitrate low with regular water changes."
+  },
+  {
+   "type": "h2",
+   "text": "Space and shoal size"
+  },
+  {
+   "type": "p",
+   "text": "Congo tetras are active swimmers. The profile recommends a tank about 120 cm long for adults and a mixed-sex shoal of at least six. In a cramped tank or a small group they become nervous, eat poorly and are more prone to illness. Open swimming space with plants around the edges suits them best."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Round fish with short, rounded fins",
+     "Female",
+     "Nothing"
+    ],
+    [
+     "Female swelling over days",
+     "Eggs",
+     "Watch"
+    ],
+    [
+     "Round after meals, normal next day",
+     "Overfeeding",
+     "Smaller meals"
+    ],
+    [
+     "Scales raised like a pine cone",
+     "Dropsy",
+     "Hospital tank, vet advice"
+    ],
+    [
+     "Swollen male",
+     "Not eggs",
+     "Check water, isolate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Work out if the fish is a female.**",
+    "**Check the scales** from above.",
+    "**Feed less** for a few days.",
+    "**Test the water.**",
+    "**Isolate any fish with raised scales.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A round female with short fins that eats and swims normally is almost always healthy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated congo tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How can I tell a female congo tetra?",
+     "a": "She is smaller, rounder and has short fins."
+    },
+    {
+     "q": "How many eggs do congo tetras lay?",
+     "a": "Up to 300; usually 100–200."
+    },
+    {
+     "q": "Why is my male congo tetra swollen?",
+     "a": "Not eggs. Check for overfeeding or dropsy."
+    },
+    {
+     "q": "What do congo tetras eat?",
+     "a": "Flake or pellets plus live, frozen and plant foods."
+    },
+    {
+     "q": "How many congo tetras should I keep?",
+     "a": "At least six in a mixed group."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Congo tetra white spots",
+     "url": "/fish-health/congo-tetra-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/congo-tetra"
+    }
+   ]
+  }
+ ]
+}

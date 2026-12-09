@@ -1,0 +1,170 @@
+{
+ "slug": "rummy-nose-tetra-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Mouth or Body on a Rummy Nose Tetra: What to Do",
+ "meta_description": "Fuzz around a rummy nose tetra's mouth is often columnaris, not fungus. How to spot it early by the red head fading, and treat a sensitive soft-water fish.",
+ "intro": "Rummy nose tetras are small, schooling tetras with a bright red head and a black and white striped tail. They come from soft, acidic water and are sensitive to changes. When fuzz appears on a rummy, the location matters: fuzz on the lips or around the mouth is often columnaris, a bacterial infection, while cotton tufts on a wound are more likely water mould. Both need prompt attention.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The red head as an early warning"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that the rummy's red head fades under stress. Keepers often use this as a warning sign. A school of rummies with pale heads is telling you something is wrong with the water or the tank, often days before any fuzz appears. Test the water as soon as the red fades."
+  },
+  {
+   "type": "h2",
+   "text": "Fuzz around the mouth"
+  },
+  {
+   "type": "p",
+   "text": "Columnaris often starts on the lips, which is why it is sometimes called mouth fungus. The mouth looks white, fuzzy or eroded, and the fish may stop eating. Columnaris spreads quickly and can kill within days. Patches on the back or fins may also appear. Treat it as urgent and use an antibacterial treatment labelled for columnaris."
+  },
+  {
+   "type": "h2",
+   "text": "Cotton tufts on a wound"
+  },
+  {
+   "type": "p",
+   "text": "True fungus looks like white cotton wool, with fine threads moving in the water. It grows on damaged tissue, so look for a cause: a scrape on decor, a nip from a tank mate or a net injury. An antifungal treatment and clean water usually clear it within a week."
+  },
+  {
+   "type": "h2",
+   "text": "Treating a sensitive fish"
+  },
+  {
+   "type": "p",
+   "text": "Rummies are delicate, and they come from very soft water. Use treatments at the dose on the label, in a hospital tank if possible, and avoid adding salt or extra remedies on top unless a fish vet advises it. Keep the temperature steady rather than raising it, since columnaris spreads faster in warmer water."
+  },
+  {
+   "type": "h2",
+   "text": "Clean, soft water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–26 °C, pH 5.5–6.5 and nitrate under 10 ppm, which is stricter than for most tetras. Rummies kept in hard water or with nitrate creeping up are more likely to fall ill. Weekly water changes and a mature filter are the best protection. The profile also gives an 80 litre minimum for a school."
+  },
+  {
+   "type": "h2",
+   "text": "New fish and quarantine"
+  },
+  {
+   "type": "p",
+   "text": "Many columnaris outbreaks start with new fish. Rummies are often shipped in large numbers and arrive stressed. Keeping new fish separate for a few weeks before adding them to the main tank gives time for any illness to show without risking the rest of the school."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Red heads fading",
+     "Stress",
+     "Test the water"
+    ],
+    [
+     "White, fuzzy lips",
+     "Columnaris",
+     "Antibacterial, urgent"
+    ],
+    [
+     "Cotton tufts on a wound",
+     "Water mould",
+     "Antifungal, clean water"
+    ],
+    [
+     "Several fish affected fast",
+     "Columnaris",
+     "Treat the tank"
+    ],
+    [
+     "Fuzz after new fish",
+     "Brought-in infection",
+     "Treat; quarantine next time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the red heads.**",
+    "**Look where the fuzz is.**",
+    "**Treat columnaris quickly.**",
+    "**Keep the temperature steady.**",
+    "**Quarantine new fish** in future."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "White, fuzzy lips on a rummy are often columnaris. Start treatment straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rummy nose tetra fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the fuzz on my rummy's mouth?",
+     "a": "Often columnaris, a bacterial infection."
+    },
+    {
+     "q": "Why are my rummy nose tetras losing their red?",
+     "a": "Stress, usually from water quality."
+    },
+    {
+     "q": "Can I use salt on rummies?",
+     "a": "Only with a vet's advice. They come from very soft water."
+    },
+    {
+     "q": "Is columnaris contagious?",
+     "a": "Yes. Watch the rest of the school."
+    },
+    {
+     "q": "What water do rummies need?",
+     "a": "Soft, acidic water, pH 5.5–6.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Rummy nose tetra losing colour",
+     "url": "/fish-health/rummy-nose-tetra-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rummy-nose-tetra"
+    }
+   ]
+  }
+ ]
+}

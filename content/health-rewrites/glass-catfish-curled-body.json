@@ -1,0 +1,166 @@
+{
+ "slug": "glass-catfish-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Glass Catfish With a Bent or Curled Body: What It Means",
+ "meta_description": "In a see-through glass catfish you can watch the spine itself, so a bend is easy to spot. Causes from injury and diet to poisoning and TB, and what to do.",
+ "intro": "Glass catfish (Kryptopterus vitreolus) are almost completely transparent, so you can see the spine and organs through the body. That makes a bent or curled spine easy to spot. Before worrying, note that glass catfish naturally hang in mid-water at a slight angle, head up and tail down, facing the current. That angled position is normal. A bend in the spine itself is not.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A sudden bend"
+  },
+  {
+   "type": "p",
+   "text": "A glass catfish that suddenly curls or twists, often with jerky swimming or spasms, may be reacting to something in the water. Ammonia, nitrite, chlorine from untreated tap water and some medications can all cause muscle spasms. Test the water straight away and do a partial water change with dechlorinated water. Fish that curl suddenly can recover if the cause is removed quickly."
+  },
+  {
+   "type": "h2",
+   "text": "A slow bend over weeks"
+  },
+  {
+   "type": "p",
+   "text": "A curve that develops slowly is more often linked to diet or long-term illness. Poor nutrition can affect the spine, especially in young fish. Fish tuberculosis, a slow bacterial disease, can cause a bent spine along with weight loss and sores. There is no reliable cure, and it can spread, so remove fish that keep getting worse."
+  },
+  {
+   "type": "h2",
+   "text": "Injury"
+  },
+  {
+   "type": "p",
+   "text": "Glass catfish are nervous and can dash into glass, decor or equipment when startled. A fish that has jumped or been caught in a net may also be injured. A bend that appears after an accident and does not get worse may be permanent, but the fish can still live normally."
+  },
+  {
+   "type": "h2",
+   "text": "Born with it"
+  },
+  {
+   "type": "p",
+   "text": "Some fish have a bent spine from birth. If a fish has had the same curve since you bought it, and it eats and swims well, it is likely a birth defect. It does not need treatment and does not spread to other fish."
+  },
+  {
+   "type": "h2",
+   "text": "A group and a calm tank"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site recommends a group of six or more, and notes that glass catfish are shy in small tanks and most active at night. Single fish or small groups are constantly stressed, which makes illness more likely. Give them plants, floating cover and a gentle current to face, and avoid boisterous tank mates."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6.5–7.5, hardness 2–15 dGH and nitrate under 20 ppm. Glass catfish are sensitive to poor water, so keep up weekly water changes and test whenever behaviour changes."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Tail-down angle in mid-water",
+     "Normal posture",
+     "Nothing"
+    ],
+    [
+     "Sudden curl with spasms",
+     "Water or poisoning",
+     "Test, change water"
+    ],
+    [
+     "Slow bend with weight loss",
+     "Long-term illness",
+     "Isolate, watch"
+    ],
+    [
+     "Bend after a fright",
+     "Injury",
+     "Clean water"
+    ],
+    [
+     "Same curve since you bought it",
+     "Birth defect",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if it is a bend or just an angle.**",
+    "**Test the water.**",
+    "**Note when the bend started.**",
+    "**Isolate fish that keep getting worse.**",
+    "**Keep a group** in a calm tank."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A glass catfish that suddenly curls and twitches needs clean water now. Test and change water before anything else."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Glass catfish curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my glass catfish bent?",
+     "a": "Water problems, injury, illness or a birth defect."
+    },
+    {
+     "q": "Is it normal for glass catfish to hang at an angle?",
+     "a": "Yes, head up and tail down."
+    },
+    {
+     "q": "Can a bent spine be fixed?",
+     "a": "Usually not, but some fish live normally with it."
+    },
+    {
+     "q": "How many glass catfish should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Is a bent spine contagious?",
+     "a": "Not by itself; fish tuberculosis is."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glass-catfish"
+    }
+   ]
+  }
+ ]
+}

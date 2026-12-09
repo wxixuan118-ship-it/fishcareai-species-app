@@ -1,0 +1,166 @@
+{
+ "slug": "coral-beauty-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Coral Beauty: Other Angels, New Fish or Space?",
+ "meta_description": "Coral beauties are usually calm but chase other dwarf angels and fish of similar shape. Why aggression starts, which tank mates to avoid and how to calm it.",
+ "intro": "The coral beauty (Centropyge bispinosa) is a dwarf angelfish with an orange centre and blue-purple edges. The species profile on this site describes it as generally peaceful with compatible fish, and most of the time it is. When a coral beauty starts chasing, it is usually aimed at another dwarf angel, a fish with a similar body shape or a new arrival in its territory.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Dwarf angels do not share"
+  },
+  {
+   "type": "p",
+   "text": "Coral beauties defend their patch of rockwork against other angelfish of the same group, such as flame angels and other Centropyge. In most home tanks two dwarf angels will fight until one is pale, torn and hiding. Keep one dwarf angel per tank unless the tank is very large and the fish are added at the same time and look quite different."
+  },
+  {
+   "type": "h2",
+   "text": "Newcomers are targets"
+  },
+  {
+   "type": "p",
+   "text": "An established coral beauty sees any new fish as a threat to its territory, especially one that is small, slow or similar in shape. Where possible, add the coral beauty as one of the last fish. When you add something new, rearrange some rockwork the same day so every fish has to find a new spot, and feed at the same time to distract the angel."
+  },
+  {
+   "type": "h2",
+   "text": "Nipping or grazing?"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf angels pick at surfaces all day, and some coral beauties nip at soft and stony corals, zoanthids or clam mantles. That is feeding behaviour rather than aggression, but it can damage a reef. Watch your coral beauty for a few weeks after adding it, and offer plenty of algae and varied frozen foods so it has less reason to sample corals."
+  },
+  {
+   "type": "h2",
+   "text": "Space and rockwork"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 90 litre minimum. In a tank that small, a coral beauty can patrol the whole tank and every fish is in its territory. More room and plenty of caves, arches and overhangs give other fish places to escape. Rockwork that blocks sight lines cuts down chasing because the angel cannot see every fish at once."
+  },
+  {
+   "type": "h2",
+   "text": "Which fish is stressed?"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that coral beauties lose colour when stressed. That gives you a clue in a tank with chasing: the bright, active fish is usually the bully, and the pale one hiding in the rock is the one losing. If your coral beauty is the pale one, look for a larger angel, a dottyback or damselfish that may be picking on it instead."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 8–8.3 and nitrate under 20 ppm. Stressed fish are more irritable, so test the water if aggression suddenly increases. A sudden change in behaviour can also come after a salinity swing, a power cut or a filter failure."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Chasing another dwarf angel",
+     "Rivalry",
+     "Rehome one angel"
+    ],
+    [
+     "Chasing a new fish",
+     "Territory",
+     "Rearrange rockwork"
+    ],
+    [
+     "Picking at corals",
+     "Grazing",
+     "Feed more algae, watch"
+    ],
+    [
+     "Pale coral beauty hiding",
+     "It is being bullied",
+     "Find the aggressor"
+    ],
+    [
+     "Chasing in a small tank",
+     "Not enough space",
+     "More rockwork or a bigger tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Identify who is chasing whom.**",
+    "**Remove one of two dwarf angels.**",
+    "**Rearrange rockwork** when adding fish.",
+    "**Add caves and arches.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A coral beauty is usually best kept as the only dwarf angel in the tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive coral beauty FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are coral beauties aggressive?",
+     "a": "Usually not, but they fight with other dwarf angels."
+    },
+    {
+     "q": "Can I keep a coral beauty with a flame angel?",
+     "a": "Usually not in a typical home tank."
+    },
+    {
+     "q": "Do coral beauties eat corals?",
+     "a": "Some nip at corals and clams."
+    },
+    {
+     "q": "Why is my coral beauty chasing a new fish?",
+     "a": "It is defending its territory."
+    },
+    {
+     "q": "What size tank does a coral beauty need?",
+     "a": "At least 90 litres; more is better."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/coral-beauty"
+    }
+   ]
+  }
+ ]
+}

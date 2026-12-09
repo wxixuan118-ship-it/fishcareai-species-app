@@ -1,0 +1,170 @@
+{
+ "slug": "tiger-barb-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Tiger Barb Rubbing on Decor: Parasites or Water?",
+ "meta_description": "Tiger barbs that flick or scrape against rocks and gravel are usually irritated by parasites or water. How to find the cause, and when a rub is nothing at all.",
+ "intro": "Tiger barbs are fast, busy fish that chase each other constantly. Among all that activity, it is easy to miss a barb that keeps flicking or scraping its side against rocks, gravel or plants. Keepers call this flashing. An occasional rub is normal for any fish. Repeated rubbing, especially by several fish, means something is irritating their skin or gills.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Ich before the spots"
+  },
+  {
+   "type": "p",
+   "text": "Ich, the parasite behind white spot, often makes fish rub a day or two before the white grains appear. If your barbs are flashing, look closely at the fins and body every day for small white spots. Catching ich early makes it much easier to treat. The ich treatment guide covers the full process."
+  },
+  {
+   "type": "h2",
+   "text": "Velvet"
+  },
+  {
+   "type": "p",
+   "text": "Velvet is another parasite that causes rubbing. It looks like fine gold or rusty dust on the skin, and it is hard to see in normal light. Shine a torch across the fish from the side in a dark room to check. Velvet can kill quickly, so treat it as urgent if you see it."
+  },
+  {
+   "type": "h2",
+   "text": "Gill and skin flukes"
+  },
+  {
+   "type": "p",
+   "text": "Flukes are tiny worms that live on the skin and gills. Barbs with flukes rub, breathe faster and may hold their fins clamped. There are no visible spots. If the water is fine and there are no spots, flukes are a likely cause. A treatment containing praziquantel is commonly used."
+  },
+  {
+   "type": "h2",
+   "text": "The water"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia, nitrite, chlorine from untreated tap water or a sudden pH change can all irritate the skin and gills. Rubbing that starts after a water change or a filter clean points to the water. Test straight away. The species profile on this site gives 20–26 °C, pH 6–8 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "When it is just chasing"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs dart and turn sharply during their constant chasing, and males sometimes brush against plants and the substrate while displaying. A barb that brushes a plant once while chasing another fish is not flashing. Watch for repeated, deliberate rubs, usually against the same spot, by a fish that is not otherwise busy."
+  },
+  {
+   "type": "h2",
+   "text": "A healthy school"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends a group of six or more, with ten or more keeping the chasing within the school, and gives 80 litres as a floor. A stressed, crowded school is more prone to parasites. Quarantine new fish for a few weeks, as most parasite outbreaks arrive with new fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Rubbing, then white spots",
+     "Ich",
+     "Treat with heat and medication"
+    ],
+    [
+     "Rubbing, gold dust under a torch",
+     "Velvet",
+     "Treat urgently"
+    ],
+    [
+     "Rubbing and fast breathing, no spots",
+     "Flukes",
+     "Fluke treatment"
+    ],
+    [
+     "Rubbing after a water change",
+     "Water quality",
+     "Test, use dechlorinator"
+    ],
+    [
+     "One quick brush while chasing",
+     "Normal",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for repeated rubbing.**",
+    "**Look for white spots** daily.",
+    "**Check for velvet** with a torch.",
+    "**Test the water.**",
+    "**Treat for flukes** if nothing else fits."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "One fish rubbing once is normal. Several fish rubbing again and again is not."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tiger barb rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my tiger barb rubbing on rocks?",
+     "a": "Usually parasites or poor water."
+    },
+    {
+     "q": "Is flashing always ich?",
+     "a": "No. Flukes, velvet and water problems cause it too."
+    },
+    {
+     "q": "How do I check for velvet?",
+     "a": "Shine a torch across the fish in a dark room."
+    },
+    {
+     "q": "Do tiger barbs need a big group?",
+     "a": "Six or more, ideally ten."
+    },
+    {
+     "q": "Should I quarantine new fish?",
+     "a": "Yes, for a few weeks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Tiger barb tank size calculator",
+     "url": "/calculators/tiger-barb-tank-size/"
+    },
+    {
+     "label": "Aggressive tiger barbs",
+     "url": "/fish-health/tiger-barb-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tiger-barb"
+    }
+   ]
+  }
+ ]
+}

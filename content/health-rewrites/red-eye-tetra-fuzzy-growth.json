@@ -1,0 +1,170 @@
+{
+ "slug": "red-eye-tetra-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Growth on a Red Eye Tetra: Fungus or Columnaris?",
+ "meta_description": "Cotton tufts and grey patches on red eye tetras come from water mould or columnaris bacteria. How to tell them apart, treat the right one and stop the spread.",
+ "intro": "Red eye tetras (Moenkhausia sanctaefilomenae) are hardy, silvery South American tetras with a red ring at the top of the eye and a black band near the tail. When fuzz appears on one, it is usually one of two very different problems: water mould growing on a wound, or columnaris, a bacterial infection that only looks like fungus. They are treated differently, so it pays to look closely first.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Cotton tufts: water mould"
+  },
+  {
+   "type": "p",
+   "text": "True fungus looks like white or grey cotton wool. Fine threads wave in the current and stick out from the fish. It grows on damaged or dead tissue, so it nearly always appears on a wound, a torn fin or an area the fish has scraped. Water mould is mostly a sign of an injury in water that is not clean enough, rather than a disease that spreads quickly through the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Flat grey patches: columnaris"
+  },
+  {
+   "type": "p",
+   "text": "Columnaris does not look like cotton. It shows as flat, greyish-white patches, often around the mouth, on the fin edges or as a pale band across the back near the dorsal fin. The patches spread quickly, fins fray and the fish may stop eating. Columnaris is a bacterial infection and can kill a fish within days, so treat it as urgent."
+  },
+  {
+   "type": "h2",
+   "text": "Where the wound came from"
+  },
+  {
+   "type": "p",
+   "text": "Red eyes can be nippy in small groups and are sometimes nipped by other fish. Torn fins from chasing, scrapes from rough decor and damage from a net are the usual starting points for fungus. Look at who the tetra shares the tank with, and keep red eyes in a group of six or more so any chasing stays within the school."
+  },
+  {
+   "type": "h2",
+   "text": "Treating fungus"
+  },
+  {
+   "type": "p",
+   "text": "Move the fish to a hospital tank if you can, clean up the water and use an antifungal treatment from a fish shop. Keep the water clean during treatment and look for what caused the wound, or it will happen again. Fungus on a small wound often clears within a week once the water improves."
+  },
+  {
+   "type": "h2",
+   "text": "Treating columnaris"
+  },
+  {
+   "type": "p",
+   "text": "Use an antibacterial treatment labelled for columnaris, ideally in a hospital tank, and ask a fish vet if you are unsure. Columnaris spreads faster in warm water, so keep the tank at the lower end of the range rather than raising the heat as you would for ich. Watch tank mates closely, because the bacteria can pass to other fish."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm. Both fungus and columnaris take hold more easily in tanks with high nitrate or leftover food rotting on the bottom. Test the water, clean the substrate and keep up weekly water changes during and after treatment."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Cotton threads on a wound",
+     "Water mould",
+     "Antifungal, clean water"
+    ],
+    [
+     "Flat grey patch on the back",
+     "Columnaris",
+     "Antibacterial, urgent"
+    ],
+    [
+     "White fuzz around the mouth",
+     "Often columnaris",
+     "Antibacterial, urgent"
+    ],
+    [
+     "Frayed, whitish fin edges",
+     "Fin rot or columnaris",
+     "Clean water, treat"
+    ],
+    [
+     "Several fish affected quickly",
+     "Columnaris",
+     "Treat the tank, ask a vet"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide if it is cotton or a flat patch.**",
+    "**Move the fish** to a hospital tank.",
+    "**Use the right treatment**: antifungal or antibacterial.",
+    "**Keep the heat moderate** for columnaris.",
+    "**Fix the cause** of the wound."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Columnaris can kill within days. If the patch is flat and spreading, start treatment straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red eye tetra fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white fuzz on my tetra?",
+     "a": "Water mould if it is cotton-like; columnaris if it is a flat patch."
+    },
+    {
+     "q": "Is fungus contagious?",
+     "a": "Not much. Columnaris spreads more easily."
+    },
+    {
+     "q": "Should I raise the temperature?",
+     "a": "Not for columnaris. Keep it moderate."
+    },
+    {
+     "q": "How long does fungus take to clear?",
+     "a": "Often about a week with clean water and treatment."
+    },
+    {
+     "q": "Do red eye tetras nip?",
+     "a": "They can in small groups."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Red eye tetra bulging eyes",
+     "url": "/fish-health/red-eye-tetra-bulging-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/red-eye-tetra"
+    }
+   ]
+  }
+ ]
+}

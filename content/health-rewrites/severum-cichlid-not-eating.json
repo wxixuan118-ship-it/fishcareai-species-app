@@ -1,0 +1,170 @@
+{
+ "slug": "severum-cichlid-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Severum Not Eating: New Tank, Diet, Breeding or Illness?",
+ "meta_description": "Severums are big eaters, so a fish that refuses food stands out. Common reasons a severum stops eating, and how to get it feeding again safely.",
+ "intro": "The severum (Heros efasciatus) is a large, mostly calm South American cichlid with a big appetite. In the wild it eats plant matter as well as insects and small animals. When a severum stops eating, there is usually a reason you can find: a recent move, the wrong food, breeding, bullying, poor water or an internal infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Settling in"
+  },
+  {
+   "type": "p",
+   "text": "A newly bought severum may refuse food for several days while it gets used to the tank. Keep the lights low, provide driftwood and plants to hide behind, and avoid moving decor. Offer a small amount of food once a day and remove what is not eaten. Most new severums start eating within a week."
+  },
+  {
+   "type": "h2",
+   "text": "The wrong food"
+  },
+  {
+   "type": "p",
+   "text": "Severums need vegetable matter as well as protein. A fish fed only one type of pellet may refuse a new food, and a fish fed only meaty foods may lose interest over time. Offer spirulina-based pellets, blanched vegetables such as courgette and shelled peas, and some frozen food. Make sure the pellet size suits the fish."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding pairs"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that severums become territorial when breeding. A pair that is cleaning a flat surface, guarding eggs or watching fry often eats less and chases other fish away. This is normal, and the pair should start eating properly again once the fry are free-swimming."
+  },
+  {
+   "type": "h2",
+   "text": "Bullying"
+  },
+  {
+   "type": "p",
+   "text": "In a tank with other cichlids, a lower-ranking severum may stop eating because a dominant fish chases it away from food. Watch at feeding time. A severum that hides, shows torn fins or stays pale while others eat needs more cover, a bigger tank or a separate home."
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "Severums, like other large cichlids, can get internal parasites. Signs include white stringy droppings, weight loss despite a normal appetite at first, and pits around the head. Ask a fish vet or experienced shop about a medicated food. It is easier to treat while the fish is still eating, so act early."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C and pH 6–7.5. Severums eat less in cool water, so check the heater first. Large cichlids produce a lot of waste, and rising nitrate is a common reason for a dull, uninterested fish. Test the water and do a water change if anything is off."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "New fish refusing food",
+     "Settling in",
+     "Dim lights, wait"
+    ],
+    [
+     "Ignores a new pellet",
+     "Unfamiliar food",
+     "Mix with the old food"
+    ],
+    [
+     "Pair guarding a surface",
+     "Breeding",
+     "Normal"
+    ],
+    [
+     "Chased away from food",
+     "Bullying",
+     "More cover or separate"
+    ],
+    [
+     "White stringy droppings",
+     "Parasites",
+     "Medicated food, vet advice"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the heater.**",
+    "**Test the water.**",
+    "**Watch at feeding time** for bullying.",
+    "**Offer vegetables and spirulina pellets.**",
+    "**Look at the droppings.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A healthy severum can go several days without food. Watch for weight loss rather than panicking over one missed meal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How long can a severum go without food?",
+     "a": "Several days without harm."
+    },
+    {
+     "q": "What do severums eat?",
+     "a": "Spirulina pellets, vegetables and some meaty foods."
+    },
+    {
+     "q": "Why has my severum stopped eating?",
+     "a": "Stress, wrong food, breeding, bullying or illness."
+    },
+    {
+     "q": "Do severums eat less when breeding?",
+     "a": "Yes, while guarding eggs or fry."
+    },
+    {
+     "q": "What temperature do severums need?",
+     "a": "24–28 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Severum white spots",
+     "url": "/fish-health/severum-cichlid-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

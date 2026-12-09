@@ -1,0 +1,170 @@
+{
+ "slug": "mandarin-dragonet-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Mandarin Dragonet Jumping or Found on the Floor: Why?",
+ "meta_description": "Mandarins rarely jump, so one that leaps or ends up in the sump is fleeing something. The usual causes, from bullies to water swings and hunger, and the fixes.",
+ "intro": "The mandarin dragonet (Synchiropus splendidus) is a slow, bottom-hopping reef fish that spends its day picking tiny animals off the rocks. The species profile on this site notes that it feeds on copepods and amphipods and needs an established tank. Mandarins are not natural jumpers. When one leaps or turns up on the floor or in the sump, something has frightened or weakened it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A fish that rarely leaves the rocks"
+  },
+  {
+   "type": "p",
+   "text": "A healthy mandarin hovers just above the rockwork, moving in short hops as it hunts. It rarely swims into open water, let alone towards the surface. A mandarin that dashes upwards or leaps is reacting to something: a chase, a sudden change in the water or a fright. Finding the cause matters as much as fitting a lid."
+  },
+  {
+   "type": "h2",
+   "text": "Bullies"
+  },
+  {
+   "type": "p",
+   "text": "Mandarins are slow and gentle, and pushy tank mates such as dottybacks and some damselfish can chase them. Two male mandarins in the same tank fight. A male has a tall, spiky first dorsal fin, which helps you tell them apart. A mandarin that is being harassed may bolt upward and jump. Watch the tank and remove the aggressor if you find one."
+  },
+  {
+   "type": "h2",
+   "text": "Water swings"
+  },
+  {
+   "type": "p",
+   "text": "A sudden change in salinity, temperature or water quality can make fish jump. Common causes are a failed auto top-off, a heater that sticks on, or a dead animal decaying in the rockwork. Check salinity, temperature and ammonia straight away. The profile gives 23–27 °C and pH 8.1–8.4. The reef salinity guide explains how to bring salinity back slowly."
+  },
+  {
+   "type": "h2",
+   "text": "Overflows and sumps"
+  },
+  {
+   "type": "p",
+   "text": "Mandarins often end up in the overflow box or sump without jumping at all. They drift into the overflow while hunting along the rock and are carried down. Fit a guard or comb on the overflow and check the sump if your mandarin goes missing. Many are found alive there weeks later."
+  },
+  {
+   "type": "h2",
+   "text": "Hunger"
+  },
+  {
+   "type": "p",
+   "text": "Mandarins eat almost constantly. In a tank without a healthy population of copepods, a mandarin slowly starves, wandering further from the rocks in search of food. Look at its belly: it should be rounded, not pinched. A refugium, regular copepod additions and frozen foods it has learned to take all help."
+  },
+  {
+   "type": "h2",
+   "text": "Fitting a lid"
+  },
+  {
+   "type": "p",
+   "text": "Even with the cause fixed, a mesh lid is the simplest way to keep fish in the tank. Mesh lids let light and air through and do not trap heat. Cover gaps around pipes and equipment, since a frightened fish will find any opening."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Mandarin bolting upwards",
+     "Being chased",
+     "Find the aggressor"
+    ],
+    [
+     "Several fish jumping",
+     "Water swing",
+     "Test salinity and temperature"
+    ],
+    [
+     "Mandarin missing",
+     "Overflow or sump",
+     "Check the sump"
+    ],
+    [
+     "Thin mandarin roaming",
+     "Hunger",
+     "More copepods and food"
+    ],
+    [
+     "Fish on the floor",
+     "Jumped",
+     "Fit a mesh lid"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test salinity, temperature and ammonia.**",
+    "**Watch for bullies.**",
+    "**Check the overflow and sump.**",
+    "**Check its belly.**",
+    "**Fit a mesh lid.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A mandarin found on the floor may still be alive. Put it back in the tank gently and keep the lights low."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Mandarin dragonet jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do mandarin dragonets jump?",
+     "a": "Rarely. Jumping is a sign of stress."
+    },
+    {
+     "q": "Why is my mandarin in the sump?",
+     "a": "It was probably carried down the overflow."
+    },
+    {
+     "q": "Can two mandarins live together?",
+     "a": "Two males usually fight."
+    },
+    {
+     "q": "What do mandarins eat?",
+     "a": "Mainly copepods and amphipods."
+    },
+    {
+     "q": "Do I need a lid for a reef tank?",
+     "a": "A mesh lid stops most jumping."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Mandarin dragonet white spots",
+     "url": "/fish-health/mandarin-dragonet-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/mandarin-dragonet"
+    }
+   ]
+  }
+ ]
+}

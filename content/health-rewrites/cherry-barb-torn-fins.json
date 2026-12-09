@@ -1,0 +1,170 @@
+{
+ "slug": "cherry-barb-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Cherry Barb Torn Fins: Males Sparring, Nippers or Fin Rot?",
+ "meta_description": "Cherry barbs are peaceful, so torn fins usually come from males sparring, nippy tank mates or fin rot. How to find the cause and help the fins regrow.",
+ "intro": "Cherry barbs are small, peaceful barbs, far calmer than their tiger barb cousins. The species profile on this site notes that males turn a deep cherry red when in breeding condition. When cherry barb fins look torn or ragged, the usual causes are males sparring, a nippy tank mate, or fin rot after poor water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males sparring"
+  },
+  {
+   "type": "p",
+   "text": "Male cherry barbs display to each other and to females, especially when they colour up. Two males may circle, flare their fins and nip briefly. Small splits from these displays heal within a week or two. Keeping more females than males, around two females for every male, spreads out the attention and reduces sparring."
+  },
+  {
+   "type": "h2",
+   "text": "Females chased by males"
+  },
+  {
+   "type": "p",
+   "text": "A male in breeding colour chases females around the tank. If there are only one or two females, they can end up with torn fins and hiding. More females and plenty of plants to hide in help. The torn fins usually heal once the chasing calms down."
+  },
+  {
+   "type": "h2",
+   "text": "Nippy tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Cherry barbs are often damaged by other fish. Tiger barbs, serpae tetras and some other barbs and tetras nip fins. Watch the tank, especially at feeding time. If another species is responsible, rehome it or move the cherry barbs."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot"
+  },
+  {
+   "type": "p",
+   "text": "If the fin edges look pale, white or red and the damage keeps spreading, fin rot is the likely cause. It usually follows poor water or an injury. The profile gives nitrate under 30 ppm. Test the water, increase water changes and use an antibacterial treatment if the rot keeps spreading. The fin rot guide explains the steps."
+  },
+  {
+   "type": "h2",
+   "text": "Decor"
+  },
+  {
+   "type": "p",
+   "text": "Sharp rocks, plastic plants with hard edges and rough ornaments can catch fins. Run a piece of tights or a stocking over decor; if it snags, it can tear fins. Live plants and smooth wood are safer."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C and pH 6–8. Torn fins heal faster in clean, stable water. Keep up weekly water changes, and feed a varied diet to help the fins regrow."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Small splits on males",
+     "Sparring",
+     "More females"
+    ],
+    [
+     "Torn fins on females, hiding",
+     "Chased by males",
+     "More females, plants"
+    ],
+    [
+     "Ragged fins after new fish",
+     "Nippy tank mates",
+     "Rehome the nipper"
+    ],
+    [
+     "Pale or red spreading edges",
+     "Fin rot",
+     "Clean water, treat"
+    ],
+    [
+     "Torn fins after rearranging",
+     "Sharp decor",
+     "Remove sharp items"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch who is chasing whom.**",
+    "**Keep more females than males.**",
+    "**Check for nippy tank mates.**",
+    "**Test the water.**",
+    "**Treat if the rot spreads.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Cherry barb fins usually regrow within a few weeks once the cause is fixed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cherry barb torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my cherry barb's fins torn?",
+     "a": "Sparring, chasing, nippers or fin rot."
+    },
+    {
+     "q": "Do cherry barbs nip fins?",
+     "a": "Rarely. Males spar with each other."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "About two females for each male."
+    },
+    {
+     "q": "Will torn fins grow back?",
+     "a": "Usually, within a few weeks."
+    },
+    {
+     "q": "Can cherry barbs live with tiger barbs?",
+     "a": "Tiger barbs often nip them."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Cherry barb tank size calculator",
+     "url": "/calculators/cherry-barb-tank-size/"
+    },
+    {
+     "label": "Bloated cherry barb",
+     "url": "/fish-health/cherry-barb-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cherry-barb"
+    }
+   ]
+  }
+ ]
+}

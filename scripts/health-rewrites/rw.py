@@ -103,6 +103,17 @@ SPECIES_NAMES = {
     'purple-tang': ['purple tangs', 'purple tang', 'tangs', 'tang'],
     'peacock-cichlid': ['peacock cichlids', 'peacock cichlid', 'aulonocara', 'peacocks', 'peacock', 'cichlids', 'cichlid'],
     'head-and-tail-light-tetra': ['head and tail light tetras', 'head and tail light tetra', 'head and tail lights', 'beacon tetras', 'beacon tetra', 'tetras', 'tetra'],
+    'jewel-cichlid': ['jewel cichlids', 'jewel cichlid', 'jewels', 'jewel', 'hemichromis', 'cichlids', 'cichlid'],
+    'kribensis': ['kribensis', 'kribs', 'krib', 'pelvicachromis', 'cichlids', 'cichlid'],
+    'clown-knifefish': ['clown knifefish', 'clown knife fish', 'clown knives', 'knifefish', 'knife fish', 'chitala'],
+    'serpae-tetra': ['serpae tetras', 'serpae tetra', 'serpaes', 'serpae', 'tetras', 'tetra'],
+    'emperor-angelfish': ['emperor angelfish', 'emperor angels', 'emperor angel', 'emperors', 'emperor', 'angelfish', 'angels'],
+    'tailspot-blenny': ['tailspot blennies', 'tailspot blenny', 'tail spot blenny', 'blennies', 'blenny', 'ecsenius'],
+    'coral-beauty': ['coral beauties', 'coral beauty', 'coral beauty angelfish', 'dwarf angelfish', 'dwarf angels', 'angelfish', 'centropyge'],
+    'congo-tetra': ['congo tetras', 'congo tetra', 'congos', 'congo', 'tetras', 'tetra'],
+    'julii-cory': ['julii corys', 'julii cory', 'julii corydoras', 'julii cories', 'corydoras', 'cories', 'corys', 'cory'],
+    'glass-catfish': ['glass catfish', 'ghost catfish', 'glass cats', 'kryptopterus', 'catfish'],
+    'yoyo-loach': ['yoyo loaches', 'yoyo loach', 'yo-yo loach', 'yoyos', 'yoyo', 'botia', 'loaches', 'loach'],
 }
 
 

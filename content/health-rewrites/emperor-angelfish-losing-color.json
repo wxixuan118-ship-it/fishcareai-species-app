@@ -1,0 +1,166 @@
+{
+ "slug": "emperor-angelfish-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Emperor Angelfish Losing Colour: Growth Change or Stress?",
+ "meta_description": "Emperor angelfish fade during the change from juvenile to adult, but also from poor diet, stress or high nitrate. How to tell normal change from a problem.",
+ "intro": "The emperor angelfish (Pomacanthus imperator) is a large reef angelfish from the Indo-Pacific. The species profile on this site describes its colours as red and white, which is not how the fish looks, so this page goes by the real fish. Juveniles are dark blue with white rings; adults have yellow and blue stripes, a dark mask across the eyes and a yellow tail. Some fading is part of that change, and some is a warning sign.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The juvenile change"
+  },
+  {
+   "type": "p",
+   "text": "Young emperors keep their blue and white rings until they are roughly 8–12 cm long. Then the rings break up and the stripes appear, starting at the back and spreading forward over several months. During this time the fish can look patchy and faded, with neither pattern complete. This is normal, and a fish that is eating well and active needs no treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "On the reef, large angelfish graze on sponges and algae. Fish fed mainly on flake or plain frozen shrimp often fade and lose condition. Offer frozen foods made for angelfish that contain sponge, along with marine algae such as nori and spirulina, and a range of meaty frozen foods. Feed small meals two or three times a day. Colour usually improves within weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and new arrivals"
+  },
+  {
+   "type": "p",
+   "text": "Newly bought emperors are often pale for the first weeks. They are coming from shipping, holding tanks and a new home. Keep the lights dimmer at first, give the fish caves and overhangs, and avoid adding other fish for a while. Quarantining new marine fish before adding them to the main tank prevents disease and lets them settle."
+  },
+  {
+   "type": "h2",
+   "text": "Head and lateral line erosion"
+  },
+  {
+   "type": "p",
+   "text": "Large angelfish and tangs are prone to head and lateral line erosion, where pale pits appear around the face and along the side. It is linked to poor diet, stray electrical current, activated carbon dust and poor water. Pitting around the eyes is different from fading, and it needs a review of food and water rather than medication."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates and space"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that emperors can be aggressive towards similar species. A tank with two large angels often leaves one fish pale and hiding. Keep one large angelfish per tank. The profile gives 350 litres as a minimum, but an adult emperor needs much more swimming space. A cramped adult is stressed every day, and that shows in its colour."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 8.1–8.4 and nitrate under 20 ppm. Large angels show stress in their colour when nitrate rises or salinity drifts. Test regularly, keep salinity stable and match the temperature and salinity of new water before adding it."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Rings breaking up, stripes appearing",
+     "Juvenile change",
+     "Nothing"
+    ],
+    [
+     "Pale, thin fish on a simple diet",
+     "Diet",
+     "Sponge-based foods and algae"
+    ],
+    [
+     "Pale after arrival",
+     "Stress",
+     "Dim lights, cover, time"
+    ],
+    [
+     "Pits around the face",
+     "HLLE",
+     "Improve diet and water"
+    ],
+    [
+     "Pale and hiding from another angel",
+     "Bullying",
+     "One large angel per tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if the fish is changing pattern.**",
+    "**Add sponge-based foods** and algae.",
+    "**Test nitrate and salinity.**",
+    "**Look for pitting** around the face.",
+    "**Check for bullying.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Patchy colour on a growing juvenile that eats well is normal. Fading in an adult is a warning sign."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emperor angelfish losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "When do emperor angelfish change colour?",
+     "a": "Usually at around 8–12 cm."
+    },
+    {
+     "q": "Why is my emperor angelfish pale?",
+     "a": "Growth change, diet, stress or water."
+    },
+    {
+     "q": "What do emperor angelfish eat?",
+     "a": "Sponge-based frozen food, algae and meaty foods."
+    },
+    {
+     "q": "Can I keep two emperor angels?",
+     "a": "Usually not. They fight with similar fish."
+    },
+    {
+     "q": "What is HLLE?",
+     "a": "Pale pitting on the head and side, linked to diet and water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/emperor-angelfish"
+    }
+   ]
+  }
+ ]
+}

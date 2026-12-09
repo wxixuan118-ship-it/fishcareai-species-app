@@ -1,0 +1,166 @@
+{
+ "slug": "yoyo-loach-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Yoyo Loach: Overfed, Female or Something Worse?",
+ "meta_description": "Yoyo loaches dig and graze all day and can look round after a meal or when a female is ripe. How to tell normal fullness from dropsy or illness.",
+ "intro": "Yoyo loaches (Botia almorhae) are active, sociable loaches from South Asia, named for the dark markings that spell out \"yoyo\" on young fish. They forage constantly in the sand and eat almost anything, including snails. A yoyo with a round belly is often just well fed. Swelling that lasts, or comes with other signs, needs a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Well fed"
+  },
+  {
+   "type": "p",
+   "text": "Yoyo loaches are greedy and fast at feeding time, and they will eat sinking wafers, pellets, frozen food and any snails they find. After a big meal, a yoyo can look round for a few hours. The belly should be back to normal by the next day. Feed small amounts once or twice a day, and spread sinking food so every loach gets some."
+  },
+  {
+   "type": "h2",
+   "text": "Mature females"
+  },
+  {
+   "type": "p",
+   "text": "Adult female yoyo loaches are often fuller-bodied than males, especially as they mature. A female with an even, rounded belly that eats, digs and plays with the group is usually healthy. Yoyo loaches rarely breed in home tanks, so the shape is simply normal for a mature female."
+  },
+  {
+   "type": "h2",
+   "text": "Dry food swelling"
+  },
+  {
+   "type": "p",
+   "text": "Dry pellets and wafers expand once they are wet. A loach that eats dry food fast can swell inside and look bloated. Soak dry foods first, and mix in frozen bloodworm, brine shrimp and blanched vegetables to vary the diet."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy and infection"
+  },
+  {
+   "type": "p",
+   "text": "If the scales lift like a pine cone, the eyes bulge or the swelling stays for days, the fish may have dropsy, a build-up of fluid from infection or organ damage. Move it to a hospital tank and ask a fish vet or experienced shop about an antibacterial treatment. Act early, as advanced cases rarely recover."
+  },
+  {
+   "type": "h2",
+   "text": "Thin back, swollen belly"
+  },
+  {
+   "type": "p",
+   "text": "A yoyo whose belly swells while its back and head look thin may have internal parasites. Watch the droppings: white, stringy droppings point the same way. A shop or fish vet can recommend a treatment suitable for loaches."
+  },
+  {
+   "type": "h2",
+   "text": "Space and water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6.5–7.5, hardness 5–15 dGH, nitrate under 20 ppm and 100 litres as a minimum. It notes that yoyos are shy and need plenty of hiding places, and that they do well in groups. Keep at least five so they settle and feed normally."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Round after feeding",
+     "Full belly",
+     "Nothing"
+    ],
+    [
+     "Fuller female, active",
+     "Normal shape",
+     "Nothing"
+    ],
+    [
+     "Swollen after dry food",
+     "Food swelling",
+     "Soak dry food"
+    ],
+    [
+     "Scales raised, eyes bulging",
+     "Dropsy",
+     "Hospital tank, vet advice"
+    ],
+    [
+     "Thin back, stringy droppings",
+     "Parasites",
+     "Treatment for loaches"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check again the next day.**",
+    "**Soak dry food.**",
+    "**Look at the scales** from above.",
+    "**Test the water.**",
+    "**Isolate a fish that stays swollen.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A round yoyo loach that is digging and playing with the group is almost always fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated yoyo loach FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my yoyo loach fat?",
+     "a": "Usually a full belly or a mature female."
+    },
+    {
+     "q": "Do yoyo loaches eat snails?",
+     "a": "Yes, they hunt snails."
+    },
+    {
+     "q": "How many yoyo loaches should I keep?",
+     "a": "Five or more."
+    },
+    {
+     "q": "What do yoyo loaches eat?",
+     "a": "Sinking food, frozen food and vegetables."
+    },
+    {
+     "q": "Can a yoyo loach recover from dropsy?",
+     "a": "Sometimes, if treated early."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/yoyo-loach"
+    }
+   ]
+  }
+ ]
+}

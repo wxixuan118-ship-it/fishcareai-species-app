@@ -1,0 +1,166 @@
+{
+ "slug": "tailspot-blenny-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Tailspot Blenny: Full Belly, Eggs or Infection?",
+ "meta_description": "Tailspot blennies graze all day and often look round after a meal. How to tell a full belly or eggs from infection, and the diet that keeps a blenny healthy.",
+ "intro": "The tailspot blenny (Ecsenius stigmatura) is a small reef blenny that perches on rocks with its tail curled, watching the tank and darting out to graze. It has a black spot near the base of the tail, which gives it its name. Because blennies eat little and often, a round belly is common. Most of the time it is food or eggs; sometimes it is a sign of illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A fish without a swim bladder"
+  },
+  {
+   "type": "p",
+   "text": "Combtooth blennies like the tailspot have no swim bladder, which is why they rest on rocks instead of hovering. That means a swollen blenny never has a swim bladder problem. The swelling is food in the gut, eggs in a female, or fluid from an infection. Watch how the fish behaves: a full blenny still perches, darts and grazes normally."
+  },
+  {
+   "type": "h2",
+   "text": "Full after grazing"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site describes the tailspot as a grazer that feeds mostly on algae. A blenny that has spent the day picking at film algae, or that grabbed a lot of frozen food at feeding time, can look round for a few hours. The belly should look normal again by the next morning. If it does, there is nothing to treat."
+  },
+  {
+   "type": "h2",
+   "text": "Too much meaty food"
+  },
+  {
+   "type": "p",
+   "text": "In many reef tanks the blenny gets the same meaty frozen food as everything else. A grazer that fills up on rich food every day can have digestive trouble. Make algae the base of its diet: let film algae grow on the live rock, clip a piece of nori or other marine algae to the rockwork, and use spirulina-based foods. Give meaty foods in small amounts."
+  },
+  {
+   "type": "h2",
+   "text": "Females with eggs"
+  },
+  {
+   "type": "p",
+   "text": "Blennies lay eggs in small holes and crevices in the rock, and the male guards them. The profile notes that males can become territorial over a female and the area around her. A female carrying eggs fills out evenly behind the head and still behaves normally. Once she lays, the swelling goes down."
+  },
+  {
+   "type": "h2",
+   "text": "Infection and dropsy"
+  },
+  {
+   "type": "p",
+   "text": "A blenny with a swollen belly that lasts for days, raised scales, cloudy eyes or that stops perching and lies limp has something more serious. Bacterial infections can follow stress, poor water or injury. Move the fish to a quarantine tank with water matched to the display, and ask a marine fish vet or experienced shop for advice before medicating."
+  },
+  {
+   "type": "h2",
+   "text": "Water and setup"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 8.1–8.4 and nitrate under 20 ppm. Blennies need mature live rock to graze on and plenty of holes to retreat into, so they suit established tanks rather than new ones. Keep salinity stable, because swings stress small fish and make illness more likely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Round after feeding, normal by morning",
+     "Full belly",
+     "Nothing"
+    ],
+    [
+     "Swollen on a mostly meaty diet",
+     "Digestive trouble",
+     "More algae, less protein"
+    ],
+    [
+     "Even swelling, female, normal behaviour",
+     "Eggs",
+     "Watch"
+    ],
+    [
+     "Swollen for days, raised scales",
+     "Infection or dropsy",
+     "Quarantine, get advice"
+    ],
+    [
+     "Lying limp, not perching",
+     "Serious illness",
+     "Test water, isolate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check again the next morning.**",
+    "**Make algae the main food.**",
+    "**Cut back on meaty foods.**",
+    "**Test salinity and nitrate.**",
+    "**Quarantine a fish that stays swollen.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A blenny that is round but still perching and grazing is almost always fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated tailspot blenny FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my tailspot blenny fat?",
+     "a": "Usually it has just eaten, or it is a female with eggs."
+    },
+    {
+     "q": "What do tailspot blennies eat?",
+     "a": "Mainly algae, with some meaty foods."
+    },
+    {
+     "q": "Can blennies get swim bladder disease?",
+     "a": "No. They have no swim bladder."
+    },
+    {
+     "q": "Do blennies lay eggs?",
+     "a": "Yes, in holes in the rock, guarded by the male."
+    },
+    {
+     "q": "Are tailspot blennies reef safe?",
+     "a": "They are generally safe with corals."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tailspot-blenny"
+    }
+   ]
+  }
+ ]
+}

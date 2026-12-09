@@ -1,0 +1,170 @@
+{
+ "slug": "red-eye-tetra-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Red Eye Tetra Sinking to the Bottom: Causes and Fixes",
+ "meta_description": "Red eye tetras are busy mid-water swimmers, so one resting on the bottom stands out. Common causes, from cold water and toxins to swim bladder trouble.",
+ "intro": "Red eye tetras are active, robust tetras that spend their time in the middle of the tank with the rest of the school. A red eye that sinks to the bottom, rests there or struggles to stay up is not behaving normally. The cause is usually the water, the temperature, the swim bladder or exhaustion, and it is worth finding quickly.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. If a heater fails or a large cold water change drops the temperature, tetras slow down and sink. Check the thermometer first. If the water is cold, raise the temperature slowly, by a degree or two an hour, rather than all at once."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Toxins in the water make fish weak and lethargic, and a fish that is struggling often sinks. If more than one fish is affected, test ammonia and nitrite straight away. Any reading above zero means the filter is not keeping up. Do a partial water change and feed less until the readings are back to zero. The ammonia guide explains the steps."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "p",
+   "text": "The swim bladder lets fish float without effort. If it is pressed on by a full or blocked gut, the fish may sink or tip. Overfeeding and dry food that swells after swallowing are common causes. Fast the fish for a day or two, then offer small amounts of thawed frozen food. Most cases settle within a few days."
+  },
+  {
+   "type": "h2",
+   "text": "Exhaustion after chasing"
+  },
+  {
+   "type": "p",
+   "text": "Red eyes can be nippy in small groups, and a fish that has been chased all day may rest on the bottom to recover. Look for torn fins and watch the group. Keeping red eyes in a school of six or more spreads out the chasing."
+  },
+  {
+   "type": "h2",
+   "text": "Infection and old age"
+  },
+  {
+   "type": "p",
+   "text": "A red eye that sinks, stops eating and shows other signs such as bloating, red streaks or cloudy eyes may have an infection. Move it to a hospital tank. Older fish also slow down and spend more time near the bottom, which is normal at the end of their life."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–7 and nitrate under 20 ppm. Keep up weekly water changes, and test the water whenever a fish behaves differently. Sudden changes in pH or temperature are a common reason for fish to sink and rest."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Several fish sinking, cold tank",
+     "Low temperature",
+     "Warm slowly"
+    ],
+    [
+     "Several fish weak",
+     "Ammonia or nitrite",
+     "Test, change water"
+    ],
+    [
+     "Sinks after a big meal",
+     "Swim bladder",
+     "Fast, then light meals"
+    ],
+    [
+     "Torn fins, resting",
+     "Exhaustion",
+     "Bigger group"
+    ],
+    [
+     "Sinking, bloating, not eating",
+     "Infection",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature.**",
+    "**Test ammonia and nitrite.**",
+    "**Fast for a day or two.**",
+    "**Look for injuries.**",
+    "**Isolate a fish that keeps getting worse.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "One red eye resting briefly is not a worry. Several fish sinking at once points to the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red eye tetra sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my tetra sinking?",
+     "a": "Cold water, toxins, swim bladder trouble or exhaustion."
+    },
+    {
+     "q": "What temperature do red eye tetras need?",
+     "a": "22–26 °C."
+    },
+    {
+     "q": "Can swim bladder problems be fixed?",
+     "a": "Often, by fasting and lighter meals."
+    },
+    {
+     "q": "Do red eye tetras rest on the bottom?",
+     "a": "Not usually. It is worth checking why."
+    },
+    {
+     "q": "How many red eye tetras should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Red eye tetra fuzzy growth",
+     "url": "/fish-health/red-eye-tetra-fuzzy-growth"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/red-eye-tetra"
+    }
+   ]
+  }
+ ]
+}

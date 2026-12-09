@@ -1,0 +1,170 @@
+{
+ "slug": "congo-tetra-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Congo Tetras: Ich, and How to Treat a Shoal",
+ "meta_description": "White spots on congo tetras are usually ich, often brought in with new fish. How to confirm it, treat the whole shoal and protect the males' long fins.",
+ "intro": "Congo tetras are large, shimmering African tetras with big scales that catch the light. When small white grains appear on their fins and body, the cause is almost always ich, a common parasite. Ich spreads to every fish in the tank, so the whole shoal needs treating even if only one fish shows spots. The good news is that it responds well when caught early.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it ich?"
+  },
+  {
+   "type": "p",
+   "text": "Ich looks like grains of salt about 1 mm across, scattered over the fins, body and gills. On congo tetras, the spots show up first on the long fins of the males and on the clear tail. Affected fish often rub against decor and clamp their fins. The number of spots grows from day to day. Light glinting off the large scales can look like pale flecks, but those move as the fish turns, while ich spots stay put."
+  },
+  {
+   "type": "h2",
+   "text": "Where it came from"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that almost all congo tetras on sale are farmed. They are often shipped as small grey juveniles and spend time in shop tanks, where ich spreads easily. Most outbreaks start two or three weeks after new fish arrive. Keeping new fish in a separate quarantine tank for a few weeks stops this."
+  },
+  {
+   "type": "h2",
+   "text": "Treating the shoal"
+  },
+  {
+   "type": "p",
+   "text": "Treat the whole tank, not just the fish with spots. Raise the temperature slowly to the top of the range, add aeration and use an ich treatment at the dose on the label. Keep going for several days after the last spot falls off, because the parasite has stages in the water and gravel that medication cannot reach until they hatch. The ich treatment guide explains the full cycle."
+  },
+  {
+   "type": "h2",
+   "text": "Protecting the fins"
+  },
+  {
+   "type": "p",
+   "text": "Male congo tetras are kept for their long dorsal fin and feathery tail. Ich, and the rubbing that comes with it, can damage these fins and let fin rot take hold. Clean water during treatment is the best protection. The profile notes that males in poorly kept tanks do not develop their fins properly, so keep nitrate low while the fish recover."
+  },
+  {
+   "type": "h2",
+   "text": "A nervous shoal"
+  },
+  {
+   "type": "p",
+   "text": "Stress makes ich more likely and slows recovery. The profile recommends a mixed group of at least six and a tank about 120 cm long, because congo tetras are nervous in small numbers or cramped tanks. Avoid big changes during treatment, keep the lights a little dimmer and feed small amounts of live or frozen food to keep their strength up."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–28 °C, pH 6.0–7.5 and 3–18 dGH, and notes that congo tetras are sensitive to water quality. Ich outbreaks often follow a sudden temperature drop, such as a heater failure or a large cold water change. Check the heater and match the temperature of new water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Salt-like grains on fins and body",
+     "Ich",
+     "Treat the whole tank"
+    ],
+    [
+     "Pale flecks that move with the light",
+     "Scale reflections",
+     "Nothing"
+    ],
+    [
+     "Spots two weeks after new fish",
+     "Ich from newcomers",
+     "Treat; quarantine next time"
+    ],
+    [
+     "Ragged fins after ich",
+     "Fin damage",
+     "Clean water, watch for rot"
+    ],
+    [
+     "Spots after a cold night",
+     "Temperature drop",
+     "Check the heater"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Confirm it is ich.**",
+    "**Raise the temperature slowly** and add aeration.",
+    "**Treat the whole tank.**",
+    "**Continue after the last spot falls.**",
+    "**Quarantine new fish** in future."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Ich is very treatable when caught early. Start treatment at the first few spots."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Congo tetra white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What are the white spots on my congo tetra?",
+     "a": "Usually ich, a common parasite."
+    },
+    {
+     "q": "Do I need to treat all the fish?",
+     "a": "Yes. Ich spreads through the whole tank."
+    },
+    {
+     "q": "How long does ich treatment take?",
+     "a": "Usually one to two weeks."
+    },
+    {
+     "q": "Will the fins grow back?",
+     "a": "Usually, in clean water."
+    },
+    {
+     "q": "How can I avoid ich?",
+     "a": "Quarantine new fish and keep the temperature steady."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Choosing an aquarium heater",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Bloated congo tetra",
+     "url": "/fish-health/congo-tetra-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/congo-tetra"
+    }
+   ]
+  }
+ ]
+}

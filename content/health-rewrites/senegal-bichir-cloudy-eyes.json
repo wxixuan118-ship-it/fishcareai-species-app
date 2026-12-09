@@ -1,0 +1,170 @@
+{
+ "slug": "senegal-bichir-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Cloudy Eyes in a Senegal Bichir: Injury, Water or Infection?",
+ "meta_description": "Bichirs see poorly and bump into things, so cloudy eyes often start with an injury. How to tell injury from water problems or infection, and help the eye clear.",
+ "intro": "The Senegal bichir is an ancient-looking, eel-shaped fish that hunts mostly by smell rather than sight. Its eyes are small and sit high on the head, and its eyesight is poor. That makes bichirs prone to bumping into things, which is one of the most common reasons for a cloudy eye. Poor water and infection are the other main causes.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One cloudy eye: often an injury"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs lunge at food they smell but cannot see well, and they bump into rocks, glass and equipment when startled. A single cloudy eye that appears suddenly, in a fish that is otherwise eating and active, is usually a scratch. Keep the water very clean and the eye usually clears over one to two weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: look at the water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes turn milky, the water is the first suspect. As a bottom dweller, the bichir lives where waste collects. The species profile on this site gives 22–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. Test ammonia, nitrite and nitrate, vacuum the substrate and do a partial water change. Cloudy eyes caused by water usually improve within a week of fixing it."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding without collisions"
+  },
+  {
+   "type": "p",
+   "text": "Because bichirs find food by smell, they often charge across the tank at feeding time. Drop food in the same place each time, close to where the bichir rests, so it does not have to search. Feeding with tongs or a feeding dish also helps. Remove sharp rocks and equipment from its usual route."
+  },
+  {
+   "type": "h2",
+   "text": "Bright light and hiding places"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are most active in dim light and prefer to rest in caves or under wood during the day. In a brightly lit tank with nowhere to hide, they are more nervous and more likely to bolt into things. Give the fish a smooth cave or pipe and some floating plants to soften the light."
+  },
+  {
+   "type": "h2",
+   "text": "When it is an infection"
+  },
+  {
+   "type": "p",
+   "text": "If the cloudiness spreads, the eye swells, or the fish stops eating, a bacterial infection may be involved. Move the bichir to a hospital tank and use an antibacterial treatment, following the label and asking a fish vet if unsure. The cloudy eye treatment guide explains how to tell when treatment is needed."
+  },
+  {
+   "type": "h2",
+   "text": "Air and surface access"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that bichirs breathe air. A bichir that cannot reach the surface easily, or has to push through dense floating plants, may get stressed. Leave some clear surface water and a little space under the lid so it can come up to breathe calmly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "One eye cloudy after a fright",
+     "Injury",
+     "Clean water, wait"
+    ],
+    [
+     "Both eyes milky",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Eye swelling and spreading",
+     "Infection",
+     "Hospital tank, treat"
+    ],
+    [
+     "Cloudy eye plus bumping into things",
+     "Poor vision, rough decor",
+     "Remove sharp decor"
+    ],
+    [
+     "Cloudy eye and not eating",
+     "Infection",
+     "Act quickly"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide if it is one eye or both.**",
+    "**Test the water** and vacuum the substrate.",
+    "**Remove sharp decor.**",
+    "**Feed in the same spot.**",
+    "**Treat if it spreads.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bichirs rely on smell more than sight, so a cloudy eye rarely stops them from feeding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Senegal bichir cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bichir's eye cloudy?",
+     "a": "Often an injury; poor water if both eyes."
+    },
+    {
+     "q": "Can bichirs see well?",
+     "a": "No. They hunt mostly by smell."
+    },
+    {
+     "q": "Will the cloudy eye clear?",
+     "a": "Usually, within one to two weeks of clean water."
+    },
+    {
+     "q": "Do bichirs need light?",
+     "a": "They prefer dim light and caves."
+    },
+    {
+     "q": "How should I feed a bichir?",
+     "a": "In the same spot, or with tongs."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Senegal bichir fin rot",
+     "url": "/fish-health/senegal-bichir-fin-rot"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/senegal-bichir"
+    }
+   ]
+  }
+ ]
+}

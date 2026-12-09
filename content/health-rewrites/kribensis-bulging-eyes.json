@@ -1,0 +1,170 @@
+{
+ "slug": "kribensis-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Kribensis With Bulging Eyes: Injury, Water or Infection?",
+ "meta_description": "Popeye in a kribensis is often an injury from a fight at the cave, but two swollen eyes point to water or infection. How to tell which and help it heal.",
+ "intro": "Kribensis are small West African cichlids. The species profile on this site gives about 10 cm for males and 7 cm for females, and describes them as cave spawners whose pairs defend their territory vigorously. When a krib's eye swells and pushes outward, the first question is simple: is it one eye or both? The answer usually points to the cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye: usually an injury"
+  },
+  {
+   "type": "p",
+   "text": "A single bulging eye in a krib is most often the result of a knock. Kribs dash into caves when startled, fight at cave entrances and dig under rocks, and any of these can bruise an eye. The eye may look bloodshot or slightly cloudy, while the fish otherwise eats and behaves normally. In clean water, an injured eye usually settles over one to three weeks without medication."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: look at the water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes bulge, the cause is usually inside the fish or in the water. Poor water quality and bacterial infections can make fluid build up behind both eyes. Check the rest of the fish: a swollen belly, raised scales, red streaks or lethargy alongside the eyes suggest a wider infection. Test ammonia, nitrite and nitrate before anything else, and do a water change if any reading is off."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding pairs and fights"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that both parents guard eggs and fry and defend their territory hard. A pair with fry will chase every other fish, and a mismatched pair can turn on each other, usually the male on the female. Injuries to the eyes and mouth are common in these fights. If one fish keeps getting hit, separate them with a divider or move the loser until things calm down."
+  },
+  {
+   "type": "h2",
+   "text": "Caves and decor"
+  },
+  {
+   "type": "p",
+   "text": "Kribs spend much of their time in and around caves, so check those for sharp edges. Slate, broken pots and rough rock can scratch an eye as the fish darts inside. Smooth coconut shells, rounded clay caves and tubes are safer. Offering two or three caves spaced well apart also spreads out territory and reduces fighting at a single entrance."
+  },
+  {
+   "type": "h2",
+   "text": "Helping the eye heal"
+  },
+  {
+   "type": "p",
+   "text": "Clean, stable water is the main treatment. Do extra partial water changes, keep nitrate low and feed well. Many keepers also use Epsom salt for popeye to help draw out fluid; the pop-eye treatment guide covers dosing. Antibiotics are worth discussing with a fish vet only when both eyes are affected or there are other signs of infection. A badly damaged eye may stay cloudy or be lost, but kribs manage well with one eye."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 6–7.5, hardness 5–20 dGH, nitrate under 20 ppm and a 100 litre minimum for one adult. A breeding pair defends a much larger area than that, especially with tank mates. A longer tank with several caves and plants gives other fish somewhere to go when the pair starts guarding."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "One eye swollen, fish eating normally",
+     "Injury",
+     "Clean water, wait"
+    ],
+    [
+     "One eye after a fight at the cave",
+     "Bite or knock",
+     "Separate the fish"
+    ],
+    [
+     "Both eyes bulging, fish dull",
+     "Water or infection",
+     "Test water, change water"
+    ],
+    [
+     "Eyes plus raised scales",
+     "Internal infection",
+     "Hospital tank, vet advice"
+    ],
+    [
+     "Eye white and milky, not bulging",
+     "Cloudy eye",
+     "See the cloudy eyes page"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide if it is one eye or both.**",
+    "**Test the water** and change some of it.",
+    "**Check caves and rocks** for sharp edges.",
+    "**Watch the pair** for fighting.",
+    "**Treat only if both eyes or other signs appear.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Most single-eye popeye in kribs heals by itself in clean water. Two swollen eyes need a closer look."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Kribensis popeye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What causes popeye in kribensis?",
+     "a": "Usually an injury if one eye; water or infection if both."
+    },
+    {
+     "q": "Will a krib's eye go back to normal?",
+     "a": "Often, within one to three weeks."
+    },
+    {
+     "q": "Is popeye contagious?",
+     "a": "The injury is not. An infection behind it may affect others."
+    },
+    {
+     "q": "Why are my kribs fighting?",
+     "a": "They are guarding eggs or fry, or the pair is mismatched."
+    },
+    {
+     "q": "What size tank does a krib pair need?",
+     "a": "More than the 100 litres given for one adult."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Kribensis tank size calculator",
+     "url": "/calculators/kribensis-tank-size/"
+    },
+    {
+     "label": "Kribensis hiding",
+     "url": "/fish-health/kribensis-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kribensis"
+    }
+   ]
+  }
+ ]
+}
