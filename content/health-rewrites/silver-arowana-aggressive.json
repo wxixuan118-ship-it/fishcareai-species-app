@@ -1,0 +1,166 @@
+{
+ "slug": "silver-arowana-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Silver Arowana: Hunting, Rivals or a Small Tank?",
+ "meta_description": "A silver arowana eats any fish that fits in its mouth and turns on its own kind. How to tell hunting from territorial fights and choose tank mates that survive.",
+ "intro": "Silver arowanas are long, silvery surface hunters from South American rivers that grow to a very large size. The species profile on this site describes them as solitary and cautious. In a tank, their aggression comes in two kinds: hunting smaller fish, and fighting fish they see as rivals.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Hunting, not fighting"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas are predators with large, upturned mouths. Any fish small enough to swallow is food, and tank mates that were safe when the arowana was young may vanish as it grows. Missing fish are usually eaten, not lost."
+  },
+  {
+   "type": "h2",
+   "text": "Other arowanas"
+  },
+  {
+   "type": "p",
+   "text": "Silver arowanas are often aggressive to other arowanas. Two in a tank may fight until one is badly hurt. Most keepers keep one arowana per tank."
+  },
+  {
+   "type": "h2",
+   "text": "Surface rivals"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas claim the top of the tank. Other surface-dwelling fish, especially long ones, may be chased. Tank mates that stay in mid-water or near the bottom are less likely to be seen as rivals."
+  },
+  {
+   "type": "h2",
+   "text": "A cramped tank"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 2,000 litre minimum. An arowana that cannot turn comfortably is more stressed and more likely to lash out at tank mates or crash into the glass."
+  },
+  {
+   "type": "h2",
+   "text": "Choosing tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Keepers usually pick large, calm fish too big to swallow, which stay in the lower half of the tank. Add tank mates while they are already large, not as juveniles."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–30 °C, pH 6–7.5 and nitrate under 20 ppm. A stressed arowana in poor water is more likely to be jumpy and aggressive."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Problem",
+    "Why",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Small fish disappearing",
+     "Predation",
+     "Only large tank mates"
+    ],
+    [
+     "Two arowanas fighting",
+     "Rivals",
+     "One per tank"
+    ],
+    [
+     "Chasing surface fish",
+     "Territory",
+     "Bottom and mid-water fish"
+    ],
+    [
+     "Aggression in a small tank",
+     "Cramped",
+     "A much larger tank"
+    ],
+    [
+     "Jumpy and restless",
+     "Water or stress",
+     "Test the water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the tank mates.**",
+    "**Check their size.**",
+    "**Keep one arowana.**",
+    "**Measure the tank.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "An arowana will eat any fish that fits in its mouth. Tank mates must be too big to swallow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive silver arowana FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are silver arowanas aggressive?",
+     "a": "They are predators and fight their own kind."
+    },
+    {
+     "q": "Can two arowanas live together?",
+     "a": "Usually not."
+    },
+    {
+     "q": "What fish can live with an arowana?",
+     "a": "Large, calm fish too big to eat."
+    },
+    {
+     "q": "How big a tank does an arowana need?",
+     "a": "At least 2,000 L."
+    },
+    {
+     "q": "Why do my small fish keep disappearing?",
+     "a": "They are likely being eaten."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Silver arowana cloudy eyes",
+     "url": "/fish-health/silver-arowana-cloudy-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "slug": "green-terror-cichlid-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Green Terror With a Sunken Belly: After Spawning or Sick?",
+ "meta_description": "A green terror that guarded eggs may look thin for weeks, and bullied fish lose weight too. When a hollow belly points to parasites, poor water or diet.",
+ "intro": "Green terrors (Andinoacara rivulatus) are big, bold South American cichlids with metallic green scales and, in males, an orange edge to the fins. They are usually hungry and well-rounded. A green terror with a hollow belly has a reason, and it is not always illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "After spawning"
+  },
+  {
+   "type": "p",
+   "text": "Green terror pairs guarding eggs or fry may eat very little for days or weeks. The female may also look thin after laying a large clutch. The species profile on this site notes that green terrors sometimes eat their own eggs. A pair that has just spawned usually regains weight once breeding ends."
+  },
+  {
+   "type": "h2",
+   "text": "Bullied fish"
+  },
+  {
+   "type": "p",
+   "text": "In a tank with two green terrors or other large cichlids, the weaker fish may be driven away from food. It may hide, darken and slowly lose weight. Watch who eats at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "A green terror that eats well but stays thin, or produces white, stringy droppings, may have internal parasites. Large cichlids with a hollow belly sometimes also develop small pits on the head, known as hole-in-the-head, which keepers link to poor water and diet."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Green terrors need a varied diet of good pellets and frozen foods. A diet of only one food may leave them short of nutrients."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6–8, nitrate under 20 ppm and a 200 litre minimum. High nitrate is linked to poor condition in large cichlids."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "Just spawned",
+     "Breeding fast",
+     "Wait, then feed well"
+    ],
+    [
+     "Hides at feeding time",
+     "Bullied",
+     "Separate feeding"
+    ],
+    [
+     "Eats but stays thin",
+     "Parasites",
+     "Treat"
+    ],
+    [
+     "Pits on the head too",
+     "Water and diet",
+     "Water changes, varied food"
+    ],
+    [
+     "Single food only",
+     "Poor diet",
+     "Vary the diet"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think back to recent spawning.**",
+    "**Watch feeding time.**",
+    "**Check the droppings.**",
+    "**Look at the head.**",
+    "**Test nitrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Green terrors guarding eggs often look thin. They usually recover after breeding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Green terror sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my green terror thin?",
+     "a": "Breeding, bullying or parasites."
+    },
+    {
+     "q": "Do green terrors eat less when breeding?",
+     "a": "Yes."
+    },
+    {
+     "q": "What do white stringy droppings mean?",
+     "a": "Possible internal parasites."
+    },
+    {
+     "q": "What is hole-in-the-head?",
+     "a": "Small pits on the head of large cichlids."
+    },
+    {
+     "q": "What water do green terrors need?",
+     "a": "22–28 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Aggressive green terror",
+     "url": "/fish-health/green-terror-cichlid-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/green-terror-cichlid"
+    }
+   ]
+  }
+ ]
+}

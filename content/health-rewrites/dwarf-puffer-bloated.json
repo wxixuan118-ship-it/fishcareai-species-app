@@ -1,0 +1,170 @@
+{
+ "slug": "dwarf-puffer-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Dwarf Puffer: Puffed Up, Overfed or Ill?",
+ "meta_description": "A pea puffer can inflate in seconds when scared, and it also gorges on bloodworm. How to tell puffing, a full belly, eggs and illness apart in a dwarf puffer.",
+ "intro": "Dwarf puffers (Carinotetraodon travancoricus) can swell up in two very different ways. Like all puffers, they can inflate their bodies with water when frightened. They are also greedy eaters that fill their bellies quickly. Only a swelling that lasts days is a real concern.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Puffing up"
+  },
+  {
+   "type": "p",
+   "text": "A frightened puffer can inflate its body with water in seconds, turning into a small ball. It usually deflates within minutes once the danger passes. Puffing is a stress response, so avoid netting or chasing the fish. The guide to why puffers puff up explains this."
+  },
+  {
+   "type": "h2",
+   "text": "A full belly"
+  },
+  {
+   "type": "p",
+   "text": "Pea puffers eat until their belly is round. A rounded belly after feeding that shrinks over a day is normal. Feed small amounts, and include snails."
+  },
+  {
+   "type": "h2",
+   "text": "Eggs"
+  },
+  {
+   "type": "p",
+   "text": "Females may look rounder when carrying eggs. This swelling is gradual, both sides stay even and the fish otherwise behaves and eats normally."
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "Many dwarf puffers are wild-caught and may carry internal parasites. A puffer with a swollen belly but a thin back, or one that eats but loses condition, may need treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Swelling that stays"
+  },
+  {
+   "type": "p",
+   "text": "A puffer that stays swollen for days, stops eating and looks dull may have a gut blockage or infection. Separate it and test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C and pH 6.5–7.5. The pea puffer care guide covers diet and water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Swelling",
+    "Cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Sudden ball shape, then back to normal",
+     "Puffing",
+     "Stop the stress"
+    ],
+    [
+     "Round after meals",
+     "Full belly",
+     "Smaller meals"
+    ],
+    [
+     "Gradual, female",
+     "Eggs",
+     "Nothing"
+    ],
+    [
+     "Swollen belly, thin back",
+     "Parasites",
+     "Treat"
+    ],
+    [
+     "Swollen for days, not eating",
+     "Illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note how fast it swelled.**",
+    "**Check when it last ate.**",
+    "**Look at the back.**",
+    "**Feed smaller meals.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A puffer that puffs up and deflates within minutes is stressed, not bloated."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated dwarf puffer FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my pea puffer puff up?",
+     "a": "It was frightened."
+    },
+    {
+     "q": "Is a round belly after feeding normal?",
+     "a": "Yes, if it shrinks."
+    },
+    {
+     "q": "Can pea puffers have parasites?",
+     "a": "Yes, especially wild-caught fish."
+    },
+    {
+     "q": "Should I net a puffed puffer?",
+     "a": "No, let it calm down."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Why puffers puff up",
+     "url": "/guides/puffer-fish-care/puffing-up/"
+    },
+    {
+     "label": "Pea puffer care",
+     "url": "/guides/puffer-fish-care/pea-puffer/"
+    },
+    {
+     "label": "Dwarf puffer jumping",
+     "url": "/fish-health/dwarf-puffer-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-puffer"
+    }
+   ]
+  }
+ ]
+}

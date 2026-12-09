@@ -1,0 +1,170 @@
+{
+ "slug": "pygmy-cory-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Pygmy Corys Chasing Each Other: Aggression or Normal?",
+ "meta_description": "Pygmy corys are among the most peaceful fish there are, so chasing is rarely aggression. What following, nudging and T-position really mean, and what to check.",
+ "intro": "Pygmy corys (Corydoras pygmaeus) are tiny, peaceful catfish that, unlike most corys, often swim in mid-water as a group. They do not have the teeth or temperament to hurt other fish. When owners describe them as aggressive, they are usually watching breeding, feeding or schooling behaviour.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males following females"
+  },
+  {
+   "type": "p",
+   "text": "Male pygmy corys follow females closely, nudging and bumping them, sometimes several males at once. This looks like a chase but is courtship. It often happens after a cool water change."
+  },
+  {
+   "type": "h2",
+   "text": "The T-position"
+  },
+  {
+   "type": "p",
+   "text": "During spawning, a male and female form a T-shape, with the female's mouth at the male's side. They may shake and tumble. This lasts seconds and is entirely normal."
+  },
+  {
+   "type": "h2",
+   "text": "Scrambles at feeding time"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys pile onto food and jostle each other. This is competition, not fighting. Spread sinking food in several places so smaller fish get a share."
+  },
+  {
+   "type": "h2",
+   "text": "Mid-water schooling"
+  },
+  {
+   "type": "p",
+   "text": "A group of pygmy corys darting together in open water can look like a chase. This is their normal way of moving, and a group of six or more is more relaxed."
+  },
+  {
+   "type": "h2",
+   "text": "When they are the victims"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys are small enough to be harassed or eaten by larger fish. If corys hide all the time or have torn fins, look at their tank mates, not at the corys."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm. Stressed fish may dash around the tank, which owners sometimes read as aggression."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "What it is",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Males following a female",
+     "Courtship",
+     "None"
+    ],
+    [
+     "Two fish in a T-shape",
+     "Spawning",
+     "None"
+    ],
+    [
+     "Jostling over food",
+     "Competition",
+     "Spread food"
+    ],
+    [
+     "Group darting in open water",
+     "Schooling",
+     "None"
+    ],
+    [
+     "Torn fins, hiding",
+     "Bullied by tank mates",
+     "Check tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch which fish chase.**",
+    "**Check for spawning behaviour.**",
+    "**Spread the food.**",
+    "**Keep six or more.**",
+    "**Check the tank mates.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pygmy corys cannot really hurt each other. Chasing is almost always courtship or feeding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pygmy cory aggression FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are pygmy corys aggressive?",
+     "a": "No, they are very peaceful."
+    },
+    {
+     "q": "Why do my pygmy corys chase each other?",
+     "a": "Usually courtship."
+    },
+    {
+     "q": "What is the T-position?",
+     "a": "A spawning posture."
+    },
+    {
+     "q": "Do pygmy corys swim in mid-water?",
+     "a": "Yes, often as a group."
+    },
+    {
+     "q": "How many pygmy corys should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Pygmy corydoras tank size calculator",
+     "url": "/calculators/pygmy-corydoras-tank-size/"
+    },
+    {
+     "label": "Pygmy cory darting",
+     "url": "/fish-health/pygmy-cory-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

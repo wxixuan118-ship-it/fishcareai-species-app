@@ -1,0 +1,170 @@
+{
+ "slug": "silver-arowana-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Arowana Fin Rot: Torn Fins or a Real Infection?",
+ "meta_description": "Arowanas often split their fins crashing into lids and glass. How to tell a clean tear from fin rot, why water quality in a big tank matters and when to treat.",
+ "intro": "Silver arowanas are powerful surface fish that can jump and dash hard when frightened. Their long dorsal and anal fins are easily torn. Many cases of \"fin rot\" in arowanas start as injuries, and they heal well in clean water. True fin rot looks different.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Torn by a crash"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas startled by a sudden light, a hand at the lid or a loud noise may slam into the glass or lid. Fins can split along the rays or lose a chunk. A clean, sharp-edged tear that appears suddenly is an injury."
+  },
+  {
+   "type": "h2",
+   "text": "Fin rot looks different"
+  },
+  {
+   "type": "p",
+   "text": "Bacterial fin rot causes ragged edges, often with a white or red margin, that slowly creep back towards the body. The fin may look frayed rather than torn. The fin rot treatment guide shows how it progresses."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas eat large meals and produce a lot of waste. The species profile on this site gives 22–30 °C, pH 6–7.5, nitrate under 20 ppm and a 2,000 litre minimum. High nitrate and leftover food make fin rot more likely."
+  },
+  {
+   "type": "h2",
+   "text": "Live feeders"
+  },
+  {
+   "type": "p",
+   "text": "Feeder fish can bring in bacteria and parasites. Many keepers switch arowanas to frozen foods, prawns and pellets."
+  },
+  {
+   "type": "h2",
+   "text": "Preventing crashes"
+  },
+  {
+   "type": "p",
+   "text": "A heavy, secure lid stops jumping. Dim the room before switching on tank lights, and avoid sudden movements near the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "p",
+   "text": "Most torn fins heal in clean, stable water. Medicating a very large tank is expensive, so many keepers start with large, regular water changes and treat only if the edges keep receding."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fin edge",
+    "Probably",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Clean split after a fright",
+     "Injury",
+     "Clean water"
+    ],
+    [
+     "Chunk missing after jumping",
+     "Injury",
+     "Secure lid"
+    ],
+    [
+     "Ragged, white edge",
+     "Fin rot",
+     "Water changes, treat"
+    ],
+    [
+     "Red edge, spreading",
+     "Fin rot",
+     "Treat"
+    ],
+    [
+     "Rot after live feeders",
+     "Bacteria",
+     "Switch to frozen"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at the fin edge closely.**",
+    "**Check the lid.**",
+    "**Test nitrate.**",
+    "**Stop live feeders.**",
+    "**Treat if it spreads.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A clean tear is an injury. Ragged, creeping edges are fin rot."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver arowana fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my arowana's fins torn?",
+     "a": "Often from crashing into the lid or glass."
+    },
+    {
+     "q": "How do I tell fin rot from a tear?",
+     "a": "Fin rot has ragged, creeping edges."
+    },
+    {
+     "q": "Will arowana fins grow back?",
+     "a": "Usually, in clean water."
+    },
+    {
+     "q": "Are feeder fish safe?",
+     "a": "They can carry disease."
+    },
+    {
+     "q": "What water do arowanas need?",
+     "a": "22–30 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Silver arowana cloudy eyes",
+     "url": "/fish-health/silver-arowana-cloudy-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

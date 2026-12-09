@@ -1,0 +1,166 @@
+{
+ "slug": "black-ghost-knifefish-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Black Ghost Knifefish Aggression: A Night Hunter at Work",
+ "meta_description": "Black ghosts hunt small fish after dark and defend their hiding tube from other knifefish. Why tank mates vanish at night and how to keep a ghost peaceful.",
+ "intro": "The black ghost knifefish (Apteronotus albifrons) is a velvety black fish with a white nose spot and white tail bands. It finds its way in the dark using a weak electric field. By day it is usually hidden and peaceful-looking. Most of its aggression happens at night, out of sight.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Small fish vanishing at night"
+  },
+  {
+   "type": "p",
+   "text": "Black ghosts hunt after dark. Neon tetras, guppies and other small fish may disappear one by one with no sign of a fight. A ghost that grows up with small fish may eat them once it is large enough."
+  },
+  {
+   "type": "h2",
+   "text": "Defending a hiding place"
+  },
+  {
+   "type": "p",
+   "text": "Black ghosts claim a tube, cave or dense thicket and defend it. A fish that tries to use the same hiding place may be chased or bitten. One hiding place per fish, with spares, helps."
+  },
+  {
+   "type": "h2",
+   "text": "Other knifefish"
+  },
+  {
+   "type": "p",
+   "text": "Black ghosts are often aggressive to other black ghosts and to other knifefish. The species profile on this site describes them as solitary. Most keepers keep one per tank."
+  },
+  {
+   "type": "h2",
+   "text": "Bumping and nipping"
+  },
+  {
+   "type": "p",
+   "text": "Black ghosts sometimes nip at fins or bump other fish while exploring at night. Larger, calm tank mates usually ignore this."
+  },
+  {
+   "type": "h2",
+   "text": "A ghost that is the victim"
+  },
+  {
+   "type": "p",
+   "text": "Black ghosts are shy. Cichlids and other territorial fish may chase a ghost out of its hiding place, which stresses it and can lead it to lash out. Watch the tank for a while after lights out."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C and pH 6–7. A ghost in poor water is more stressed and more likely to dart and bite."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What happens",
+    "Cause",
+    "Solution"
+   ],
+   "rows": [
+    [
+     "Small fish disappear overnight",
+     "Night hunting",
+     "No small tank mates"
+    ],
+    [
+     "Chasing from its tube",
+     "Guarding",
+     "Spare hiding places"
+    ],
+    [
+     "Fighting another knifefish",
+     "Rivals",
+     "One per tank"
+    ],
+    [
+     "Bumping larger fish at night",
+     "Exploring",
+     "Usually harmless"
+    ],
+    [
+     "Ghost chased out of hiding",
+     "Bullied",
+     "Check tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the tank at night.**",
+    "**Count the small fish.**",
+    "**Add hiding tubes.**",
+    "**Keep one ghost.**",
+    "**Check the tank mates.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Black ghosts hunt at night. If small fish vanish without a trace, the ghost is the usual suspect."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black ghost knifefish aggression FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are black ghosts aggressive?",
+     "a": "Mostly at night, to small fish and their own kind."
+    },
+    {
+     "q": "Will a black ghost eat neon tetras?",
+     "a": "Often, once it is large enough."
+    },
+    {
+     "q": "Can two black ghosts live together?",
+     "a": "Usually not."
+    },
+    {
+     "q": "Do black ghosts need a tube?",
+     "a": "Yes, a hiding place of their own."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Black ghost knifefish hiding",
+     "url": "/fish-health/black-ghost-knifefish-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-ghost-knifefish"
+    }
+   ]
+  }
+ ]
+}

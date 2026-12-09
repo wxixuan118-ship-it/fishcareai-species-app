@@ -1,0 +1,170 @@
+{
+ "slug": "yoyo-loach-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Yoyo Loach Lying on Its Side: Loach Resting or Real Trouble?",
+ "meta_description": "Yoyo loaches often rest on their sides or wedge into odd angles, which scares many owners. How to tell loach napping from swim bladder trouble or bad water.",
+ "intro": "Yoyo loaches (Botia almorhae) are lively, sociable loaches with a pattern that sometimes spells \"yoyo\" along their sides. Like their relatives the clown loaches, they have a habit that alarms new owners: lying on their sides, sometimes completely still, as if dead.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Loaches nap on their sides"
+  },
+  {
+   "type": "p",
+   "text": "Botia loaches often rest flat on their side, tilted against a rock or squeezed into a cave at odd angles. Many owners report finding a loach apparently dead, which swims off normally when the tank is touched. A loach that rights itself quickly when disturbed is resting."
+  },
+  {
+   "type": "h2",
+   "text": "A wobble that stays"
+  },
+  {
+   "type": "p",
+   "text": "A yoyo loach that cannot stay upright while swimming, rolls when it tries to move or floats tilted near the surface has a real problem. Look for a swollen belly, which points to overfeeding or a gut problem."
+  },
+  {
+   "type": "h2",
+   "text": "Overfed loaches"
+  },
+  {
+   "type": "p",
+   "text": "Yoyos are greedy. Large meals of dry food can swell in the gut and affect balance. Soak dry food, feed sinking foods in small amounts and give a day without food if one is struggling."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm. Several loaches rolling, twitching or gasping at once points to the water. Test ammonia and nitrite straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Medication"
+  },
+  {
+   "type": "p",
+   "text": "Loaches are sensitive to some medications. A loach that loses balance soon after a treatment was added may be reacting to it. Change water and add carbon to remove the remaining medication."
+  },
+  {
+   "type": "h2",
+   "text": "Shy fish need cover"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes yoyos are shy and need hiding places. A loach with nowhere to hide may rest in the open, where its odd postures are more noticeable."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Posture",
+    "Reading",
+    "Next"
+   ],
+   "rows": [
+    [
+     "On its side, rights itself when disturbed",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Wedged in a cave at an angle",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Rolls when it swims",
+     "Balance problem",
+     "Fast a day"
+    ],
+    [
+     "Several fish twitching",
+     "Water",
+     "Test and change"
+    ],
+    [
+     "After medication",
+     "Drug reaction",
+     "Water change, carbon"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Tap the tank gently.**",
+    "**Watch it swim.**",
+    "**Check the belly.**",
+    "**Test the water.**",
+    "**Remove recent medication.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Yoyo loaches often rest on their sides. If it swims off normally when disturbed, it was napping."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Yoyo loach swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my yoyo loach lying on its side?",
+     "a": "Loaches often rest that way."
+    },
+    {
+     "q": "How do I know it is resting?",
+     "a": "It swims off normally when disturbed."
+    },
+    {
+     "q": "Can overfeeding affect balance?",
+     "a": "Yes."
+    },
+    {
+     "q": "Are loaches sensitive to medication?",
+     "a": "Some medications, yes."
+    },
+    {
+     "q": "What water do yoyos need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Yoyo loach bloated",
+     "url": "/fish-health/yoyo-loach-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/yoyo-loach"
+    }
+   ]
+  }
+ ]
+}

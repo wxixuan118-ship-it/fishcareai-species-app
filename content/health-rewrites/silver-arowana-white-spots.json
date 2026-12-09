@@ -1,0 +1,170 @@
+{
+ "slug": "silver-arowana-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Silver Arowana: Ich or Scale Damage?",
+ "meta_description": "Arowanas have big, shiny scales that show every scrape, and ich is easy to bring in with feeders. How to tell ich from damage and dose a very large tank.",
+ "intro": "Silver arowanas have large, mirror-like scales. Small white marks stand out on them, and they can have several causes. Ich is the one to rule out first, but scale damage from jumping or crashing is also common in this fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Ich: raised grains"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as raised white grains, like grains of salt, on the body and fins. An arowana with ich may rub against decor, breathe fast or stop eating. Check the fins, which show grains most clearly."
+  },
+  {
+   "type": "h2",
+   "text": "Scale damage"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas startled by light or movement may slam into the lid or glass. A damaged scale can turn white or cloudy and stand out from the rest. Unlike ich, it is a single patch rather than many grains."
+  },
+  {
+   "type": "h2",
+   "text": "Feeder fish"
+  },
+  {
+   "type": "p",
+   "text": "Live feeder fish often carry ich. If spots appear a few days after feeders, they are the likely source. Many keepers switch arowanas to frozen foods and pellets."
+  },
+  {
+   "type": "h2",
+   "text": "Treating a very large tank"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives a 2,000 litre minimum. Medication must be dosed for the real volume of water, not the tank's nominal size. Subtract the space taken by rocks and substrate. The ich treatment guide explains how to work out timing."
+  },
+  {
+   "type": "h2",
+   "text": "Warmth"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–30 °C. Within that range, warmer water speeds up the ich life cycle so treatments work faster. Raise the temperature slowly and add aeration."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–7.5 and nitrate under 20 ppm. Clean water helps damaged scales and skin heal."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Mark",
+    "Means",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Many raised grains",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Grains on the fins",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "One white or cloudy scale",
+     "Damage",
+     "Watch it heal"
+    ],
+    [
+     "Spots after feeders",
+     "Brought-in ich",
+     "Stop live feeders"
+    ],
+    [
+     "Patch after a crash",
+     "Scrape",
+     "Secure lid"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the spots.**",
+    "**Check the fins.**",
+    "**Calculate the real volume.**",
+    "**Raise the heat slowly.**",
+    "**Stop live feeders.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Dose medication for the real volume of water in a large tank, not the size on the label."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver arowana white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can arowanas get ich?",
+     "a": "Yes."
+    },
+    {
+     "q": "Why does my arowana have a white scale?",
+     "a": "Often damage from a crash."
+    },
+    {
+     "q": "Do feeder fish carry ich?",
+     "a": "Often."
+    },
+    {
+     "q": "How do I dose a large tank?",
+     "a": "By the real water volume."
+    },
+    {
+     "q": "What temperature do arowanas need?",
+     "a": "22–30 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Silver arowana fin rot",
+     "url": "/fish-health/silver-arowana-fin-rot"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

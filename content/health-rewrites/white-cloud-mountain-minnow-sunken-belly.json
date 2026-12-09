@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "White Cloud Minnow With a Sunken Belly: Thin or Just Male?",
+ "meta_description": "Male white clouds are slimmer than females, so a lean fish may be normal. When a hollow belly points to hunger, warm water, worms or old age, and what to do.",
+ "intro": "White cloud mountain minnows are small, hardy cool-water fish from southern China. A thin minnow is easy to miss in a busy group, and the first thing to check is not illness at all: it is whether the fish is a male. Males are slender and brightly coloured, while females are fuller in the belly.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it a male?"
+  },
+  {
+   "type": "p",
+   "text": "Males have a narrow body, brighter red fins and spend much of their time displaying to each other. Females are rounder, especially when carrying eggs. A slim male next to a plump female can look underfed when it is perfectly healthy. Look for a belly that curves inwards behind the gills, which is not normal in either sex."
+  },
+  {
+   "type": "h2",
+   "text": "Missing out at feeding time"
+  },
+  {
+   "type": "p",
+   "text": "White clouds feed at the surface and mid-water. Faster or larger tank mates can take most of the food, and a shy minnow may get almost none. Watch one feeding from start to finish. Feed small amounts in two places so every fish gets a share."
+  },
+  {
+   "type": "h2",
+   "text": "Kept too warm"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 16–22 °C. White clouds kept in a warm tropical community burn through energy faster, age sooner and can grow thin even when they eat. If your tank runs warm, these minnows may do better in an unheated tank in a cool room."
+  },
+  {
+   "type": "h2",
+   "text": "Thin despite eating"
+  },
+  {
+   "type": "p",
+   "text": "A minnow that eats well but keeps losing weight may carry internal parasites or a slow bacterial infection. Look for white, stringy droppings, a bent spine or loss of colour. Separate a fish that keeps wasting, so you can watch it and treat it on its own."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "White clouds live several years. An old fish slowly loses condition, and the back and belly may look hollow. If it still eats and swims, keep it comfortable."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–8, nitrate under 20 ppm and a 40 litre minimum. Steady, clean water helps a thin fish recover its appetite."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fish",
+    "Likely",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Slim, bright, displaying",
+     "Healthy male",
+     "Nothing"
+    ],
+    [
+     "Thin, misses food",
+     "Outcompeted",
+     "Feed in two places"
+    ],
+    [
+     "Whole group lean, warm tank",
+     "Too warm",
+     "Cooler water"
+    ],
+    [
+     "Eats but wastes away",
+     "Parasites or infection",
+     "Separate, observe"
+    ],
+    [
+     "Old, slow, hollow back",
+     "Age",
+     "Keep comfortable"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is a male.**",
+    "**Watch it at feeding time.**",
+    "**Check the temperature.**",
+    "**Look at the droppings.**",
+    "**Separate** a fish that keeps losing weight."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Male white clouds are naturally slimmer than females. A belly that curves inwards is the real warning sign."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud minnow sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my white cloud so thin?",
+     "a": "It may be a male, or missing out on food."
+    },
+    {
+     "q": "Are male white clouds slimmer?",
+     "a": "Yes, females are rounder."
+    },
+    {
+     "q": "Can warm water make them thin?",
+     "a": "Yes, they prefer 16–22 °C."
+    },
+    {
+     "q": "What do white stringy droppings mean?",
+     "a": "Possible internal parasites."
+    },
+    {
+     "q": "How long do white clouds live?",
+     "a": "Several years."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "White cloud minnow tank size calculator",
+     "url": "/calculators/white-cloud-minnow-tank-size/"
+    },
+    {
+     "label": "White cloud minnow pale colour",
+     "url": "/fish-health/white-cloud-mountain-minnow-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

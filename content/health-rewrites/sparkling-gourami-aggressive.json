@@ -1,0 +1,166 @@
+{
+ "slug": "sparkling-gourami-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Sparkling Gouramis Fighting and Croaking: Is It Serious?",
+ "meta_description": "Male sparkling gouramis circle each other and croak during displays. Why these tiny squabbles rarely cause harm, and when a dense tank or fewer males help.",
+ "intro": "Sparkling gouramis (Trichopsis pumila) are tiny labyrinth fish with blue-green sparkles and red eyes. They are among the few aquarium fish you can hear. During squabbles, males make a croaking sound. Owners hearing it for the first time often think something is wrong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The croaking"
+  },
+  {
+   "type": "p",
+   "text": "Male sparkling gouramis face off, spread their fins and circle each other, making short croaking or clicking sounds. This sound comes from the fish itself and is part of the display. It is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Brief displays"
+  },
+  {
+   "type": "p",
+   "text": "Most displays last seconds and end with one fish swimming away. Fin damage is rare in a well-planted tank, and the same two males may display many times a day without either one being hurt."
+  },
+  {
+   "type": "h2",
+   "text": "Too many males, too few plants"
+  },
+  {
+   "type": "p",
+   "text": "In a bare tank or a tank with several males, displays happen more often and a weaker fish may be chased constantly. Dense plants and floating plants break up sight lines."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding"
+  },
+  {
+   "type": "p",
+   "text": "A male guarding a bubble nest, often under a leaf, chases other fish away. Females may need cover after spawning."
+  },
+  {
+   "type": "h2",
+   "text": "Sparkling gouramis as victims"
+  },
+  {
+   "type": "p",
+   "text": "These are tiny fish. Larger or boisterous tank mates may bully them. A sparkling gourami that hides all the time is more likely to be the victim than the aggressor."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 23–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. They prefer gentle flow and a warm, humid gap above the water for breathing air."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Meaning",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Circling and croaking",
+     "Display",
+     "Nothing"
+    ],
+    [
+     "Short chases",
+     "Normal squabbles",
+     "Nothing"
+    ],
+    [
+     "One fish chased all day",
+     "Bully",
+     "More plants, fewer males"
+    ],
+    [
+     "Male near a nest",
+     "Guarding",
+     "Cover for females"
+    ],
+    [
+     "Gourami always hiding",
+     "Bullied by tank mates",
+     "Check tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Listen for croaking.**",
+    "**Watch how long displays last.**",
+    "**Count the males.**",
+    "**Add plants.**",
+    "**Check the tank mates.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Croaking and circling are normal sparkling gourami displays, not real fights."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sparkling gourami aggression FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do sparkling gouramis make noise?",
+     "a": "Yes, males croak during displays."
+    },
+    {
+     "q": "Are sparkling gouramis aggressive?",
+     "a": "Only in brief displays."
+    },
+    {
+     "q": "Can males live together?",
+     "a": "In a well-planted tank, usually."
+    },
+    {
+     "q": "Do they need a lid?",
+     "a": "A lid keeps the air above the water warm."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Sparkling gourami hiding",
+     "url": "/fish-health/sparkling-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sparkling-gourami"
+    }
+   ]
+  }
+ ]
+}

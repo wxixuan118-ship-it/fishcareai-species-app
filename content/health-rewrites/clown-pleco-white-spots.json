@@ -1,0 +1,170 @@
+{
+ "slug": "clown-pleco-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Clown Pleco: Ich, Wood Flecks or Scrapes?",
+ "meta_description": "Ich is harder to see on an armoured pleco and easy to confuse with sand or wood flecks. How to check a nocturnal clown pleco for spots and treat it gently.",
+ "intro": "Clown plecos (Panaqolus maccus) are small, banded catfish covered in bony plates. Their armour and their habit of hiding by day make spots easy to miss and easy to misread. Before treating, it helps to be sure what the white specks are.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Check at night"
+  },
+  {
+   "type": "p",
+   "text": "Clown plecos come out after dark. Use a dim torch an hour after lights out to look at the fins and the softer skin on the belly. A pleco seen only in a cave by day may have spots no one has noticed."
+  },
+  {
+   "type": "h2",
+   "text": "Where ich shows on an armoured fish"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as raised white grains about the size of a grain of salt. On a pleco, grains are easiest to see on the clear parts of the fins and around the eyes and belly. If the other fish in the tank also have grains, treat it as ich."
+  },
+  {
+   "type": "h2",
+   "text": "Not every speck is ich"
+  },
+  {
+   "type": "p",
+   "text": "Clown plecos rasp at driftwood all day. Small pale flecks of wood or sand can stick to the body and fall off. A fleck that moves or disappears within hours is not ich."
+  },
+  {
+   "type": "h2",
+   "text": "Scrapes on the armour"
+  },
+  {
+   "type": "p",
+   "text": "Plecos squeeze into tight caves and may scrape their plates, leaving pale marks. These do not look like raised grains and slowly fade."
+  },
+  {
+   "type": "h2",
+   "text": "Treating plecos gently"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers treat catfish with ich medication at half dose, and watch closely. Raise the temperature only a little. The species profile on this site gives 22–26 °C. Treat the whole tank and continue for several days after the last spot. The ich treatment guide explains timing."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–7 and nitrate under 20 ppm. Plecos produce a lot of waste. Vacuum the substrate during treatment, which also removes ich cysts."
+  },
+  {
+   "type": "table",
+   "head": [
+    "White mark",
+    "Probably",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Raised grains on fins",
+     "Ich",
+     "Treat at half dose"
+    ],
+    [
+     "Grains on other fish too",
+     "Ich in the tank",
+     "Treat the whole tank"
+    ],
+    [
+     "Flecks that fall off",
+     "Wood or sand",
+     "Nothing"
+    ],
+    [
+     "Flat pale scrape",
+     "Armour scrape",
+     "Watch it fade"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in ich",
+     "Quarantine next time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at night with a torch.**",
+    "**Check the fins and belly.**",
+    "**Check the other fish.**",
+    "**Treat at half dose.**",
+    "**Vacuum the substrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "On a clown pleco, ich is easiest to see on the fins. Check other fish before treating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown pleco white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can plecos get ich?",
+     "a": "Yes."
+    },
+    {
+     "q": "Where should I look for ich on a pleco?",
+     "a": "The fins, eyes and belly."
+    },
+    {
+     "q": "Are plecos sensitive to medication?",
+     "a": "Many keepers use half dose."
+    },
+    {
+     "q": "Could the spots be wood?",
+     "a": "Yes, if they fall off."
+    },
+    {
+     "q": "What temperature do clown plecos need?",
+     "a": "22–26 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Pleco care guide",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "Clown pleco hiding",
+     "url": "/fish-health/clown-pleco-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-pleco"
+    }
+   ]
+  }
+ ]
+}

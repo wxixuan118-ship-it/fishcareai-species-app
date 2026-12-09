@@ -1,0 +1,178 @@
+{
+ "slug": "firefish-goby-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Firefish Goby Jumping: Why Firefish Leap and How to Stop It",
+ "meta_description": "Firefish are among the most frequent jumpers in reef tanks. Why a startled firefish leaps, from bullies and sudden light to no burrow, and how a mesh lid helps.",
+ "intro": "Firefish gobies are slender reef fish with a white body, a fiery red tail and a tall front dorsal fin they flick up and down. In the wild, they hover above a burrow and dive into it at the first sign of danger. In a tank without a safe bolt-hole, that same escape reflex often sends them up and out.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Built to bolt"
+  },
+  {
+   "type": "p",
+   "text": "A frightened firefish shoots off in a straight line. If the nearest way out is up, it may clear the surface. Many reef keepers know firefish as one of the fish most often found outside the tank."
+  },
+  {
+   "type": "h2",
+   "text": "No burrow"
+  },
+  {
+   "type": "p",
+   "text": "Firefish feel safer with a hole or crevice of their own in the rockwork or substrate. Without one, they spend more time exposed and more time ready to flee. Leave caves and gaps at the base of the rocks."
+  },
+  {
+   "type": "h2",
+   "text": "Sudden light"
+  },
+  {
+   "type": "p",
+   "text": "Lights snapping on in a dark room can startle a firefish into leaping. Use a ramp-up or dawn setting, or switch on the room light first."
+  },
+  {
+   "type": "h2",
+   "text": "Bullies"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that firefish are shy and stressed by aggressive tank mates. Dottybacks, damsels and larger gobies may chase them until they jump. Firefish can also fight each other, unless kept as a bonded pair."
+  },
+  {
+   "type": "h2",
+   "text": "A new tank"
+  },
+  {
+   "type": "p",
+   "text": "Newly added firefish are especially jumpy until they find a hiding place. The first few nights are the most dangerous. The saltwater quarantine guide explains how to settle new fish safely."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–27 °C and pH 8.1–8.4. A fish in poor or unstable water is more nervous. Test the water if several fish are restless."
+  },
+  {
+   "type": "h2",
+   "text": "The only reliable fix"
+  },
+  {
+   "type": "p",
+   "text": "A mesh lid or net cover stops jumping in a way nothing else does. Mesh lets light and gas exchange through while keeping fish in."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Trigger",
+    "Sign",
+    "Prevention"
+   ],
+   "rows": [
+    [
+     "No burrow",
+     "Always in open water",
+     "Caves at the base of rocks"
+    ],
+    [
+     "Lights snapping on",
+     "Leaps at lights-on",
+     "Dimmer, room light first"
+    ],
+    [
+     "Aggressive tank mates",
+     "Being chased",
+     "Rehome the bully"
+    ],
+    [
+     "New fish",
+     "First nights",
+     "Cover the tank"
+    ],
+    [
+     "Unstable water",
+     "Several fish restless",
+     "Test the water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fit a mesh lid.**",
+    "**Give it a burrow.**",
+    "**Ramp the lights.**",
+    "**Watch for bullies.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Firefish are known jumpers. An open-top tank is a risk for this fish, however peaceful the tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Firefish goby jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do firefish gobies jump?",
+     "a": "Yes, they are known jumpers."
+    },
+    {
+     "q": "Why did my firefish jump out?",
+     "a": "Usually a fright, a bully or no burrow."
+    },
+    {
+     "q": "Do firefish need a lid?",
+     "a": "A mesh lid is the best protection."
+    },
+    {
+     "q": "Can firefish live together?",
+     "a": "Bonded pairs can, others may fight."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–27 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Firefish goby hiding",
+     "url": "/fish-health/firefish-goby-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/firefish-goby"
+    }
+   ]
+  }
+ ]
+}

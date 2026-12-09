@@ -1,0 +1,166 @@
+{
+ "slug": "rainbow-shark-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbow Shark Swimming Sideways: Threat Display or Trouble?",
+ "meta_description": "Rainbow sharks turn side-on with fins spread to warn rivals off. How to tell this display from a shark that cannot stay upright, and what water to check.",
+ "intro": "Rainbow sharks (Epalzeorhynchos frenatum) are dark-bodied fish with bright red fins. They are territorial, and the species profile on this site notes they are aggressive to their own kind and to fish that look like them. Much of that aggression is shown side-on, which is easy to mistake for a balance problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The side-on display"
+  },
+  {
+   "type": "p",
+   "text": "Two rainbow sharks, or a shark and a lookalike, turn side-on to each other, spread their fins and bend their bodies. They may circle and lash their tails. The display ends with one fish backing off. Between displays, both swim normally."
+  },
+  {
+   "type": "h2",
+   "text": "Resting at an angle"
+  },
+  {
+   "type": "p",
+   "text": "Rainbow sharks sometimes rest tilted against rocks, wood or the glass, often in a favourite spot they defend. A shark that swims off normally when disturbed is fine."
+  },
+  {
+   "type": "h2",
+   "text": "After a crash"
+  },
+  {
+   "type": "p",
+   "text": "Rainbow sharks are jumpers. A fish that has hit the lid or landed outside the tank may swim unsteadily for a while. Check it for injuries."
+  },
+  {
+   "type": "h2",
+   "text": "A real balance problem"
+  },
+  {
+   "type": "p",
+   "text": "A shark that rolls when it swims, cannot stay upright or floats tilted has a real problem. Look for a swollen belly, and test the water. The profile gives 24–27 °C and pH 6.5–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A shark that loses balance and also loses colour, stops eating or shows clamped fins may be ill. Separate it."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 200 litre minimum. In a smaller tank, displays happen more often and stress builds."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Explanation",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Side-on, fins spread, at a rival",
+     "Threat display",
+     "Nothing, or one shark"
+    ],
+    [
+     "Tilted against decor, swims off",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Unsteady after jumping",
+     "Injury",
+     "Watch, cover gaps"
+    ],
+    [
+     "Rolling, cannot stay upright",
+     "Balance problem",
+     "Test water"
+    ],
+    [
+     "Pale, not eating, tilting",
+     "Illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch who it faces.**",
+    "**Disturb it gently.**",
+    "**Check for injury.**",
+    "**Test the water.**",
+    "**Keep one shark.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Rainbow sharks turn side-on to threaten rivals. If it swims normally between displays, it is healthy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbow shark swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my rainbow shark swimming sideways?",
+     "a": "Often a threat display."
+    },
+    {
+     "q": "Do rainbow sharks rest at an angle?",
+     "a": "Sometimes."
+    },
+    {
+     "q": "Can rainbow sharks jump?",
+     "a": "Yes."
+    },
+    {
+     "q": "Should I keep more than one?",
+     "a": "Usually not."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Rainbow shark jumping",
+     "url": "/fish-health/rainbow-shark-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-shark"
+    }
+   ]
+  }
+ ]
+}

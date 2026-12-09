@@ -1,0 +1,170 @@
+{
+ "slug": "pygmy-cory-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Pygmy Cory Floating or Hovering: Normal Mid-Water Habit?",
+ "meta_description": "Unlike most corys, pygmies hover in mid-water and dash up for air. When floating is normal pygmy behaviour and when a stuck, swollen fish needs help.",
+ "intro": "Pygmy corys (Corydoras pygmaeus) do not behave like typical bottom-dwelling corys. They spend much of their time hovering in mid-water as a group, resting on leaves and darting to the surface. Owners who expect a cory to stay on the sand often think they are floating. Most of the time, they are just being pygmy corys.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Hovering is normal"
+  },
+  {
+   "type": "p",
+   "text": "A group of pygmies hanging in open water, holding position with small fin movements, is showing normal behaviour. They also perch on plant leaves and the glass, well above the bottom. A fish that swims down easily when it wants to is not floating."
+  },
+  {
+   "type": "h2",
+   "text": "Trips to the surface"
+  },
+  {
+   "type": "p",
+   "text": "Corys can gulp air at the surface and absorb oxygen through the gut. A quick dash up and back down is normal. Frequent trips by many fish point to low oxygen or poor water. Add surface movement and test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Stuck at the top"
+  },
+  {
+   "type": "p",
+   "text": "A pygmy that floats near the surface and struggles to swim down has a real problem. Look for a swollen belly. Overfeeding with dry food and gut problems can trap gas and affect balance. Soak food, feed less and give a day without food."
+  },
+  {
+   "type": "h2",
+   "text": "Tossed by the current"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys are tiny and weak swimmers. A fish being pushed around by a strong filter outlet may look like it is floating out of control. Turn the flow down or use a sponge filter."
+  },
+  {
+   "type": "h2",
+   "text": "A floating fish that does not move"
+  },
+  {
+   "type": "p",
+   "text": "A pygmy that floats on its side and does not respond to a gentle tap may have died. Remove it promptly and test the water, as a dead fish quickly fouls a small tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm. The corydoras care guide covers their needs."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Normal?",
+    "If not"
+   ],
+   "rows": [
+    [
+     "Group hovering mid-water",
+     "Yes",
+     "—"
+    ],
+    [
+     "Resting on leaves",
+     "Yes",
+     "—"
+    ],
+    [
+     "Quick dash for air",
+     "Yes",
+     "—"
+    ],
+    [
+     "Many fish gulping air",
+     "No",
+     "Aeration, test water"
+    ],
+    [
+     "Stuck at the top, swollen",
+     "No",
+     "Fast a day"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch whether it can swim down.**",
+    "**Count trips to the surface.**",
+    "**Check the belly.**",
+    "**Reduce strong flow.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pygmy corys naturally hover in mid-water. It is only a problem if a fish cannot swim down."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pygmy cory floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my pygmy corys float?",
+     "a": "They naturally hover in mid-water."
+    },
+    {
+     "q": "Do corys gulp air?",
+     "a": "Yes, occasional trips are normal."
+    },
+    {
+     "q": "When is floating a problem?",
+     "a": "When a fish cannot swim down."
+    },
+    {
+     "q": "Can overfeeding cause floating?",
+     "a": "Yes, gas in the gut."
+    },
+    {
+     "q": "What water do pygmy corys need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Pygmy corydoras tank size calculator",
+     "url": "/calculators/pygmy-corydoras-tank-size/"
+    },
+    {
+     "label": "Pygmy cory bloated",
+     "url": "/fish-health/pygmy-cory-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

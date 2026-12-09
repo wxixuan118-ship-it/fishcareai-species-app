@@ -151,6 +151,7 @@ SPECIES_NAMES = {
     'clown-triggerfish': ['clown triggerfishes', 'clown triggerfish', 'clown triggers', 'clown trigger', 'triggerfishes', 'triggerfish', 'triggers', 'trigger'],
     'red-bellied-piranha': ['red-bellied piranhas', 'red-bellied piranha', 'red bellied piranhas', 'red bellied piranha', 'red-belly piranhas', 'red-belly piranha', 'piranhas', 'piranha'],
     'red-phantom-tetra': ['red phantom tetras', 'red phantom tetra', 'red phantoms', 'red phantom', 'phantom tetras', 'phantoms', 'tetras', 'tetra'],
+    'bicolor-angelfish': ['bicolor angelfishes', 'bicolor angelfish', 'bicolor angels', 'bicolor angel', 'bicolor dwarf angels', 'bicolor dwarf angel', 'bicolors', 'bicolor', 'dwarf angels', 'dwarf angel', 'angelfish', 'angels', 'angel'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

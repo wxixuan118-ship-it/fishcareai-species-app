@@ -1,0 +1,170 @@
+{
+ "slug": "dwarf-gourami-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Dwarf Gourami: Normal Hovering or Real Illness?",
+ "meta_description": "Dwarf gouramis hover quietly among plants, so stillness can be normal. When lethargy points to cold water, bullying, a nest or the incurable DGIV virus.",
+ "intro": "Dwarf gouramis are slow, deliberate swimmers. They hover among plants, drift near the surface and rest on leaves. A gourami that is still is not necessarily ill. The question is whether it still eats, keeps its colour and comes to the surface to breathe.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal stillness"
+  },
+  {
+   "type": "p",
+   "text": "A healthy dwarf gourami often hangs in one place, moving only its feelers. It eats eagerly at feeding time and swims up for air. This is normal behaviour, and many gouramis spend much of the evening resting among floating plants near the surface."
+  },
+  {
+   "type": "h2",
+   "text": "Guarding a nest"
+  },
+  {
+   "type": "p",
+   "text": "A male guarding a bubble nest stays close to it, hovering under the bubbles for long periods. This can look like lethargy."
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–27 °C. A gourami in cool water slows down and may lose its appetite. Check the heater."
+  },
+  {
+   "type": "h2",
+   "text": "Bullied"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf gouramis are often targets of fin nippers and other gouramis. A bullied fish may hide, stop eating and lose colour. Watch the tank for a while."
+  },
+  {
+   "type": "h2",
+   "text": "DGIV"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that dwarf gourami iridovirus causes lethargy, colour loss and swelling, and has no cure. A gourami that grows steadily weaker, darkens or pales and stops eating may have it. Separate the fish to protect others."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.0–7.5 and a 60 litre minimum. Test ammonia and nitrite if a gourami is lethargic."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Probably",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Still, but eats eagerly",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Hovering under bubbles",
+     "Nest guarding",
+     "Nothing"
+    ],
+    [
+     "Slow, cool tank",
+     "Too cold",
+     "Check heater"
+    ],
+    [
+     "Hiding, torn fins",
+     "Bullied",
+     "Check tank mates"
+    ],
+    [
+     "Weaker by the day, not eating",
+     "DGIV or infection",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it at feeding time.**",
+    "**Look for a bubble nest.**",
+    "**Check the temperature.**",
+    "**Watch the tank mates.**",
+    "**Separate** a fish that keeps weakening."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A dwarf gourami that keeps weakening and stops eating may have DGIV. Separate it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic dwarf gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my dwarf gourami not moving?",
+     "a": "It may be resting, or ill."
+    },
+    {
+     "q": "Do males stay near their nests?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can cold water cause lethargy?",
+     "a": "Yes."
+    },
+    {
+     "q": "Is DGIV curable?",
+     "a": "No."
+    },
+    {
+     "q": "What water do dwarf gouramis need?",
+     "a": "22–27 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Dwarf gourami tank size calculator",
+     "url": "/calculators/dwarf-gourami-tank-size/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Dwarf gourami hiding",
+     "url": "/fish-health/dwarf-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-gourami"
+    }
+   ]
+  }
+ ]
+}

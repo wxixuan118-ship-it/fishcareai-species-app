@@ -1,0 +1,170 @@
+{
+ "slug": "dwarf-gourami-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Dwarf Gourami Swimming Sideways: Display, Bladder or DGIV?",
+ "meta_description": "Male dwarf gouramis tilt to display, but a gourami that rolls or lists may be seriously ill. How to tell displays from swim bladder trouble, bad water or DGIV.",
+ "intro": "Dwarf gouramis (Trichogaster lalius) are small, brightly coloured labyrinth fish that breathe air at the surface. They tilt and turn as they swim between plants, and males show off with their fins spread. But in this species, losing balance is also one of the signs of serious illness, so it is worth looking closely.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Tilted displays"
+  },
+  {
+   "type": "p",
+   "text": "A male dwarf gourami displaying to a female or rival may turn side-on, fins spread, colours bright. He swims normally between displays. This is breeding behaviour, often near a bubble nest."
+  },
+  {
+   "type": "h2",
+   "text": "Tilting up for air"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf gouramis swim up to the surface to gulp air and then glide back down at an angle. This is normal. A gourami that cannot get back down, or that stays tilted at the surface, has a problem."
+  },
+  {
+   "type": "h2",
+   "text": "After a big meal"
+  },
+  {
+   "type": "p",
+   "text": "Dry food that swells in the gut can upset balance. A gourami that tilts after eating may recover after a day without food. Soak dry food in future."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–27 °C, pH 6.0–7.5 and a 60 litre minimum. Sudden changes in temperature or pH can leave fish disoriented. Test the water."
+  },
+  {
+   "type": "h2",
+   "text": "DGIV and other serious illness"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that dwarf gourami iridovirus causes lethargy, colour loss and swelling, and has no cure. Bacterial infections are also common in this species. A gourami that loses balance, stops eating and loses colour may have one of these. Separate it to protect other gouramis."
+  },
+  {
+   "type": "h2",
+   "text": "Keep it comfortable"
+  },
+  {
+   "type": "p",
+   "text": "A weak gourami copes better in shallow water with floating plants it can rest on, close to the surface where it breathes."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Likely",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Side-on display, normal in between",
+     "Breeding",
+     "Nothing"
+    ],
+    [
+     "Glides down at an angle after air",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Tilts after eating",
+     "Swim bladder",
+     "Fast a day"
+    ],
+    [
+     "Several fish disoriented",
+     "Water change shock",
+     "Test the water"
+    ],
+    [
+     "Rolling, pale, not eating",
+     "Serious illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it between displays.**",
+    "**Check if it can swim down.**",
+    "**Note when it last ate.**",
+    "**Test the water.**",
+    "**Separate** a pale, rolling fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A dwarf gourami that loses balance and colour and stops eating may be seriously ill. Separate it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dwarf gourami swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my dwarf gourami swimming sideways?",
+     "a": "A display, swim bladder or illness."
+    },
+    {
+     "q": "Do males tilt when displaying?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can food cause balance problems?",
+     "a": "Yes, dry food swells."
+    },
+    {
+     "q": "Is DGIV curable?",
+     "a": "No."
+    },
+    {
+     "q": "What water do dwarf gouramis need?",
+     "a": "22–27 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Dwarf gourami tank size calculator",
+     "url": "/calculators/dwarf-gourami-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Dwarf gourami bloated",
+     "url": "/fish-health/dwarf-gourami-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-gourami"
+    }
+   ]
+  }
+ ]
+}

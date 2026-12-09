@@ -1,0 +1,166 @@
+{
+ "slug": "three-spot-gourami-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Three Spot Gourami: The Family's Troublemaker",
+ "meta_description": "Blue, gold and opaline gouramis are all three spots, and males can be bullies. Who they target, why some stay mellow and how to set up a calmer tank.",
+ "intro": "Three spot gouramis (Trichopodus trichopterus) are sold in several colour forms, including blue, gold, opaline and platinum. All of them are the same species, with the same temperament. The species profile on this site describes that temperament as anything from peaceful to spiteful, with territorial males. Of the common gouramis, three spots have a reputation as the troublemakers.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Who gets chased"
+  },
+  {
+   "type": "p",
+   "text": "Three spots are hardest on other gouramis, especially other three spots and similar-shaped fish such as pearl, moonlight and dwarf gouramis. Fish with long fins are also targets. Small, fast fish that stay out of the way are often left alone."
+  },
+  {
+   "type": "h2",
+   "text": "Males and their space"
+  },
+  {
+   "type": "p",
+   "text": "Males claim a patch of the tank, often around plants near the surface, and chase off anything that enters. A male may also harass females that are not ready to spawn."
+  },
+  {
+   "type": "h2",
+   "text": "Bubble nests"
+  },
+  {
+   "type": "p",
+   "text": "A breeding male builds a bubble nest and becomes far more aggressive. Females may need to be moved after spawning."
+  },
+  {
+   "type": "h2",
+   "text": "Size matters"
+  },
+  {
+   "type": "p",
+   "text": "Three spots grow larger than many community fish. A full-grown male in a small tank has nowhere to put his energy except into chasing. More space and more plants help."
+  },
+  {
+   "type": "h2",
+   "text": "One bully, many personalities"
+  },
+  {
+   "type": "p",
+   "text": "Some three spots are calm for life. Others become bullies. If one fish is the problem, rehoming that fish often solves it."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C and pH 6.0–8.0. A stressed fish in poor water is more irritable."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Target",
+    "Reason",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Another three spot",
+     "Rival",
+     "One male per tank"
+    ],
+    [
+     "Pearl or dwarf gourami",
+     "Similar shape",
+     "Different tank mates"
+    ],
+    [
+     "Female three spot",
+     "Breeding pressure",
+     "More females, cover"
+    ],
+    [
+     "Fish near its nest",
+     "Nest guarding",
+     "Floating plants"
+    ],
+    [
+     "Everyone",
+     "One bully",
+     "Rehome that fish"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find the bully.**",
+    "**Check who it targets.**",
+    "**Look for a nest.**",
+    "**Add plants.**",
+    "**Rehome the worst fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Blue, gold and opaline gouramis are all three spots with the same temperament."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive three spot gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are three spot gouramis aggressive?",
+     "a": "Males can be."
+    },
+    {
+     "q": "Are blue gouramis three spots?",
+     "a": "Yes, as are gold and opaline."
+    },
+    {
+     "q": "Can three spots live with other gouramis?",
+     "a": "Often not."
+    },
+    {
+     "q": "Why is my gourami chasing others?",
+     "a": "Territory or breeding."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.0–8.0."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Black spots on a three spot gourami",
+     "url": "/fish-health/three-spot-gourami-black-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/three-spot-gourami"
+    }
+   ]
+  }
+ ]
+}

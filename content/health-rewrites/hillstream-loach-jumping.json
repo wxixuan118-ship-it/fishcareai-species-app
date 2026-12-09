@@ -1,0 +1,170 @@
+{
+ "slug": "hillstream-loach-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Hillstream Loach Escaping the Tank: Climbing, Not Jumping",
+ "meta_description": "Hillstream loaches climb glass and squeeze through gaps rather than leap. Why one leaves the tank, from warm or oxygen-poor water to hunger, and how to stop it.",
+ "intro": "Hillstream loaches are flat, suction-cup fish built for fast, cool, oxygen-rich streams. They spend their lives gripping rocks and glass. When one turns up outside the tank, it has usually climbed out rather than jumped, crawling up the glass or along a cable and slipping through the smallest gap.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Escape artists, not jumpers"
+  },
+  {
+   "type": "p",
+   "text": "A hillstream loach can grip a wet surface right up to the waterline and beyond. Filter intakes, heater cables, airline tubing and gaps around a lid all give it a route out. One found dried on the floor beside the tank most often left this way."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 18–23 °C. Many hillstream loaches are kept in tanks that run much warmer, especially in summer. Warm water holds less oxygen, and these fish need a lot of it. Loaches that climb the glass more than usual may be searching for better water. The aquarium chiller guide covers cooling options."
+  },
+  {
+   "type": "h2",
+   "text": "Short of oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Hillstream loaches come from fast-flowing streams. In a tank with gentle flow and a still surface, they may crowd near the filter outlet or climb towards the surface. Add a powerhead, a spray bar or an air stone to move the water and the surface."
+  },
+  {
+   "type": "h2",
+   "text": "Hungry loaches roam"
+  },
+  {
+   "type": "p",
+   "text": "These fish graze algae and biofilm from rocks all day. In a new or very clean tank, there may be little to eat, and hungry loaches wander widely, including up the glass. Offer algae wafers and blanched vegetables, and leave some algae on the rocks."
+  },
+  {
+   "type": "h2",
+   "text": "Poor water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm. Like many fish, loaches try to escape water that is irritating them. Test ammonia and nitrite if several fish are restless."
+  },
+  {
+   "type": "h2",
+   "text": "Close every gap"
+  },
+  {
+   "type": "p",
+   "text": "Cover cut-outs for filters and cables with mesh or filter sponge. A loach that has left the tank may still recover if it is put back quickly while still moist."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Reason",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Found near a cable or intake",
+     "Climbed out",
+     "Seal the gaps"
+    ],
+    [
+     "Tank above 23 °C",
+     "Too warm",
+     "Cool the room or tank"
+    ],
+    [
+     "Crowding the filter outlet",
+     "Low oxygen",
+     "More flow, air stone"
+    ],
+    [
+     "Bare rocks, thin fish",
+     "Hunger",
+     "Wafers, vegetables"
+    ],
+    [
+     "Several fish restless",
+     "Water quality",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for the route out.**",
+    "**Check the temperature.**",
+    "**Add flow and aeration.**",
+    "**Feed the group.**",
+    "**Cover every gap.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Hillstream loaches can climb out through gaps you would not expect. Cover cable and filter cut-outs."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hillstream loach jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do hillstream loaches jump?",
+     "a": "They more often climb out."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "18–23 °C."
+    },
+    {
+     "q": "Do hillstream loaches need strong flow?",
+     "a": "Yes, and plenty of oxygen."
+    },
+    {
+     "q": "What do they eat?",
+     "a": "Algae, biofilm, wafers and vegetables."
+    },
+    {
+     "q": "Can an escaped loach survive?",
+     "a": "Sometimes, if returned quickly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium chillers",
+     "url": "/guides/aquarium-chiller/"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Hillstream loach hiding",
+     "url": "/fish-health/hillstream-loach-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/hillstream-loach"
+    }
+   ]
+  }
+ ]
+}

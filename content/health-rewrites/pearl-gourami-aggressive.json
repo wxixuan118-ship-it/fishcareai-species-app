@@ -1,0 +1,166 @@
+{
+ "slug": "pearl-gourami-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Pearl Gourami: Breeding Males and Nipped Feelers",
+ "meta_description": "Pearl gouramis are gentle until a male builds a bubble nest. How to spot a breeding male, protect a spawned female and stop fin nippers bullying your pearls.",
+ "intro": "Pearl gouramis are graceful, peaceful fish covered in tiny pearl-like spots. The species profile on this site describes them as peaceful, and most of the time they are. When a pearl does turn aggressive, there is usually a bubble nest nearby. More often, the pearl is the one being bullied.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A male with a red chest"
+  },
+  {
+   "type": "p",
+   "text": "A breeding male pearl gourami develops a bright orange-red throat and chest. He builds a bubble nest at the surface and drives other fish away from it. Other males get the worst of it. This is breeding behaviour, and it usually calms once breeding ends."
+  },
+  {
+   "type": "h2",
+   "text": "After spawning"
+  },
+  {
+   "type": "p",
+   "text": "Once eggs are in the nest, the male may chase the female away hard. In a small tank she cannot escape. Move her to another tank, or give the tank plenty of floating plants and cover."
+  },
+  {
+   "type": "h2",
+   "text": "Two males"
+  },
+  {
+   "type": "p",
+   "text": "Two males in a small tank may spar, especially at breeding time. One male with several females is calmer. The profile gives a 120 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Feelers that touch"
+  },
+  {
+   "type": "p",
+   "text": "Gouramis have long, thread-like pelvic fins they use as feelers. A pearl touching another fish with them is exploring, not attacking."
+  },
+  {
+   "type": "h2",
+   "text": "Pearls as victims"
+  },
+  {
+   "type": "p",
+   "text": "Long feelers and flowing fins attract fin nippers such as tiger barbs. A pearl with ragged fins or shortened feelers is being nipped by a tank mate. Choose calm tank mates instead."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 6.5–8.5 and nitrate under 30 ppm. Stressed fish in poor water are more irritable."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Cause",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Red-chested male chasing",
+     "Breeding",
+     "Floating plants, wait"
+    ],
+    [
+     "Female chased after spawning",
+     "Nest guarding",
+     "Move her out"
+    ],
+    [
+     "Two males sparring",
+     "Rivals",
+     "One male, more females"
+    ],
+    [
+     "Feelers touching fish",
+     "Exploring",
+     "Nothing"
+    ],
+    [
+     "Pearl with nipped fins",
+     "Fin nippers",
+     "Change tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for a bubble nest.**",
+    "**Check the male's chest colour.**",
+    "**Count the males.**",
+    "**Check the feelers for damage.**",
+    "**Add floating plants.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "An aggressive pearl gourami is usually a breeding male guarding a bubble nest."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive pearl gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are pearl gouramis aggressive?",
+     "a": "Usually peaceful, except breeding males."
+    },
+    {
+     "q": "Why does my male have a red chest?",
+     "a": "He is in breeding colour."
+    },
+    {
+     "q": "Can two male pearls live together?",
+     "a": "In a large tank, sometimes."
+    },
+    {
+     "q": "Why are my pearl's feelers short?",
+     "a": "Often nipped by tank mates."
+    },
+    {
+     "q": "What water do pearls need?",
+     "a": "24–28 °C, pH 6.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Pearl gourami hiding",
+     "url": "/fish-health/pearl-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pearl-gourami"
+    }
+   ]
+  }
+ ]
+}

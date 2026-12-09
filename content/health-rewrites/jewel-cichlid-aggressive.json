@@ -1,0 +1,174 @@
+{
+ "slug": "jewel-cichlid-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Jewel Cichlid: A Breeding Pair Turning Red",
+ "meta_description": "Jewel cichlids glow red when they pair up, and a breeding pair can clear a whole tank. How to read the colour change, protect tank mates and the female.",
+ "intro": "Jewel cichlids (Hemichromis bimaculatus) are small West African cichlids with a reputation far bigger than their size. The species profile on this site describes the males as territorial. Their colour is a useful warning: when a pair glows deep red with sparkling blue spots, they are ready to breed and ready to defend a territory.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Red means breeding"
+  },
+  {
+   "type": "p",
+   "text": "A jewel cichlid in breeding colour is bright red with shining blue spots. A pair in this state picks a spot, often a flat stone or a cave, and attacks any fish that comes near. In a small tank, the territory may be the whole tank."
+  },
+  {
+   "type": "h2",
+   "text": "Guarding eggs and fry"
+  },
+  {
+   "type": "p",
+   "text": "Jewels are devoted parents. Once eggs or fry appear, the pair becomes even more aggressive and may kill tank mates. Many keepers remove the other fish, or move the pair, at this stage."
+  },
+  {
+   "type": "h2",
+   "text": "The male and the female"
+  },
+  {
+   "type": "p",
+   "text": "A male may attack a female that is not ready to spawn. If the male chases the female non-stop and she hides with torn fins, separate them. Pairs that form on their own, from a group of young fish, are usually more stable."
+  },
+  {
+   "type": "h2",
+   "text": "Rival males"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that males can be aggressive to each other. Two males in a small tank will fight."
+  },
+  {
+   "type": "h2",
+   "text": "Digging"
+  },
+  {
+   "type": "p",
+   "text": "Jewels dig pits in the substrate and move plants. This is part of nest preparation, not a sign of illness."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Jewels are best kept as a pair on their own, or with robust fish that stay out of their territory. The profile gives an 80 litre minimum, but a larger tank gives tank mates room to escape."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 7–8 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Signal",
+    "What is happening",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Pair turns deep red",
+     "Ready to breed",
+     "Watch tank mates"
+    ],
+    [
+     "Eggs or fry present",
+     "Guarding",
+     "Remove other fish"
+    ],
+    [
+     "Female hiding, torn fins",
+     "Male too pushy",
+     "Separate"
+    ],
+    [
+     "Two males fighting",
+     "Rivals",
+     "One male"
+    ],
+    [
+     "Pits in the substrate",
+     "Nest preparation",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the colour.**",
+    "**Look for eggs.**",
+    "**Check the female.**",
+    "**Count the males.**",
+    "**Plan for a pair-only tank.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A jewel cichlid pair guarding fry can kill tank mates. Move the other fish out."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive jewel cichlid FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are jewel cichlids aggressive?",
+     "a": "Yes, especially breeding pairs."
+    },
+    {
+     "q": "Why has my jewel turned red?",
+     "a": "It is in breeding colour."
+    },
+    {
+     "q": "Can jewels live with other fish?",
+     "a": "Only robust fish, in a large tank."
+    },
+    {
+     "q": "Why is my male attacking the female?",
+     "a": "She may not be ready to spawn."
+    },
+    {
+     "q": "What water do jewels need?",
+     "a": "22–26 °C, pH 7–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Jewel cichlid losing colour",
+     "url": "/fish-health/jewel-cichlid-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/jewel-cichlid"
+    }
+   ]
+  }
+ ]
+}

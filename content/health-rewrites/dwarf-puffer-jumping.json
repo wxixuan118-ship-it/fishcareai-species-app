@@ -1,0 +1,170 @@
+{
+ "slug": "dwarf-puffer-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Dwarf Puffer Jumping or Glass Surfing: What It Means",
+ "meta_description": "Pea puffers rarely jump but often pace the glass. How bullying between puffers, a bare tank, hunger and poor water drive both, and what to change.",
+ "intro": "Dwarf puffers (Carinotetraodon travancoricus), also called pea puffers, are curious, busy little fish. They rarely leave the water. Far more often, owners see them swimming up and down the glass for long periods, called glass surfing. Both behaviours usually point to the same problems.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Glass surfing"
+  },
+  {
+   "type": "p",
+   "text": "A pea puffer that swims up and down the glass non-stop is often stressed or bored. A little glass surfing when food is near is normal. Hours of it are a sign that something in the tank needs to change."
+  },
+  {
+   "type": "h2",
+   "text": "Other puffers"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that dwarf puffers are aggressive to their own kind. A puffer that is chased and bitten may pace the glass, hide or try to leave the tank. Check for nipped fins. More space and plants, or fewer puffers, help."
+  },
+  {
+   "type": "h2",
+   "text": "A bare tank"
+  },
+  {
+   "type": "p",
+   "text": "Pea puffers like dense plants that break up sight lines. In a bare tank they see each other all the time and fight more. Add plants and decor."
+  },
+  {
+   "type": "h2",
+   "text": "Hunger"
+  },
+  {
+   "type": "p",
+   "text": "Hungry puffers patrol the glass looking for food. They eat small snails and frozen foods. The pea puffer care guide covers diet."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C and pH 6.5–7.5. Puffers are sensitive to ammonia and nitrite. A puffer that suddenly paces or jumps may be reacting to poor water. Test it."
+  },
+  {
+   "type": "h2",
+   "text": "Cover the gaps"
+  },
+  {
+   "type": "p",
+   "text": "If a puffer has tried to jump, cover gaps around filters and heaters."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Cause",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Pacing near food",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Hours of glass surfing",
+     "Stress or boredom",
+     "Plants, more space"
+    ],
+    [
+     "Nipped fins, pacing",
+     "Bullying",
+     "Fewer puffers, more cover"
+    ],
+    [
+     "Patrolling the glass",
+     "Hunger",
+     "Snails, frozen food"
+    ],
+    [
+     "Sudden jumping",
+     "Water",
+     "Test and change"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch how long it paces.**",
+    "**Check for nipped fins.**",
+    "**Add plants.**",
+    "**Feed snails.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Glass surfing is more common than jumping in pea puffers. Long sessions mean the tank needs a change."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dwarf puffer jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do pea puffers jump?",
+     "a": "Rarely."
+    },
+    {
+     "q": "What is glass surfing?",
+     "a": "Swimming up and down the glass for long periods."
+    },
+    {
+     "q": "Do pea puffers fight?",
+     "a": "Yes, with their own kind."
+    },
+    {
+     "q": "What do pea puffers eat?",
+     "a": "Snails and small frozen foods."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Puffer fish behaviour",
+     "url": "/guides/puffer-fish-care/behavior/"
+    },
+    {
+     "label": "Pea puffer care",
+     "url": "/guides/puffer-fish-care/pea-puffer/"
+    },
+    {
+     "label": "Dwarf puffer white spots",
+     "url": "/fish-health/dwarf-puffer-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-puffer"
+    }
+   ]
+  }
+ ]
+}

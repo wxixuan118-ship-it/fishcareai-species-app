@@ -1,0 +1,178 @@
+{
+ "slug": "giant-gourami-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Giant Gourami: Why a Gentle Giant Gets Pushy",
+ "meta_description": "Giant gouramis grow very large and live for decades, and their temper often changes with size. How growth, rival males, food and space drive aggression.",
+ "intro": "Giant gouramis (Osphronemus goramy) are slow-moving, heavy-bodied fish that often become real pets, recognising their owners and begging at the glass. The species profile on this site gives a lifespan of 20 years or more. Over those years they grow very large, and a fish that was harmless at 10 cm can become a bully at 40 cm.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Size changes everything"
+  },
+  {
+   "type": "p",
+   "text": "Young giant gouramis are usually peaceful. As they grow, they start to push smaller fish around, guard their favourite spot and eat anything that fits in their mouth. Tank mates chosen for a juvenile may not suit the adult."
+  },
+  {
+   "type": "h2",
+   "text": "Rival males"
+  },
+  {
+   "type": "p",
+   "text": "Adult males often fight each other. Older males also develop a heavier head and thicker lips. Most keepers keep one adult male per tank."
+  },
+  {
+   "type": "h2",
+   "text": "Food"
+  },
+  {
+   "type": "p",
+   "text": "Giant gouramis eat almost anything, including plants and small fish. Feeding time can turn pushy as a big gourami muscles others out. Feed in several places."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "An adult giant gourami needs a very large tank or an indoor pond. A cramped fish is more likely to guard every corner and chase tank mates."
+  },
+  {
+   "type": "h2",
+   "text": "Surface access"
+  },
+  {
+   "type": "p",
+   "text": "Giant gouramis breathe air at the surface. Floating plants and decor that block the surface may lead to squabbles over access. Keep plenty of open surface."
+  },
+  {
+   "type": "h2",
+   "text": "Individual personalities"
+  },
+  {
+   "type": "p",
+   "text": "Some giant gouramis stay mellow all their lives, while others become territorial. Watch your fish rather than relying on what the species is said to do."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 20–30 °C and pH 6.5–8.0. A large fish produces a lot of waste. Test nitrate regularly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Age and size",
+    "Typical behaviour",
+    "What to plan"
+   ],
+   "rows": [
+    [
+     "Juvenile",
+     "Peaceful",
+     "Plan for the adult size"
+    ],
+    [
+     "Growing",
+     "Pushes smaller fish",
+     "Rehome small tank mates"
+    ],
+    [
+     "Adult male",
+     "Fights other males",
+     "One male per tank"
+    ],
+    [
+     "Adult at feeding time",
+     "Muscles others out",
+     "Feed in several places"
+    ],
+    [
+     "Adult in a small tank",
+     "Territorial",
+     "A much bigger tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare its size to tank mates.**",
+    "**Count the males.**",
+    "**Watch feeding time.**",
+    "**Keep the surface open.**",
+    "**Plan for the adult size.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Giant gouramis eat fish that fit in their mouths. Small tank mates that were safe with a juvenile may not be safe with an adult."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive giant gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are giant gouramis aggressive?",
+     "a": "Often more so as they grow."
+    },
+    {
+     "q": "Can two male giant gouramis live together?",
+     "a": "Adult males often fight."
+    },
+    {
+     "q": "Do giant gouramis eat small fish?",
+     "a": "Yes, if they fit."
+    },
+    {
+     "q": "How long do giant gouramis live?",
+     "a": "20 years or more."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "20–30 °C, pH 6.5–8.0."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Giant gourami not eating",
+     "url": "/fish-health/giant-gourami-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-gourami"
+    }
+   ]
+  }
+ ]
+}

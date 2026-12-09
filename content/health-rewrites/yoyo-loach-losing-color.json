@@ -1,0 +1,158 @@
+{
+ "slug": "yoyo-loach-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Yoyo Loach Losing Colour: Pattern Change or Stress?",
+ "meta_description": "Young yoyo loaches show bold bars that turn into a netted pattern as they age, and loaches pale when resting or stressed. When fading points to a problem.",
+ "intro": "Yoyo loaches (Botia almorhae) are named for the pattern on young fish, which can look like the letters Y-O-Y-O. That pattern does not stay the same for life. Owners who notice it changing often worry that the fish is losing colour, when it is just growing up.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Bars that turn into a net"
+  },
+  {
+   "type": "p",
+   "text": "Young yoyo loaches have bold dark bars and loops. As they mature, the pattern breaks up into a finer, netted design, and the overall look can seem greyer. This change happens gradually over months and is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Pale at rest"
+  },
+  {
+   "type": "p",
+   "text": "Loaches often look paler when resting, at night or when the lights first come on. Colour returns once they are active and swimming with the group. Check again an hour after the lights come on before deciding a fish has really faded, and compare it with its tank mates."
+  },
+  {
+   "type": "h2",
+   "text": "Stress"
+  },
+  {
+   "type": "p",
+   "text": "A yoyo loach that is newly added, bullied or kept without hiding places may stay pale. The species profile on this site notes yoyos are shy and need hiding places. Loaches also prefer company of their own kind; a single yoyo is often stressed."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm. A whole group of loaches that fades together, especially with fast breathing, points to the water."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A loach that loses colour and also stops eating, grows thin or shows white spots may be ill. Loaches are often among the first fish to show ich."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Change",
+    "Meaning",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Bars breaking into a net",
+     "Growing up",
+     "Nothing"
+    ],
+    [
+     "Pale at night or rest",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Pale, hiding, new",
+     "Stress",
+     "Caves, company"
+    ],
+    [
+     "Whole group fading",
+     "Water",
+     "Test, change water"
+    ],
+    [
+     "Pale with white grains",
+     "Ich",
+     "Treat the tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with old photos.**",
+    "**Check again when active.**",
+    "**Count the loaches.**",
+    "**Test the water.**",
+    "**Look for white spots.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Yoyo loach patterns change with age. A finer, netted pattern on an adult is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Yoyo loach losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my yoyo loach's pattern changing?",
+     "a": "It changes as the fish matures."
+    },
+    {
+     "q": "Do loaches pale at night?",
+     "a": "Yes."
+    },
+    {
+     "q": "Should yoyos be kept in groups?",
+     "a": "Yes, they prefer company."
+    },
+    {
+     "q": "Can stress fade colour?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do yoyos need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Yoyo loach swimming sideways",
+     "url": "/fish-health/yoyo-loach-swimming-sideways"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/yoyo-loach"
+    }
+   ]
+  }
+ ]
+}
