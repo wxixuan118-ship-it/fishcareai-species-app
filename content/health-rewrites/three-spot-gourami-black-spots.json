@@ -1,0 +1,152 @@
+{
+ "slug": "three-spot-gourami-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Three Spot Gourami Black Spots: Pattern or Problem?",
+ "meta_description": "Three spot gouramis have two black spots by design, and opaline forms are blotched. How to tell normal markings from burns, flukes or injuries.",
+ "intro": "The three spot gourami is named for its markings: one dark spot in the middle of the body, another at the base of the tail, and the eye as the third. The species profile on this site describes it this way. So two black spots are completely normal. Black marks elsewhere, or spots that change suddenly, may mean something else.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal markings"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Two round black spots** on the side: mid-body and tail base.",
+    "**Opaline or marbled forms:** dark blotches across the body.",
+    "**Blue, gold and platinum forms:** spots may be faint or missing.",
+    "**Stress:** spots can darken or fade with mood."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When black spots are not normal"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Possible cause"
+   ],
+   "rows": [
+    [
+     "Black patches on fins or edges",
+     "Healing ammonia burns or injury"
+    ],
+    [
+     "Small raised black dots",
+     "Black spot disease (fluke larvae)"
+    ],
+    [
+     "Black marks after a fight",
+     "Bruising"
+    ],
+    [
+     "Dark areas with fraying fins",
+     "Fin rot healing"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia burns"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia burns can turn black as they heal. Test ammonia and nitrite; both should be zero. Change water if needed."
+  },
+  {
+   "type": "h2",
+   "text": "Black spot disease"
+  },
+  {
+   "type": "p",
+   "text": "Black spot disease is caused by fluke larvae that form tiny black cysts in the skin. It needs snails and birds to complete its life cycle, so it is rare in indoor tanks but possible in fish from ponds. The black spot guide has more detail."
+  },
+  {
+   "type": "h2",
+   "text": "Aggression"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that males are territorial and that some three spot gouramis become spiteful as they mature. Fights cause bruising and torn fins. Keep one male per tank unless it is large and thickly planted."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the variety** you have.",
+    "**Test the water.**",
+    "**Watch for fighting.**",
+    "**Look closely** for raised dots or fraying fins."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "The profile gives up to 15 cm and a 36 × 12 in base. A cramped gourami is more stressed and more likely to fight."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Three spot gourami black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are the black spots on my three spot gourami normal?",
+     "a": "Yes, two body spots are normal."
+    },
+    {
+     "q": "What is the third spot?",
+     "a": "The eye."
+    },
+    {
+     "q": "Do opaline gouramis have blotches?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can ammonia cause black spots?",
+     "a": "Healing burns can turn black."
+    },
+    {
+     "q": "Is black spot disease common?",
+     "a": "Rare in indoor tanks."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/three-spot-gourami"
+    }
+   ]
+  }
+ ]
+}

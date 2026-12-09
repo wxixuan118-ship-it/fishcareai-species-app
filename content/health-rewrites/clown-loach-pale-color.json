@@ -1,0 +1,173 @@
+{
+ "slug": "clown-loach-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Clown Loach: Sleeping, Stressed or Getting Sick?",
+ "meta_description": "Clown loaches fade to pale yellow when sleeping, stressed or ill. How to tell a resting loach from a sick one, and what to check first.",
+ "intro": "Clown loaches have bright orange bodies with three thick black bands. They are social, playful and famous for odd behaviour, like lying on their sides, which the species profile on this site calls completely normal. Their colour also changes: a clown loach can fade to a pale yellow when resting or stressed. A short fade is normal; a long one needs attention.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal fading"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Resting or sleeping:** pale and lying on the side or in a cave.",
+    "**At night:** colours duller.",
+    "**When startled:** brief fading.",
+    "**Newly added:** pale until settled with the group."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Warning signs"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale plus…",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fast breathing",
+     "Poor water or low oxygen"
+    ],
+    [
+     "White spots",
+     "Ich"
+    ],
+    [
+     "Hiding alone",
+     "Too few loaches or bullying"
+    ],
+    [
+     "Thin body",
+     "Not getting food"
+    ],
+    [
+     "Clamped fins",
+     "Stress or illness"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ich watch"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are known for catching ich, and they often pale before spots appear. A pale group that starts flicking against décor should be watched closely for spots."
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are social. Kept alone or in a small group, they become pale and shy. Keep five or more if the tank allows."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 25–30 °C, pH 6–7.5 and nitrate under 15 ppm. Clown loaches grow large; the profile gives 400 litres as a minimum. Overcrowded or dirty water makes them pale and stressed."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether the loach is just resting.**",
+    "**Test the water.**",
+    "**Increase the group** if it is small.",
+    "**Watch for ich.**",
+    "**Feed sinking foods** after lights out."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A resting clown loach that turns orange again when food appears is healthy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale after medicine"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are sensitive to some medicines, especially at full strength. A group that turns pale and lethargic a few hours after a dose may be reacting to it. Change 30–50% of the water, add carbon to the filter and add aeration. Next time, start at half the label dose."
+  },
+  {
+   "type": "h2",
+   "text": "How the bands change"
+  },
+  {
+   "type": "p",
+   "text": "Under stress, the orange fades towards pale yellow and the black bands look greyer and less crisp. In a settled, healthy loach, the orange is deep and the bands are sharp black. That contrast is a good quick check across the whole group."
+  },
+  {
+   "type": "h2",
+   "text": "Pale clown loach FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my clown loach pale?",
+     "a": "Resting, stress or illness."
+    },
+    {
+     "q": "Is it normal for clown loaches to lie on their side?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do clown loaches get ich easily?",
+     "a": "Yes."
+    },
+    {
+     "q": "How many clown loaches should I keep?",
+     "a": "Five or more."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "25–30 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Clown loach breathing fast",
+     "url": "/fish-health/clown-loach-rapid-breathing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-loach"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "slug": "porcupine-puffer-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Porcupine Puffer Cloudy Eyes: Injury, Water or Ich?",
+ "meta_description": "Porcupine puffers have big eyes that cloud from knocks, poor water or marine ich. How to find the cause and treat without copper risks.",
+ "intro": "Porcupine puffers (Diodon holocanthus) are marine fish with large, expressive eyes, spines that stand up when they inflate, and big appetites. Their eyes are prominent and easily damaged. Cloudy eyes in a porcupine puffer usually come from injury, poor water quality or parasites such as marine ich.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "One cloudy eye, fish active",
+     "Injury from rock or glass"
+    ],
+    [
+     "Both eyes cloudy",
+     "Water quality"
+    ],
+    [
+     "Cloudy eyes plus white spots",
+     "Marine ich"
+    ],
+    [
+     "Cloudy and swollen eye",
+     "Bacterial infection"
+    ],
+    [
+     "Cloudy eyes after inflating",
+     "Stress"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "Puffers are messy eaters, and leftover food breaks down quickly. Ammonia and nitrate rise, irritating the eyes. The species profile on this site gives 21–27 °C and pH 8–8.5. Test ammonia, nitrite and nitrate and change water regularly."
+  },
+  {
+   "type": "h2",
+   "text": "Marine ich"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich often shows on the eyes first, as cloudiness or white dots. Puffers are scaleless and sensitive to copper, the standard treatment. Talk to a vet or experienced keeper before using copper. Alternatives include the tank transfer method in a hospital tank."
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never treat a reef tank with copper. It kills invertebrates and corals."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Injury"
+  },
+  {
+   "type": "p",
+   "text": "Puffers can bump into rocks when chasing food or when startled. Injured eyes often heal with clean water. Remove sharp rocks near feeding spots."
+  },
+  {
+   "type": "h2",
+   "text": "Inflation"
+  },
+  {
+   "type": "p",
+   "text": "Porcupine puffers inflate when threatened. Do not lift them out of water in a net, as they may swallow air. Use a container instead."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.**",
+    "**Change water** if needed.",
+    "**Watch for white spots.**",
+    "**Use a hospital tank** if treatment is needed.",
+    "**Remove sharp décor.**"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Messy eaters, dirty water"
+  },
+  {
+   "type": "p",
+   "text": "Porcupine puffers need hard-shelled foods such as clams, mussels in the shell, snails and crab legs to keep their beak worn down. Crushed shells and scraps spread across the tank and rot in the rockwork. Feed in one place, remove leftovers within an hour, and run a skimmer and strong filtration. Much cloudy-eye trouble in puffers starts with this hidden waste."
+  },
+  {
+   "type": "h2",
+   "text": "Hospital tank for a big puffer"
+  },
+  {
+   "type": "p",
+   "text": "If treatment is needed, set up a cycled hospital tank with a heater, strong filtration and no sharp décor. Puffers grow large, so the tank has to be big enough to turn around in comfortably. A cramped, uncycled tank makes eye problems worse."
+  },
+  {
+   "type": "h2",
+   "text": "Porcupine puffer cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my puffer's eyes cloudy?",
+     "a": "Injury, water quality or ich."
+    },
+    {
+     "q": "Is copper safe for puffers?",
+     "a": "It is risky; seek advice."
+    },
+    {
+     "q": "Can cloudy eyes heal?",
+     "a": "Often, with clean water."
+    },
+    {
+     "q": "Do puffers inflate when scared?",
+     "a": "Yes. Avoid nets."
+    },
+    {
+     "q": "What water do porcupine puffers need?",
+     "a": "The profile gives 21–27 °C and pH 8–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Puffer fish diseases",
+     "url": "/guides/puffer-fish-care/diseases/"
+    },
+    {
+     "label": "Saltwater puffer care",
+     "url": "/guides/puffer-fish-care/saltwater/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/porcupine-puffer"
+    }
+   ]
+  }
+ ]
+}

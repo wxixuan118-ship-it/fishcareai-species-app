@@ -1,0 +1,149 @@
+{
+ "slug": "sailfin-molly-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Sailfin Molly: Rival Males and Chased Females",
+ "meta_description": "Male sailfin mollies raise their sails, fight rivals and chase females. How to get the male-to-female ratio right, give enough room, and stop the nipping.",
+ "intro": "Sailfin mollies (Poecilia velifera) are big, bold livebearers. Adult males carry a huge dorsal fin, the sail, and raise it to court females and face down rivals. Most trouble in a sailfin tank comes from these males: fighting each other, pestering females and pushing other fish away from food. Hungry mollies of either sex also nip.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Reading the display"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Sail raised, body curved in an S:** a male showing off.",
+    "**Two males side by side, sails up, circling:** sizing each other up; usually ends without damage.",
+    "**A male following a female everywhere:** courtship. Constant, it wears her out.",
+    "**Pecking at glass, plants and rocks:** normal grazing on algae."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it turns into a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Torn sails and fins on males",
+     "Too many males",
+     "One male per two or three females, or remove a male"
+    ],
+    [
+     "Females hiding, thin",
+     "Too few females",
+     "Add females"
+    ],
+    [
+     "Pregnant female chased constantly",
+     "Male pressure",
+     "Give her dense plants to hide in"
+    ],
+    [
+     "Other species nipped",
+     "Hunger or crowding",
+     "More plant food, more space"
+    ],
+    [
+     "One male bullies everyone",
+     "Small tank, no cover",
+     "Bigger tank, break up sight lines"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Young males and full sails"
+  },
+  {
+   "type": "p",
+   "text": "Males take months to grow their full sail. A young male with a small dorsal fin is usually less pushy; trouble often starts as two males mature at the same time. Many fish sold as sailfins are hybrids with other mollies, and their sails and temperament vary."
+  },
+  {
+   "type": "h2",
+   "text": "Feed the grazers"
+  },
+  {
+   "type": "p",
+   "text": "Mollies graze all day in the wild. A tank with only a pinch of flake once a day leaves them hungry, and hungry mollies nip. Feed two or three times a day with vegetable flakes or spirulina, plus some protein, and let algae grow on rocks and the back glass."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 23–27 °C and pH 7–8, and notes that sailfins adapt to varying salinity. They grow larger than common mollies, so give them a long tank with open swimming space and plants along the back."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "The [molly aggression page](/fish-health/molly-aggressive) covers short-finned mollies, which follow the same rules."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive sailfin molly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are sailfin mollies aggressive?",
+     "a": "Males can be, with each other and with females."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "Two or three."
+    },
+    {
+     "q": "Why are my mollies nipping other fish?",
+     "a": "Usually hunger or crowding."
+    },
+    {
+     "q": "Do sailfins need salt?",
+     "a": "They tolerate it, but it is not required."
+    },
+    {
+     "q": "Why is my male molly's sail small?",
+     "a": "He may be young; sails grow over months."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Molly fish care",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Molly tank size calculator",
+     "url": "/calculators/molly-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sailfin-molly"
+    }
+   ]
+  }
+ ]
+}

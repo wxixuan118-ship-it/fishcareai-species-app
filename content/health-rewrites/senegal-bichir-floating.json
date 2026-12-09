@@ -1,0 +1,156 @@
+{
+ "slug": "senegal-bichir-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Senegal Bichir at the Surface: Air Breathing or Trouble?",
+ "meta_description": "Bichirs breathe air and often rest near the top, so a bichir at the surface can be normal. When it means poor water, a heavy meal or a sick fish.",
+ "intro": "Senegal bichirs have a pair of lungs as well as gills, and the species profile on this site notes that they breathe air directly from the surface. They swim up, gulp, and glide back down, and many also like to rest high in the tank, draped across plants, wood or a filter. That can look like floating. A bichir that cannot swim down, drifts limply or hangs at the top gasping is the one to worry about.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal surface habits"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**A gulp and back down:** routine air breathing, day and night.",
+    "**Lying on plant leaves or décor near the top:** a favourite resting spot.",
+    "**Hanging for a few seconds after a breath:** normal.",
+    "**More trips after feeding or in warm water:** the fish needs more oxygen then."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Trips to the surface every few seconds",
+     "Ammonia, nitrite or low oxygen in the water"
+    ],
+    [
+     "Floats tail-up or sideways and cannot dive",
+     "Buoyancy trouble or swallowed air"
+    ],
+    [
+     "Huge belly after a big meal, struggling to sink",
+     "Overeating or swallowed tank mate"
+    ],
+    [
+     "Limp, pale, drifting",
+     "Serious illness"
+    ],
+    [
+     "Pressed against the lid",
+     "Trying to escape poor water or a bully"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Check the water first"
+  },
+  {
+   "type": "p",
+   "text": "Air breathing does not make bichirs immune to poor water: ammonia and nitrite still burn their gills and skin, and they respond by breathing air more often. The profile gives 22–28 °C and pH 6.5–7.5. Test ammonia, nitrite and nitrate, and change water if anything is off."
+  },
+  {
+   "type": "h2",
+   "text": "After a big meal"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs eat large meals and will swallow any fish that fits in their mouth at night. A very full bichir can struggle to stay down for a day. Skip feeding for two or three days and check that all small tank mates are accounted for."
+  },
+  {
+   "type": "h2",
+   "text": "Keep the route to the air open"
+  },
+  {
+   "type": "p",
+   "text": "A lid that sits on the water, or a surface packed with floating plants, can make it hard for a bichir to breathe. Leave an air gap of a few centimetres and some clear surface. The lid must still be tight, because bichirs can climb out through small gaps."
+  },
+  {
+   "type": "h2",
+   "text": "If it cannot dive"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Move it to a hospital tank** with water shallow enough that it can rest on the bottom and still reach the surface.",
+    "**Keep the water very clean** and at the same temperature.",
+    "**Do not feed for a few days.**",
+    "**Talk to a vet** if it is not swimming normally within a week."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A healthy bichir at the surface moves away quickly when disturbed. A sick one stays put."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Senegal bichir at the surface FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bichir at the top of the tank?",
+     "a": "Usually air breathing or resting on décor."
+    },
+    {
+     "q": "Do bichirs need to breathe air?",
+     "a": "Yes. They have lungs and must reach the surface."
+    },
+    {
+     "q": "Why can't my bichir swim down?",
+     "a": "A heavy meal, swallowed air or illness."
+    },
+    {
+     "q": "Do bichirs need an air gap under the lid?",
+     "a": "Yes, with the lid still escape-proof."
+    },
+    {
+     "q": "What temperature do bichirs need?",
+     "a": "22–28 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Senegal bichir hiding",
+     "url": "/fish-health/senegal-bichir-hiding"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/senegal-bichir"
+    }
+   ]
+  }
+ ]
+}

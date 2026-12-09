@@ -1,0 +1,173 @@
+{
+ "slug": "german-blue-ram-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale German Blue Ram: Stress, Cold or Sickness?",
+ "meta_description": "German blue rams fade fast when stressed, cold or sick. How to read the colour change, what to test, and how to bring back the blue and gold.",
+ "intro": "German blue rams are bright yellow-gold with electric blue spangles and a red eye. They are also very sensitive. The species profile on this site warns that an ammonia spike or a temperature drop can be fatal. A pale ram is often the first sign that something has gone wrong, so treat colour loss as a warning.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal colour changes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**At night:** colours are duller.",
+    "**New fish:** pale until settled.",
+    "**After a fight:** the loser fades.",
+    "**Females:** show a pink-red belly, stronger than in males."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When to worry"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale plus…",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Dark stress bars, hiding",
+     "Stress or bullying"
+    ],
+    [
+     "Fast breathing",
+     "Ammonia, nitrite or low oxygen"
+    ],
+    [
+     "Temperature below 26 °C",
+     "Too cold"
+    ],
+    [
+     "White stringy droppings, thin",
+     "Internal parasites"
+    ],
+    [
+     "White spots",
+     "Ich"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "Rams need warm water. The profile gives 26–30 °C. A heater that fails or is set too low is a common cause of pale, stressed rams. Check the thermometer first."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "Rams need very clean water. The profile gives nitrate under 10 ppm, pH 5.5–7 and soft water. Test ammonia, nitrite and nitrate, and change water if needed."
+  },
+  {
+   "type": "h2",
+   "text": "Pairs and tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Rams are peaceful but can fight each other when pairing. A ram bullied by its partner or by other fish will pale and hide. Provide cover and avoid boisterous tank mates."
+  },
+  {
+   "type": "h2",
+   "text": "Bringing colour back"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the heater.**",
+    "**Test and change water.**",
+    "**Add cover and calm tank mates.**",
+    "**Feed varied foods:** frozen bloodworms, brine shrimp and quality pellets.",
+    "**Watch for illness** if colour does not return in a few days."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A pale ram that stops eating can go downhill quickly. Act early."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Colour forms that are meant to be pale"
+  },
+  {
+   "type": "p",
+   "text": "Not every ram is the wild blue-and-gold. Gold rams are bred to be yellow with little blue, and electric blue rams are almost entirely blue with no gold. Balloon rams have a short, round body and often duller colours. If a ram has looked this way since you bought it, it may simply be one of these forms."
+  },
+  {
+   "type": "h2",
+   "text": "Age"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a lifespan of 2–4 years and notes that wild rams live only 1–2 years, so shop fish are often already adults. A ram that slowly dulls over months, while still eating, may simply be getting old."
+  },
+  {
+   "type": "h2",
+   "text": "Pale German blue ram FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my German blue ram pale?",
+     "a": "Stress, cold water or poor water quality."
+    },
+    {
+     "q": "What temperature do rams need?",
+     "a": "26–30 °C."
+    },
+    {
+     "q": "Are rams sensitive?",
+     "a": "Yes, very."
+    },
+    {
+     "q": "Do female rams have a pink belly?",
+     "a": "Yes, stronger than in males."
+    },
+    {
+     "q": "How do I get my ram's colour back?",
+     "a": "Fix the water, check the heater and reduce stress."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "German blue ram tank size calculator",
+     "url": "/calculators/german-blue-ram-tank-size/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/german-blue-ram"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "slug": "dwarf-gourami-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Dwarf Gourami: Overfeeding, Dropsy or DGIV?",
+ "meta_description": "A swollen dwarf gourami may be overfed, constipated or have dropsy, but dwarf gourami iridovirus is a real risk. How to tell them apart and protect the tank.",
+ "intro": "Dwarf gouramis are colourful, peaceful fish that are popular in community tanks. A bloated dwarf gourami is more worrying than in many species because of dwarf gourami iridovirus (DGIV), a virus that spread through mass-farmed stock. The species profile on this site lists lethargy, colour loss and abdominal swelling as its signs, and there is no cure. Not every swollen dwarf gourami has DGIV, though: overfeeding and constipation are still more common.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Ruling out the simple causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Round after a meal, normal next day",
+     "Overfeeding"
+    ],
+    [
+     "Swollen, few or stringy droppings",
+     "Constipation"
+    ],
+    [
+     "Silvery female, still active",
+     "Possibly eggs"
+    ],
+    [
+     "Scales lifting like a pinecone",
+     "Dropsy"
+    ],
+    [
+     "Swelling plus colour loss, sores and lethargy",
+     "Possible DGIV"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What DGIV looks like"
+  },
+  {
+   "type": "p",
+   "text": "DGIV usually starts with a gourami that becomes lethargic, loses colour and stops eating. The belly may swell, and sores or dark patches can appear. Fish often die within weeks. The profile notes that DGIV has killed large numbers of farmed dwarf gouramis. It can spread to other dwarf gouramis and may affect other gourami species."
+  },
+  {
+   "type": "h2",
+   "text": "If you suspect DGIV"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Isolate the fish** in a separate tank at once.",
+    "**Do not share nets or equipment** between tanks.",
+    "**Watch other gouramis** for the same signs.",
+    "**Talk to a vet** if several fish are affected.",
+    "**Consider euthanasia** if the fish is suffering and not improving."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "There is no proven treatment for DGIV. Antibiotics may help secondary infections but do not cure the virus."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "If it is overfeeding or constipation"
+  },
+  {
+   "type": "p",
+   "text": "Skip food for a day or two, then feed small amounts of varied food. The profile recommends micro pellets and flakes balanced with daphnia, cyclops, brine shrimp and mosquito larvae, plus some vegetable-based food. Daphnia is especially helpful for constipation."
+  },
+  {
+   "type": "h2",
+   "text": "If it is dropsy"
+  },
+  {
+   "type": "p",
+   "text": "Move the fish to a hospital tank, add Epsom salt at about 1 tablespoon per 5 gallons, and keep the water very clean. An antibiotic may help if the cause is bacterial."
+  },
+  {
+   "type": "h2",
+   "text": "Water and setup"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–27 °C and pH 6.0–7.5, and advises calm water with easy access to the surface, because dwarf gouramis breathe air. Strong currents and heavy bubbling stress them."
+  },
+  {
+   "type": "h2",
+   "text": "Bloated dwarf gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my dwarf gourami bloated from DGIV?",
+     "a": "Possibly. Look for colour loss, sores and lethargy as well."
+    },
+    {
+     "q": "Can DGIV be cured?",
+     "a": "No. Isolate the fish and protect the others."
+    },
+    {
+     "q": "Why is my dwarf gourami fat?",
+     "a": "Often overfeeding or constipation."
+    },
+    {
+     "q": "Is DGIV contagious?",
+     "a": "Yes, to other dwarf gouramis and possibly other gouramis."
+    },
+    {
+     "q": "What should I feed a dwarf gourami?",
+     "a": "Micro pellets, flakes and small frozen or live foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Dwarf gourami tank size calculator",
+     "url": "/calculators/dwarf-gourami-tank-size/"
+    },
+    {
+     "label": "Bloated honey gourami",
+     "url": "/fish-health/honey-gourami-bloated"
+    },
+    {
+     "label": "Fish treatment planner",
+     "url": "/tools/fish-treatment-planner/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-gourami"
+    }
+   ]
+  }
+ ]
+}

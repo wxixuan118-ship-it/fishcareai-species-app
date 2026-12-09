@@ -1,0 +1,161 @@
+{
+ "slug": "pygmy-cory-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Pygmy Cory Darting Around: Play, Air or Irritation?",
+ "meta_description": "Pygmy corys often dart in mid-water and up for air. When fast swimming is normal, when it means poor water or parasites, and how to check.",
+ "intro": "Pygmy corydoras are not like most corys. Instead of staying on the bottom, they often swim in loose groups in mid-water, hovering and then darting off together. Quick trips to the surface for air are normal too. Darting becomes a concern when it is frantic, when the fish flick against the sand, or when it happens right after a water change or dose.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal darting"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Group zooms:** several pygmies darting together in mid-water.",
+    "**Air trips:** a dash to the surface and back down.",
+    "**Before feeding:** excited swimming when they expect food.",
+    "**After lights on:** a burst of activity."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Problem darting"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Also seen",
+    "What to check"
+   ],
+   "rows": [
+    [
+     "Flicking or scraping against sand",
+     "Skin parasites such as ich or flukes"
+    ],
+    [
+     "Constant trips to the surface",
+     "Low oxygen or warm water"
+    ],
+    [
+     "Darting right after a water change",
+     "Temperature or chlorine shock"
+    ],
+    [
+     "Darting after a dose",
+     "Medicine reaction"
+    ],
+    [
+     "Darting, then lying still",
+     "Ammonia or nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Air breathing"
+  },
+  {
+   "type": "p",
+   "text": "Corydoras can gulp air at the surface and absorb oxygen through their gut. An occasional trip is normal. Frequent trips mean the water is short of oxygen, too warm or polluted. The species profile on this site gives 22–26 °C for pygmy corys; above that they become stressed."
+  },
+  {
+   "type": "h2",
+   "text": "Water changes"
+  },
+  {
+   "type": "p",
+   "text": "Small fish in small tanks feel water changes strongly. Match the temperature of new water, use a dechlorinator, and avoid large changes in pH or hardness. The profile gives pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "If pygmies flick against the sand or rocks, look closely for white spots, cloudy skin or fast breathing. Treat for parasites with a medicine suitable for corydoras, starting at half the label dose because corys are sensitive to some medicines."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for a few minutes.** Group darting is normal.",
+    "**Test the water.**",
+    "**Add surface movement** if air trips are frequent.",
+    "**Check new water** before the next change.",
+    "**Treat for parasites** only if you see flicking or spots."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pygmy corys are happiest in groups of six or more. A small group is more nervous and darts more."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pygmy cory darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my pygmy corys swim in mid-water?",
+     "a": "It is normal for this species."
+    },
+    {
+     "q": "Why does my cory dart to the surface?",
+     "a": "To gulp air. Frequent trips mean low oxygen."
+    },
+    {
+     "q": "Is darting a sign of ich?",
+     "a": "If they also flick against the sand, it can be."
+    },
+    {
+     "q": "Are pygmy corys sensitive to medicine?",
+     "a": "Yes. Start with half doses."
+    },
+    {
+     "q": "How many pygmy corys should I keep?",
+     "a": "At least six."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Pale pygmy cory",
+     "url": "/fish-health/pygmy-cory-pale-color"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

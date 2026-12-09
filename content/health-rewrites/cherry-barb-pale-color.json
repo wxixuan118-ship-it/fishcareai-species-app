@@ -1,0 +1,161 @@
+{
+ "slug": "cherry-barb-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Cherry Barb: Female, Off-Season Male or Stressed?",
+ "meta_description": "Cherry barbs are only deep red when males are in breeding mood. How to tell a pale female or resting male from a stressed fish, and how to bring the red out.",
+ "intro": "Cherry barbs are named for the deep cherry red of breeding males, but that colour is not permanent. The species profile on this site describes males as turning vivid red when in breeding condition. Outside that, they can look orange-brown. Females are tan with a dark line along the side all the time. So a pale cherry barb is often a female or a male that is not displaying.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Who is pale?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fish",
+    "Normal colour"
+   ],
+   "rows": [
+    [
+     "Female",
+     "Tan or light brown with a dark side stripe"
+    ],
+    [
+     "Male, not displaying",
+     "Orange-brown to dull red"
+    ],
+    [
+     "Male, displaying or breeding",
+     "Deep cherry red"
+    ],
+    [
+     "Juvenile",
+     "Pale, like females"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "How to bring out the red"
+  },
+  {
+   "type": "p",
+   "text": "Males colour up when they have females to display to and rivals to compete with. A group of six or more, with more females than males, gives the best colour. Plants, dim light and dark substrate help them feel safe and show their red."
+  },
+  {
+   "type": "h2",
+   "text": "When pale means stress"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Clamped fins and hiding:** poor water or bullying.",
+    "**Fast breathing:** ammonia, nitrite or low oxygen.",
+    "**Pale and thin:** not getting food or illness.",
+    "**Pale after a move:** settling in; colour returns in days."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 6–8 and nitrate under 30 ppm. Test ammonia, nitrite and nitrate. Cherry barbs are hardy, but poor water dulls their colour."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Feed a varied diet: flakes, small pellets and frozen or live foods like bloodworms, daphnia and brine shrimp. Foods with natural pigments help colour."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Cherry barbs are peaceful and can be bullied by bigger or nippy fish. A bullied barb hides and stays pale. Choose calm tank mates of similar size."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is a female.**",
+    "**Keep a mixed group** of six or more.",
+    "**Add plants and dark substrate.**",
+    "**Test the water.**",
+    "**Vary the diet.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "The reddest male in the tank is usually the dominant one. Other males colour up when he is not around."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale cherry barb FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my cherry barb pale?",
+     "a": "It may be a female or a non-displaying male."
+    },
+    {
+     "q": "Are female cherry barbs red?",
+     "a": "No, they are tan with a dark stripe."
+    },
+    {
+     "q": "How do I make my cherry barbs redder?",
+     "a": "Keep males with females, add plants and feed well."
+    },
+    {
+     "q": "Do cherry barbs lose colour when stressed?",
+     "a": "Yes."
+    },
+    {
+     "q": "How many cherry barbs should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cherry barb tank size calculator",
+     "url": "/calculators/cherry-barb-tank-size/"
+    },
+    {
+     "label": "Cherry barb white spots",
+     "url": "/fish-health/cherry-barb-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cherry-barb"
+    }
+   ]
+  }
+ ]
+}

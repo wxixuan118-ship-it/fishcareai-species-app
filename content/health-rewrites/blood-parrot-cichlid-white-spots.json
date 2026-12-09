@@ -1,0 +1,168 @@
+{
+ "slug": "blood-parrot-cichlid-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Blood Parrot White Spots: Ich, Scratches or Fungus?",
+ "meta_description": "White spots on a blood parrot are often ich, but scrapes from décor and fungus also show up white. How to tell them apart and treat a fish with a small mouth.",
+ "intro": "Blood parrots are round, orange hybrid cichlids with a small, fixed mouth and a clumsy swimming style. White marks on their bright orange skin stand out. Raised white dots like salt grains are usually ich. Scrapes from décor and fluffy patches of fungus look different and need different care.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What the white marks mean"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Raised white dots, spreading",
+     "Ich"
+    ],
+    [
+     "White scratch lines or scraped patches",
+     "Injury from rough décor"
+    ],
+    [
+     "Fluffy white tufts",
+     "Fungus"
+    ],
+    [
+     "White, lumpy growths on fins",
+     "Lymphocystis"
+    ],
+    [
+     "White patch around the mouth",
+     "Mouth infection or injury"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why parrots get scraped"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots are not agile swimmers. Their body shape makes them bump into rocks, wood and glass. Rough décor causes scrapes, which turn white and can become infected. Use smooth décor and give them open space."
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Raise the temperature slowly** from 24–28 °C to about 30 °C, with aeration.",
+    "**Use an ich medicine** at the label dose, or salt at about 1–2 g per litre.",
+    "**Change water and vacuum** before each dose.",
+    "**Continue for several days** after the last spot."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Salt is usually tolerated well by blood parrots, but check tank mates and plants first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding during treatment"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots have small mouths and can struggle to eat. The species profile on this site recommends sinking pellets. Keep feeding during treatment so the fish stays strong, and remove leftovers to keep the water clean."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives nitrate under 30 ppm and pH 6.5–7.5. Blood parrots are large and messy eaters, so regular water changes matter."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new fish.",
+    "Use smooth décor.",
+    "Keep the temperature stable.",
+    "Avoid aggressive tank mates that cause stress."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dyed and painted parrots"
+  },
+  {
+   "type": "p",
+   "text": "Some blood parrots are sold artificially coloured, either dyed or with painted patterns and shapes on their sides. The marks fade over months, and the process stresses the fish. A fading coloured parrot may show pale or white patches where the dye used to be. That is not ich, but stressed fish of this kind catch ich and infections more easily, so watch them closely."
+  },
+  {
+   "type": "h2",
+   "text": "Blood parrot white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it ich or a scrape?",
+     "a": "Ich is raised dots that spread; scrapes are lines or patches."
+    },
+    {
+     "q": "Is salt safe for blood parrots?",
+     "a": "Usually."
+    },
+    {
+     "q": "What temperature for ich?",
+     "a": "About 30 °C, raised slowly."
+    },
+    {
+     "q": "Can blood parrots eat normally?",
+     "a": "They have small mouths; feed sinking pellets."
+    },
+    {
+     "q": "How do I prevent scrapes?",
+     "a": "Use smooth décor and give open space."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "What blood parrots eat",
+     "url": "/guides/parrot-fish-care/food/"
+    },
+    {
+     "label": "Blood parrot bulging eyes",
+     "url": "/fish-health/blood-parrot-cichlid-bulging-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blood-parrot-cichlid"
+    }
+   ]
+  }
+ ]
+}

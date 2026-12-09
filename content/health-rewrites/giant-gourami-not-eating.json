@@ -1,0 +1,157 @@
+{
+ "slug": "giant-gourami-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Giant Gourami Not Eating: Normal Fasting or a Real Problem?",
+ "meta_description": "Adult giant gouramis only need food every day or two. When a skipped meal is normal, when it means a cramped tank or poor water, and what to feed.",
+ "intro": "Giant gouramis are not ordinary aquarium fish. They are farmed as food fish in Southeast Asia, commonly reach 45 cm and can grow to 70 cm. The species profile on this site says to feed juveniles daily but grown adults only every day or two. So an adult that ignores food for a day may simply not be hungry. A fish that refuses food for several days, or a juvenile that stops eating, needs checking.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it really a problem?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What it usually means"
+   ],
+   "rows": [
+    [
+     "Adult skips one feed, otherwise active",
+     "Normal; adults do not need daily meals"
+    ],
+    [
+     "New fish refusing food for a few days",
+     "Settling in"
+    ],
+    [
+     "Juvenile not eating for two days",
+     "Stress, water or illness"
+    ],
+    [
+     "Refusing food, hanging at the surface",
+     "Water quality or low oxygen"
+    ],
+    [
+     "Refusing food, thin and hiding",
+     "Illness or a tank that is too small"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The tank-size problem"
+  },
+  {
+   "type": "p",
+   "text": "Shop juveniles are a few centimetres long, but the profile gives a minimum of 183 × 61 × 61 cm, about 180 gallons, for an adult. A giant gourami that has outgrown its tank is stressed, may become aggressive and often eats poorly. If your fish can barely turn around, appetite loss is a warning that it needs more space."
+  },
+  {
+   "type": "h2",
+   "text": "Water: big fish, big waste"
+  },
+  {
+   "type": "p",
+   "text": "A fish this size produces a lot of waste. The profile warns that large, warm fish kept at a pH of 7 or above need close watching for ammonia, because more of it is in the toxic form as pH and temperature rise. Test weekly, and change 30–50% of the water every week. Keep the temperature between 20 and 30 °C and the pH between 6.5 and 8.0."
+  },
+  {
+   "type": "h2",
+   "text": "Air access"
+  },
+  {
+   "type": "p",
+   "text": "Giant gouramis are obligate air-breathers. They must reach the surface to gulp air and cannot survive on oxygen from the water alone. A lid that sits on the water, or a surface covered in floating plants, can stop a gourami breathing comfortably. Leave an air gap and some open water."
+  },
+  {
+   "type": "h2",
+   "text": "What to feed"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Staple:** a large pellet sized to the fish's mouth, plus algae wafers.",
+    "**Plants and vegetables:** many adults take lettuce, peas or other greens.",
+    "**Treats:** earthworms or prawns now and then.",
+    "**Avoid:** live feeder fish, which carry disease."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Getting it eating again"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate,** and change water if needed.",
+    "**Check the air gap** and the temperature.",
+    "**Offer a different food:** a vegetable or an earthworm often tempts a reluctant fish.",
+    "**Feed at the same time each day.** Giant gouramis learn routines and recognise their owners.",
+    "**Plan a bigger tank** if the fish is cramped."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Giant gouramis can live more than 20 years. A healthy adult often eats with enthusiasm, so a fish that stays off food for more than a week needs a vet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Giant gourami not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How often should I feed an adult giant gourami?",
+     "a": "Every day or two, according to the species profile."
+    },
+    {
+     "q": "Why has my giant gourami stopped eating?",
+     "a": "Stress, poor water, a small tank or illness."
+    },
+    {
+     "q": "Do giant gouramis eat vegetables?",
+     "a": "Yes. Many adults readily eat greens."
+    },
+    {
+     "q": "How big a tank does a giant gourami need?",
+     "a": "About 180 gallons for an adult."
+    },
+    {
+     "q": "Can giant gouramis breathe air?",
+     "a": "Yes. They must reach the surface."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-gourami"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "slug": "tiger-barb-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Tiger Barb Losing Colour Over Time: Diet, Age or Water?",
+ "meta_description": "When tiger barbs slowly lose their gold and red over weeks, diet, water, age or a long-running stress is usually behind it. How to work out which.",
+ "intro": "A tiger barb that pales for an hour after losing a chase is just reacting to its place in the group; the [pale tiger barb page](/fish-health/tiger-barb-pale-color) covers that. This page is about a slower change: a school whose gold turns silvery, whose black bands go grey and whose red snouts disappear over several weeks. That kind of fade has a cause in the tank, and the timing usually points to it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Work back from when it started"
+  },
+  {
+   "type": "table",
+   "head": [
+    "The fade began…",
+    "Look at"
+   ],
+   "rows": [
+    [
+     "After switching to a new food",
+     "Diet; go back to a mix that includes frozen food"
+    ],
+    [
+     "After a heater change or in summer",
+     "Temperature above the 20–26 °C range"
+    ],
+    [
+     "Gradually, with fewer water changes",
+     "Nitrate creeping above 20 ppm"
+    ],
+    [
+     "After new fish arrived",
+     "Stress, bullying or a disease brought in"
+    ],
+    [
+     "Slowly over a year or more",
+     "Age; the profile gives about six years"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Which part of the colour is going?"
+  },
+  {
+   "type": "p",
+   "text": "A healthy wild-type tiger barb has a warm gold body, four crisp black bands and red on the snout and fin edges. Gold fading to silver with sharp bands still in place often follows diet or water. Bands going grey and blurred, with clamped fins, is more often stress or illness. Red disappearing first usually means the fish are no longer competing or displaying, which happens in small or very calm groups and in older fish."
+  },
+  {
+   "type": "h2",
+   "text": "Varieties are not faded fish"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs are bred in many forms. Albino tigers have pale bodies and white bands, green or moss tigers are dark green all over, and brightly coloured GloFish barbs are tiger barbs too. Compare a fish only with others of the same variety."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding for colour"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs are omnivores and greedy feeders. A diet of one flake for months is the most common reason for a slow fade. Rotate a quality flake or small pellet with frozen bloodworm, daphnia or brine shrimp two or three times a week, and add some plant matter such as spirulina flakes. Foods with natural pigments help the red come back."
+  },
+  {
+   "type": "h2",
+   "text": "Water over the long run"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 20–26 °C, pH 6–8 and nitrate under 20 ppm. Many tiger barbs live in warm community tanks above that range, and a slow decline in colour is one of the first signs. Test nitrate as well as ammonia, because it builds up quietly between water changes."
+  },
+  {
+   "type": "h2",
+   "text": "A plan"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note when the fade started** and what changed around then.",
+    "**Test nitrate, ammonia and temperature.**",
+    "**Vary the diet** and keep it varied.",
+    "**Grow the group** to ten or more if it is small, so the fish compete and display.",
+    "**Allow three to four weeks** for colour to return."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "If a single barb fades while the rest stay bright, check it for weight loss, clamped fins or spots before changing anything for the whole tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tiger barb losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my tiger barbs losing colour?",
+     "a": "Usually diet, nitrate, warm water or age."
+    },
+    {
+     "q": "Is my albino tiger barb faded?",
+     "a": "No. Albino tigers are naturally pale with white bands."
+    },
+    {
+     "q": "Are GloFish barbs tiger barbs?",
+     "a": "Yes. Compare them only with other GloFish barbs."
+    },
+    {
+     "q": "How long until colour comes back?",
+     "a": "Often three to four weeks after the cause is fixed."
+    },
+    {
+     "q": "Do old tiger barbs fade?",
+     "a": "Yes, many lose some red with age."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Tiger barb tank size calculator",
+     "url": "/calculators/tiger-barb-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tiger-barb"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "slug": "panda-cory-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Panda Cory Swimming Sideways or Rolling Over",
+ "meta_description": "A panda cory on its side is often reacting to ammonia, nitrite or medicine. What sideways swimming means in corys, what to test, and how to help.",
+ "intro": "Panda corydoras are small, peaceful catfish with a white body and black patches over the eyes, dorsal fin and tail, like a panda. Healthy pandas move along the bottom upright, sifting the substrate with their barbels. A panda that rolls onto its side, swims at an angle or struggles to stay upright is in trouble. In corys, this is often a reaction to poor water or medicine.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Common causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several corys rolling or twitching",
+     "Ammonia or nitrite poisoning"
+    ],
+    [
+     "Sideways after a medicine dose",
+     "Medicine reaction"
+    ],
+    [
+     "After a big water change",
+     "Temperature or chlorine shock"
+    ],
+    [
+     "One cory, bloated",
+     "Swim bladder trouble or swallowed air"
+    ],
+    [
+     "Sideways with red fins or barbels",
+     "Bacterial infection"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water first"
+  },
+  {
+   "type": "p",
+   "text": "Corys live on the bottom, where waste builds up. Ammonia and nitrite hit them first. Test immediately and do a partial water change if anything is above zero. The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Medicine reactions"
+  },
+  {
+   "type": "p",
+   "text": "Corys are sensitive to some medicines, especially those containing copper, formalin or malachite green at full strength. If corys roll over after a dose, change 30–50% of the water and add carbon to the filter."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder and air"
+  },
+  {
+   "type": "p",
+   "text": "Corys gulp air at the surface. Sometimes they take in too much and float or tilt for a while. If the cory rights itself within a day, it was probably air."
+  },
+  {
+   "type": "h2",
+   "text": "Substrate"
+  },
+  {
+   "type": "p",
+   "text": "Pandas need soft sand or smooth gravel. Sharp gravel damages their barbels and belly, and infections can follow."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Change water** if needed.",
+    "**Stop any medicine** and add carbon.",
+    "**Move a weak cory** to shallow water in a hospital tank.",
+    "**Watch the rest of the group.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If several corys are on their sides at once, treat it as a water emergency."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Panda cory sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my panda cory on its side?",
+     "a": "Often poor water or a medicine reaction."
+    },
+    {
+     "q": "Are corys sensitive to medicine?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can corys recover from ammonia poisoning?",
+     "a": "Often, if the water is fixed quickly."
+    },
+    {
+     "q": "What substrate do pandas need?",
+     "a": "Soft sand or smooth gravel."
+    },
+    {
+     "q": "How many panda corys should I keep?",
+     "a": "At least six."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Corydoras tank size calculator",
+     "url": "/calculators/corydoras-tank-size/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/panda-cory"
+    }
+   ]
+  }
+ ]
+}

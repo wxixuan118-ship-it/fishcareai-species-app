@@ -1,0 +1,148 @@
+{
+ "slug": "giant-gourami-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Giant Gourami White Spots: Treating Ich in a Very Big Fish",
+ "meta_description": "Ich on a giant gourami means dosing a huge tank or moving a big fish. How to confirm it, why salt suits this species, and how to keep air access open.",
+ "intro": "Giant gouramis are sold as small, striped juveniles but grow into huge fish, commonly 45 cm and up to 70 cm according to the species profile on this site. Ich, the parasite that causes salt-grain white spots, is most common in young fish soon after purchase. In adults it is less common but harder to treat, because of the volume of water involved.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Raised white dots across body and fins",
+     "Ich"
+    ],
+    [
+     "Fuzzy white tufts on a wound",
+     "Fungus"
+    ],
+    [
+     "White patches on the lips or mouth",
+     "Bacterial infection or injury from glass"
+    ],
+    [
+     "Pale vertical bars fading in a juvenile",
+     "Normal; barring fades with age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Salt suits this species"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that giant gouramis have been recorded from brackish water and tolerate a little salt. That makes aquarium salt a good option. A commonly used level is 1–3 grams per litre, added in stages over a day or two. Check tank mates first: many catfish and plants do not tolerate salt."
+  },
+  {
+   "type": "h2",
+   "text": "Dosing a big tank"
+  },
+  {
+   "type": "p",
+   "text": "Work out the real water volume. A 180-gallon tank with rocks, wood and substrate holds less than 180 gallons. Overdosing a big tank is easy and expensive. For juveniles, a separate hospital tank is often simpler."
+  },
+  {
+   "type": "h2",
+   "text": "Heat"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 20–30 °C. Raising the temperature slowly to about 29–30 °C speeds up the parasite's life cycle. Add aeration, because warm water holds less oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "Keep the air gap"
+  },
+  {
+   "type": "p",
+   "text": "Giant gouramis are obligate air-breathers and must reach the surface. Do not cover the surface or lower the lid during treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment plan"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Measure the real water volume.**",
+    "**Raise the temperature slowly** with aeration.",
+    "**Add salt or medicine** at the right dose.",
+    "**Change water and vacuum** regularly.",
+    "**Continue for several days** after the last spot."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Giant gouramis can damage themselves thrashing in a small net. Move them with a large container or a soft sling."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Giant gourami white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can giant gouramis get ich?",
+     "a": "Yes, especially young ones."
+    },
+    {
+     "q": "Is salt safe for giant gouramis?",
+     "a": "Yes, they tolerate some salt."
+    },
+    {
+     "q": "How do I treat a big tank?",
+     "a": "Measure the real volume and dose carefully."
+    },
+    {
+     "q": "Do giant gouramis need air?",
+     "a": "Yes. Keep the surface open."
+    },
+    {
+     "q": "What temperature should I use?",
+     "a": "About 29–30 °C, raised slowly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Giant gourami not eating",
+     "url": "/fish-health/giant-gourami-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-gourami"
+    }
+   ]
+  }
+ ]
+}

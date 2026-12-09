@@ -1,0 +1,152 @@
+{
+ "slug": "white-cloud-mountain-minnow-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "White Cloud Minnow Sinking or Sitting on the Bottom",
+ "meta_description": "White clouds normally swim near the top. Why one sits on the bottom, from warm water to swim bladder trouble or illness, and what to do.",
+ "intro": "White cloud mountain minnows are active fish that spend most of their time in the upper half of the tank. One that sits on the bottom, sinks after it stops swimming or struggles to rise has a problem. The usual causes are water that is too warm, swim bladder trouble, poor water or illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Possible causes"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Several fish sluggish near the bottom",
+     "Water too warm or poor water quality"
+    ],
+    [
+     "One fish sinks and struggles to rise",
+     "Swim bladder trouble"
+    ],
+    [
+     "Sinking after a big meal",
+     "Constipation or overeating"
+    ],
+    [
+     "Sitting still with clamped fins",
+     "Stress or illness"
+    ],
+    [
+     "Very old fish slowing down",
+     "Age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 16–22 °C and warns that white clouds become lethargic above 22 °C. Many are kept in tropical tanks that are too warm for them. Warm water holds less oxygen and slows them down."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "p",
+   "text": "A white cloud that sinks when it stops swimming may have swim bladder trouble, often linked to overeating or constipation. Fast it for a day or two, then feed small amounts of varied food such as daphnia."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "Test ammonia, nitrite and nitrate. The profile gives nitrate under 20 ppm. Small unheated tanks can build up waste quickly."
+  },
+  {
+   "type": "h2",
+   "text": "Sinking versus floating"
+  },
+  {
+   "type": "p",
+   "text": "Floating at the surface usually points to oxygen or swallowed air; sinking points more to constipation, weakness or illness. The [floating white cloud page](/fish-health/white-cloud-mountain-minnow-floating) covers the opposite problem."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature.**",
+    "**Test the water.**",
+    "**Fast the fish** for a day or two.",
+    "**Feed daphnia** afterwards.",
+    "**Isolate a fish** that keeps sinking and stops eating."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "White clouds in a cold tank in winter may slow down and stay lower. That is normal if they still eat and move when disturbed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my white cloud on the bottom?",
+     "a": "Warm water, swim bladder trouble or illness."
+    },
+    {
+     "q": "What temperature do white clouds need?",
+     "a": "16–22 °C."
+    },
+    {
+     "q": "Can white clouds get swim bladder disease?",
+     "a": "Yes."
+    },
+    {
+     "q": "Is it normal for white clouds to slow down in winter?",
+     "a": "Yes, in cool water."
+    },
+    {
+     "q": "What should I feed a sinking fish?",
+     "a": "Fast it, then feed daphnia."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Bloated white cloud minnow",
+     "url": "/fish-health/white-cloud-mountain-minnow-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

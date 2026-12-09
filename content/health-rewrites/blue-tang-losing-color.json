@@ -1,0 +1,173 @@
+{
+ "slug": "blue-tang-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Blue Tang Losing Colour: Night Pale, Stress or HLLE?",
+ "meta_description": "Blue tangs fade at night and under stress, but lasting colour loss can mean poor diet or head and lateral line erosion. What to check and how to help.",
+ "intro": "Blue tangs (Paracanthurus hepatus) are bright royal blue with a black pattern and a yellow tail. Their colour changes more than many owners expect. They turn pale at night and when frightened. The species profile on this site also notes that they change colour as they mature. Fading that lasts during the day points to stress, diet or disease.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal colour changes"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**At night:** paler, sometimes with a whitish patch.",
+    "**When frightened:** colour fades quickly.",
+    "**Juveniles:** colours change as they grow.",
+    "**New fish:** pale until settled."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Problem fading"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Pale during the day, hiding",
+     "Stress or bullying"
+    ],
+    [
+     "Pale pits on the head and lateral line",
+     "HLLE (head and lateral line erosion)"
+    ],
+    [
+     "Faded colour, thin",
+     "Poor diet"
+    ],
+    [
+     "Pale with white spots",
+     "Marine ich"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Blue tangs are algae grazers. A diet of only meaty foods dulls their colour. Offer seaweed sheets and quality marine foods daily."
+  },
+  {
+   "type": "h2",
+   "text": "HLLE"
+  },
+  {
+   "type": "p",
+   "text": "HLLE causes pale pits around the head and along the lateral line. It is linked to poor diet, stray electrical current and activated carbon dust. Improve the diet and check equipment."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Tangs can fight each other. A bullied tang hides and fades. Keep one tang of a kind unless the tank is very large."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C and pH 8.1–8.4. Keep the water stable."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is night colour.**",
+    "**Improve the diet** with seaweed.",
+    "**Watch for HLLE pits.**",
+    "**Check for bullies.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A blue tang that is pale at night and bright by day is healthy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Graze all day"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, tangs pick at algae for most of the day. In a tank, clip a sheet of seaweed to the glass once or twice a day and add a quality marine pellet with spirulina. Tangs fed only frozen meaty foods often look dull within weeks, and diet is linked with HLLE as well."
+  },
+  {
+   "type": "h2",
+   "text": "Blue tang losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my blue tang pale at night?",
+     "a": "It is normal."
+    },
+    {
+     "q": "What is HLLE?",
+     "a": "Head and lateral line erosion, seen as pale pits."
+    },
+    {
+     "q": "What should blue tangs eat?",
+     "a": "Seaweed and quality marine foods."
+    },
+    {
+     "q": "Do tangs fight each other?",
+     "a": "Yes, often."
+    },
+    {
+     "q": "Can colour come back?",
+     "a": "Often, with better diet and less stress."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Tang diseases",
+     "url": "/guides/tang-fish-care/diseases/"
+    },
+    {
+     "label": "What tangs eat",
+     "url": "/guides/tang-fish-care/food/"
+    },
+    {
+     "label": "Blue tang white spots",
+     "url": "/fish-health/blue-tang-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blue-tang"
+    }
+   ]
+  }
+ ]
+}

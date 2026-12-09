@@ -1,0 +1,139 @@
+{
+ "slug": "black-neon-tetra-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Neon Tetra Black Spots: Stripe, Burns or Parasites?",
+ "meta_description": "Black neon tetras carry a wide black band by design. How to tell it from black spot disease, dark healing burns or bruises, and what to do about each.",
+ "intro": "Black neon tetras (Hyphessobrycon herbertaxelrodi) are small, tough tetras from the Pantanal wetlands of Brazil, about 3.5 cm long. The species profile on this site stresses that they are not neon tetras at all: there is no blue line. Instead, a broad black band runs along the lower half of the body with a thin, pale green-white line above it. Owners who expect a neon sometimes take that band, or its uneven edge, for disease.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where the black should be"
+  },
+  {
+   "type": "p",
+   "text": "The band starts behind the gill cover and runs to the base of the tail, getting wider towards the back. It looks deepest in settled fish over dark substrate and greyer in a stressed or newly bought fish. The top of the eye is red. All of this is normal, and it looks the same on every fish in the school."
+  },
+  {
+   "type": "h2",
+   "text": "Marks that do not belong"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Mark",
+    "What it usually is",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Pinhead black dots scattered over the body",
+     "Fluke cysts (black spot disease)",
+     "Check the fish's source; ask a vet"
+    ],
+    [
+     "Dark, smudged fin edges",
+     "Old ammonia burn or nipping healing",
+     "Test water; watch the edges regrow"
+    ],
+    [
+     "A single dark blotch on one side",
+     "Bruise from a net or collision",
+     "Usually fades in one to two weeks"
+    ],
+    [
+     "Black area spreading with pale skin around it",
+     "Chronic infection",
+     "Isolate and seek advice"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pond-raised fish and flukes"
+  },
+  {
+   "type": "p",
+   "text": "Many black neons are farmed in outdoor ponds. There, fluke larvae from snails can burrow into the skin and form tiny black cysts, which is what black spot disease is. The cysts cannot spread from fish to fish in a home tank without the snail and bird hosts, so other fish are not at risk. Heavy infestations weaken a fish, though, and a vet can advise on a dewormer."
+  },
+  {
+   "type": "h2",
+   "text": "Burns in small tanks"
+  },
+  {
+   "type": "p",
+   "text": "In a small or newly set-up tank, ammonia can rise fast enough to burn the skin and fin edges. As these heal they often darken. Test ammonia and nitrite and keep both at zero."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping the school settled"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a wide range, 20–28 °C and pH 5.0–7.5, and recommends a group of at least 8–10 in a tank 80 cm long or more. A larger school is calmer, colours more evenly and is less likely to nip or bruise its members."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "If only one fish has extra dark marks and the rest look clean, compare it closely with its schoolmates under good light before treating anything."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black neon tetra black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is the black band on my black neon normal?",
+     "a": "Yes. It runs along the lower half of every black neon."
+    },
+    {
+     "q": "Is a black neon tetra a kind of neon tetra?",
+     "a": "No. It is a different species with no blue line."
+    },
+    {
+     "q": "Can black spot disease spread in my tank?",
+     "a": "Not without the snail and bird hosts it needs."
+    },
+    {
+     "q": "Why are my black neon's fin edges dark?",
+     "a": "Often healing ammonia burns or nipping."
+    },
+    {
+     "q": "How many black neons should I keep?",
+     "a": "At least 8–10."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-neon-tetra"
+    }
+   ]
+  }
+ ]
+}

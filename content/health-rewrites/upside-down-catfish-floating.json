@@ -1,0 +1,149 @@
+{
+ "slug": "upside-down-catfish-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Upside Down Catfish Floating: Normal Posture or a Problem?",
+ "meta_description": "Upside down catfish swim belly-up by design. How to tell normal inverted swimming from a sick, floating fish, and what it means when one turns upright.",
+ "intro": "Upside down catfish (Synodontis nigriventris) spend much of their time swimming belly-up, under leaves and at the surface. The species profile on this site explains that this posture is efficient, not a defect, and that the dark belly, which gives the species its name, blends with the water seen from above. So a catfish floating upside down is usually just being itself. The warning signs are different.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal upside down behaviour"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Swimming belly-up** under leaves, wood or the surface.",
+    "**Feeding upside down** at the surface, taking flakes from below.",
+    "**Briefly upright** when feeding on the bottom or darting away.",
+    "**Juveniles under about two months** swim upright; they turn over as they grow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When it is a problem"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Limp, drifting, not swimming",
+     "Serious illness or dying fish"
+    ],
+    [
+     "Adult staying upright and listless",
+     "Water quality problem"
+    ],
+    [
+     "Stuck at the surface, struggling",
+     "Swim bladder trouble or bloating"
+    ],
+    [
+     "Fast breathing at the surface",
+     "Low oxygen or ammonia"
+    ],
+    [
+     "Hiding all day, alone",
+     "Stress from being kept singly"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The upright warning"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that an adult that stays upright and listless should prompt a water test. Test ammonia, nitrite and nitrate, and check the temperature. The profile suggests about 24–26 °C and near-neutral pH."
+  },
+  {
+   "type": "h2",
+   "text": "Company and feeding"
+  },
+  {
+   "type": "p",
+   "text": "These catfish are much happier in a group of four or five. A lone fish often wedges itself in a cave all day. They feed mainly at night, so add some sinking pellets or frozen bloodworms after lights out."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish swim.** Active, inverted swimming is normal.",
+    "**Test the water** if it stays upright or limp.",
+    "**Fast it for a day** if it is bloated and struggling.",
+    "**Add more catfish** if it is kept alone.",
+    "**Feed after dark.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A healthy upside down catfish moves away quickly when disturbed, even while belly-up."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Upside down catfish floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it normal for my catfish to float upside down?",
+     "a": "Yes, it is how this species swims."
+    },
+    {
+     "q": "Why is my upside down catfish swimming upright?",
+     "a": "Juveniles swim upright; an upright, listless adult needs a water test."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Four or five."
+    },
+    {
+     "q": "When do they eat?",
+     "a": "Mostly at night."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "About 24–26 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/upside-down-catfish"
+    }
+   ]
+  }
+ ]
+}

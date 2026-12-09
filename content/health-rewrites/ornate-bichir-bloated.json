@@ -1,0 +1,156 @@
+{
+ "slug": "ornate-bichir-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Ornate Bichir: Big Meal, Eaten Tank Mate or Dropsy?",
+ "meta_description": "Bichirs gorge and swallow sleeping fish at night, so a fat belly is often food. How to tell a full bichir from constipation or dropsy, and what to do.",
+ "intro": "Ornate bichirs are night hunters with big appetites. After a large meal their belly can bulge noticeably, and it takes a day or two to go down. A sudden bulge in the morning, together with a missing small fish, usually tells its own story. Swelling that lasts, or comes with raised scales, is a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Check the head count"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs eat any fish that fits in their mouth, usually at night when the small fish are resting. If a bichir looks fat in the morning and a tetra or small catfish is missing, it was probably eaten. Keep bichirs with tank mates too large to swallow."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Big belly after feeding, smaller next day",
+     "Large meal"
+    ],
+    [
+     "Sudden bulge, small fish missing",
+     "Ate a tank mate"
+    ],
+    [
+     "Swelling for days, few droppings",
+     "Constipation"
+    ],
+    [
+     "Scales lifting, fish sluggish",
+     "Dropsy"
+    ],
+    [
+     "Swelling plus weight loss elsewhere",
+     "Internal parasites or chronic illness"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a bichir"
+  },
+  {
+   "type": "p",
+   "text": "Feed meaty foods such as prawns, bloodworms, earthworms and sinking carnivore pellets. Adults do not need to eat every day; several meals a week is plenty. Avoid feeder fish, which carry parasites and can lead to blockages from bones and fins."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "A bichir fed only dry pellets, or fed large amounts at once, can become constipated. Skip feeding for a few days, then offer smaller meals of varied, moist foods."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "If the scales lift away from the body and the fish is sluggish, move it to a hospital tank, keep the water very clean and add Epsom salt at about 1 tablespoon per 5 gallons. An antibiotic may help if a vet advises it."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 23–27 °C, pH 6–8 and nitrate under 20 ppm, and notes that ornate bichirs can be sensitive to water quality changes. Test regularly, especially after heavy feeding."
+  },
+  {
+   "type": "h2",
+   "text": "What to do"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count your fish.**",
+    "**Skip feeding for a few days.**",
+    "**Feed smaller, varied meals** afterwards.",
+    "**Check the water.**",
+    "**Isolate a bichir with lifted scales.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bichirs breathe air at the surface. A bloated bichir that struggles to reach the surface needs shallower water in a hospital tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated ornate bichir FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bichir so fat?",
+     "a": "Usually a big meal or a swallowed tank mate."
+    },
+    {
+     "q": "Do bichirs eat other fish?",
+     "a": "Yes, any that fit in their mouth."
+    },
+    {
+     "q": "How often should I feed a bichir?",
+     "a": "Several times a week for adults."
+    },
+    {
+     "q": "Can bichirs get dropsy?",
+     "a": "Yes, but it is uncommon."
+    },
+    {
+     "q": "Should I feed feeder fish?",
+     "a": "No."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ornate-bichir"
+    }
+   ]
+  }
+ ]
+}

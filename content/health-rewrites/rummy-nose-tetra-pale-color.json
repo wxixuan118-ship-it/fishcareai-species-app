@@ -1,0 +1,157 @@
+{
+ "slug": "rummy-nose-tetra-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Rummy Nose Tetra Pale Nose: Your Early Warning System",
+ "meta_description": "A rummy nose tetra's red nose fades when something is wrong. How to read the signal, what to test first, and when pale noses are normal.",
+ "intro": "Rummy nose tetras have a bright red nose and head. The species profile on this site points out that this red blush fades when the fish is stressed, which makes it a useful water-quality indicator. Many keepers treat rummies as a canary in the tank: if the noses pale, test the water before anything else.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "When pale is normal"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**At night and early morning:** noses are paler while the fish rest.",
+    "**Right after a water change:** colour may dip for an hour.",
+    "**New fish:** pale until they settle in a school.",
+    "**During a scare:** colour returns once the school calms."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "When pale is a warning"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale noses plus…",
+    "What to check"
+   ],
+   "rows": [
+    [
+     "Whole school pale for hours",
+     "Ammonia, nitrite, nitrate, temperature"
+    ],
+    [
+     "School scattered, not tight",
+     "Stress from tank mates or poor water"
+    ],
+    [
+     "White spots appearing",
+     "Ich"
+    ],
+    [
+     "One fish pale and thin",
+     "Individual illness"
+    ],
+    [
+     "Pale after adding hard tap water",
+     "pH or hardness shift"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "The rummy test"
+  },
+  {
+   "type": "p",
+   "text": "When the noses fade and nothing else has changed, test ammonia, nitrite and nitrate. The profile gives a nitrate target under 10 ppm, stricter than most fish, so a tank that is fine for other species may still be too much for rummies. Also check the temperature: the profile gives 24–26 °C."
+  },
+  {
+   "type": "h2",
+   "text": "Soft, acidic water"
+  },
+  {
+   "type": "p",
+   "text": "Rummy noses come from soft, acidic water. The profile gives pH 5.5–6.5. Hard, alkaline water does not kill them quickly but keeps them dull and stressed. If your tap water is hard, mix it with RO water or rainwater."
+  },
+  {
+   "type": "h2",
+   "text": "Schooling"
+  },
+  {
+   "type": "p",
+   "text": "Rummies school so tightly they seem to move as one. A school of fewer than six is nervous and paler. A larger school, eight or more, shows the best colour."
+  },
+  {
+   "type": "h2",
+   "text": "Bringing the red back"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test and fix the water.**",
+    "**Keep nitrate under 10 ppm** with regular changes.",
+    "**Soften hard water** gradually.",
+    "**Increase the school size.**",
+    "**Add plants and dim the light** a little."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Noses should return to red within hours of fixing a water problem. If they do not, look for illness."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rummy nose pale FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my rummy nose tetras' noses pale?",
+     "a": "Usually stress from water quality."
+    },
+    {
+     "q": "Is it normal for noses to be pale at night?",
+     "a": "Yes."
+    },
+    {
+     "q": "What nitrate do rummies need?",
+     "a": "Under 10 ppm."
+    },
+    {
+     "q": "Do rummies need soft water?",
+     "a": "Yes, soft and acidic."
+    },
+    {
+     "q": "How many rummies should I keep?",
+     "a": "At least six; eight or more is better."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Rummy nose tetra white spots",
+     "url": "/fish-health/rummy-nose-tetra-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rummy-nose-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "slug": "rainbow-fish-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Rainbowfish: Eggs, Old Males or Dropsy?",
+ "meta_description": "Female rainbowfish fill with eggs almost daily and older males grow deep-bodied. How to tell normal shape from overeating, constipation or dropsy.",
+ "intro": "Rainbowfish change shape more than most community fish. Females in a healthy group carry eggs almost all the time, and mature males grow taller and deeper in the body with age. Both can look \"bloated\" to a new owner. Overeating is common too, because rainbows race for food. Swelling with raised scales or a thin back is the kind that needs action.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Shapes that are normal"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fish",
+    "What you see",
+    "Normal?"
+   ],
+   "rows": [
+    [
+     "Mature male",
+     "Tall, deep body and high back",
+     "Yes; it develops with age"
+    ],
+    [
+     "Female in a mixed group",
+     "Rounder belly most days",
+     "Yes; she spawns small batches daily"
+    ],
+    [
+     "Any fish after feeding",
+     "Round belly for a few hours",
+     "Yes, if it goes down by the next day"
+    ],
+    [
+     "Any fish, scales lifting",
+     "Pinecone outline from above",
+     "No; likely dropsy"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Daily spawners"
+  },
+  {
+   "type": "p",
+   "text": "Rainbowfish do not release all their eggs at once. In a tank with males, females scatter a few eggs each morning among fine-leaved plants or a spawning mop, and do it again the next day. A female who is always a little round is normal. One who keeps swelling, with no males in the tank, may be holding eggs; adding a male or more plants usually helps."
+  },
+  {
+   "type": "h2",
+   "text": "Fast eaters"
+  },
+  {
+   "type": "p",
+   "text": "Rainbows feed at the surface and in mid-water and grab food quickly. The boldest fish take far more than their share and can look stuffed. Dry flake also swells in the gut and can carry air down with it. Feed two or three small meals a day, soak dry food briefly, and include frozen daphnia or brine shrimp to keep the gut moving."
+  },
+  {
+   "type": "h2",
+   "text": "Signs of illness"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Scales lifting:** dropsy. Move the fish to a hospital tank with Epsom salt at about 1 tablespoon per 5 gallons.",
+    "**Swollen belly but bony back and tail:** internal parasites or a chronic infection.",
+    "**No droppings for days:** constipation; fast for a day, then feed daphnia.",
+    "**Swelling plus clamped fins and hiding:** a sick fish, not eggs."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–27 °C, pH 7–8 and nitrate under 30 ppm, with 150 litres as a minimum. Rainbows like hard, alkaline water; soft, acidic water stresses them over time."
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Seen from above, a female full of eggs is wider but smooth. A fish with dropsy shows scales standing out from the body like a pinecone."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated rainbowfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my rainbowfish pregnant?",
+     "a": "They lay eggs. A round female is usually carrying eggs."
+    },
+    {
+     "q": "Why is my male rainbowfish so tall?",
+     "a": "Mature males develop a deep body. That is normal."
+    },
+    {
+     "q": "How often do rainbowfish spawn?",
+     "a": "Often a few eggs every day in a healthy group."
+    },
+    {
+     "q": "How often should I feed rainbowfish?",
+     "a": "Two or three small meals a day."
+    },
+    {
+     "q": "Can rainbowfish get dropsy?",
+     "a": "Yes, but eggs and overeating are far more common."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Rainbowfish water parameters",
+     "url": "/guides/rainbow-fish-care/water-parameters/"
+    },
+    {
+     "label": "Aggressive rainbowfish",
+     "url": "/fish-health/rainbow-fish-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-fish"
+    }
+   ]
+  }
+ ]
+}

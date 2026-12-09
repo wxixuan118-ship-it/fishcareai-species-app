@@ -1,0 +1,156 @@
+{
+ "slug": "chinese-algae-eater-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Chinese Algae Eater: Why Adults Turn Nasty",
+ "meta_description": "Chinese algae eaters change as they grow: adults stop eating algae, defend territory and latch onto other fish. How to protect tank mates and what to do.",
+ "intro": "Chinese algae eaters (Gyrinocheilus aymonieri) are sold as small algae grazers, often in a gold colour form. The species profile on this site warns that they become aggressive and useless for algae control as they mature. Adults defend territory, chase other fish and may latch onto flat-bodied fish such as discus or angelfish to rasp their slime coat.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What aggression looks like"
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Chasing fish away from rocks and glass",
+     "Territory"
+    ],
+    [
+     "Latching onto the side of another fish",
+     "Feeding on its slime coat"
+    ],
+    [
+     "Pale or damaged patches on tank mates",
+     "Slime-coat damage"
+    ],
+    [
+     "Fighting with another CAE",
+     "Rivalry"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Why it happens"
+  },
+  {
+   "type": "p",
+   "text": "Young CAEs eat algae. As they grow, they need more protein and become territorial. The profile also notes that they have a special mouth with a separate opening for breathing, which lets them stay attached while feeding. That makes them very good at latching onto other fish."
+  },
+  {
+   "type": "h2",
+   "text": "Protecting tank mates"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove slow, flat-bodied fish** like discus and angelfish from the tank.",
+    "**Feed protein:** sinking pellets and frozen foods.",
+    "**Add territory:** rocks and wood to break up sight lines.",
+    "**Keep only one CAE** per tank.",
+    "**Rehome the CAE** if attacks continue."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Damaged slime coats can lead to infections. Watch injured fish for fungus or bacteria."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tank and water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 150 litres as a minimum, 25–28 °C and pH 6–8. A cramped CAE is more aggressive."
+  },
+  {
+   "type": "h2",
+   "text": "Better algae eaters"
+  },
+  {
+   "type": "p",
+   "text": "For algae control in a community tank, consider Siamese algae eaters, otocinclus or nerite snails, depending on tank size."
+  },
+  {
+   "type": "h2",
+   "text": "Night-time attacks"
+  },
+  {
+   "type": "p",
+   "text": "Much of the damage happens after lights out, when slow fish rest near the bottom or the glass. If tank mates show round, pale marks or patches of missing slime in the morning and you never see a fight, the CAE is the most likely cause. Watch the tank with a dim light for an hour after dark to confirm it."
+  },
+  {
+   "type": "h2",
+   "text": "Gold or wild type, same habits"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that the gold colour form is sold more often than the wild brown-striped fish. Both grow up the same way, so a gold CAE is no gentler."
+  },
+  {
+   "type": "h2",
+   "text": "Chinese algae eater aggression FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Chinese algae eater aggressive?",
+     "a": "Adults become territorial and need more protein."
+    },
+    {
+     "q": "Do CAEs attack other fish?",
+     "a": "Yes, they may latch onto flat-bodied fish."
+    },
+    {
+     "q": "Can I keep two CAEs?",
+     "a": "Usually not."
+    },
+    {
+     "q": "Do adults eat algae?",
+     "a": "Less as they mature."
+    },
+    {
+     "q": "What is a better algae eater?",
+     "a": "Siamese algae eaters, otocinclus or nerite snails."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Algae eater fish guide",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Siamese algae eater guide",
+     "url": "/guides/algae-eater-fish/siamese-algae-eaters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chinese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

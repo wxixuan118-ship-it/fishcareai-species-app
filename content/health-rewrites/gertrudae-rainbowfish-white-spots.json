@@ -1,0 +1,168 @@
+{
+ "slug": "gertrudae-rainbowfish-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Spotted Blue-Eye White Spots: Fin Pattern or Ich?",
+ "meta_description": "Gertrudae rainbowfish have spotted, white-edged fins by nature. How to tell that pattern from ich, and how to treat ich in such a tiny fish.",
+ "intro": "Pseudomugil gertrudae, often called the spotted blue-eye, is a tiny rainbowfish from New Guinea and northern Australia. Males have large, flowing fins covered in dark spots, with white or yellow edges, and bright blue eyes. With so many spots and white edges, it is easy to mistake the normal pattern for disease. Ich looks different: raised white grains on the body.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal pattern or ich?"
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "Dark spots and white edges on fins",
+     "Normal pattern"
+    ],
+    [
+     "Blue eyes",
+     "Normal"
+    ],
+    [
+     "Raised white grains on body and fins, increasing",
+     "Ich"
+    ],
+    [
+     "Fuzzy white tufts",
+     "Fungus"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Males and females"
+  },
+  {
+   "type": "p",
+   "text": "Males have bigger, more colourful fins with spots. Females are smaller and plainer. Males display to each other and to females, spreading their fins wide. The species profile on this site notes that males are more colourful and display to each other."
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich in tiny fish"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Treat the whole tank** if many fish are affected.",
+    "**Raise the temperature slowly** from the usual range to about 28 °C, which is the top of their range in the profile.",
+    "**Use half-strength medicine** first; tiny fish can be sensitive.",
+    "**Change water and vacuum** before each dose.",
+    "**Continue for several days** after the last spot."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Gertrudae are often kept with shrimp. Many ich medicines kill shrimp. Treat in a separate tank if needed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 21–28 °C and pH 6–7.5. Gertrudae do well in planted tanks with gentle flow and clean water."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding during treatment"
+  },
+  {
+   "type": "p",
+   "text": "Gertrudae need very small foods: micro pellets, crushed flakes, baby brine shrimp and daphnia. Keep feeding during treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Quarantine new fish.",
+    "Keep temperature stable.",
+    "Avoid sudden water changes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dosing a nano tank"
+  },
+  {
+   "type": "p",
+   "text": "Spotted blue-eyes are among the smallest rainbowfish and are usually kept in small planted tanks. Measuring a few drops of medicine for 20 or 30 litres is easy to get wrong. Dissolve the dose in a cup of tank water first, pour it in slowly across the tank, and remove carbon from the filter while treating."
+  },
+  {
+   "type": "h2",
+   "text": "Males sparring"
+  },
+  {
+   "type": "p",
+   "text": "Males spread their fins and circle each other constantly. This is display, not fighting, and rarely damages fins. Keep two or three females per male so the displaying is spread out. Torn fins in a gertrudae tank usually come from other tank mates, not from the males themselves."
+  },
+  {
+   "type": "h2",
+   "text": "Spotted blue-eye white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are the spots on my gertrudae normal?",
+     "a": "Yes, dark fin spots and white edges are normal."
+    },
+    {
+     "q": "How do I know it is ich?",
+     "a": "Raised white grains that spread."
+    },
+    {
+     "q": "Can gertrudae survive ich?",
+     "a": "Yes, with careful treatment."
+    },
+    {
+     "q": "Is ich medicine safe for shrimp?",
+     "a": "Many are not."
+    },
+    {
+     "q": "What do gertrudae eat?",
+     "a": "Very small foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/gertrudae-rainbowfish"
+    }
+   ]
+  }
+ ]
+}

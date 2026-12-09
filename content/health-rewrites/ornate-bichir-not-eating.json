@@ -1,0 +1,148 @@
+{
+ "slug": "ornate-bichir-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Ornate Bichir Not Eating: Settling In, Food or Water?",
+ "meta_description": "Ornate bichirs are night feeders that can take weeks to settle. Why yours is refusing food, which foods tempt them, and when hunger strikes need action.",
+ "intro": "Ornate bichirs (Polypterus ornatipinnis) are the most decorative of the bichirs, with a dark body and a net of yellow-white markings. They hunt at night by smell and can be slow to settle after a move. A new bichir that refuses food for a week or two is common. An established bichir that stops eating has usually been upset by water, tank mates or food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "New bichirs"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are often shipped and moved several times before reaching a home tank. Many hide and refuse food for days. They are tough fish that can go a long time without eating, so a short fast is not an emergency. Keep the lights low, offer food after dark and give them caves."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding at night"
+  },
+  {
+   "type": "p",
+   "text": "Ornate bichirs have poor eyesight and find food by smell. They feed mainly after dark. Food dropped in during the day is taken by faster fish before the bichir leaves its cave. Feed after lights out, close to where the bichir rests."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Food",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "Frozen bloodworms",
+     "Strong smell; good for tempting"
+    ],
+    [
+     "Prawns or shrimp pieces",
+     "Popular with adults"
+    ],
+    [
+     "Sinking carnivore pellets",
+     "Good staple once settled"
+    ],
+    [
+     "Earthworms",
+     "Rarely refused"
+    ],
+    [
+     "Feeder fish",
+     "Avoid; they bring disease and teach picky habits"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Water changes and sensitivity"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site warns that ornate bichirs can be sensitive to water quality changes. A big water change with water at a different temperature or pH can put one off food. Keep changes regular and moderate. The profile gives 23–27 °C, pH 6–8 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are slow and peaceful. Fin-nippers can harass them, and very active fish take all the food. Small fish that fit in a bichir's mouth will be eaten at night, which can also explain why a bichir is not interested in pellets."
+  },
+  {
+   "type": "h2",
+   "text": "A step-by-step plan"
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the water** and fix any problems.",
+    "**Feed after dark,** near the bichir.",
+    "**Try smelly foods** like bloodworms or earthworms.",
+    "**Remove uneaten food** the next morning.",
+    "**Be patient.** Settling can take weeks."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If an established bichir refuses food for more than two weeks, loses weight or shows sores, talk to a vet."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ornate bichir not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my new bichir eat?",
+     "a": "It is probably still settling in. Feed after dark."
+    },
+    {
+     "q": "How long can a bichir go without food?",
+     "a": "Healthy adults can go weeks, but do not wait too long."
+    },
+    {
+     "q": "What do ornate bichirs eat?",
+     "a": "Meaty foods like bloodworms, prawns and sinking pellets."
+    },
+    {
+     "q": "Should I feed live fish?",
+     "a": "No. It brings disease and picky habits."
+    },
+    {
+     "q": "How big a tank does an ornate bichir need?",
+     "a": "The profile gives 200 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Senegal bichir hiding",
+     "url": "/fish-health/senegal-bichir-hiding"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ornate-bichir"
+    }
+   ]
+  }
+ ]
+}

@@ -81,6 +81,17 @@ SPECIES_NAMES = {
     'senegal-bichir': ['senegal bichirs', 'senegal bichir', 'bichirs', 'bichir'],
     'blood-parrot-cichlid': ['blood parrot cichlids', 'blood parrot cichlid', 'blood parrots', 'blood parrot', 'parrots', 'parrot'],
     'rope-fish': ['rope fishes', 'rope fish', 'ropefish', 'reedfish'],
+    'giant-gourami': ['giant gouramis', 'giant gourami', 'gouramis', 'gourami'],
+    'dwarf-gourami': ['dwarf gouramis', 'dwarf gourami', 'gouramis', 'gourami'],
+    'ornate-bichir': ['ornate bichirs', 'ornate bichir', 'bichirs', 'bichir'],
+    'upside-down-catfish': ['upside down catfishes', 'upside down catfish', 'upside-down catfish', 'synodontis', 'catfishes', 'catfish'],
+    'panda-cory': ['panda corydoras', 'panda cories', 'panda corys', 'panda cory', 'pandas', 'panda', 'corydoras', 'cories', 'corys', 'cory'],
+    'three-spot-gourami': ['three spot gouramis', 'three spot gourami', '3 spot gourami', 'gouramis', 'gourami'],
+    'chinese-algae-eater': ['chinese algae eaters', 'chinese algae eater', 'caes', 'cae'],
+    'black-neon-tetra': ['black neon tetras', 'black neon tetra', 'black neons', 'black neon', 'tetras', 'tetra'],
+    'gertrudae-rainbowfish': ['gertrudae rainbowfishes', 'gertrudae rainbowfish', 'spotted blue eyes', 'spotted blue eye', 'blue eyes', 'blue eye', 'gertrudae', 'pseudomugil'],
+    'porcupine-puffer': ['porcupine puffers', 'porcupine puffer', 'porcupinefish', 'puffers', 'puffer'],
+    'sailfin-molly': ['sailfin mollies', 'sailfin molly', 'sailfins', 'sailfin', 'mollies', 'molly'],
 }
 
 
