@@ -1,0 +1,170 @@
+{
+ "slug": "porcupine-puffer-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Porcupine Puffer: Ich, Sand or Scrapes?",
+ "meta_description": "Marine ich shows as white grains on a porcupine puffer, but sand and scrapes from inflating can look similar. How to tell, and how to treat a sensitive puffer.",
+ "intro": "Porcupine puffers (Diodon holocanthus) are spiny marine puffers with big eyes, beak-like teeth and a talent for inflating into a ball when threatened. Their skin is smooth between the spines, which makes white specks easy to see. Not all of them are parasites.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Marine ich"
+  },
+  {
+   "type": "p",
+   "text": "Raised white grains, like grains of salt, scattered over the body and fins point to marine ich. They multiply over a few days. The puffer may scratch against rock, breathe faster and eat less. The saltwater ich treatment guide covers the options."
+  },
+  {
+   "type": "h2",
+   "text": "Sand and debris"
+  },
+  {
+   "type": "p",
+   "text": "Puffers rest on the bottom and dig for food. Grains of sand or bits of food can stick to the skin. These wash off within minutes and do not multiply."
+  },
+  {
+   "type": "h2",
+   "text": "Scrapes after inflating"
+  },
+  {
+   "type": "p",
+   "text": "A frightened puffer that inflates against rockwork, or is netted, may scrape its skin. White, flat scrapes in one area are injuries, not parasites. Keep the water clean while they heal. Never lift a puffer out of the water, as it can swallow air."
+  },
+  {
+   "type": "h2",
+   "text": "Treating a puffer"
+  },
+  {
+   "type": "p",
+   "text": "Puffers are often said to be sensitive to some medications. Many keepers treat porcupine puffers in a separate tank and follow the medication label closely. In a fish-only system, lowering salinity is one option some keepers use. Ask a specialist if unsure."
+  },
+  {
+   "type": "h2",
+   "text": "Keep it eating"
+  },
+  {
+   "type": "p",
+   "text": "Puffers need hard-shelled foods such as clams, mussels and shrimp in the shell to wear down their teeth. A puffer that eats well recovers better."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 21–27 °C and pH 8–8.5. The puffer care guide covers more on keeping them."
+  },
+  {
+   "type": "table",
+   "head": [
+    "White mark",
+    "Likely",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Raised grains that multiply",
+     "Marine ich",
+     "Treat separately"
+    ],
+    [
+     "Specks that wash off",
+     "Sand or food",
+     "Nothing"
+    ],
+    [
+     "Flat scrape in one place",
+     "Injury",
+     "Clean water"
+    ],
+    [
+     "Scratching, fast breathing",
+     "Parasites",
+     "Treat promptly"
+    ],
+    [
+     "Puffer stops eating",
+     "Unwell",
+     "Act quickly"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether the grains are raised.**",
+    "**Watch whether they multiply.**",
+    "**Think about recent frights.**",
+    "**Treat in a separate tank.**",
+    "**Keep it eating.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never lift a puffer out of the water. Move it in a container so it cannot swallow air."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Porcupine puffer white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my puffer have white spots?",
+     "a": "Often marine ich."
+    },
+    {
+     "q": "Can sand look like ich?",
+     "a": "Yes, but it washes off."
+    },
+    {
+     "q": "Can puffers be treated in the display?",
+     "a": "Usually best in a separate tank."
+    },
+    {
+     "q": "Should I lift a puffer out of the water?",
+     "a": "No."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "21–27 °C, pH 8–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Puffer fish care",
+     "url": "/guides/puffer-fish-care/"
+    },
+    {
+     "label": "Porcupine puffer cloudy eyes",
+     "url": "/fish-health/porcupine-puffer-cloudy-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/porcupine-puffer"
+    }
+   ]
+  }
+ ]
+}

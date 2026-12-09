@@ -1,0 +1,166 @@
+{
+ "slug": "dwarf-chain-loach-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Dwarf Chain Loaches Chasing Each Other: Play or Problem?",
+ "meta_description": "Dwarf chain loaches are among the gentlest loaches, but they chase, wrestle and hunt snails all day. When their antics become a problem for tank mates.",
+ "intro": "Dwarf chain loaches (Yasuhikotakia sidthimunki) are small, active loaches from Thailand with a dark, chain-like pattern along the sides. Unlike most loaches, they spend a lot of time in mid-water. They are known as one of the gentlest loaches, but a group of them is rarely still.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Play chasing"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf chain loaches chase each other in loops, wrestle briefly and dart in and out of caves. This is normal group behaviour and rarely causes injury. A group that suddenly stops playing is more worrying than one that never stops."
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site recommends groups of six or more. In a smaller group, chasing may be more one-sided, with one fish targeted. A larger group spreads the energy."
+  },
+  {
+   "type": "h2",
+   "text": "Snail hunting"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf chain loaches are keen snail hunters, and many keepers buy them for exactly that reason. Empty snail shells and loaches nosing into the substrate are signs of feeding, not aggression. In a tank with shrimp, watch closely, as small shrimp may also be picked at."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding time"
+  },
+  {
+   "type": "p",
+   "text": "The profile describes them as active, especially when feeding. They may jostle slow tank mates at mealtimes. Spread sinking food so everyone gets some."
+  },
+  {
+   "type": "h2",
+   "text": "A new tank"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes they need a well-established tank with plenty of hiding places. In a new or bare tank, stressed loaches may squabble more."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6–7, GH 3–15 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Meaning",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Loops and brief wrestling",
+     "Play",
+     "Nothing"
+    ],
+    [
+     "One loach always chased",
+     "Small group",
+     "Six or more"
+    ],
+    [
+     "Empty snail shells",
+     "Snail hunting",
+     "Nothing"
+    ],
+    [
+     "Jostling at mealtimes",
+     "Excitement",
+     "Spread the food"
+    ],
+    [
+     "Squabbling in a new tank",
+     "Stress",
+     "More hiding places"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the loaches.**",
+    "**Watch which fish are chased.**",
+    "**Spread the food.**",
+    "**Add hiding places.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Dwarf chain loaches chase each other in play. A group of six or more keeps it friendly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive dwarf chain loach FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are dwarf chain loaches aggressive?",
+     "a": "No, they are among the gentlest loaches."
+    },
+    {
+     "q": "Why do they chase each other?",
+     "a": "Play and group behaviour."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Do they eat snails?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-chain-loach"
+    }
+   ]
+  }
+ ]
+}

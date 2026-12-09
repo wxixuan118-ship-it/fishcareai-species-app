@@ -1,0 +1,170 @@
+{
+ "slug": "panda-cory-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Panda Cory Hiding All the Time: Group, Light or Substrate?",
+ "meta_description": "Panda corys are shy catfish that hide when they feel exposed. How group size, bright light, rough gravel, warmth and water quality keep them out of sight.",
+ "intro": "Panda corys (Corydoras panda) are small, pale catfish with black patches over the eyes, the dorsal fin and the base of the tail. They are among the shyer corys. Many owners see them only at feeding time, and wonder whether something is wrong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Safety in numbers"
+  },
+  {
+   "type": "p",
+   "text": "A panda cory on its own, or in a pair, often hides most of the day. In a group of six or more, they gain confidence and forage in the open together. Adding more pandas is the single biggest change most owners can make."
+  },
+  {
+   "type": "h2",
+   "text": "Bright, open tanks"
+  },
+  {
+   "type": "p",
+   "text": "Pandas prefer shade. Strong lighting and a bare floor make them feel exposed. Floating plants, leaf litter and a few pieces of wood give them shaded areas to forage near."
+  },
+  {
+   "type": "h2",
+   "text": "Rough gravel"
+  },
+  {
+   "type": "p",
+   "text": "Corys sift the substrate with their barbels. On sharp or coarse gravel, they forage less and may hide more. Fine sand lets them behave naturally. The corydoras care guide covers substrate."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, cooler than many tropical tanks. In a warm tank, pandas may be less active and spend more time tucked away."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "New pandas often hide for a week or more. Feed sinking food near their hiding spots after the lights go down."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm. Pandas that hide and also breathe fast or dash to the surface may be reacting to the water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Setup",
+    "Effect",
+    "Change"
+   ],
+   "rows": [
+    [
+     "One or two pandas",
+     "Nervous",
+     "A group of six or more"
+    ],
+    [
+     "Bright light, bare floor",
+     "Feel exposed",
+     "Shade, leaves, wood"
+    ],
+    [
+     "Sharp gravel",
+     "Forage less",
+     "Fine sand"
+    ],
+    [
+     "Warm tank",
+     "Less active",
+     "Aim for 22–26 °C"
+    ],
+    [
+     "Hiding and fast breathing",
+     "Water",
+     "Test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the pandas.**",
+    "**Add shade.**",
+    "**Check the substrate.**",
+    "**Check the temperature.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Panda corys in a group of six or more spend far more time in the open."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Panda cory hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my panda cory always hiding?",
+     "a": "Usually too few pandas or too much light."
+    },
+    {
+     "q": "How many panda corys should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Do panda corys like sand?",
+     "a": "Yes, fine sand suits them."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "22–26 °C."
+    },
+    {
+     "q": "Are panda corys shy?",
+     "a": "More than most corys."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Panda cory losing colour",
+     "url": "/fish-health/panda-cory-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/panda-cory"
+    }
+   ]
+  }
+ ]
+}

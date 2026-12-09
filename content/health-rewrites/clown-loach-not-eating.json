@@ -1,0 +1,170 @@
+{
+ "slug": "clown-loach-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Loach Not Eating: Cold Water, Worms or Wrong Time?",
+ "meta_description": "Clown loaches like warm water, feed best at dusk and often arrive carrying worms. Why a clown loach ignores food and what to change first.",
+ "intro": "Clown loaches are striped orange and black loaches that live in groups and normally eat eagerly. They are also sensitive fish, and a clown loach that refuses food can go downhill. The cause is often one of a few things that are easy to check.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Too cool"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 25–30 °C, warmer than many community tanks. A clown loach kept at 23 °C may eat little. Check the heater and thermometer."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding at the wrong time"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are most active around dusk. If food goes in at midday and is eaten by faster fish, the loaches may miss out. Try feeding sinking food just before the lights go out."
+  },
+  {
+   "type": "h2",
+   "text": "Worms in new fish"
+  },
+  {
+   "type": "p",
+   "text": "Many clown loaches are collected from the wild and arrive carrying internal worms. A new loach that eats little and stays thin, with a hollow belly, may need treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Ich"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches catch ich easily, and a loach that stops eating may be showing an early sign. Look closely for white grains. The ich treatment guide covers treatment for loaches."
+  },
+  {
+   "type": "h2",
+   "text": "Too few loaches"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends groups of six or more. A lone clown loach is often stressed and may eat poorly. In a group, loaches feed together and encourage each other."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–7.5, nitrate under 15 ppm and a 400 litre minimum for adults. Nitrate tolerance is lower than for many fish, so test it."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Finding",
+    "Likely reason",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Tank below 25 °C",
+     "Too cool",
+     "Raise slowly"
+    ],
+    [
+     "Food eaten by others",
+     "Wrong time",
+     "Feed at dusk"
+    ],
+    [
+     "New, thin, hollow belly",
+     "Worms",
+     "Treat"
+    ],
+    [
+     "White grains",
+     "Ich",
+     "Treat"
+    ],
+    [
+     "Single loach",
+     "Stress",
+     "A group of six or more"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature.**",
+    "**Feed at dusk.**",
+    "**Look for white grains.**",
+    "**Watch for weight loss.**",
+    "**Test nitrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Clown loaches need warmth. Check the temperature before anything else."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown loach not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my clown loach not eating?",
+     "a": "Cold water, worms or ich."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "25–30 °C."
+    },
+    {
+     "q": "When should I feed them?",
+     "a": "Around dusk."
+    },
+    {
+     "q": "Do new clown loaches have worms?",
+     "a": "Often."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Clown loach hiding",
+     "url": "/fish-health/clown-loach-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-loach"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "german-blue-ram-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "German Blue Ram Losing Colour Over Weeks: What to Check",
+ "meta_description": "A ram whose blue and gold have slowly dimmed is telling you about its tank. How long-term nitrate, a cool heater, diet, weak stock and age fade rams.",
+ "intro": "German blue rams are known for electric blue spangles, a gold head and red-edged fins. Their colour flickers with mood from minute to minute. This page is about a slower change: a ram whose colour has dimmed over weeks and stays dim.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Nitrate creeping above 10"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives nitrate under 10 ppm, a much lower limit than for most fish. A tank that drifts to 20 or 30 ppm between water changes can slowly wear down a ram's colour. Test nitrate rather than only ammonia."
+  },
+  {
+   "type": "h2",
+   "text": "A heater that runs a little cool"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 26–30 °C. A tank that sits at 25 °C for weeks does not kill a ram, but it often dulls it. Check the thermometer against a second one."
+  },
+  {
+   "type": "h2",
+   "text": "The same food every day"
+  },
+  {
+   "type": "p",
+   "text": "Rams fed only flakes may lose colour over time. Add frozen foods such as brine shrimp and bloodworm."
+  },
+  {
+   "type": "h2",
+   "text": "Weak stock"
+  },
+  {
+   "type": "p",
+   "text": "Rams are bred in large numbers, and some lines are weak. A ram that never developed strong colour may stay dull regardless of care. Buying from a breeder or shop with well-coloured adults on show helps next time."
+  },
+  {
+   "type": "h2",
+   "text": "Age"
+  },
+  {
+   "type": "p",
+   "text": "Rams are not long-lived fish. An older ram may become duller while still eating normally. If the ram is a few years old and otherwise healthy, gradual fading may simply be age."
+  },
+  {
+   "type": "h2",
+   "text": "A slow illness"
+  },
+  {
+   "type": "p",
+   "text": "A ram that fades, grows thin and stops eating well may have internal parasites. Separate it and watch closely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Over weeks",
+    "Cause",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Nitrate above 10 ppm",
+     "Water",
+     "More frequent changes"
+    ],
+    [
+     "Tank below 26 °C",
+     "Too cool",
+     "Adjust the heater"
+    ],
+    [
+     "Flakes only",
+     "Diet",
+     "Frozen foods"
+    ],
+    [
+     "Never coloured well",
+     "Weak stock",
+     "Accept or rehome"
+    ],
+    [
+     "Fading and thin",
+     "Illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test nitrate.**",
+    "**Check the temperature.**",
+    "**Vary the diet.**",
+    "**Think about its age.**",
+    "**Watch its weight.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "German blue rams need nitrate under 10 ppm. Creeping nitrate slowly dulls them."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "German blue ram losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my ram losing colour?",
+     "a": "Often nitrate or a cool tank."
+    },
+    {
+     "q": "What nitrate do rams need?",
+     "a": "Under 10 ppm."
+    },
+    {
+     "q": "What temperature do rams need?",
+     "a": "26–30 °C."
+    },
+    {
+     "q": "Does diet affect colour?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do rams fade with age?",
+     "a": "Somewhat."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "German blue ram not eating",
+     "url": "/fish-health/german-blue-ram-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/german-blue-ram"
+    }
+   ]
+  }
+ ]
+}

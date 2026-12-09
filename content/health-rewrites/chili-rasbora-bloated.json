@@ -1,0 +1,166 @@
+{
+ "slug": "chili-rasbora-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Chili Rasbora: Eggs, Overfeeding or Dropsy?",
+ "meta_description": "On a 2 cm fish, a swollen belly is easy to misread. How to tell a female full of eggs from an overfed rasbora, and when raised scales mean dropsy.",
+ "intro": "Chili rasboras (Boraras brigittae) are about 2 cm long, so even a small change in shape is noticeable. A rounder belly is not always a problem. Females are naturally plumper than males, and a female carrying eggs can look quite swollen. A few simple checks separate the harmless from the serious.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Females and eggs"
+  },
+  {
+   "type": "p",
+   "text": "Male chili rasboras are slim and deep red, and the species profile on this site notes they are the redder sex. Females are paler and rounder. A female full of eggs looks plump from the side and wide from above, but swims and eats normally. In a planted tank, she will scatter eggs among the plants and slim down again."
+  },
+  {
+   "type": "h2",
+   "text": "Too much food"
+  },
+  {
+   "type": "p",
+   "text": "Tiny fish need tiny meals. A pinch of flake that seems small to us can be a feast for a group of chilis. Fish that look round after every meal, with food left on the bottom, are being overfed. Feed small amounts once or twice a day and skip a day each week."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "Dry food that swells after it is swallowed can block a small fish. A chili with a swollen belly and few droppings may be constipated. Fast it for a day or two, then feed small live or frozen foods such as daphnia."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "When the belly swells so much that the scales stand out from the body, like a pine cone from above, the fish has dropsy. This is a sign of internal illness and fluid build-up. It is hard to see on such small fish, so look from above with a torch. Separate the fish; many do not recover."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm. Several swollen fish at once point to the water or a contagious problem. Test straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Slow wasting"
+  },
+  {
+   "type": "p",
+   "text": "A chili that is thin along the back but swollen in the belly may have internal parasites. Watch it closely and separate it if it gets worse."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Shape and behaviour",
+    "Likely",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Pale, round, eating normally",
+     "Female with eggs",
+     "Leave her be"
+    ],
+    [
+     "Round after every meal",
+     "Overfeeding",
+     "Smaller meals"
+    ],
+    [
+     "Swollen, few droppings",
+     "Constipation",
+     "Fast, then daphnia"
+    ],
+    [
+     "Scales sticking out",
+     "Dropsy",
+     "Separate"
+    ],
+    [
+     "Thin back, swollen belly",
+     "Parasites",
+     "Watch, separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is a female.**",
+    "**Look at the portion size.**",
+    "**Watch for droppings.**",
+    "**Look from above with a torch.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Female chili rasboras are naturally rounder than males. A plump female that eats and swims normally is fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated chili rasbora FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my chili rasbora fat?",
+     "a": "Often a female with eggs or overfeeding."
+    },
+    {
+     "q": "How do I tell males from females?",
+     "a": "Males are redder and slimmer."
+    },
+    {
+     "q": "How much should I feed?",
+     "a": "Tiny amounts, once or twice a day."
+    },
+    {
+     "q": "What is dropsy?",
+     "a": "Swelling with raised scales."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Pale chili rasbora",
+     "url": "/fish-health/chili-rasbora-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chili-rasbora"
+    }
+   ]
+  }
+ ]
+}

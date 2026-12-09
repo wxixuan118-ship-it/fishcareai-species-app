@@ -1,0 +1,166 @@
+{
+ "slug": "lionfish-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Lionfish With Cloudy Eyes: Feeder Fish, Water or Injury?",
+ "meta_description": "Cloudy eyes in a lionfish often trace back to its diet, its water or a lunge into rockwork. What to check, and how to handle a fish with venomous spines.",
+ "intro": "Lionfish (Pterois volitans) are banded predators from the Pacific and Indian Oceans, with long venomous spines and fan-like fins. They hunt by stalking and lunging at small fish and crustaceans. Cloudy eyes in a lionfish usually point to its diet, its water or an injury.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Feeder fish and diet"
+  },
+  {
+   "type": "p",
+   "text": "Lionfish are often fed live freshwater feeder fish. These carry disease and do not provide the right nutrition for a marine predator. Over time, poor nutrition can weaken the fish and its eyes. Train a lionfish to accept frozen marine foods such as silversides, krill and shrimp, enriched with vitamins."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "Large meals of meaty food mean a lot of waste. The species profile on this site gives 22–28 °C, pH 8.1–8.4 and nitrate under 20 ppm. Cloudy eyes, especially in both eyes, point to the water. Test and step up water changes."
+  },
+  {
+   "type": "h2",
+   "text": "Lunges and rockwork"
+  },
+  {
+   "type": "p",
+   "text": "A lionfish striking at food can hit rock or the glass. A single cloudy eye after feeding may be an injury. Keep rockwork smooth near the feeding area."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "A cloudy eye that spreads, or a lionfish that stops eating, may have a bacterial infection. The cloudy eye treatment guide covers the options."
+  },
+  {
+   "type": "h2",
+   "text": "Handling with care"
+  },
+  {
+   "type": "p",
+   "text": "Lionfish spines are venomous and stings are very painful. Never handle one with bare hands. Move it with a container, and keep tongs for feeding."
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine"
+  },
+  {
+   "type": "p",
+   "text": "New lionfish should be quarantined before joining a display tank. The saltwater quarantine guide explains how."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Fed live freshwater feeders",
+     "Diet",
+     "Frozen marine foods"
+    ],
+    [
+     "Both eyes cloudy",
+     "Water",
+     "Test, water changes"
+    ],
+    [
+     "One eye after feeding",
+     "Lunge injury",
+     "Smooth rockwork"
+    ],
+    [
+     "Spreading, not eating",
+     "Infection",
+     "Treat"
+    ],
+    [
+     "New arrival",
+     "Stress or disease",
+     "Quarantine"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Review the diet.**",
+    "**Test the water.**",
+    "**Watch it feed.**",
+    "**Check for spreading.**",
+    "**Handle with a container only.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Lionfish spines are venomous. Never handle one with bare hands."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lionfish cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my lionfish have cloudy eyes?",
+     "a": "Often diet or water."
+    },
+    {
+     "q": "Should I feed live feeder fish?",
+     "a": "No, frozen marine foods are better."
+    },
+    {
+     "q": "Are lionfish venomous?",
+     "a": "Yes, their spines are."
+    },
+    {
+     "q": "Can lionfish hurt themselves feeding?",
+     "a": "Yes, when they lunge."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/lionfish"
+    }
+   ]
+  }
+ ]
+}

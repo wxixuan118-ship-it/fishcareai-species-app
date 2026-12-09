@@ -1,0 +1,170 @@
+{
+ "slug": "blue-tang-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Blue Tang Breathing Fast: Gill Ich, Oxygen or Salinity?",
+ "meta_description": "Blue tangs are prone to marine ich, which often hits the gills before spots show. How to tell that from low oxygen, salinity swings or stress after a move.",
+ "intro": "Blue tangs (Paracanthurus hepatus) are bright blue grazers with a yellow tail, and they are well known for catching marine ich. Fast breathing is often the first sign of trouble in a blue tang, sometimes days before any spots appear.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Ich on the gills"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich and velvet often attack the gills first. A blue tang breathing fast, with gill covers pumping and perhaps scratching against rock, may have parasites on the gills before any grains show on the body. Watch closely for white grains or a dusty coating over the next day or two. The saltwater ich treatment guide covers the options."
+  },
+  {
+   "type": "h2",
+   "text": "Low oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Tangs are active fish that need well-oxygenated water. A stopped return pump, a blocked skimmer or a still surface lowers oxygen. Check that the surface is moving well."
+  },
+  {
+   "type": "h2",
+   "text": "Salinity swings"
+  },
+  {
+   "type": "p",
+   "text": "Evaporation raises salinity, and topping up with salt water instead of fresh water makes it worse. A sudden swing can stress fish. Check salinity with a calibrated refractometer. The reef tank salinity guide explains how."
+  },
+  {
+   "type": "h2",
+   "text": "After a move"
+  },
+  {
+   "type": "p",
+   "text": "A newly added tang often breathes fast for a day or two. If the breathing stays fast, look again for parasites."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia irritates gills. A dead fish or snail hidden in the rock, or heavy feeding, can cause a spike."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–27 °C and pH 8.1–8.4. Blue tangs graze algae, so offer dried seaweed daily to keep them in condition."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Scratching, no spots yet",
+     "Gill parasites",
+     "Watch, prepare treatment"
+    ],
+    [
+     "Still surface, pump problem",
+     "Low oxygen",
+     "Restore flow"
+    ],
+    [
+     "Salinity has drifted",
+     "Salinity swing",
+     "Correct slowly"
+    ],
+    [
+     "Just added",
+     "Stress",
+     "Watch for two days"
+    ],
+    [
+     "Ammonia detected",
+     "Waste",
+     "Find the source, water change"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for scratching.**",
+    "**Check surface movement.**",
+    "**Measure salinity.**",
+    "**Test ammonia.**",
+    "**Look for spots each day.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fast breathing in a blue tang can be the first sign of ich on the gills. Watch closely for spots."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Blue tang rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my blue tang breathing fast?",
+     "a": "Often parasites on the gills."
+    },
+    {
+     "q": "Can ich affect gills before spots show?",
+     "a": "Yes."
+    },
+    {
+     "q": "Does salinity matter?",
+     "a": "Yes, swings stress fish."
+    },
+    {
+     "q": "Do tangs need oxygen-rich water?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do blue tangs need?",
+     "a": "24–27 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "Blue tang white spots",
+     "url": "/fish-health/blue-tang-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blue-tang"
+    }
+   ]
+  }
+ ]
+}

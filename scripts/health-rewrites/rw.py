@@ -163,6 +163,9 @@ SPECIES_NAMES = {
     'midas-cichlid': ['midas cichlids', 'midas cichlid', 'midases', 'midas', 'cichlids', 'cichlid'],
     'pristella-tetra': ['pristella tetras', 'pristella tetra', 'x-ray tetras', 'x-ray tetra', 'pristellas', 'pristella', 'tetras', 'tetra'],
     'yellow-tang': ['yellow tangs', 'yellow tang', 'tangs', 'tang'],
+    'dwarf-chain-loach': ['dwarf chain loaches', 'dwarf chain loach', 'chain loaches', 'chain loach', 'loaches', 'loach'],
+    'lionfish': ['lionfishes', 'lionfish'],
+    'x-ray-tetra': ['x-ray tetras', 'x-ray tetra', 'pristella tetras', 'pristella tetra', 'x-rays', 'pristellas', 'pristella', 'tetras', 'tetra'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

@@ -1,0 +1,170 @@
+{
+ "slug": "rainbow-fish-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbowfish Jumping Out of the Tank: Why and How to Stop It",
+ "meta_description": "Rainbowfish are powerful jumpers. How frights, chasing males, poor water and open lids lead to jumping, and what to do for a fish found on the floor.",
+ "intro": "Rainbowfish are fast, open-water schooling fish, and in the wild they can leap from the water. In an aquarium, that skill means a rainbowfish can easily end up on the floor. Most jumping has a trigger, and almost all of it can be prevented.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Frights"
+  },
+  {
+   "type": "p",
+   "text": "Rainbowfish startle easily. A sudden light, a hand over the tank or a knock on the glass can send the school racing, and a fish near the surface may leap. Turn on room lights before tank lights."
+  },
+  {
+   "type": "h2",
+   "text": "Chasing males"
+  },
+  {
+   "type": "p",
+   "text": "Male rainbowfish display to each other and chase females. A chased fish near the surface may jump to escape. More females and more cover reduce this."
+  },
+  {
+   "type": "h2",
+   "text": "Poor water"
+  },
+  {
+   "type": "p",
+   "text": "Fish sometimes jump when the water is poor. The species profile on this site gives 22–27 °C, pH 7–8 and nitrate under 30 ppm. Test if jumping starts suddenly."
+  },
+  {
+   "type": "h2",
+   "text": "Gaps in the lid"
+  },
+  {
+   "type": "p",
+   "text": "Rainbowfish can fit through surprisingly small gaps around filters and heaters. A tight-fitting lid is the most reliable answer."
+  },
+  {
+   "type": "h2",
+   "text": "A fish on the floor"
+  },
+  {
+   "type": "p",
+   "text": "Return it to the tank straight away, even if it seems dead. Rainbowfish sometimes recover after a short time out of water. Keep the tank calm and the lights low for the rest of the day, and watch over the next week for damaged fins, missing scales or cloudy eyes from the fall."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 150 litre minimum. A long tank with open swimming space gives them room to swim without panicking."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Trigger",
+    "Explanation",
+    "Prevention"
+   ],
+   "rows": [
+    [
+     "Sudden light or movement",
+     "Fright",
+     "Room lights first"
+    ],
+    [
+     "Male chasing",
+     "Escape",
+     "More females, cover"
+    ],
+    [
+     "Sudden jumping",
+     "Water",
+     "Test"
+    ],
+    [
+     "Gaps around equipment",
+     "Escape route",
+     "Tight lid"
+    ],
+    [
+     "Small tank",
+     "Cramped",
+     "Longer tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Close every gap.**",
+    "**Turn on room lights first.**",
+    "**Watch the males.**",
+    "**Test the water.**",
+    "**Return a jumper quickly.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Rainbowfish are strong jumpers. A tight lid is the best protection."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbowfish jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do rainbowfish jump?",
+     "a": "Frights, chasing or poor water."
+    },
+    {
+     "q": "Can rainbowfish jump out of a tank?",
+     "a": "Yes, easily."
+    },
+    {
+     "q": "What should I do with a fish on the floor?",
+     "a": "Return it straight away."
+    },
+    {
+     "q": "Do rainbowfish need a lid?",
+     "a": "Yes."
+    },
+    {
+     "q": "What tank do they need?",
+     "a": "At least 150 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Rainbowfish care",
+     "url": "/guides/rainbow-fish-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Rainbowfish gasping",
+     "url": "/fish-health/rainbow-fish-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-fish"
+    }
+   ]
+  }
+ ]
+}

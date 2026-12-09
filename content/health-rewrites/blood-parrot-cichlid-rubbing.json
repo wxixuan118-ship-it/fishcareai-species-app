@@ -1,0 +1,170 @@
+{
+ "slug": "blood-parrot-cichlid-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Blood Parrot Rubbing on Gravel: Itching or Nest Building?",
+ "meta_description": "Blood parrots dig, push gravel and clean stones when nesting, which can look like scratching. When rubbing is flashing from parasites or poor water.",
+ "intro": "Blood parrots are hybrid cichlids with round bodies and small beaked mouths. They spend a lot of time rearranging their tank: digging pits, pushing gravel and cleaning stones. Some of that looks like rubbing. True flashing, where a fish scrapes its side against a surface, is different.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Nest building"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots often clean a flat stone or dig a pit, even when no eggs will hatch. They may press their bodies against the surface while they work. A pair busy at one spot, with no scratching elsewhere, is preparing to spawn."
+  },
+  {
+   "type": "h2",
+   "text": "Flashing"
+  },
+  {
+   "type": "p",
+   "text": "A blood parrot that darts sideways and scrapes its flank or gill cover against gravel or decor, then swims off, is flashing. This is a sign of irritated skin or gills."
+  },
+  {
+   "type": "h2",
+   "text": "Ich"
+  },
+  {
+   "type": "p",
+   "text": "Flashing often comes before white grains appear. Watch over the next day or two for raised white spots on the body and fins. The ich treatment guide covers it."
+  },
+  {
+   "type": "h2",
+   "text": "Gill and skin flukes"
+  },
+  {
+   "type": "p",
+   "text": "Tiny parasites called flukes irritate the gills and skin without visible spots. A blood parrot that flashes and breathes fast, with no spots, may have flukes. A treatment for flukes may be needed."
+  },
+  {
+   "type": "h2",
+   "text": "After a water change"
+  },
+  {
+   "type": "p",
+   "text": "Untreated tap water, or a big change in temperature or pH, can make fish flash for a few hours. Use dechlorinator for the full volume and match the temperature."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C, pH 6.5–7.5, nitrate under 30 ppm and a 200 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Explanation",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Cleaning a stone, digging a pit",
+     "Nest building",
+     "Nothing"
+    ],
+    [
+     "Scraping flank on gravel",
+     "Flashing",
+     "Look for causes"
+    ],
+    [
+     "Flashing, then white grains",
+     "Ich",
+     "Treat"
+    ],
+    [
+     "Flashing, fast breathing, no spots",
+     "Flukes",
+     "Treat"
+    ],
+    [
+     "Flashing after a water change",
+     "Chlorine or a swing",
+     "Dechlorinate, match temperature"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for one spot or many.**",
+    "**Look for white grains.**",
+    "**Watch the breathing.**",
+    "**Think about the last water change.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Blood parrots dig and clean stones when nesting. That is not the same as rubbing to scratch."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Blood parrot rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my blood parrot rubbing on gravel?",
+     "a": "Nesting or flashing."
+    },
+    {
+     "q": "What is flashing?",
+     "a": "Scraping the body against a surface."
+    },
+    {
+     "q": "Can ich cause flashing?",
+     "a": "Yes, often before spots show."
+    },
+    {
+     "q": "Do blood parrots build nests?",
+     "a": "They clean stones and dig pits."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "How to prepare water for a fish tank",
+     "url": "/guides/how-to-prepare-water-for-fish-tank/"
+    },
+    {
+     "label": "Blood parrot white spots",
+     "url": "/fish-health/blood-parrot-cichlid-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blood-parrot-cichlid"
+    }
+   ]
+  }
+ ]
+}

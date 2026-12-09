@@ -1,0 +1,170 @@
+{
+ "slug": "chinese-algae-eater-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Chinese Algae Eater Floating: Stuck to the Glass or Unwell?",
+ "meta_description": "Chinese algae eaters cling to the glass near the surface, which can look like floating. When a drifting, upside-down algae eater is a real emergency.",
+ "intro": "Chinese algae eaters (Gyrinocheilus aymonieri) hold on to surfaces with a sucker-like mouth. They often rest high on the glass, on the filter intake or on floating plants. From across the room, that can look like a fish floating at the top. A fish that is actually drifting is a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Clinging, not floating"
+  },
+  {
+   "type": "p",
+   "text": "Look closely. A Chinese algae eater stuck to the glass near the surface, mouth attached, is resting. It can let go and swim off at any time. This is normal behaviour."
+  },
+  {
+   "type": "h2",
+   "text": "Resting on plants"
+  },
+  {
+   "type": "p",
+   "text": "Some rest on floating plants or the top of decor. If the fish is upright and moves away when the tank is touched, it is fine."
+  },
+  {
+   "type": "h2",
+   "text": "Drifting at the surface"
+  },
+  {
+   "type": "p",
+   "text": "A fish that floats with no grip on anything, tilted or upside down, cannot control its buoyancy. This is serious. Look for a swollen belly, red patches or fast breathing."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 25–28 °C, pH 6–8 and a 150 litre minimum. A weak, floating fish may be reacting to ammonia, nitrite or a temperature problem. Test straight away."
+  },
+  {
+   "type": "h2",
+   "text": "After a jump"
+  },
+  {
+   "type": "p",
+   "text": "Chinese algae eaters can jump. A fish that has been out of the tank may be weak and float for a while after being returned. Keep the lid closed."
+  },
+  {
+   "type": "h2",
+   "text": "Death"
+  },
+  {
+   "type": "p",
+   "text": "Sadly, a fish floating motionless may have died. Remove it quickly and test the water, as a dead fish breaks down fast."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Meaning",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Mouth attached to the glass",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Upright on a plant, moves when disturbed",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Drifting, tilted",
+     "Buoyancy problem",
+     "Check belly, test water"
+    ],
+    [
+     "Weak after being found outside",
+     "Jump",
+     "Lid, clean water"
+    ],
+    [
+     "Motionless, no gill movement",
+     "Dead",
+     "Remove, test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for the mouth grip.**",
+    "**Touch the tank gently.**",
+    "**Check the belly.**",
+    "**Test the water.**",
+    "**Close the lid.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A Chinese algae eater stuck to the glass near the top is resting, not floating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Chinese algae eater floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my algae eater at the top of the tank?",
+     "a": "Often resting on the glass."
+    },
+    {
+     "q": "Is clinging to the glass normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "When is floating serious?",
+     "a": "When it drifts with no grip."
+    },
+    {
+     "q": "Can they jump?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "25–28 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Algae eater fish",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Pale Chinese algae eater",
+     "url": "/fish-health/chinese-algae-eater-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chinese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

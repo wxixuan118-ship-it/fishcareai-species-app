@@ -1,0 +1,170 @@
+{
+ "slug": "lyretail-anthias-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Lyretail Anthias Hiding in Rocks: New, Bullied or Hungry?",
+ "meta_description": "Anthias are open-water fish, so one wedged in the rockwork stands out. Why new arrivals, harem rank, hunger, predators and ich make anthias hide.",
+ "intro": "Lyretail anthias (Pseudanthias squamipinnis) normally hover in open water above the rock, picking food from the current. They live in groups, typically one magenta male with several orange females. An anthias that spends its days wedged in the rockwork is out of character.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The first days"
+  },
+  {
+   "type": "p",
+   "text": "New anthias often hide for several days after being added, sometimes longer. They may come out first at feeding time. Keeping the lights lower for the first few days helps."
+  },
+  {
+   "type": "h2",
+   "text": "Rank in the group"
+  },
+  {
+   "type": "p",
+   "text": "Within a group, a dominant fish may chase others. The lowest-ranking female may hide and lose condition. A larger group spreads the chasing, while a single pair can be harder on the weaker fish. Watch who chases whom."
+  },
+  {
+   "type": "h2",
+   "text": "Hunger"
+  },
+  {
+   "type": "p",
+   "text": "Anthias need several small meals a day. A hungry anthias becomes weak and may hide. Feed small frozen foods, such as mysis or enriched brine shrimp, three or more times a day."
+  },
+  {
+   "type": "h2",
+   "text": "Predators and bullies"
+  },
+  {
+   "type": "p",
+   "text": "Larger, aggressive reef fish such as some dottybacks, damsels and hawkfish may harass anthias. A hiding anthias may be avoiding a tank mate."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "Anthias that hide and also breathe fast, scratch against rock or show white grains may have marine ich or velvet. The saltwater ich treatment guide covers both."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–27 °C, pH 8–8.3, nitrate under 20 ppm and a 125 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hiding with",
+    "Points to",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Recent arrival",
+     "Settling in",
+     "Low light, patience"
+    ],
+    [
+     "Chasing within the group",
+     "Rank",
+     "Larger group"
+    ],
+    [
+     "Thin body",
+     "Hunger",
+     "Several meals a day"
+    ],
+    [
+     "An aggressive tank mate",
+     "Bullying",
+     "Rehome the bully"
+    ],
+    [
+     "Fast breathing, white grains",
+     "Parasites",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note how long it has been in the tank.**",
+    "**Watch the group.**",
+    "**Feed more often.**",
+    "**Check tank mates.**",
+    "**Look for spots and fast breathing.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Anthias that are fed several times a day hide less and recover faster."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lyretail anthias hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my anthias hiding?",
+     "a": "New, bullied or hungry."
+    },
+    {
+     "q": "How often should I feed anthias?",
+     "a": "Several times a day."
+    },
+    {
+     "q": "Do anthias live in groups?",
+     "a": "Yes, often one male and several females."
+    },
+    {
+     "q": "Can tank mates make anthias hide?",
+     "a": "Yes, aggressive ones can."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "White spots on lyretail anthias",
+     "url": "/fish-health/lyretail-anthias-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/lyretail-anthias"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "White Cloud Minnows Fading Over Months: Heat, Age or Diet?",
+ "meta_description": "A white cloud that was bright last spring and dull now has a slow problem. How a heated tank, creeping nitrate, ageing and a monotonous diet wear down colour.",
+ "intro": "White cloud mountain minnows are cool-water fish with a gold stripe, a dark line along the side and red-tipped fins. A pale day is common and usually passes. This page is about a slower change: a group that was bright months ago and has gradually dulled.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A slow fade is different"
+  },
+  {
+   "type": "p",
+   "text": "Short pale spells follow frights, cold mornings or rivals. A fade that has crept up over months has a longer-term cause. Compare old photos if you have them."
+  },
+  {
+   "type": "h2",
+   "text": "Kept warm year-round"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 16–22 °C. White clouds kept in a heated community tank at 25 °C or more for months often become duller and shorter-lived. If they share a tropical tank, consider moving them to an unheated one."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrate creeping up"
+  },
+  {
+   "type": "p",
+   "text": "White clouds are often kept in small tanks, where nitrate rises quickly between water changes. The profile gives nitrate under 20 ppm and a 40 litre minimum. Test nitrate rather than only ammonia."
+  },
+  {
+   "type": "h2",
+   "text": "Getting older"
+  },
+  {
+   "type": "p",
+   "text": "White clouds are small fish with a limited lifespan. Older fish lose some of the gold and red while still feeding normally."
+  },
+  {
+   "type": "h2",
+   "text": "The same food every day"
+  },
+  {
+   "type": "p",
+   "text": "A group fed only one kind of flake for months may lose colour. Add frozen or live daphnia, brine shrimp and bloodworm now and then."
+  },
+  {
+   "type": "h2",
+   "text": "A long-term illness"
+  },
+  {
+   "type": "p",
+   "text": "A white cloud that fades, grows thin and lags behind the group may be ill. Separate it so you can watch it more closely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Over months",
+    "Behind it",
+    "Try"
+   ],
+   "rows": [
+    [
+     "Group dull in a heated tank",
+     "Too warm",
+     "Unheated tank, 16–22 °C"
+    ],
+    [
+     "Dull in a small tank",
+     "Nitrate",
+     "More frequent changes"
+    ],
+    [
+     "Oldest fish fading",
+     "Age",
+     "Keep comfortable"
+    ],
+    [
+     "Same flakes every day",
+     "Diet",
+     "Frozen and live foods"
+    ],
+    [
+     "One thin, faded fish",
+     "Illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with old photos.**",
+    "**Check the temperature.**",
+    "**Test nitrate.**",
+    "**Vary the diet.**",
+    "**Watch for thin fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "White clouds kept too warm for months often lose colour. They do best at 16–22 °C."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud minnow losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my white clouds losing colour?",
+     "a": "Often too warm or high nitrate."
+    },
+    {
+     "q": "Do white clouds need a heater?",
+     "a": "Usually not, 16–22 °C."
+    },
+    {
+     "q": "Do they fade with age?",
+     "a": "Somewhat."
+    },
+    {
+     "q": "Does diet affect colour?",
+     "a": "Yes, variety helps."
+    },
+    {
+     "q": "What tank do they need?",
+     "a": "At least 40 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "White cloud minnow tank size calculator",
+     "url": "/calculators/white-cloud-minnow-tank-size/"
+    },
+    {
+     "label": "Pale white cloud minnows",
+     "url": "/fish-health/white-cloud-mountain-minnow-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

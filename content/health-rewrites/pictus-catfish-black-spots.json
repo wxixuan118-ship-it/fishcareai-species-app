@@ -1,0 +1,170 @@
+{
+ "slug": "pictus-catfish-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on a Pictus Catfish: Pattern or Bruising?",
+ "meta_description": "A pictus is covered in black spots by design. How to tell its pattern from dark bruises, net damage, healing burns or smudges that point to a problem.",
+ "intro": "Pictus catfish (Pimelodus pictus) are silver catfish covered in round black spots, with very long whiskers and sharp fin spines. Black spots are the reason most people buy one. When an owner worries about black spots on a pictus, the question is whether a new kind of mark has appeared among the normal ones.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The normal pattern"
+  },
+  {
+   "type": "p",
+   "text": "Healthy pictus have crisp, round black spots scattered over a silver body, with black edges on some fins. The pattern varies a little between fish. Compare with photos taken when it was new, or with other pictus in the group."
+  },
+  {
+   "type": "h2",
+   "text": "Smudges, not spots"
+  },
+  {
+   "type": "p",
+   "text": "Dark, blurry smudges or patches that do not look like the rest of the pattern are different. These can be bruising under the skin, often from a knock against decor or the glass during a night-time dash."
+  },
+  {
+   "type": "h2",
+   "text": "Net damage"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that pictus spines tangle in nets. A pictus pulled out of a net may be left with damaged skin and dark marks around the fins. Move pictus with a container."
+  },
+  {
+   "type": "h2",
+   "text": "Healing burns"
+  },
+  {
+   "type": "p",
+   "text": "Pictus have no scales, so their skin is exposed to the water. After an ammonia or nitrite problem, damaged skin may darken as it heals. Test the water to be sure the problem has passed."
+  },
+  {
+   "type": "h2",
+   "text": "Raised dots"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised black dots that look different from the flat pattern spots may be parasite cysts. These are uncommon in aquarium pictus. The black spot disease guide explains them."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 6–7, a 200 litre minimum and groups of three or more. Pictus swim fast at night, so open space reduces collisions."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Mark",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Crisp round spots, silver body",
+     "Normal pattern",
+     "Nothing"
+    ],
+    [
+     "Blurry dark smudge",
+     "Bruise",
+     "Check decor and space"
+    ],
+    [
+     "Dark around fins after netting",
+     "Net damage",
+     "Use a container"
+    ],
+    [
+     "Dark patches after a water problem",
+     "Healing burns",
+     "Test the water"
+    ],
+    [
+     "Raised dots",
+     "Possible cysts",
+     "See the guide"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with the normal pattern.**",
+    "**Check whether marks are raised.**",
+    "**Think about recent netting.**",
+    "**Test the water.**",
+    "**Give it room to swim.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pictus catfish are covered in black spots naturally. Look for marks that do not match the pattern."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pictus catfish black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are black spots normal on a pictus?",
+     "a": "Yes, they are its pattern."
+    },
+    {
+     "q": "What do dark smudges mean?",
+     "a": "Often bruising."
+    },
+    {
+     "q": "Do pictus get caught in nets?",
+     "a": "Yes, their spines tangle."
+    },
+    {
+     "q": "Do pictus have scales?",
+     "a": "No."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Pictus catfish hiding",
+     "url": "/fish-health/pictus-catfish-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pictus-catfish"
+    }
+   ]
+  }
+ ]
+}

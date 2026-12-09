@@ -1,0 +1,170 @@
+{
+ "slug": "silver-dollar-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Dollar Fin Rot: Ragged Edges in a Nervous School",
+ "meta_description": "Silver dollars panic easily, eat plants messily and need big tanks. How collisions, waste and crowding lead to fin rot, and how to help the fins grow back.",
+ "intro": "Silver dollars are round, silvery South American fish that live in schools and eat a lot of plant matter. Their fins are thin and edged with red or black in some forms. Ragged, whitening fin edges on a silver dollar usually trace back to the tank more than to the fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What fin rot looks like"
+  },
+  {
+   "type": "p",
+   "text": "Fin rot starts at the edges. The fins look frayed, with white, grey or red edges, and the damage slowly creeps towards the body. A clean tear that stays the same is an injury, not rot."
+  },
+  {
+   "type": "h2",
+   "text": "Collisions"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars panic easily and race around the tank when startled. Fins can tear on decor and equipment, and a whole school dashing at once multiplies the risk. Torn fins in dirty water often turn into fin rot, so a tear is worth watching for a few days."
+  },
+  {
+   "type": "h2",
+   "text": "Messy eaters"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars eat plants, vegetables and plenty of other food. Leftovers and shredded plants rot quickly. Remove leftovers and vacuum the substrate regularly."
+  },
+  {
+   "type": "h2",
+   "text": "Crowding"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives a 200 litre minimum. A school of large, active fish in a small tank produces a lot of waste and stress."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "p",
+   "text": "Clean water is the first step: several partial water changes over a week, with the substrate vacuumed each time. If the edges keep receding after that, the fin rot treatment guide covers medication. Treat the tank, as the whole school shares the same water."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6–7 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fin damage",
+    "Cause",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "White, receding edges",
+     "Fin rot",
+     "Clean water, treat"
+    ],
+    [
+     "Clean tear",
+     "Collision",
+     "Calmer tank"
+    ],
+    [
+     "Rot after torn fins",
+     "Infected wounds",
+     "Water changes"
+    ],
+    [
+     "Whole school affected",
+     "Crowding or waste",
+     "Bigger tank, cleaning"
+    ],
+    [
+     "Clear regrowth",
+     "Healing",
+     "Keep water clean"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether the edges are receding.**",
+    "**Remove leftovers.**",
+    "**Vacuum the substrate.**",
+    "**Test nitrate.**",
+    "**Treat if it spreads.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Silver dollar fins usually regrow in clean water. Keep leftovers and waste down."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver dollar fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my silver dollar's fins ragged?",
+     "a": "Often fin rot or collisions."
+    },
+    {
+     "q": "Do silver dollars panic?",
+     "a": "Yes, easily."
+    },
+    {
+     "q": "Are silver dollars messy eaters?",
+     "a": "Yes."
+    },
+    {
+     "q": "Will the fins grow back?",
+     "a": "Usually, in clean water."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aggressive silver dollars",
+     "url": "/fish-health/silver-dollar-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-dollar"
+    }
+   ]
+  }
+ ]
+}

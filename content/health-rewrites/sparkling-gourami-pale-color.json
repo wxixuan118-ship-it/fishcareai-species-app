@@ -1,0 +1,170 @@
+{
+ "slug": "sparkling-gourami-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Sparkling Gourami: Frightened, Outcroaked or Cold?",
+ "meta_description": "Sparkling gouramis drop their sparkle quickly when scared, beaten in a croaking contest or chilled. How to read a sudden pale spell and when to act.",
+ "intro": "Sparkling gouramis (Trichopsis pumila) are tiny croaking gouramis: males make an audible clicking or croaking sound while they display. Their colour depends on mood from minute to minute. A gourami that has gone pale in the last day or so is reacting to something recent.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A fright"
+  },
+  {
+   "type": "p",
+   "text": "A net in the tank, a sudden shadow or a new, fast tank mate can make a sparkling gourami fade and hide among the plants. Colour usually returns within hours once it feels safe again."
+  },
+  {
+   "type": "h2",
+   "text": "Losing a croaking contest"
+  },
+  {
+   "type": "p",
+   "text": "Males face off with fins spread and croak at each other. The winner stays bright. The loser often turns pale and retreats. If one male stays pale and hidden for days, the tank may be too small or too open for two males."
+  },
+  {
+   "type": "h2",
+   "text": "A cold snap"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 23–28 °C. Small tanks cool quickly if a heater fails or a room gets cold overnight. A gourami that is pale and sluggish in the morning may simply be cold. Check the thermometer."
+  },
+  {
+   "type": "h2",
+   "text": "New to the tank"
+  },
+  {
+   "type": "p",
+   "text": "Newly added sparkling gouramis are often washed out for several days. Floating plants and a quiet spot help them settle."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm. Pale fish with clamped fins, or several fish pale at once, point to the water. Test ammonia and nitrite."
+  },
+  {
+   "type": "h2",
+   "text": "A pale fish that gets worse"
+  },
+  {
+   "type": "p",
+   "text": "A gourami that stays pale, stops eating, or shows a fine dusty coat or white spots may be ill. Small fish decline quickly, so separate it and look closely with a torch."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale after",
+    "Likely",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Netting or a sudden scare",
+     "Fright",
+     "Wait a few hours"
+    ],
+    [
+     "A face-off with another male",
+     "Lost the contest",
+     "More plants, more space"
+    ],
+    [
+     "A cold night",
+     "Chilled",
+     "Check the heater"
+    ],
+    [
+     "Arriving",
+     "Settling in",
+     "Floating plants, quiet"
+    ],
+    [
+     "No obvious event",
+     "Water or illness",
+     "Test, inspect"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think about the last 24 hours.**",
+    "**Listen and watch for croaking contests.**",
+    "**Check the thermometer.**",
+    "**Test the water.**",
+    "**Inspect a fish that stays pale.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A male sparkling gourami that loses a croaking contest often turns pale for a while."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale sparkling gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my sparkling gourami go pale?",
+     "a": "Fright, a lost contest or cold water."
+    },
+    {
+     "q": "Do sparkling gouramis croak?",
+     "a": "Yes, males croak while displaying."
+    },
+    {
+     "q": "Will the colour come back?",
+     "a": "Usually, once it settles."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "23–28 °C."
+    },
+    {
+     "q": "When should I worry?",
+     "a": "If it stays pale and stops eating."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Sparkling gourami losing colour",
+     "url": "/fish-health/sparkling-gourami-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sparkling-gourami"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "chinese-algae-eater-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Chinese Algae Eater: Gold Morph, Night or Stress?",
+ "meta_description": "Chinese algae eaters come in a pale gold form, fade at night and lighten when stressed. When a pale algae eater is normal and when it needs a closer look.",
+ "intro": "Chinese algae eaters (Gyrinocheilus aymonieri) are sucker-mouthed fish that cling to the glass and decor. The wild form is golden-brown with a dark stripe or blotches along the side. A gold or yellow form, with little or no dark pattern, is also widely sold. Before worrying about a pale algae eater, it helps to know which one you have.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The gold form"
+  },
+  {
+   "type": "p",
+   "text": "Gold Chinese algae eaters are pale yellow or orange all over. They are not sick, just a different colour form. The species profile on this site notes the gold morph is common."
+  },
+  {
+   "type": "h2",
+   "text": "At night"
+  },
+  {
+   "type": "p",
+   "text": "Many fish pale at night. A Chinese algae eater resting on the glass after dark may look washed out. Check it again when the lights have been on for a while."
+  },
+  {
+   "type": "h2",
+   "text": "Stress"
+  },
+  {
+   "type": "p",
+   "text": "The profile describes adults as aggressive. Two algae eaters in one tank, or a fish being chased by a bigger tank mate, may stay pale. A fish that has just been moved or netted also fades for a while."
+  },
+  {
+   "type": "h2",
+   "text": "Hunger"
+  },
+  {
+   "type": "p",
+   "text": "Adults eat less algae and need wafers, pellets and vegetables. A pale, thin algae eater may not be getting enough food. The algae eater guide covers feeding."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 25–28 °C, pH 6–8 and a 150 litre minimum. A pale fish that also breathes fast or clamps its fins may be reacting to the water."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A pale algae eater with white patches, a fuzzy coating or no appetite may be ill. Separate it and look closely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale fish",
+    "What it is",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Yellow all over, no pattern",
+     "Gold form",
+     "Nothing"
+    ],
+    [
+     "Washed out at night",
+     "Rest colours",
+     "Check in daylight"
+    ],
+    [
+     "After chasing or a move",
+     "Stress",
+     "Reduce conflict"
+    ],
+    [
+     "Pale and thin",
+     "Hunger",
+     "Wafers, vegetables"
+    ],
+    [
+     "Fast breathing, clamped fins",
+     "Water",
+     "Test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is the gold form.**",
+    "**Look again in daylight.**",
+    "**Watch for chasing.**",
+    "**Feed beyond algae.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Gold Chinese algae eaters are pale by nature. That colour is not a sign of illness."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale Chinese algae eater FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Chinese algae eater pale?",
+     "a": "Gold form, night or stress."
+    },
+    {
+     "q": "Is the gold form healthy?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do they change colour at night?",
+     "a": "Often."
+    },
+    {
+     "q": "Do adults need extra food?",
+     "a": "Yes, wafers and vegetables."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "25–28 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Algae eater fish",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Chinese algae eater hiding",
+     "url": "/fish-health/chinese-algae-eater-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chinese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

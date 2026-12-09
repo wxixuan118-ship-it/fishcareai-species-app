@@ -1,0 +1,170 @@
+{
+ "slug": "x-ray-tetra-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on X-Ray Tetras: Seeing Through or Real Trouble?",
+ "meta_description": "You can see an X-ray tetra's red gills and organs through its body, which is normal. When red lines in the fins or skin point to water, chlorine or infection.",
+ "intro": "X-ray tetras are the same fish as the pristella tetra (Pristella maxillaris), a small, hardy schooling fish from northern South America. Their bodies are see-through, which is how they got their name. That transparency means you can see red inside the fish that would be hidden in any other species.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "See-through does not mean sick"
+  },
+  {
+   "type": "p",
+   "text": "Look at a healthy X-ray tetra and you can see its backbone, its swim bladder and the red of its gills and organs. This is normal. A red tint behind the gill covers or in the belly area is part of the fish."
+  },
+  {
+   "type": "h2",
+   "text": "Lines that were not there yesterday"
+  },
+  {
+   "type": "p",
+   "text": "Fine red lines along the fin rays, or red patches on the skin that appear suddenly, are different. They are signs of irritated blood vessels."
+  },
+  {
+   "type": "h2",
+   "text": "Chlorine and new water"
+  },
+  {
+   "type": "p",
+   "text": "Untreated tap water, or a new tank that has not finished cycling, can cause red streaks within a day. Always dechlorinate, and test ammonia and nitrite. The guide to preparing water covers this."
+  },
+  {
+   "type": "h2",
+   "text": "Fin nipping"
+  },
+  {
+   "type": "p",
+   "text": "X-ray tetras are very peaceful, and boisterous or fin-nipping tank mates can damage their fins. Red at a torn fin edge points to nipping."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "Red streaks that spread, with clamped fins and a lost appetite, may be a bacterial infection. Move the fish to a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "GloFish"
+  },
+  {
+   "type": "p",
+   "text": "Red GloFish versions of this species are coloured all over. That is their colour, not streaks."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Red where",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Gills and organs, visible inside",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "New lines in the fins",
+     "Irritation",
+     "Test the water"
+    ],
+    [
+     "After a water change",
+     "Chlorine",
+     "Dechlorinate"
+    ],
+    [
+     "At a torn fin edge",
+     "Nipping",
+     "Check tank mates"
+    ],
+    [
+     "Spreading, fish unwell",
+     "Infection",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Learn what normal looks like.**",
+    "**Look for new lines.**",
+    "**Check the last water change.**",
+    "**Watch for nipping.**",
+    "**Isolate** an unwell fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "You can see red inside an X-ray tetra. Only new lines or patches are a concern."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "X-ray tetra red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why can I see red inside my X-ray tetra?",
+     "a": "Its body is see-through."
+    },
+    {
+     "q": "What do red lines in the fins mean?",
+     "a": "Often water problems."
+    },
+    {
+     "q": "Are X-ray and pristella tetras the same?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can chlorine cause red streaks?",
+     "a": "Yes."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Six or more, ideally ten."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to prepare water for a fish tank",
+     "url": "/guides/how-to-prepare-water-for-fish-tank/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Pristella tetra bulging eyes",
+     "url": "/fish-health/pristella-tetra-bulging-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/x-ray-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "pictus-catfish-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Pictus Catfish Gasping at the Surface: Oxygen or Water?",
+ "meta_description": "Pictus are fast, restless swimmers that use a lot of oxygen. Why one gulps at the surface, from a stopped filter or warm night to ammonia and medication.",
+ "intro": "Pictus catfish (Pimelodus pictus) are silver, spotted catfish that spend the night racing laps of the tank in a loose group. They live and feed low down. When a pictus hangs under the surface with its mouth working, the whole tank needs checking, not only the fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "First, is it really gasping?"
+  },
+  {
+   "type": "p",
+   "text": "During their night laps, pictus sometimes swoop up to the surface and straight back down. That is not gasping. A gasping pictus stays at the top, nose up, gulping for minutes at a time, often with its long whiskers trailing."
+  },
+  {
+   "type": "h2",
+   "text": "Count the fish at the top"
+  },
+  {
+   "type": "p",
+   "text": "If every fish in the tank is near the surface, the water is short of oxygen or something toxic is in it. If only the pictus are there, think about what makes pictus different: they are scaleless, fast and kept in groups."
+  },
+  {
+   "type": "h2",
+   "text": "An oxygen budget"
+  },
+  {
+   "type": "p",
+   "text": "A group of active pictus burns through oxygen, and the species profile on this site recommends groups of three or more in at least 200 litres. Add a few large tank mates, a warm room and a filter that has slowed as it clogged, and the budget runs out, usually just before dawn. An air stone and a cleaned filter often fix it."
+  },
+  {
+   "type": "h2",
+   "text": "Scaleless skin, sensitive gills"
+  },
+  {
+   "type": "p",
+   "text": "With no scales, pictus take in more of whatever is in the water. Ammonia, nitrite, chlorine from untreated tap water and some medications all hit them harder than scaled fish. If the gasping began after a water change or a dose, that is the likely cause. Read medication labels for warnings about scaleless fish."
+  },
+  {
+   "type": "h2",
+   "text": "Hot weather"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C. In a heatwave, tanks can rise well above this, and warm water holds less oxygen. Float a sealed bottle of cool water and increase surface movement."
+  },
+  {
+   "type": "h2",
+   "text": "The next ten minutes"
+  },
+  {
+   "type": "p",
+   "text": "Add aeration straight away, test ammonia and nitrite, and change a quarter to a third of the water with dechlorinated water at the same temperature. Then look for the cause."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Check",
+    "If yes",
+    "Then"
+   ],
+   "rows": [
+    [
+     "All fish at the surface?",
+     "Tank-wide problem",
+     "Aerate, test, water change"
+    ],
+    [
+     "Only the pictus?",
+     "Sensitive skin and gills",
+     "Think about recent doses"
+    ],
+    [
+     "Worse before dawn?",
+     "Oxygen runs out at night",
+     "Air stone, clean filter"
+    ],
+    [
+     "Started after a water change?",
+     "Chlorine or a swing",
+     "Dechlorinate, match temperature"
+    ],
+    [
+     "Room very warm?",
+     "Less oxygen",
+     "Cool the tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Add aeration now.**",
+    "**See who else is at the surface.**",
+    "**Test ammonia and nitrite.**",
+    "**Change water at the same temperature.**",
+    "**Trace what changed.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A pictus gulping at the surface for minutes needs action now. Aerate first, then test."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pictus catfish gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pictus gasping?",
+     "a": "Low oxygen or something in the water."
+    },
+    {
+     "q": "Is a quick dash to the surface normal?",
+     "a": "Yes, during night laps."
+    },
+    {
+     "q": "Are pictus sensitive to medication?",
+     "a": "Yes, they are scaleless."
+    },
+    {
+     "q": "When is oxygen lowest?",
+     "a": "Just before dawn."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "24–27 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Pictus catfish white spots",
+     "url": "/fish-health/pictus-catfish-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pictus-catfish"
+    }
+   ]
+  }
+ ]
+}

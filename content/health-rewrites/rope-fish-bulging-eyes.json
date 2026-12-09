@@ -1,0 +1,170 @@
+{
+ "slug": "rope-fish-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Rope Fish With a Bulging Eye: Escapes, Rocks or Water?",
+ "meta_description": "Rope fish squeeze through gaps, nose into rockwork and roam at night. How those habits injure an eye, and when both eyes swelling points to the water.",
+ "intro": "Rope fish (Erpetoichthys calabaricus) are long, eel-like fish from West Africa that breathe air and explore the tank at night. Their eyes are small and set low on the head, close to whatever the fish is pushing its nose into. A swollen eye on a rope fish usually has a physical cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Pushing into tight spaces"
+  },
+  {
+   "type": "p",
+   "text": "Rope fish hunt by threading themselves through rockwork, roots and plant thickets, nose first. Sharp rocks, rough lava stone and narrow gaps between decor can scrape or knock an eye. Look along the routes your rope fish takes at night."
+  },
+  {
+   "type": "h2",
+   "text": "After an escape"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site describes rope fish as escape artists. A rope fish that has squeezed out of the tank and been found on the floor or behind the cabinet may have hurt an eye on the way. Check the rest of its body for dry or scraped skin too, and close every gap."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Rope fish are peaceful but slow, and they feed at night. Large or pushy tank mates may bite them in the scramble for food. Watch at feeding time, ideally with a dim light after dark."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes swell, look at the water. Because rope fish breathe air, they can look fine in poor water for longer than other fish, so do not rely on behaviour alone. The profile gives 24–28 °C, pH 6.5–7.5 and a 200 litre minimum. Test ammonia, nitrite and nitrate."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "A bulging eye that also turns cloudy, or a rope fish that stops eating, may have an infection behind the eye. The pop-eye treatment guide covers hospital-tank care."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "An eye swollen from a knock usually goes down over one to two weeks in clean water. Smooth the decor along its usual paths so it does not happen again."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Finding",
+    "Likely cause",
+    "Prevention"
+   ],
+   "rows": [
+    [
+     "One eye, rough rockwork",
+     "Scrape or knock",
+     "Smoother decor"
+    ],
+    [
+     "One eye, after escaping",
+     "Injury outside the tank",
+     "Seal every gap"
+    ],
+    [
+     "Bite marks, feeding time",
+     "Tank mate",
+     "Feed apart, after dark"
+    ],
+    [
+     "Both eyes",
+     "Water",
+     "Test, water change"
+    ],
+    [
+     "Swollen and cloudy",
+     "Infection",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Trace its night-time routes.**",
+    "**Check for escape gaps.**",
+    "**Watch feeding after dark.**",
+    "**Test the water.**",
+    "**Watch for cloudiness.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Rope fish breathe air and can look fine in poor water. Test even if the fish seems normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rope fish bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my rope fish have a bulging eye?",
+     "a": "Often a knock from decor or an escape."
+    },
+    {
+     "q": "Do rope fish escape?",
+     "a": "Yes, through very small gaps."
+    },
+    {
+     "q": "When are rope fish active?",
+     "a": "At night."
+    },
+    {
+     "q": "Do rope fish breathe air?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Rope fish escaping",
+     "url": "/fish-health/rope-fish-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rope-fish"
+    }
+   ]
+  }
+ ]
+}

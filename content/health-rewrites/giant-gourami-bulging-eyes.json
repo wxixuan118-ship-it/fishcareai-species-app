@@ -1,0 +1,170 @@
+{
+ "slug": "giant-gourami-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Giant Gourami With a Bulging Eye: Too Big for the Tank?",
+ "meta_description": "Giant gouramis grow huge and live for decades, so many outgrow their tanks and hit the glass. How cramping, fights, waste and infection cause swollen eyes.",
+ "intro": "Giant gouramis (Osphronemus goramy) are sold as small, friendly fish, but they grow very large and can live for more than 20 years. They are air-breathers that rise to the surface often. Many swollen eyes in giant gouramis come from a fish that has outgrown its home.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A tank that has become too small"
+  },
+  {
+   "type": "p",
+   "text": "A giant gourami grows far beyond the size it was sold at. In a tank that has become cramped, it cannot turn without bumping the glass, the heater or the decor, and an eye takes the knock. A single swollen eye in a large gourami is often a sign it needs more space."
+  },
+  {
+   "type": "h2",
+   "text": "Trips to the surface"
+  },
+  {
+   "type": "p",
+   "text": "As obligate air-breathers, giant gouramis must reach the surface to breathe. A lid that sits too low, or decor that crowds the top, means more bumps on the way up. Leave clear space at the surface."
+  },
+  {
+   "type": "h2",
+   "text": "Fights"
+  },
+  {
+   "type": "p",
+   "text": "Adult giant gouramis can be aggressive to each other and to other large fish. A swollen eye with scrapes or torn fins nearby points to a fight."
+  },
+  {
+   "type": "h2",
+   "text": "Waste"
+  },
+  {
+   "type": "p",
+   "text": "A big fish eats a lot and produces a lot of waste. When both eyes swell, look at the water. Test ammonia, nitrite and nitrate, and step up water changes."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "An eye that swells, turns cloudy and does not improve may have an infection behind it. The pop-eye treatment guide covers hospital-tank care, which for a fish this size often means treating in the main tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 20–30 °C and pH 6.5–8.0. Giant gouramis are hardy within that range, but large, regular water changes matter."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Probable cause",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "One eye, fish crowds the tank",
+     "Bumps in a small tank",
+     "More space"
+    ],
+    [
+     "One eye, low lid",
+     "Hitting the lid",
+     "Clear surface space"
+    ],
+    [
+     "Scrapes and torn fins",
+     "Fight",
+     "Separate"
+    ],
+    [
+     "Both eyes",
+     "Waste",
+     "Test, water changes"
+    ],
+    [
+     "Cloudy and not improving",
+     "Infection",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Measure the fish against the tank.**",
+    "**Check surface clearance.**",
+    "**Look for fight damage.**",
+    "**Test the water.**",
+    "**Watch for cloudiness.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Giant gouramis outgrow most home tanks. Repeated eye injuries often mean it needs more room."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Giant gourami bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my giant gourami have a bulging eye?",
+     "a": "Often a knock in a cramped tank."
+    },
+    {
+     "q": "How long do giant gouramis live?",
+     "a": "More than 20 years."
+    },
+    {
+     "q": "Do they breathe air?",
+     "a": "Yes, they must."
+    },
+    {
+     "q": "Do giant gouramis fight?",
+     "a": "Adults can."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "20–30 °C, pH 6.5–8.0."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Giant gourami gasping",
+     "url": "/fish-health/giant-gourami-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-gourami"
+    }
+   ]
+  }
+ ]
+}

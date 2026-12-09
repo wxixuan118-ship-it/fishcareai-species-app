@@ -1,0 +1,170 @@
+{
+ "slug": "silver-arowana-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Growth on a Silver Arowana: Fungus on a Wound?",
+ "meta_description": "Cotton-like tufts on an arowana usually grow on damaged skin, such as a lost scale or a scrape. How to tell fungus from columnaris and keep a big tank clean.",
+ "intro": "Silver arowanas are large, active fish that often damage their skin on lids, glass and decor. Fuzzy growths on an arowana usually start on such a wound. Finding the injury underneath is as important as treating the fuzz.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fungus on a wound"
+  },
+  {
+   "type": "p",
+   "text": "White or grey cotton-like tufts on a patch where a scale has been lost, or on a scrape, are often fungus. Fungus usually grows on damaged skin rather than healthy skin. Look for the injury underneath."
+  },
+  {
+   "type": "h2",
+   "text": "Flat patches"
+  },
+  {
+   "type": "p",
+   "text": "Flat, greyish-white patches that spread quickly, sometimes around the mouth or the back, may be columnaris, a bacterial infection, rather than fungus. This spreads faster and needs prompt treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Where the wounds come from"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas jump into lids, crash into glass when frightened and lose scales when netted. Large tank mates may bite. Fix the cause so the next wound does not happen."
+  },
+  {
+   "type": "h2",
+   "text": "Clean water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–30 °C, pH 6–7.5 and nitrate under 20 ppm. Arowanas produce a lot of waste. Remove leftover food and change water regularly. Dirty water slows healing and feeds infections."
+  },
+  {
+   "type": "h2",
+   "text": "Treating a big fish"
+  },
+  {
+   "type": "p",
+   "text": "Treating a fish that needs a 2,000 litre tank is hard. Many keepers treat the display tank, removing carbon from the filter during treatment. Follow the dose for the real water volume."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Once the fuzz clears, the skin heals and lost scales usually grow back over several weeks. Watch the area for any return."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Growth",
+    "Likely",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Cotton tufts on a wound",
+     "Fungus",
+     "Treat, clean water"
+    ],
+    [
+     "Flat, spreading patches",
+     "Columnaris",
+     "Treat promptly"
+    ],
+    [
+     "On a missing-scale patch",
+     "Infected wound",
+     "Clean water, treat"
+    ],
+    [
+     "Wounds keep appearing",
+     "Injury source",
+     "Lid, decor, tank mates"
+    ],
+    [
+     "Clearing, skin healing",
+     "Recovery",
+     "Keep water clean"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find the wound underneath.**",
+    "**Tell tufts from flat patches.**",
+    "**Remove leftovers.**",
+    "**Treat for the real volume.**",
+    "**Fix the cause of injuries.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Fungus usually grows on a wound. Find out what injured the arowana."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver arowana fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my arowana have fuzzy growth?",
+     "a": "Often fungus on a wound."
+    },
+    {
+     "q": "What is columnaris?",
+     "a": "A bacterial infection with flat patches."
+    },
+    {
+     "q": "Can scales grow back?",
+     "a": "Usually."
+    },
+    {
+     "q": "Does dirty water matter?",
+     "a": "Yes, it slows healing."
+    },
+    {
+     "q": "What water do arowanas need?",
+     "a": "22–30 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Silver arowana missing scales",
+     "url": "/fish-health/silver-arowana-missing-scales"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}
