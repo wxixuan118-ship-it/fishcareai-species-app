@@ -1,0 +1,170 @@
+{
+ "slug": "blood-parrot-cichlid-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Blood Parrot Hiding: Claiming a Cave or Afraid?",
+ "meta_description": "Blood parrots love caves, dig nests and guard eggs, so time out of sight is often normal. When hiding means bullying, a new tank, dye stress or bad water.",
+ "intro": "Blood parrot cichlids are round, man-made hybrids with small mouths and big personalities. Most beg at the glass whenever someone walks by. But they are still cichlids, and cichlids spend time in caves for reasons that have nothing to do with fear.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Owning a cave"
+  },
+  {
+   "type": "p",
+   "text": "A blood parrot that picks a cave and stays near it is often claiming it. It may dart out to chase other fish away and then retreat. This is territorial behaviour and a sign of confidence, not fear."
+  },
+  {
+   "type": "h2",
+   "text": "Digging and eggs"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots dig pits and rearrange gravel, often inside or under a cave. Pairs lay eggs there, even though most males are infertile. While guarding eggs, a pair may stay hidden much of the time. This passes when the eggs are gone."
+  },
+  {
+   "type": "h2",
+   "text": "The first week"
+  },
+  {
+   "type": "p",
+   "text": "A new blood parrot often hides for several days. Keep the tank quiet and offer small, slow-sinking food near its hiding place."
+  },
+  {
+   "type": "h2",
+   "text": "A poor fighter"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots have small mouths that cannot close fully, so they cannot fight back well. Aggressive cichlids may bully them into hiding all day. Check for torn fins and a fish that only comes out after the lights go off."
+  },
+  {
+   "type": "h2",
+   "text": "Dyed and tattooed fish"
+  },
+  {
+   "type": "p",
+   "text": "Some blood parrots are artificially dyed or tattooed before sale. These fish are often stressed and weaker, and they may hide more."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C, pH 6.5–7.5, nitrate under 30 ppm and a 200 litre minimum. A parrot that hides and also has clamped fins or fast breathing may be reacting to the water. The blood parrot care guide covers their setup."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Reading",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Stays near a cave, chases others",
+     "Territory",
+     "Nothing"
+    ],
+    [
+     "Pair hidden, pit dug",
+     "Guarding eggs",
+     "Wait"
+    ],
+    [
+     "New fish hiding",
+     "Settling in",
+     "Quiet, feed nearby"
+    ],
+    [
+     "Torn fins, out only at night",
+     "Bullied",
+     "Change tank mates"
+    ],
+    [
+     "Hiding with clamped fins",
+     "Water",
+     "Test the water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch whether it chases others.**",
+    "**Look for a pit or eggs.**",
+    "**Check for torn fins.**",
+    "**Feed near its cave.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A blood parrot that guards a cave and chases fish away is claiming territory, not hiding in fear."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Blood parrot hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my blood parrot always in its cave?",
+     "a": "It may be claiming it."
+    },
+    {
+     "q": "Do blood parrots lay eggs?",
+     "a": "Yes, often."
+    },
+    {
+     "q": "Can blood parrots fight back?",
+     "a": "Poorly, because of their mouths."
+    },
+    {
+     "q": "Are dyed parrots weaker?",
+     "a": "Often more stressed."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Blood parrot care",
+     "url": "/guides/parrot-fish-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Blood parrot not eating",
+     "url": "/fish-health/blood-parrot-cichlid-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blood-parrot-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "peppered-cory-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Peppered Cory Breathing Fast: Spawning, Heat or Nitrite?",
+ "meta_description": "Peppered corys spawn readily and dash for air, so fast breathing is sometimes harmless. When fast gills point to warm water, nitrite or gill parasites.",
+ "intro": "Peppered corys (Corydoras paleatus) are hardy, speckled catfish and one of the easiest corys to breed. Like all corys, they can gulp air at the surface and absorb it through the gut, so some breathing activity is part of normal life. What matters is how fast the gills move while the fish is resting on the bottom.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "After a spawning chase"
+  },
+  {
+   "type": "p",
+   "text": "Peppered corys often spawn after a cool water change. Males chase females around the tank, and the group may breathe hard for a while afterwards. If the breathing calms within an hour and eggs appear on the glass, this is the reason."
+  },
+  {
+   "type": "h2",
+   "text": "A cooler-water cory in a warm tank"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. Peppered corys are often kept in warmer community tanks. Warm water holds less oxygen, and a cory at the top of its range may breathe faster all the time. Lower the temperature slowly if the tank runs warm."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrite in a young tank"
+  },
+  {
+   "type": "p",
+   "text": "Nitrite stops blood carrying oxygen, so fish breathe harder even in well-aerated water. A new tank, a cleaned filter or a sudden increase in fish can cause a nitrite spike. Test for it, and see the new tank syndrome guide."
+  },
+  {
+   "type": "h2",
+   "text": "Dirty substrate"
+  },
+  {
+   "type": "p",
+   "text": "Corys rest and feed on the bottom. Waste and leftover food in the gravel release ammonia right where they breathe. Vacuum the substrate regularly."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "A single cory, or a few, breathing fast with gills held open, scratching on the substrate and clamping fins may have gill parasites. If the water tests fine, this is a likely cause."
+  },
+  {
+   "type": "h2",
+   "text": "Medicine and salt"
+  },
+  {
+   "type": "p",
+   "text": "Corys are sensitive to some medications and to salt. Fast breathing soon after a treatment was added may be a reaction to it. Change water and add carbon."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Breathing pattern",
+    "Where it comes from",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Heavy after a chase, then calm",
+     "Spawning",
+     "Nothing"
+    ],
+    [
+     "Always fast, warm tank",
+     "Heat",
+     "Cooler water"
+    ],
+    [
+     "Whole group, new tank",
+     "Nitrite",
+     "Test, water change"
+    ],
+    [
+     "Gills open, scratching",
+     "Gill parasites",
+     "Treat"
+    ],
+    [
+     "Fast after medication",
+     "Reaction",
+     "Water change, carbon"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch a resting fish.**",
+    "**Look for eggs.**",
+    "**Check the temperature.**",
+    "**Test nitrite.**",
+    "**Vacuum the substrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Nitrite makes fish breathe hard in well-aerated water. Test it whenever a whole group of corys breathes fast."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peppered cory rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my peppered cory breathing fast?",
+     "a": "Spawning, warm water or poor water."
+    },
+    {
+     "q": "Do corys breathe air?",
+     "a": "Yes, they gulp it at the surface."
+    },
+    {
+     "q": "What temperature do peppered corys need?",
+     "a": "22–26 °C."
+    },
+    {
+     "q": "Can nitrite cause fast breathing?",
+     "a": "Yes."
+    },
+    {
+     "q": "Are corys sensitive to medication?",
+     "a": "Some medications, yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "Peppered cory darting",
+     "url": "/fish-health/peppered-cory-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

@@ -152,6 +152,11 @@ SPECIES_NAMES = {
     'red-bellied-piranha': ['red-bellied piranhas', 'red-bellied piranha', 'red bellied piranhas', 'red bellied piranha', 'red-belly piranhas', 'red-belly piranha', 'piranhas', 'piranha'],
     'red-phantom-tetra': ['red phantom tetras', 'red phantom tetra', 'red phantoms', 'red phantom', 'phantom tetras', 'phantoms', 'tetras', 'tetra'],
     'bicolor-angelfish': ['bicolor angelfishes', 'bicolor angelfish', 'bicolor angels', 'bicolor angel', 'bicolor dwarf angels', 'bicolor dwarf angel', 'bicolors', 'bicolor', 'dwarf angels', 'dwarf angel', 'angelfish', 'angels', 'angel'],
+    'betta-smaragdina': ['betta smaragdinas', 'betta smaragdina', 'smaragdinas', 'smaragdina', 'emerald bettas', 'emerald betta', 'bettas', 'betta'],
+    'buenos-aires-tetra': ['buenos aires tetras', 'buenos aires tetra', 'buenos aires', 'tetras', 'tetra'],
+    'frontosa-cichlid': ['frontosa cichlids', 'frontosa cichlid', 'frontosas', 'frontosa', 'fronts', 'cichlids', 'cichlid'],
+    'kissing-gourami': ['kissing gouramis', 'kissing gourami', 'kissers', 'kisser', 'gouramis', 'gourami'],
+    'weather-fish': ['weather fish', 'weatherfish', 'weather loaches', 'weather loach', 'dojo loaches', 'dojo loach', 'dojos', 'dojo', 'loaches', 'loach'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

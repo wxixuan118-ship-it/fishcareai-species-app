@@ -1,0 +1,162 @@
+{
+ "slug": "ember-tetra-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Ember Tetras: Parasite, Burns or Debris?",
+ "meta_description": "Dark specks on a bright orange ember stand out. How to tell black spot parasites from ammonia burns, healing marks and stuck debris, and which need action.",
+ "intro": "Ember tetras are small, bright orange fish with few markings. Any dark speck on them is easy to see. Fortunately, most black spots on embers have a simple explanation, and only some need treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Specks that come off"
+  },
+  {
+   "type": "p",
+   "text": "Tiny dark specks of plant matter or debris can stick to a fish for a short time. If the spot moves or disappears within hours, it was not on the skin."
+  },
+  {
+   "type": "h2",
+   "text": "Raised black dots"
+  },
+  {
+   "type": "p",
+   "text": "Small, slightly raised black dots on the skin or fins may be black spot disease. It is caused by a parasite that needs snails and birds to complete its life cycle, so it cannot spread between fish in an aquarium. It usually arrives with wild-caught fish or pond-grown plants. The dots fade over months. The black spot disease guide explains it."
+  },
+  {
+   "type": "h2",
+   "text": "Dark patches after an ammonia spike"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia can leave dark, burn-like patches on the skin, often after a filter problem or overfeeding. If several embers show dark marks, test the water. The species profile on this site gives nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Healing marks"
+  },
+  {
+   "type": "p",
+   "text": "A scrape or nip may heal with a dark patch that fades over weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Small tanks"
+  },
+  {
+   "type": "p",
+   "text": "Embers are often kept in nano tanks, where water quality changes quickly. The profile gives 22–28 °C, pH 5.5–7 and groups of eight to ten. Small, regular water changes keep things stable."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot",
+    "Cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Moves or falls off",
+     "Debris",
+     "Nothing"
+    ],
+    [
+     "Raised black dots",
+     "Black spot parasite",
+     "Usually none"
+    ],
+    [
+     "Dark patches on several fish",
+     "Ammonia burn",
+     "Test, water change"
+    ],
+    [
+     "Dark patch over a scrape",
+     "Healing",
+     "Watch it fade"
+    ],
+    [
+     "Spots after new plants or fish",
+     "Brought in",
+     "Quarantine next time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look again in a few hours.**",
+    "**Check if the dots are raised.**",
+    "**Check other fish.**",
+    "**Test ammonia.**",
+    "**Quarantine** new fish and plants."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Black spot parasites cannot spread between fish in an aquarium. The dots fade over time."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ember tetra black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my ember have black spots?",
+     "a": "Debris, a parasite or ammonia."
+    },
+    {
+     "q": "Is black spot disease contagious?",
+     "a": "Not in an aquarium."
+    },
+    {
+     "q": "Can ammonia cause dark patches?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do the spots go away?",
+     "a": "Usually, over time."
+    },
+    {
+     "q": "What water do embers need?",
+     "a": "22–28 °C, pH 5.5–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "Ember tetra white spots",
+     "url": "/fish-health/ember-tetra-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}

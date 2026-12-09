@@ -1,0 +1,170 @@
+{
+ "slug": "dwarf-gourami-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Dwarf Gourami Jumping: Air Breathers at the Surface",
+ "meta_description": "Dwarf gouramis live near the surface and gulp air, so a startled one can leave the tank. How fright, bullies, low oxygen and the lid gap all play a part.",
+ "intro": "Dwarf gouramis are labyrinth fish. They breathe air from the surface as well as through their gills, so they spend a lot of time near the top of the tank. A fish that lives at the surface is the one most likely to end up outside it when something goes wrong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Startled at the surface"
+  },
+  {
+   "type": "p",
+   "text": "A dwarf gourami gulping air or resting under floating plants may bolt upwards when frightened by a sudden light, movement or vibration. If the tank is open, it can land outside."
+  },
+  {
+   "type": "h2",
+   "text": "Chased by tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf gouramis are often bullied by fin nippers and other gouramis. Males also chase each other. A gourami being chased near the surface may leap to escape."
+  },
+  {
+   "type": "h2",
+   "text": "Short of oxygen"
+  },
+  {
+   "type": "p",
+   "text": "In a tank short of oxygen, gouramis make more trips to the surface, gulping air harder and faster. More time at the top means more chances to jump. Check flow and aeration."
+  },
+  {
+   "type": "h2",
+   "text": "The lid and the air gap"
+  },
+  {
+   "type": "p",
+   "text": "A lid keeps gouramis in, but they still need to reach the surface and breathe air. Leave a few centimetres of air between the water and the lid. Warm, humid air in this gap is better for their labyrinth organ than cold room air."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–27 °C, pH 6.0–7.5 and a 60 litre minimum. Poor water makes fish restless. Test it if a gourami is jumpy."
+  },
+  {
+   "type": "h2",
+   "text": "Floating plants"
+  },
+  {
+   "type": "p",
+   "text": "Floating plants give gouramis cover near the surface, where they feel safest. Leave open patches for breathing."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Why it jumps",
+    "Prevention"
+   ],
+   "rows": [
+    [
+     "Resting at the surface",
+     "Startled",
+     "Lid, room light first"
+    ],
+    [
+     "Being chased",
+     "Escape",
+     "Change tank mates"
+    ],
+    [
+     "Gulping air constantly",
+     "Low oxygen",
+     "Aeration"
+    ],
+    [
+     "Open-top tank",
+     "No barrier",
+     "Lid with an air gap"
+    ],
+    [
+     "Restless in poor water",
+     "Stress",
+     "Test the water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fit a lid.**",
+    "**Leave an air gap.**",
+    "**Add floating plants.**",
+    "**Watch for bullies.**",
+    "**Check aeration.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Dwarf gouramis need a lid and a gap of warm air between the water and the lid."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dwarf gourami jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do dwarf gouramis jump?",
+     "a": "Sometimes, when startled or chased."
+    },
+    {
+     "q": "Do dwarf gouramis need a lid?",
+     "a": "Yes, with an air gap."
+    },
+    {
+     "q": "Why do they go to the surface?",
+     "a": "To breathe air."
+    },
+    {
+     "q": "Do floating plants help?",
+     "a": "Yes, they give cover."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–27 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Dwarf gourami tank size calculator",
+     "url": "/calculators/dwarf-gourami-tank-size/"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Dwarf gourami hiding",
+     "url": "/fish-health/dwarf-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-gourami"
+    }
+   ]
+  }
+ ]
+}

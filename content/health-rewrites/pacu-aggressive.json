@@ -1,0 +1,170 @@
+{
+ "slug": "pacu-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Pacu: Big, Clumsy and Hungry Rather Than Mean",
+ "meta_description": "Pacu are fruit- and seed-eaters, not piranhas, but their size, crushing teeth and feeding frenzies cause real damage. Why a pacu bites, crashes and bullies.",
+ "intro": "Pacu (Colossoma macropomum) are relatives of piranhas, but in the wild they eat mostly fruit, nuts and seeds that fall into flooded forests. Their teeth are flat and strong, built for cracking hard shells. Most of the trouble they cause in aquariums comes from size, appetite and space rather than true aggression.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Feeding frenzies"
+  },
+  {
+   "type": "p",
+   "text": "Pacu feed with huge enthusiasm. At mealtime they charge at the food, bump other fish and snap at anything nearby. Tank mates can be bitten or knocked into decor. Feed pacu first, at one end of the tank, and other fish away from them."
+  },
+  {
+   "type": "h2",
+   "text": "Teeth that crush"
+  },
+  {
+   "type": "p",
+   "text": "Pacu teeth are designed to crack nuts. A bite from a large pacu, whether at a tank mate or a hand, can be serious. Never feed by hand, and use long tools for maintenance."
+  },
+  {
+   "type": "h2",
+   "text": "Small fish as food"
+  },
+  {
+   "type": "p",
+   "text": "Pacu are omnivores and will eat small fish that fit in their mouths, especially as they grow. Tank mates must be large and robust."
+  },
+  {
+   "type": "h2",
+   "text": "Out of room"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives a 1,000 litre minimum, and many adults need far more. A pacu that cannot turn easily may crash into the glass, the lid and its tank mates, and may jump when startled. Many outgrow home tanks and are hard to rehome, so plan before buying."
+  },
+  {
+   "type": "h2",
+   "text": "Rival pacu"
+  },
+  {
+   "type": "p",
+   "text": "Two or more pacu in a cramped tank may push and bite each other, especially at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6–7 and nitrate under 20 ppm. Pacu produce a lot of waste. A stressed pacu in poor water is more jumpy."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Trouble",
+    "Behind it",
+    "What to change"
+   ],
+   "rows": [
+    [
+     "Chaos at feeding time",
+     "Appetite",
+     "Feed pacu apart"
+    ],
+    [
+     "Bitten tank mate",
+     "Crushing teeth",
+     "Larger tank mates"
+    ],
+    [
+     "Small fish missing",
+     "Eaten",
+     "No small fish"
+    ],
+    [
+     "Crashing into glass",
+     "Too little room",
+     "A much bigger tank"
+    ],
+    [
+     "Bites at the keeper",
+     "Hand near food",
+     "Long tools only"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch feeding time.**",
+    "**Check tank mate sizes.**",
+    "**Measure the tank.**",
+    "**Use long tools.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Pacu teeth are built to crush nuts. Never feed a pacu by hand."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive pacu FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are pacu aggressive?",
+     "a": "Mostly boisterous, especially at feeding time."
+    },
+    {
+     "q": "Do pacu bite?",
+     "a": "Yes, and their teeth are very strong."
+    },
+    {
+     "q": "Are pacu piranhas?",
+     "a": "They are relatives, but mostly eat fruit and seeds."
+    },
+    {
+     "q": "Will pacu eat small fish?",
+     "a": "Yes, if they fit."
+    },
+    {
+     "q": "How big a tank does a pacu need?",
+     "a": "At least 1,000 L."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Pacu not eating",
+     "url": "/fish-health/pacu-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pacu"
+    }
+   ]
+  }
+ ]
+}

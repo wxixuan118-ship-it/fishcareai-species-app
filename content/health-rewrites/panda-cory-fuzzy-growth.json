@@ -1,0 +1,170 @@
+{
+ "slug": "panda-cory-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Growth on Panda Corys: Fungus, Columnaris or Eggs?",
+ "meta_description": "White fuzz in a panda cory tank may be on the fish or on its eggs. How to tell fungus from fast columnaris patches, and how to treat corys gently.",
+ "intro": "Panda corys (Corydoras panda) are pale, black-patched corys that breed readily in home tanks. When owners see white fuzz, it is worth checking where it is first. Sometimes it is on the fish. Sometimes it is on eggs stuck to the glass, which is a very different problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fuzzy blobs on the glass"
+  },
+  {
+   "type": "p",
+   "text": "Panda corys stick their eggs to the glass, plants and decor. Eggs that are not fertilised turn white within a day or two and grow fuzzy fungus. They look alarming but do not harm the fish. Remove them so the fungus does not spread to good eggs."
+  },
+  {
+   "type": "h2",
+   "text": "Cotton tufts on the fish"
+  },
+  {
+   "type": "p",
+   "text": "Fluffy white or grey tufts growing from a fish are usually fungus. Fungus rarely attacks healthy skin; it settles on a wound, a torn fin or a worn barbel. Find out what caused the damage, as well as treating the fungus."
+  },
+  {
+   "type": "h2",
+   "text": "Fast patches: columnaris"
+  },
+  {
+   "type": "p",
+   "text": "Columnaris is a bacterial infection that can look like fungus. It often starts as a pale or greyish patch on the back, the mouth or the edges of fins, and spreads within hours to days. Fish may stop eating and breathe faster. Columnaris needs prompt treatment and is more dangerous than fungus."
+  },
+  {
+   "type": "h2",
+   "text": "Worn barbels"
+  },
+  {
+   "type": "p",
+   "text": "Corys dig in the substrate with their barbels. Sharp gravel or dirty substrate can wear them down, and fungus or bacteria may set in. Fine, clean sand helps barbels heal."
+  },
+  {
+   "type": "h2",
+   "text": "Gentle treatment"
+  },
+  {
+   "type": "p",
+   "text": "Corys are known to be sensitive to some medications and to salt. Many keepers start at half dose. Remove carbon from the filter during treatment, and add it back afterwards."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm. Fungus and columnaris both take hold more easily in dirty water, so test it and change water before treating."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where the fuzz is",
+    "What it is",
+    "First step"
+   ],
+   "rows": [
+    [
+     "On eggs on the glass",
+     "Fungused eggs",
+     "Remove them"
+    ],
+    [
+     "Tuft on a fin or wound",
+     "Fungus",
+     "Treat, find the cause"
+    ],
+    [
+     "Pale patch spreading fast",
+     "Possible columnaris",
+     "Treat promptly"
+    ],
+    [
+     "On worn barbels",
+     "Infection after damage",
+     "Clean sand"
+    ],
+    [
+     "Several fish affected",
+     "Water quality",
+     "Test, water change"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is on eggs.**",
+    "**Look for wounds.**",
+    "**Note how fast it spreads.**",
+    "**Test the water.**",
+    "**Treat at half dose.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A pale patch that spreads within a day may be columnaris, not fungus. Treat it promptly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Panda cory fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are there fuzzy white blobs on my glass?",
+     "a": "Usually fungused, unfertilised eggs."
+    },
+    {
+     "q": "Does fungus attack healthy fish?",
+     "a": "Rarely; it usually follows a wound."
+    },
+    {
+     "q": "What is columnaris?",
+     "a": "A fast-spreading bacterial infection."
+    },
+    {
+     "q": "Are corys sensitive to medication?",
+     "a": "Often. Start at half dose."
+    },
+    {
+     "q": "What water do panda corys need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Panda cory white spots",
+     "url": "/fish-health/panda-cory-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/panda-cory"
+    }
+   ]
+  }
+ ]
+}

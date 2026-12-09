@@ -1,0 +1,170 @@
+{
+ "slug": "sparkling-gourami-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Sparkling Gouramis: Sparkles or Ich?",
+ "meta_description": "Sparkling gouramis are covered in shining dots by nature. How to tell their sparkles from ich grains or velvet dust, and how to dose a nano tank safely.",
+ "intro": "Sparkling gouramis (Trichopsis pumila) are named for the tiny, glittering blue-green dots that cover their bodies and fins. In some light those dots look pale, almost white. Before treating for ich, make sure you are looking at a disease and not at the fish's own sparkles.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sparkles are part of the fish"
+  },
+  {
+   "type": "p",
+   "text": "Healthy sparkling gouramis have rows of shining dots on the fins and flanks that catch the light and change colour as the fish turns. They are flat, evenly spread and present on every fish of the same sex. They do not appear overnight."
+  },
+  {
+   "type": "h2",
+   "text": "Ich grains"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as raised white grains, like salt, that appear suddenly and sit on top of the skin. Look along the edges of the fins against a dark background. A fish with ich may flick against plants."
+  },
+  {
+   "type": "h2",
+   "text": "Fine dust"
+  },
+  {
+   "type": "p",
+   "text": "A fine, gold or rust coloured coating, best seen with a torch from the side in a darkened room, may be velvet. Labyrinth fish are often affected. It needs prompt treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Dosing a small tank"
+  },
+  {
+   "type": "p",
+   "text": "Sparkling gouramis are often kept in nano tanks, where it is easy to overdose. Measure the real water volume, leaving out the substrate and decor, and dose for that. Many keepers start at half dose in very small tanks. The ich treatment guide covers timing."
+  },
+  {
+   "type": "h2",
+   "text": "Warm air above the water"
+  },
+  {
+   "type": "p",
+   "text": "These fish breathe air from the surface. During treatment, keep a lid on so the air above the water stays warm and humid, and keep an open patch among floating plants. The species profile on this site gives 23–28 °C."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm. Small tanks foul quickly; regular small water changes help during treatment."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Look",
+    "Meaning",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Flat, shining dots, always there",
+     "Natural sparkles",
+     "Nothing"
+    ],
+    [
+     "Raised white grains, new",
+     "Ich",
+     "Treat carefully"
+    ],
+    [
+     "Fine gold dust",
+     "Possible velvet",
+     "Treat promptly"
+    ],
+    [
+     "Flicking on plants",
+     "Itching",
+     "Look closely"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in parasite",
+     "Quarantine"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare it with healthy fish.**",
+    "**Look for raised grains.**",
+    "**Check with a torch.**",
+    "**Measure the real water volume.**",
+    "**Keep the lid on.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Sparkling gouramis are covered in shining dots by nature. Raised, new grains are the warning sign."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sparkling gourami white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are the dots on sparkling gouramis normal?",
+     "a": "Yes, they are their sparkles."
+    },
+    {
+     "q": "How do I tell ich from sparkles?",
+     "a": "Ich grains are raised and new."
+    },
+    {
+     "q": "Can sparkling gouramis get velvet?",
+     "a": "Yes."
+    },
+    {
+     "q": "How do I dose a nano tank?",
+     "a": "By the real water volume."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "23–28 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Sparkling gourami hiding",
+     "url": "/fish-health/sparkling-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sparkling-gourami"
+    }
+   ]
+  }
+ ]
+}

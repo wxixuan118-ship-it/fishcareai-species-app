@@ -1,0 +1,178 @@
+{
+ "slug": "peppered-cory-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Peppered Cory: Resting Pile or Sick Fish?",
+ "meta_description": "Peppered corys rest a lot, often together and with fins propped up. When stillness points to cold, warmth, dirty substrate, medication or old age.",
+ "intro": "Peppered corys (Corydoras paleatus) are busy foragers that spend part of every day doing nothing at all. They rest on the bottom, often in a group, sometimes lying slightly on one side with a pectoral fin propped against the sand. New owners often think a resting cory is ill.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting is normal"
+  },
+  {
+   "type": "p",
+   "text": "Corys rest between feeding sessions, especially during the day. A group lying together, breathing calmly, that comes to life at feeding time is healthy."
+  },
+  {
+   "type": "h2",
+   "text": "After spawning"
+  },
+  {
+   "type": "p",
+   "text": "Peppered corys spawn readily, often after a cool water change. After a spawning session, the group may rest for hours."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. A cory in water that is too cold slows down. One in water that is too warm may rest more and breathe faster. Check the heater and thermometer."
+  },
+  {
+   "type": "h2",
+   "text": "Dirty substrate"
+  },
+  {
+   "type": "p",
+   "text": "Waste trapped in the substrate releases ammonia right where corys rest. Vacuum the substrate and test ammonia and nitrite. The profile gives pH 6–7 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Medication"
+  },
+  {
+   "type": "p",
+   "text": "Corys are sensitive to some medications and to salt. A group that becomes lethargic after a treatment was added may be reacting to it. Change water and add carbon."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "Peppered corys can live for many years. An old cory slows down and rests more but still eats."
+  },
+  {
+   "type": "h2",
+   "text": "When to worry"
+  },
+  {
+   "type": "p",
+   "text": "A cory that does not come out for food, lies on its side breathing fast, or has red fins or barbels needs attention. Test the water first."
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it rests",
+    "Probably",
+    "Next"
+   ],
+   "rows": [
+    [
+     "In a group, wakes for food",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Resting after spawning",
+     "Tired",
+     "Nothing"
+    ],
+    [
+     "Sluggish, cold tank",
+     "Too cold",
+     "Check heater"
+    ],
+    [
+     "Still after medication",
+     "Drug reaction",
+     "Water change, carbon"
+    ],
+    [
+     "Skips food, breathes fast",
+     "Unwell",
+     "Test water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch at feeding time.**",
+    "**Check the temperature.**",
+    "**Vacuum the substrate.**",
+    "**Review recent medication.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Corys rest a lot. A cory that wakes up for food is almost always fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic peppered cory FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my peppered cory not moving?",
+     "a": "It is probably resting."
+    },
+    {
+     "q": "Do corys rest together?",
+     "a": "Yes, often in a group."
+    },
+    {
+     "q": "Can medication make corys lethargic?",
+     "a": "Some medications, yes."
+    },
+    {
+     "q": "What temperature do peppered corys need?",
+     "a": "22–26 °C."
+    },
+    {
+     "q": "When should I worry?",
+     "a": "When it skips food or breathes fast."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Peppered cory rapid breathing",
+     "url": "/fish-health/peppered-cory-rapid-breathing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

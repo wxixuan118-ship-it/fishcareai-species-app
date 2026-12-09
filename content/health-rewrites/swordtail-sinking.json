@@ -1,0 +1,170 @@
+{
+ "slug": "swordtail-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Swordtail Sinking to the Bottom: Pregnant, Tired or Unwell?",
+ "meta_description": "A heavily pregnant female swordtail often rests low before giving birth. When a swordtail on the bottom means chasing, soft water or cold.",
+ "intro": "Swordtails are lively livebearers, and the males carry the long, sword-shaped extension on the tail that gives them their name. They usually swim in mid-water. One that sits on the bottom or keeps sinking is easy to spot, and the reason often depends on whether it is a male or a female.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A female about to give birth"
+  },
+  {
+   "type": "p",
+   "text": "A heavily pregnant female, with a large, squared-off belly and a dark gravid spot near the vent, may rest near the bottom or hide among plants in the hours before giving birth. If she is otherwise alert, this is normal. Dense plants give her and the fry cover. The swordtail care and breeding guide covers this."
+  },
+  {
+   "type": "h2",
+   "text": "Worn out by males"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site recommends three or more females per male. With too few females, males chase them constantly, and a tired female may sink to the bottom to rest. Males also compete for rank, and a beaten male may sulk low in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Soft water"
+  },
+  {
+   "type": "p",
+   "text": "Swordtails come from hard, alkaline water. The profile gives pH 7–8.3 and GH 12–30. In soft water, livebearers may lose condition, rock from side to side on the spot and rest on the bottom. Test hardness as well as pH."
+  },
+  {
+   "type": "h2",
+   "text": "A cold tank"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C. A heater that fails overnight leaves fish sluggish near the bottom. Check the thermometer."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "p",
+   "text": "A swordtail that sinks and struggles to swim upwards, especially after a large meal, may have a swim bladder problem. Soak dry food and give a day without food."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives nitrate under 25 ppm and a 110 litre minimum. Several swordtails on the bottom at once, with clamped fins, point to ammonia, nitrite or nitrate. Test straight away."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fish",
+    "Probably",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Pregnant female, alert",
+     "About to give birth",
+     "Plants for cover"
+    ],
+    [
+     "Female chased by males",
+     "Exhausted",
+     "More females"
+    ],
+    [
+     "Rocking on the spot, soft water",
+     "Wrong water",
+     "Raise hardness"
+    ],
+    [
+     "Sluggish, tank cold",
+     "Heater failure",
+     "Check heater"
+    ],
+    [
+     "Sinks after eating",
+     "Swim bladder",
+     "Fast a day"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is a pregnant female.**",
+    "**Count males and females.**",
+    "**Test pH and hardness.**",
+    "**Check the heater.**",
+    "**Test ammonia and nitrite.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A pregnant swordtail resting low before birth is normal. Give her plants for cover."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swordtail sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my swordtail on the bottom?",
+     "a": "Pregnancy, exhaustion or water."
+    },
+    {
+     "q": "Do pregnant swordtails rest low?",
+     "a": "Often, before giving birth."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "Three or more."
+    },
+    {
+     "q": "Do swordtails need hard water?",
+     "a": "Yes, GH 12–30."
+    },
+    {
+     "q": "What temperature do swordtails need?",
+     "a": "22–28 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Swordtail care and breeding",
+     "url": "/guides/swordtail-fish-care-and-breeding/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Swordtail darting",
+     "url": "/fish-health/swordtail-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/swordtail"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "senegal-bichir-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Senegal Bichir Not Eating: Smell, Feeders or a Full Belly",
+ "meta_description": "Bichirs find food by smell, not sight, so food must reach them on the bottom. Why a Senegal bichir ignores food, from floating pellets to a feeder habit.",
+ "intro": "Senegal bichirs (Polypterus senegalus) are long, primitive-looking fish that crawl along the bottom on their fleshy fins and breathe air at the surface. Their eyesight is poor. They find food mainly by smell, using tube-shaped nostrils on their snout. A bichir that seems to ignore food often has not found it yet.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A nose, not eyes"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs nose around the bottom, sniffing out food. Floating pellets and flakes that drift away before they reach the bottom may never be found. Use sinking pellets, frozen bloodworm, prawn and fish pieces, dropped where the bichir rests."
+  },
+  {
+   "type": "h2",
+   "text": "Beaten to it"
+  },
+  {
+   "type": "p",
+   "text": "Faster fish snatch food long before a slow bichir arrives. In a busy tank, a bichir may go hungry without anyone noticing. Feed the other fish at one end and the bichir at the other, or feed it after the lights go out."
+  },
+  {
+   "type": "h2",
+   "text": "Still digesting"
+  },
+  {
+   "type": "p",
+   "text": "Adult bichirs do not need large meals every day. One that ate well yesterday may ignore food today. Look at its belly: a gently rounded bichir is fine, while one with a thin, pinched body has not been eating for a while."
+  },
+  {
+   "type": "h2",
+   "text": "Hooked on live food"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs raised on feeder fish may refuse anything that does not move. Wean them slowly by offering frozen foods on a feeding stick, wiggling it near the snout, and then mixing in sinking pellets."
+  },
+  {
+   "type": "h2",
+   "text": "Cool water or poor water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C, pH 6.5–7.5, nitrate under 20 ppm and a 200 litre minimum. A bichir in a cool tank eats less. Uneaten meaty food quickly fouls the water, so remove leftovers within an hour."
+  },
+  {
+   "type": "h2",
+   "text": "A bichir that has stopped for weeks"
+  },
+  {
+   "type": "p",
+   "text": "A bichir that refuses all food for weeks, grows thin and stays hidden may be ill. Check for cloudy eyes, red patches or a swollen belly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Reason",
+    "How you can tell",
+    "Try"
+   ],
+   "rows": [
+    [
+     "Food never found",
+     "Pellets float or drift away",
+     "Sinking food near its nose"
+    ],
+    [
+     "Outcompeted",
+     "Others eat first",
+     "Feed after lights out"
+    ],
+    [
+     "Still full",
+     "Rounded belly",
+     "Skip a day"
+    ],
+    [
+     "Live-food habit",
+     "Ignores still food",
+     "Feeding stick, wean slowly"
+    ],
+    [
+     "Cold tank",
+     "Below 22 °C",
+     "Check the heater"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Use sinking food.**",
+    "**Drop it near the bichir.**",
+    "**Feed after lights out.**",
+    "**Check the belly.**",
+    "**Check the heater.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bichirs hunt by smell. Put sinking food close to the nose rather than waiting for it to be found."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Senegal bichir not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my bichir eat?",
+     "a": "It may not have found the food."
+    },
+    {
+     "q": "Do bichirs see well?",
+     "a": "No, they find food by smell."
+    },
+    {
+     "q": "How often do adult bichirs eat?",
+     "a": "Not necessarily every day."
+    },
+    {
+     "q": "My bichir only eats live food. What do I do?",
+     "a": "Wean it slowly using a feeding stick."
+    },
+    {
+     "q": "What water do Senegal bichirs need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Senegal bichir hiding",
+     "url": "/fish-health/senegal-bichir-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/senegal-bichir"
+    }
+   ]
+  }
+ ]
+}

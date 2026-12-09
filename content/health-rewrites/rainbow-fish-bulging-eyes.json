@@ -1,0 +1,162 @@
+{
+ "slug": "rainbow-fish-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbowfish With Bulging Eyes: Big Eyes or Pop-Eye?",
+ "meta_description": "Rainbowfish have large eyes by nature and swim fast enough to hit the glass. How to tell normal eyes from pop-eye, and when swelling points to the water.",
+ "intro": "Rainbowfish are fast, schooling fish from Australia and New Guinea, and the species on this profile, Melanotaenia lacustris, glows blue and turquoise. Rainbows have large eyes for their size, which helps them spot food and danger. So the first question is whether an eye is really bulging, or simply a big rainbowfish eye.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Big eyes are normal"
+  },
+  {
+   "type": "p",
+   "text": "A healthy rainbowfish eye is large, clear and set flat in the head. Compare one side with the other, and the fish with its tank mates. Pop-eye pushes the eye outwards, often with a cloudy or bloodshot ring around it."
+  },
+  {
+   "type": "h2",
+   "text": "One eye after a crash"
+  },
+  {
+   "type": "p",
+   "text": "Rainbows are quick, and a startled school can dart into the glass, decor or the lid. Males also spar while displaying. One eye that swells suddenly usually means an injury. Keep the lid on, avoid sudden lights and give the school plenty of open swimming space. The profile gives a 150 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes bulge, or several fish are affected, look at the water. The species profile on this site gives 22–27 °C, pH 7–8 and nitrate under 30 ppm. High nitrate, ammonia or a sudden pH swing can all cause swelling."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "An eye that keeps swelling, turns cloudy or is accompanied by lethargy and a loss of appetite may be infected. Move the fish to a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "p",
+   "text": "Clean, stable water is the main treatment for injury-related pop-eye. Some keepers add Epsom salt to reduce fluid; the pop-eye treatment guide explains dosing. Swelling can take weeks to go down."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Most likely",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Large, clear, flat-set eyes",
+     "Normal rainbowfish eyes",
+     "Nothing"
+    ],
+    [
+     "One eye swollen suddenly",
+     "Crash or fight",
+     "Lid on, calm lighting"
+    ],
+    [
+     "Both eyes, several fish",
+     "Water",
+     "Test, change water"
+    ],
+    [
+     "Cloudy and growing",
+     "Infection",
+     "Hospital tank"
+    ],
+    [
+     "Slow recovery",
+     "Normal healing",
+     "Patience, clean water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare both eyes.**",
+    "**Compare with other fish.**",
+    "**Think about recent scares.**",
+    "**Test nitrate and pH.**",
+    "**Move** a worsening fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Rainbowfish naturally have large eyes. Pop-eye pushes one or both eyes outwards."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbowfish bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do rainbowfish have big eyes?",
+     "a": "Yes, naturally large."
+    },
+    {
+     "q": "Why is one eye swollen?",
+     "a": "Usually an injury from a crash."
+    },
+    {
+     "q": "Why are both eyes swollen?",
+     "a": "Often the water."
+    },
+    {
+     "q": "Do rainbowfish need a lid?",
+     "a": "Yes, they can jump when startled."
+    },
+    {
+     "q": "What water do rainbowfish need?",
+     "a": "22–27 °C, pH 7–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Rainbowfish care guide",
+     "url": "/guides/rainbow-fish-care/"
+    },
+    {
+     "label": "Rainbowfish gasping",
+     "url": "/fish-health/rainbow-fish-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-fish"
+    }
+   ]
+  }
+ ]
+}

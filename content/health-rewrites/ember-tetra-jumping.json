@@ -1,0 +1,178 @@
+{
+ "slug": "ember-tetra-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Ember Tetra Jumping Out: Tiny Fish, Tiny Gaps",
+ "meta_description": "Embers are not big jumpers, but a 2 cm fish can slip out through the smallest gap. Why embers leap in nano tanks and how to cover gaps safely.",
+ "intro": "Ember tetras are bright orange fish about 2 cm long, often kept in small planted tanks. They are not known as jumpers. But when one does leap, a fish this small can get through gaps that would stop most other tetras, and many nano tanks have open tops.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Small fish, small gaps"
+  },
+  {
+   "type": "p",
+   "text": "Gaps around filter cut-outs, heater cables and hang-on filters are big enough for an ember. Rimless tanks with no lid leave the whole surface open. Cover gaps with mesh or a fitted lid."
+  },
+  {
+   "type": "h2",
+   "text": "A fright"
+  },
+  {
+   "type": "p",
+   "text": "A sudden light, a hand in the tank or a bump on the stand can make a group of embers scatter. A fish near the surface may leap clear. Switch on the room light before the tank light."
+  },
+  {
+   "type": "h2",
+   "text": "Too few embers"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site recommends groups of eight to ten. Embers kept in small numbers are more nervous and more likely to panic. A larger group feels safer."
+  },
+  {
+   "type": "h2",
+   "text": "Chased by tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Larger or boisterous fish may chase embers to the surface. Watch for a fish that is always being followed."
+  },
+  {
+   "type": "h2",
+   "text": "Water swings"
+  },
+  {
+   "type": "p",
+   "text": "Small tanks change temperature and chemistry quickly. The profile gives 22–28 °C, pH 5.5–7 and nitrate under 20 ppm. Fish in poor or swinging water are more restless. Test the water if several embers dart around near the surface."
+  },
+  {
+   "type": "h2",
+   "text": "Floating plants"
+  },
+  {
+   "type": "p",
+   "text": "Floating plants give embers cover near the surface and reduce jumping. Leave some open space for gas exchange."
+  },
+  {
+   "type": "h2",
+   "text": "If one is found outside"
+  },
+  {
+   "type": "p",
+   "text": "Put it back quickly if it is still moist. Embers sometimes recover."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely reason",
+    "Prevention"
+   ],
+   "rows": [
+    [
+     "Found near a filter cut-out",
+     "Gap in the lid",
+     "Mesh over gaps"
+    ],
+    [
+     "Leaps at lights-on",
+     "Fright",
+     "Room light first"
+    ],
+    [
+     "Small group",
+     "Nervous school",
+     "Eight or more"
+    ],
+    [
+     "Always chased",
+     "Bully tank mate",
+     "Rehome the bully"
+    ],
+    [
+     "Several fish restless",
+     "Water swing",
+     "Test the water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for gaps.**",
+    "**Count the school.**",
+    "**Add floating plants.**",
+    "**Light the room first.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "An ember can fit through gaps you would not notice. Cover filter and cable cut-outs."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ember tetra jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do ember tetras jump?",
+     "a": "Rarely, but small gaps are a risk."
+    },
+    {
+     "q": "How many embers should I keep?",
+     "a": "Eight to ten or more."
+    },
+    {
+     "q": "Do floating plants help?",
+     "a": "Yes, they give cover."
+    },
+    {
+     "q": "Do nano tanks change quickly?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do embers need?",
+     "a": "22–28 °C, pH 5.5–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Ember tetra hiding",
+     "url": "/fish-health/ember-tetra-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}

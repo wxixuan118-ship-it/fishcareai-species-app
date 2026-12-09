@@ -1,0 +1,166 @@
+{
+ "slug": "sparkling-gourami-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Sparkling Gourami Floating at the Top: Resting or Stuck?",
+ "meta_description": "Sparkling gouramis rest near the surface, breathe air and nest under leaves, so time at the top is normal. When floating means a real problem.",
+ "intro": "Sparkling gouramis are tiny labyrinth fish that live in the upper part of the tank. They rest under floating leaves, drift near the surface and swim up to breathe air. Seeing one hanging still at the top is common, and usually nothing to worry about.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting near the top"
+  },
+  {
+   "type": "p",
+   "text": "Sparkling gouramis often rest just below the surface, among floating plants or roots, fins slowly moving. A fish that swims away normally when disturbed is fine."
+  },
+  {
+   "type": "h2",
+   "text": "Bubble nests"
+  },
+  {
+   "type": "p",
+   "text": "Males build small bubble nests, often under a leaf near the surface, and stay close to guard them. A male hovering at the top beside a nest is breeding."
+  },
+  {
+   "type": "h2",
+   "text": "Breathing air"
+  },
+  {
+   "type": "p",
+   "text": "Sparkling gouramis gulp air from the surface. Short trips up are normal. A fish that hangs at the surface gulping all the time may be short of oxygen, or the water may be poor."
+  },
+  {
+   "type": "h2",
+   "text": "Cold air above the water"
+  },
+  {
+   "type": "p",
+   "text": "These fish breathe the air just above the surface. In an open tank in a cold room, that air can be much cooler than the water. Many keepers believe this can harm the labyrinth organ. A lid keeps the air warm and humid."
+  },
+  {
+   "type": "h2",
+   "text": "Stuck at the top"
+  },
+  {
+   "type": "p",
+   "text": "A sparkling gourami that floats and cannot swim down, or floats tilted, has a problem. Overfeeding with dry food can cause swim bladder trouble. Soak dry food and give a day without food."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 23–28 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "At the surface",
+    "Normal?",
+    "If not"
+   ],
+   "rows": [
+    [
+     "Resting under leaves",
+     "Yes",
+     "—"
+    ],
+    [
+     "Male beside a bubble nest",
+     "Yes",
+     "—"
+    ],
+    [
+     "Short trips for air",
+     "Yes",
+     "—"
+    ],
+    [
+     "Gulping air non-stop",
+     "No",
+     "Aeration, test water"
+    ],
+    [
+     "Cannot swim down",
+     "No",
+     "Fast a day"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Disturb it gently.**",
+    "**Look for a nest.**",
+    "**Count trips for air.**",
+    "**Fit a lid.**",
+    "**Soak dry food.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Sparkling gouramis naturally rest near the surface. Only a fish that cannot swim down has a problem."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sparkling gourami floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my sparkling gourami at the top?",
+     "a": "It is probably resting."
+    },
+    {
+     "q": "Do sparkling gouramis breathe air?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do males build bubble nests?",
+     "a": "Yes, often under leaves."
+    },
+    {
+     "q": "Do they need a lid?",
+     "a": "A lid keeps the air above warm."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Sparkling gourami white spots",
+     "url": "/fish-health/sparkling-gourami-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sparkling-gourami"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "black-neon-tetra-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Black Neon Tetras: Ich or Natural Markings?",
+ "meta_description": "Black neons carry a pale stripe and a cream belly, so not every white mark is ich. Where ich shows best and what pale patches under the skin mean.",
+ "intro": "Black neon tetras (Hyphessobrycon herbertaxelrodi) are small, peaceful tetras with a broad black band along the body and a bright, pale stripe just above it. Their belly is cream, and the upper half of the eye is red or gold. With this much pale colour on a small fish, it pays to know what is normal before reaching for medication.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Pale on purpose"
+  },
+  {
+   "type": "p",
+   "text": "The thin, shining stripe above the black band is part of the pattern, and so is the light belly. Both are smooth and even. White marks that are raised, grainy or appear suddenly are a different matter."
+  },
+  {
+   "type": "h2",
+   "text": "Ich shows best on the black band"
+  },
+  {
+   "type": "p",
+   "text": "Ich appears as raised white grains, like salt, on the body and fins. On a black neon, the dark band is the best place to look, as the grains stand out sharply against it. Fish with ich may also flick against plants or clamp their fins. Check every fish in the group, as they share the same water."
+  },
+  {
+   "type": "h2",
+   "text": "Pale patches under the skin"
+  },
+  {
+   "type": "p",
+   "text": "A black neon with a flat, pale or whitish patch inside the body, often near the back, that slowly spreads may have a muscle infection that keepers often call neon tetra disease. The fish usually grows thin and swims awkwardly. There is no reliable cure. Remove the fish to protect the rest."
+  },
+  {
+   "type": "h2",
+   "text": "Treating a small school"
+  },
+  {
+   "type": "p",
+   "text": "Treat ich in the whole tank, not just one fish, and keep going for several days after the last grain drops. The ich treatment guide covers timing. The species profile on this site gives 20–28 °C, so a modest rise in temperature to speed up the ich cycle stays within their range. Add aeration while the tank is warm."
+  },
+  {
+   "type": "h2",
+   "text": "Where ich came from"
+  },
+  {
+   "type": "p",
+   "text": "Ich usually arrives with new fish or plants. A small quarantine tank for new arrivals stops most outbreaks before they start."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 5.0–7.5 and groups of eight to ten. A settled, well-filtered tank keeps the fish strong enough to shake off parasites."
+  },
+  {
+   "type": "table",
+   "head": [
+    "White mark",
+    "Normal?",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Shining stripe above the black band",
+     "Yes",
+     "None"
+    ],
+    [
+     "Cream belly",
+     "Yes",
+     "None"
+    ],
+    [
+     "Raised grains on the band or fins",
+     "No, ich",
+     "Treat the tank"
+    ],
+    [
+     "Flat pale patch inside the body",
+     "No",
+     "Remove the fish"
+    ],
+    [
+     "Spots after new fish",
+     "No, brought-in ich",
+     "Quarantine next time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare it with healthy fish.**",
+    "**Look at the black band** for grains.",
+    "**Check the whole group.**",
+    "**Treat the tank** if it is ich.",
+    "**Quarantine** future arrivals."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "On a black neon, ich grains are easiest to see against the black band."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black neon tetra white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is the white stripe on a black neon normal?",
+     "a": "Yes, it is part of its pattern."
+    },
+    {
+     "q": "Where does ich show on black neons?",
+     "a": "Most clearly on the black band and fins."
+    },
+    {
+     "q": "What is a pale patch inside the body?",
+     "a": "Possibly neon tetra disease."
+    },
+    {
+     "q": "Should I treat the whole tank for ich?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do black neons need?",
+     "a": "20–28 °C, pH 5.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Black neon tetra black spots",
+     "url": "/fish-health/black-neon-tetra-black-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-neon-tetra"
+    }
+   ]
+  }
+ ]
+}

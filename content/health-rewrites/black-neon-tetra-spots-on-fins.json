@@ -1,0 +1,162 @@
+{
+ "slug": "black-neon-tetra-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on Black Neon Tetra Fins: Reading Clear Fins",
+ "meta_description": "Black neon fins are almost clear, so every speck shows. How to tell ich, nip marks, cotton tufts and black dots apart, and which need treating.",
+ "intro": "Black neon tetras have nearly transparent fins, with a little colour near the base and on the small fatty fin behind the dorsal. Clear fins are good for diagnosis: anything that lands on them, or grows on them, is easy to see. The type of spot tells you most of what you need to know.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Salt grains: ich"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised, white grains scattered over the fins, often with some on the body, are ich. Ich spreads to the whole tank, so treat all the fish. The ich treatment guide explains how long to keep going."
+  },
+  {
+   "type": "h2",
+   "text": "White edges: nipping or fin rot"
+  },
+  {
+   "type": "p",
+   "text": "A torn fin with a thin white edge may have been nipped. Black neons kept with fin nippers, or in a group that is too small, may show this. A ragged white edge that creeps back over days is fin rot, usually linked to poor water. The fin rot treatment guide shows how it progresses."
+  },
+  {
+   "type": "h2",
+   "text": "Cotton tufts: fungus"
+  },
+  {
+   "type": "p",
+   "text": "Fluffy white or grey tufts growing from a fin are fungus, which often sets in on a fin that was already damaged. Clean water and an antifungal treatment usually clear it."
+  },
+  {
+   "type": "h2",
+   "text": "Black dots"
+  },
+  {
+   "type": "p",
+   "text": "Tiny black dots on the fins may be black spot disease, caused by a parasite that needs snails and birds to complete its life cycle. It cannot spread from fish to fish in an aquarium, and the dots fade over time. The black spot disease guide explains it."
+  },
+  {
+   "type": "h2",
+   "text": "Fins as a water gauge"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 20–28 °C and pH 5.0–7.5. Fin problems in several fish at once usually point back to the water. Test it before treating anything."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Spot type",
+    "Cause",
+    "Treat?"
+   ],
+   "rows": [
+    [
+     "Raised white grains",
+     "Ich",
+     "Yes, the whole tank"
+    ],
+    [
+     "Clean white tear",
+     "Nipping",
+     "No, fix tank mates"
+    ],
+    [
+     "Ragged, creeping white edge",
+     "Fin rot",
+     "Yes, after water fixes"
+    ],
+    [
+     "Cottony tuft",
+     "Fungus",
+     "Yes"
+    ],
+    [
+     "Black dots",
+     "Black spot parasite",
+     "Usually not"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look closely** with a torch.",
+    "**Name the spot type.**",
+    "**Check other fish.**",
+    "**Test the water.**",
+    "**Treat only** what needs it."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Clear fins make diagnosis easier. Match the spot type before choosing a treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black neon tetra spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are there white grains on my black neon's fins?",
+     "a": "Usually ich."
+    },
+    {
+     "q": "What causes white fin edges?",
+     "a": "Nipping or fin rot."
+    },
+    {
+     "q": "What are cottony tufts?",
+     "a": "Fungus."
+    },
+    {
+     "q": "Are black dots on fins contagious?",
+     "a": "Not in an aquarium."
+    },
+    {
+     "q": "What water do black neons need?",
+     "a": "20–28 °C, pH 5.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Black neon tetra white spots",
+     "url": "/fish-health/black-neon-tetra-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-neon-tetra"
+    }
+   ]
+  }
+ ]
+}

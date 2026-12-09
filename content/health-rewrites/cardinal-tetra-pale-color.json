@@ -1,0 +1,170 @@
+{
+ "slug": "cardinal-tetra-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Cardinal Tetras: Night Colours, Stress or Water?",
+ "meta_description": "Cardinals dim their blue and red at night and when frightened, so fading is often temporary. When pale colour points to hard water, illness or a bare tank.",
+ "intro": "Cardinal tetras are famous for a glowing blue stripe above a red belly band that runs the full length of the body. That glow is not fixed. Cardinals can dim their colours within minutes, and they do so every night. A pale cardinal is not always a sick one.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Night colours"
+  },
+  {
+   "type": "p",
+   "text": "At night and in the first minutes after the lights come on, cardinals look washed out, with a dull blue stripe and faded red. This is normal. Check them again an hour after the lights come on."
+  },
+  {
+   "type": "h2",
+   "text": "Fear and stress"
+  },
+  {
+   "type": "p",
+   "text": "A frightened cardinal fades quickly. Being chased, being netted or living in a bright, bare tank can all keep the colour dim. Plants, wood, floating plants and a dark background help them colour up."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that most cardinals are wild-caught. New arrivals are often pale for days or weeks after transport. Colour returns as they settle."
+  },
+  {
+   "type": "h2",
+   "text": "Hard or alkaline water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 4.5–7 and nitrate under 15 ppm. Cardinals kept in hard, alkaline water may stay pale and are more prone to illness. Soft, slightly acidic water brings out their best colour."
+  },
+  {
+   "type": "h2",
+   "text": "Pale patches"
+  },
+  {
+   "type": "p",
+   "text": "A cardinal with a pale or whitish patch under the skin, usually in the blue stripe, that grows over time may have a muscle infection keepers call neon tetra disease. The fish often grows thin and swims awkwardly. There is no reliable cure. Remove the fish."
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "Cardinals are schooling fish. A small group is more nervous and paler. The profile gives an 80 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale when",
+    "Cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "At night or at lights-on",
+     "Night colours",
+     "Nothing"
+    ],
+    [
+     "After a fright",
+     "Stress",
+     "More cover"
+    ],
+    [
+     "Newly bought",
+     "Transport stress",
+     "Give it time"
+    ],
+    [
+     "All the time, hard water",
+     "Water chemistry",
+     "Softer water"
+    ],
+    [
+     "Patch in the blue stripe",
+     "Neon tetra disease",
+     "Remove the fish"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check after the lights have been on.**",
+    "**Add cover.**",
+    "**Test pH and hardness.**",
+    "**Look for pale patches.**",
+    "**Grow the school.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Cardinals look pale at night and when first lit. Judge their colour an hour after lights-on."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cardinal tetra pale colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my cardinals look pale in the morning?",
+     "a": "They show night colours."
+    },
+    {
+     "q": "Can stress fade cardinals?",
+     "a": "Yes, quickly."
+    },
+    {
+     "q": "Do cardinals need soft water?",
+     "a": "Their colour is best in soft, acidic water."
+    },
+    {
+     "q": "What is neon tetra disease?",
+     "a": "A muscle infection causing pale patches."
+    },
+    {
+     "q": "How many cardinals should I keep?",
+     "a": "A good-sized group."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cardinal tetra tank size calculator",
+     "url": "/calculators/cardinal-tetra-tank-size/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Cardinal tetra not eating",
+     "url": "/fish-health/cardinal-tetra-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cardinal-tetra"
+    }
+   ]
+  }
+ ]
+}

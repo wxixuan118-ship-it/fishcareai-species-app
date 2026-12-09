@@ -1,0 +1,170 @@
+{
+ "slug": "black-neon-tetra-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Black Neon Tetra With Bulging Eyes: Bright Eye or Pop-Eye?",
+ "meta_description": "Black neons have a bright red-gold upper eye that can look swollen. How to spot real pop-eye, why nets hurt small eyes, and when it is the water.",
+ "intro": "Black neon tetras (Hyphessobrycon herbertaxelrodi) have a black body band, a pale stripe above it and an eye with a bright red or gold upper half. That colourful eye catches the light and can make the eye look larger than it is. Real pop-eye pushes the eye outwards from the head.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Colour, not swelling"
+  },
+  {
+   "type": "p",
+   "text": "Look at the fish from above as well as the side. A healthy black neon's eyes sit level with the head. A bulging eye sticks out, sometimes with a cloudy or bloodshot ring. Compare the fish with others in the school."
+  },
+  {
+   "type": "h2",
+   "text": "Netting injuries"
+  },
+  {
+   "type": "p",
+   "text": "Small tetras are easily hurt by nets. An eye can be pressed or scraped while the fish struggles. A single swollen eye a day or two after netting points to this. Catch small fish with a cup or container instead."
+  },
+  {
+   "type": "h2",
+   "text": "Crashes in the school"
+  },
+  {
+   "type": "p",
+   "text": "A startled school can dart into the glass or decor. Sudden lights and movement near the tank are common triggers. Dense plants and a dark background help them feel secure."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: the water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes swell, or several fish are affected, test the water. The species profile on this site gives 20–28 °C and pH 5.0–7.5. Ammonia, nitrite and sudden pH swings are common causes."
+  },
+  {
+   "type": "h2",
+   "text": "A slow, wasting fish"
+  },
+  {
+   "type": "p",
+   "text": "A black neon with bulging eyes that also grows thin, loses colour or develops a bent spine may have a chronic bacterial infection. These rarely respond to treatment. Remove the fish to protect the school."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "Injury-related swelling usually settles over a few weeks in clean, stable water. Some keepers use Epsom salt in a hospital tank; the pop-eye treatment guide covers dosing."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Bright eye, level with the head",
+     "Normal colour",
+     "Nothing"
+    ],
+    [
+     "One eye, after netting",
+     "Net injury",
+     "Use a cup next time"
+    ],
+    [
+     "One eye, after a scare",
+     "Crash",
+     "More cover"
+    ],
+    [
+     "Both eyes, several fish",
+     "Water",
+     "Test and change"
+    ],
+    [
+     "Bulging and wasting",
+     "Chronic infection",
+     "Remove the fish"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look from above.**",
+    "**Compare with the school.**",
+    "**Think back to netting.**",
+    "**Test the water.**",
+    "**Watch for weight loss.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A black neon's red-gold eye can look large. Check from above whether it really sticks out."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black neon tetra bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my black neon's eye look big?",
+     "a": "The red-gold colour can make it look larger."
+    },
+    {
+     "q": "Can nets hurt small fish's eyes?",
+     "a": "Yes, use a cup instead."
+    },
+    {
+     "q": "What if both eyes bulge?",
+     "a": "Test the water."
+    },
+    {
+     "q": "Does pop-eye heal?",
+     "a": "Usually, over a few weeks."
+    },
+    {
+     "q": "What water do black neons need?",
+     "a": "20–28 °C, pH 5.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Black neon tetra white spots",
+     "url": "/fish-health/black-neon-tetra-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-neon-tetra"
+    }
+   ]
+  }
+ ]
+}

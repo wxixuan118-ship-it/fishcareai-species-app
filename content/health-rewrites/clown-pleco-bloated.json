@@ -1,0 +1,170 @@
+{
+ "slug": "clown-pleco-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Clown Pleco: Full of Wood, Protein or Fluid?",
+ "meta_description": "Clown plecos eat wood and look round after a night of grazing. When a swollen belly points to protein, constipation, eggs or dropsy.",
+ "intro": "Clown plecos (Panaqolus maccus) are small, banded plecos that rasp at driftwood through the night. Their diet is high in fibre and low in protein. A rounded belly first thing in the morning is usually just a full stomach. A belly that stays swollen, or grows, is another matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Morning versus evening"
+  },
+  {
+   "type": "p",
+   "text": "Check the belly at different times. A clown pleco that is round in the morning, after a night of feeding, and flatter by evening is healthy. A belly that is swollen all day for several days needs a closer look."
+  },
+  {
+   "type": "h2",
+   "text": "Too much protein"
+  },
+  {
+   "type": "p",
+   "text": "Clown plecos are built for wood and plants. A diet of bloodworm, meaty pellets and leftover fish food may upset their gut and cause bloating. Feed vegetables such as courgette and cucumber, wood-based foods and real driftwood, with only occasional meaty foods."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "Without enough fibre, droppings may stop or become long and stringy. Driftwood and vegetables usually help. A pleco that has not produced droppings for days and stops eating is a concern."
+  },
+  {
+   "type": "h2",
+   "text": "Eggs"
+  },
+  {
+   "type": "p",
+   "text": "Females can look fuller when carrying eggs. This swelling is gradual and even."
+  },
+  {
+   "type": "h2",
+   "text": "Fluid"
+  },
+  {
+   "type": "p",
+   "text": "A pleco that swells all over, with eyes that bulge and a belly that looks stretched, may be retaining fluid, often a sign of serious internal illness. Separate it."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm. Wood-eating plecos produce a lot of waste, and high nitrate is linked to gut and skin problems. The pleco care guide covers diet and setup."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Belly",
+    "Cause",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Round in the morning only",
+     "Full stomach",
+     "Nothing"
+    ],
+    [
+     "Swollen on a meaty diet",
+     "Too much protein",
+     "Vegetables, wood"
+    ],
+    [
+     "No droppings for days",
+     "Constipation",
+     "More fibre"
+    ],
+    [
+     "Gradual, even swelling",
+     "Eggs",
+     "Nothing"
+    ],
+    [
+     "Swollen all over, eyes bulging",
+     "Fluid",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check morning and evening.**",
+    "**Review the diet.**",
+    "**Look for droppings.**",
+    "**Add driftwood.**",
+    "**Test nitrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Clown plecos eat wood. Too much meaty food can cause bloating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated clown pleco FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my clown pleco's belly round?",
+     "a": "Often just a full stomach after the night."
+    },
+    {
+     "q": "What do clown plecos eat?",
+     "a": "Wood, vegetables and some prepared food."
+    },
+    {
+     "q": "Can too much protein cause bloating?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do clown plecos need driftwood?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pleco care guide",
+     "url": "/guides/pleco-care-guide/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Clown pleco hiding",
+     "url": "/fish-health/clown-pleco-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-pleco"
+    }
+   ]
+  }
+ ]
+}

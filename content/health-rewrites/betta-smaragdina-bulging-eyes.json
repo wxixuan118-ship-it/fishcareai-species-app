@@ -1,0 +1,166 @@
+{
+ "slug": "betta-smaragdina-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Betta Smaragdina With a Bulging Eye: Fights, Jumps or Water?",
+ "meta_description": "Emerald bettas are fighting bettas, and males injure each other. How to tell injury pop-eye from water problems, and how to set up a tank that prevents it.",
+ "intro": "Betta smaragdina, the emerald betta, is a wild fighting betta from Thailand, a close relative of the common betta. Males shimmer green and blue, especially when breeding. The species profile on this site suggests keeping them alone or in pairs. Like other fighting bettas, males fight each other, and eye injuries are a common result.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Male fights"
+  },
+  {
+   "type": "p",
+   "text": "Two male emerald bettas in the same tank will usually fight. Bites to the head and eyes can cause one eye to swell. Keep one male per tank, and separate any fish that are fighting."
+  },
+  {
+   "type": "h2",
+   "text": "A male with a female"
+  },
+  {
+   "type": "p",
+   "text": "A male may chase a female hard, especially when she is not ready to spawn. Give the tank plenty of plants and hiding places, or separate them if the female is injured."
+  },
+  {
+   "type": "h2",
+   "text": "Jumping"
+  },
+  {
+   "type": "p",
+   "text": "Bettas are good jumpers. A betta that hits the lid or lands outside the tank may injure an eye. Keep a lid on, with a small air gap for breathing."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes swell, test the water. The profile gives 24–30 °C, pH 6.5–7.5, GH 5–15 and nitrate under 20 ppm. Small tanks foul quickly."
+  },
+  {
+   "type": "h2",
+   "text": "Fin nippers"
+  },
+  {
+   "type": "p",
+   "text": "The profile advises against fin-nipping tank mates. Nippers may target the eyes as well as the fins."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "Most injury-related pop-eye settles in clean water over a few weeks. Some keepers use Epsom salt in a hospital tank; the pop-eye treatment guide covers dosing. The betta care guide covers setup."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Suggests",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Two males together",
+     "Fight injury",
+     "One male per tank"
+    ],
+    [
+     "Female chased",
+     "Breeding pressure",
+     "Plants, or separate"
+    ],
+    [
+     "After jumping",
+     "Impact injury",
+     "Lid with air gap"
+    ],
+    [
+     "Both eyes swollen",
+     "Water",
+     "Test and change"
+    ],
+    [
+     "Nippy tank mates",
+     "Bites",
+     "Change tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the males.**",
+    "**Check for fighting.**",
+    "**Fit a lid.**",
+    "**Test the water.**",
+    "**Remove fin nippers.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Male emerald bettas fight each other. Keep one male per tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Betta smaragdina bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my emerald betta have a bulging eye?",
+     "a": "Often a fight injury."
+    },
+    {
+     "q": "Can two male smaragdinas live together?",
+     "a": "Usually not."
+    },
+    {
+     "q": "Do emerald bettas jump?",
+     "a": "Yes, keep a lid on."
+    },
+    {
+     "q": "Does pop-eye heal?",
+     "a": "Usually, over a few weeks."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–30 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Betta fish care",
+     "url": "/guides/betta-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/betta-smaragdina"
+    }
+   ]
+  }
+ ]
+}

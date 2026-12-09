@@ -1,0 +1,166 @@
+{
+ "slug": "frontosa-cichlid-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Frontosa: Calm Giant, Dominant Male, Hungry Mouth",
+ "meta_description": "Frontosas are slow and stately, but a dominant male rules the colony and small tank mates vanish. Why frontosas fight and how to keep a colony peaceful.",
+ "intro": "Frontosas (Cyphotilapia frontosa) are large, slow-moving cichlids from the rocky shores of Lake Tanganyika, white to blue with broad black bars. Adult males grow a large hump on the forehead. Compared with many African cichlids they are calm. Their aggression comes from rank within the group and from their mouths, which are big enough to swallow small fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One male in charge"
+  },
+  {
+   "type": "p",
+   "text": "Frontosas are usually kept as a colony, often one male with several females. The dominant male claims the best rocks and chases rivals. Two males in a tank that is not big enough may fight until one is pushed into a corner, torn and stressed."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding season"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes they can be territorial when breeding, and that males colour up during the breeding season. Females carry eggs and young in their mouths. A brooding female may be chased by other fish, and she eats little for weeks. Many keepers give her a quiet cave or move her to a separate tank."
+  },
+  {
+   "type": "h2",
+   "text": "Small fish disappear"
+  },
+  {
+   "type": "p",
+   "text": "Frontosas hunt small fish, often at dawn or when the lights go out. Tank mates that fit in their mouths may vanish without a fight being seen. This includes their own young, and small cichlids bought as juveniles."
+  },
+  {
+   "type": "h2",
+   "text": "A slow-growing fish"
+  },
+  {
+   "type": "p",
+   "text": "Frontosas grow slowly. A fish that lives peacefully with small tank mates for a year may start eating them as it grows. Plan tank mates for the adult size, not the size in the shop."
+  },
+  {
+   "type": "h2",
+   "text": "Room and rockwork"
+  },
+  {
+   "type": "p",
+   "text": "Adult frontosas are large fish and need a very large tank, with stacked rocks and caves so each fish can claim a space. Crowding and a lack of caves increase fighting."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 7–8 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Who is affected",
+    "Reason",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "A second male",
+     "Rank",
+     "One male, or a much larger tank"
+    ],
+    [
+     "A brooding female",
+     "Chased while carrying young",
+     "Quiet cave or separate tank"
+    ],
+    [
+     "Small tank mates",
+     "Eaten",
+     "Only large tank mates"
+    ],
+    [
+     "Juvenile frontosas",
+     "Eaten by adults",
+     "Raise them separately"
+    ],
+    [
+     "Fish without a cave",
+     "No territory",
+     "More rockwork"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the males.**",
+    "**Check for brooding females.**",
+    "**Count the small fish.**",
+    "**Add caves.**",
+    "**Plan for adult size.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Frontosas are calm for cichlids, but they eat fish that fit in their mouths. Small tank mates are at risk."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive frontosa FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are frontosas aggressive?",
+     "a": "Calm for cichlids, but males compete for rank."
+    },
+    {
+     "q": "Do frontosas eat small fish?",
+     "a": "Yes, often at dawn."
+    },
+    {
+     "q": "How should frontosas be kept?",
+     "a": "Often as one male with several females."
+    },
+    {
+     "q": "Do frontosas carry eggs in their mouths?",
+     "a": "Yes, the females do."
+    },
+    {
+     "q": "What water do frontosas need?",
+     "a": "24–28 °C, pH 7–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/frontosa-cichlid"
+    }
+   ]
+  }
+ ]
+}

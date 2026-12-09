@@ -1,0 +1,166 @@
+{
+ "slug": "weather-fish-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Weather Loach Darting Around: The Storm Warning Fish",
+ "meta_description": "Weather loaches are named for getting restless when air pressure drops before a storm. How to tell weather-driven darting from warm water, hunger or poor water.",
+ "intro": "Weather loaches, also called dojo loaches, are long, eel-like fish that spend much of their time buried in sand with only their heads showing. They earned their name from an old observation: when air pressure falls before a storm, they become restless and swim up and down the tank. A dojo that suddenly races around may simply be forecasting the weather.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The weather effect"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers notice their loaches dashing around, swimming up the glass and gulping air when a storm is coming. The fish settle again when the weather changes. If the behaviour comes and goes with the weather and the fish eat normally, this is the likely cause."
+  },
+  {
+   "type": "h2",
+   "text": "Trips to the surface"
+  },
+  {
+   "type": "p",
+   "text": "Weather loaches can gulp air at the surface and absorb it through the gut. A quick dash up and back down is normal. Many dashes by every loach point to low oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 18–24 °C. Weather loaches are cool-water fish. In a warm tropical tank, they may be restless all the time. The aquarium chiller guide covers cooling options."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding time"
+  },
+  {
+   "type": "p",
+   "text": "Weather loaches get excited around food and can be pushy at mealtimes. Racing around when the lid opens is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Escape attempts"
+  },
+  {
+   "type": "p",
+   "text": "Weather loaches are skilled escapers, able to squeeze through small gaps and climb out along cables. A restless loach near the surface should be in a tank with a tight lid."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm, and recommends a group. Darting with red gills, scratching or clamped fins points to the water or parasites. Test it."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Probable cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Restless before a storm",
+     "Air pressure change",
+     "Nothing"
+    ],
+    [
+     "Quick trips for air",
+     "Normal gut breathing",
+     "Nothing"
+    ],
+    [
+     "Constant dashing, warm tank",
+     "Too warm",
+     "Cool the tank"
+    ],
+    [
+     "Racing at feeding time",
+     "Excitement",
+     "Nothing"
+    ],
+    [
+     "Darting and scratching",
+     "Water or parasites",
+     "Test the water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the weather.**",
+    "**Count trips for air.**",
+    "**Check the temperature.**",
+    "**Secure the lid.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Weather loaches often get restless before a storm. If they settle afterwards and eat well, they are fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Weather loach darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my weather loach swimming like crazy?",
+     "a": "Often a change in air pressure."
+    },
+    {
+     "q": "Why are they called weather loaches?",
+     "a": "They get restless before storms."
+    },
+    {
+     "q": "Do weather loaches gulp air?",
+     "a": "Yes, quick trips are normal."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "18–24 °C."
+    },
+    {
+     "q": "Can weather loaches escape?",
+     "a": "Yes, they need a tight lid."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium chillers",
+     "url": "/guides/aquarium-chiller/"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/weather-fish"
+    }
+   ]
+  }
+ ]
+}
