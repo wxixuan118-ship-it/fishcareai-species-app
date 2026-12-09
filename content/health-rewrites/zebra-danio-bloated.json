@@ -1,0 +1,166 @@
+{
+ "slug": "zebra-danio-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Zebra Danio: Full of Eggs, Egg-Bound or Ill?",
+ "meta_description": "Female zebra danios can carry hundreds of eggs, so a round belly is often normal. When it means egg-binding, overfeeding or dropsy, and what to do.",
+ "intro": "Zebra danios (Danio rerio) are small, fast, striped fish that never seem to rest. They are also one of the most studied fish in science, partly because they breed so readily. The species profile on this site notes that a healthy female can scatter 100 to 400 eggs every two to three days when well fed. With that many eggs, a round female is usually just a female.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Females are fuller"
+  },
+  {
+   "type": "p",
+   "text": "Adult female zebras are deeper in the body and rounder in the belly than the slim males. Before spawning, the belly swells further. A female that swims with the group, eats and chases food at the surface is healthy. Males often chase females in the morning, which is when spawning usually happens."
+  },
+  {
+   "type": "h2",
+   "text": "Egg-bound females"
+  },
+  {
+   "type": "p",
+   "text": "Sometimes a female carries eggs for a long time without releasing them, especially in a tank with no males or no plants. Her belly becomes very round and firm. A cool water change, fine-leaved plants or a spawning mop and a couple of males usually trigger spawning. If she stays swollen and stops eating, seek advice."
+  },
+  {
+   "type": "h2",
+   "text": "Overfeeding"
+  },
+  {
+   "type": "p",
+   "text": "Zebras are greedy and eat everything they are given. Large meals of dry flake can swell the belly and slow them down. Feed small amounts that are eaten within a minute or two, and skip a day each week."
+  },
+  {
+   "type": "h2",
+   "text": "Cool water fish"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 18–24 °C and notes that most homes do not need a heater. Zebras kept too warm burn energy fast and age faster. Check that the tank is not overheating in summer."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy and long-term illness"
+  },
+  {
+   "type": "p",
+   "text": "Raised scales, bulging eyes or a swollen fish that hangs at the bottom point to dropsy. A zebra that is swollen in one area and thin elsewhere may have a long-term bacterial infection, which is well known in danios. Move it to a hospital tank and test the water; the profile gives pH 6.5–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "A lid and a long tank"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends a 60 litre tank at least 60 cm long, with a tight lid, as startled zebras jump. A stressed fish in a crowded tank is more prone to illness."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Rounder female, active",
+     "Eggs",
+     "Nothing"
+    ],
+    [
+     "Very round and firm for weeks",
+     "Egg-bound",
+     "Males, plants, cool water change"
+    ],
+    [
+     "Swollen after big meals",
+     "Overfeeding",
+     "Smaller meals"
+    ],
+    [
+     "Scales raised",
+     "Dropsy",
+     "Hospital tank"
+    ],
+    [
+     "Swollen and thin elsewhere",
+     "Long-term infection",
+     "Isolate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if it is a female.**",
+    "**Add plants** and males if she is egg-bound.",
+    "**Feed smaller meals.**",
+    "**Check the temperature.**",
+    "**Look at the scales.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Female zebras can carry hundreds of eggs. A round, active female is usually healthy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated zebra danio FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my zebra danio fat?",
+     "a": "It is probably a female full of eggs."
+    },
+    {
+     "q": "What does egg-bound mean?",
+     "a": "A female that cannot release her eggs."
+    },
+    {
+     "q": "Do zebra danios need a heater?",
+     "a": "Usually not, at 18–24 °C."
+    },
+    {
+     "q": "How often do zebra danios spawn?",
+     "a": "Every two to three days when well fed."
+    },
+    {
+     "q": "Is dropsy contagious?",
+     "a": "The infection behind it can be."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Zebra danio care guide",
+     "url": "/guides/zebra-danio-fish-care/"
+    },
+    {
+     "label": "Zebra danio tank size calculator",
+     "url": "/calculators/zebra-danio-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/zebra-danio"
+    }
+   ]
+  }
+ ]
+}

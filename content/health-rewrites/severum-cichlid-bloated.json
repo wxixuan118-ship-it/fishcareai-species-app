@@ -1,0 +1,170 @@
+{
+ "slug": "severum-cichlid-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Severum: Eggs, a Rich Diet or Something Worse?",
+ "meta_description": "Severums eat a lot of plant matter in the wild, and rich food can swell them. How to tell a female full of eggs from overfeeding, a blocked gut or dropsy.",
+ "intro": "Severums (Heros efasciatus) are big, round-bodied cichlids, so a little extra width is easy to miss and easy to worry about. In the wild their diet includes a lot of plant material alongside insects and small animals. When a severum looks swollen, its sex, its diet and the shape of the swelling tell you most of what you need to know.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A female before spawning"
+  },
+  {
+   "type": "p",
+   "text": "A female severum ready to spawn fills out through the belly, and a small tube may appear near the vent shortly before eggs are laid. The pair often cleans a flat stone and becomes protective of it. The species profile on this site notes severums become territorial when breeding. A female that is round but active, eating and showing interest in a partner is probably carrying eggs."
+  },
+  {
+   "type": "h2",
+   "text": "Too much rich food"
+  },
+  {
+   "type": "p",
+   "text": "Severums kept only on high-protein cichlid pellets, bloodworm and feeder fish can swell and pass little waste. Their gut is suited to plenty of plant matter. Feed vegetable-based pellets or spirulina, blanched peas, courgette and lettuce, with meaty foods a few times a week."
+  },
+  {
+   "type": "h2",
+   "text": "A blocked gut"
+  },
+  {
+   "type": "p",
+   "text": "If the belly is swollen towards the back and you see no droppings, fast the fish for a day or two, then offer shelled peas. A severum that strains or trails long, pale waste may also be constipated."
+  },
+  {
+   "type": "h2",
+   "text": "White, stringy droppings"
+  },
+  {
+   "type": "p",
+   "text": "Pale, stringy droppings along with a swollen belly and loss of appetite can point to internal parasites, which are common in large South American cichlids. Ask a shop or fish vet about treatment for the whole tank."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "Scales standing out from the body like a pine cone, bulging eyes or a fish that lies still and refuses food point to dropsy. Move it to a hospital tank and seek advice. Test the water; the profile gives 24–28 °C and pH 6–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "Large cichlids produce a lot of waste. A severum in a tank that is too small or poorly filtered is more likely to have digestive and internal problems. Regular large water changes help."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Points to",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Round female, cleaning a stone",
+     "Eggs",
+     "Nothing"
+    ],
+    [
+     "Swollen on a protein diet",
+     "Rich food",
+     "More vegetables"
+    ],
+    [
+     "No droppings",
+     "Blocked gut",
+     "Fast, then peas"
+    ],
+    [
+     "White, stringy droppings",
+     "Internal parasites",
+     "Ask about treatment"
+    ],
+    [
+     "Scales raised",
+     "Dropsy",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if it is a female** about to spawn.",
+    "**Feed more vegetables.**",
+    "**Look at the droppings.**",
+    "**Check the scales.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Severums need plenty of plant matter. A diet of only rich pellets often causes bloating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated severum FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my severum bloated?",
+     "a": "Eggs, a rich diet or illness."
+    },
+    {
+     "q": "What do severums eat?",
+     "a": "Plenty of plant matter, plus some meaty food."
+    },
+    {
+     "q": "How can I tell if my severum has eggs?",
+     "a": "A round belly and a tube near the vent."
+    },
+    {
+     "q": "What do white stringy droppings mean?",
+     "a": "Possibly internal parasites."
+    },
+    {
+     "q": "Is dropsy curable?",
+     "a": "Sometimes, if treated early."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Severum not eating",
+     "url": "/fish-health/severum-cichlid-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

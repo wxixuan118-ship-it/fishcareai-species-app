@@ -1,0 +1,170 @@
+{
+ "slug": "convict-cichlid-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Convict Cichlid on the Bottom: Guarding, Beaten or Ill?",
+ "meta_description": "Convicts dig pits and hover low over their young, so a low fish is often a parent. When sinking means a beaten fish, a swim bladder problem or illness.",
+ "intro": "Convict cichlids (Amatitlania nigrofasciata) are small, tough Central American cichlids with black bars on a grey body. The species profile on this site notes they form pairs and fiercely defend their fry, and that they are easy to breed. A lot of what convicts do happens near the bottom, so a convict resting low is not always a worry.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Parents over a pit"
+  },
+  {
+   "type": "p",
+   "text": "Convict pairs dig pits in the gravel and guard eggs in caves or under rocks. Once the fry hatch, the parents hover low over them, moving them from pit to pit. A parent sitting near the bottom, flaring at anything that comes close, is doing its job."
+  },
+  {
+   "type": "h2",
+   "text": "The beaten fish"
+  },
+  {
+   "type": "p",
+   "text": "Breeding convicts attack everything nearby. A tank mate, or a partner that has fallen out of favour, can be chased until it sits exhausted on the bottom with torn fins. A beaten convict often hides in a corner and refuses food. Remove it or separate it with a divider before it is killed."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "p",
+   "text": "A convict that sinks whenever it stops swimming and struggles to rise may have a swim bladder problem. Overfeeding dry pellets is a common cause. Fast it for two days, then feed smaller meals of soaked pellets and vegetables."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 6.5–8, medium to hard water and nitrate under 30 ppm, with a 120 litre minimum. If several fish sit low and breathe fast, test the water and check the heater."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A convict lying on the bottom with clamped fins, a swollen belly, white patches or fast breathing is unwell. Move it to a hospital tank and look closely for signs. Convicts are hardy, so a sick one has usually been unwell for a while."
+  },
+  {
+   "type": "h2",
+   "text": "Spawning again and again"
+  },
+  {
+   "type": "p",
+   "text": "Convicts can breed repeatedly. A pair that spawns over and over can wear out the female. Removing fry, or separating the pair for a while, gives her time to recover."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Most likely",
+    "First move"
+   ],
+   "rows": [
+    [
+     "Parent hovering near fry",
+     "Guarding",
+     "Nothing"
+    ],
+    [
+     "Fish on the bottom, torn fins",
+     "Beaten",
+     "Separate"
+    ],
+    [
+     "Sinks when it stops swimming",
+     "Swim bladder",
+     "Fast, smaller meals"
+    ],
+    [
+     "Several fish low, breathing fast",
+     "Water",
+     "Test, check heater"
+    ],
+    [
+     "Clamped fins and swelling",
+     "Illness",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for eggs** or fry.",
+    "**Check for torn fins.**",
+    "**Fast for two days** if it sinks at rest.",
+    "**Test the water.**",
+    "**Separate** a beaten fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Breeding convicts can kill tank mates. A fish sitting on the bottom with torn fins needs to be moved."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Convict cichlid sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my convict on the bottom?",
+     "a": "It may be guarding fry, or beaten."
+    },
+    {
+     "q": "Are convicts aggressive?",
+     "a": "Yes, especially when breeding."
+    },
+    {
+     "q": "Do convicts dig?",
+     "a": "Yes, they dig pits for their fry."
+    },
+    {
+     "q": "What water do convicts need?",
+     "a": "24–28 °C, pH 6.5–8."
+    },
+    {
+     "q": "Can overfeeding cause sinking?",
+     "a": "Yes, through swim bladder trouble."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Convict cichlid pale",
+     "url": "/fish-health/convict-cichlid-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/convict-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "dwarf-puffer-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Dwarf Puffer With Cloudy Eyes: Water, Fights or Infection?",
+ "meta_description": "Dwarf puffers are messy eaters with sensitive skin, so cloudy eyes often start with the water. When they point to fights between puffers or infection.",
+ "intro": "Dwarf puffers (Carinotetraodon travancoricus), also called pea puffers, are among the smallest puffers kept in aquariums. They come from south India and have big, mobile eyes that track everything in the tank. When those eyes turn milky or cloudy, the cause is usually the water, a fight or an infection, and puffers need careful handling when it comes to treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Messy eaters"
+  },
+  {
+   "type": "p",
+   "text": "Pea puffers eat snails and frozen foods, and they leave shells and scraps behind. In a small tank, that waste quickly raises ammonia and nitrate. Puffers have no scales and are sensitive to poor water, and cloudy eyes are often the first sign. Remove leftovers after feeding and change water often. The species profile on this site gives 22–26 °C and pH 6.5–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "Fights between puffers"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that dwarf puffers can be aggressive to their own kind and to similar-sized fish. Puffers nip at each other, and a bite near the eye can leave it cloudy. If you see chasing and fin damage, add plants to break up sight lines, or reduce the number of puffers."
+  },
+  {
+   "type": "h2",
+   "text": "One eye or both?"
+  },
+  {
+   "type": "p",
+   "text": "A single cloudy eye after chasing is usually an injury. Both eyes clouding together points to the water. Infection may follow either, if the eye does not clear."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "If cloudiness spreads, the eye swells or the puffer stops eating, a bacterial infection may be involved. Puffers are sensitive to many medications, including copper, so ask before treating. The puffer diseases guide covers safer options."
+  },
+  {
+   "type": "h2",
+   "text": "Colour and mood"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that dwarf puffers change colour with mood. A stressed puffer often shows a pale or dark belly. Watch for this along with the eyes; it can be an early sign that the water or a tank mate is a problem."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding"
+  },
+  {
+   "type": "p",
+   "text": "Dwarf puffers are carnivores and need snails, bloodworm and other meaty foods. Their teeth grow constantly, and snails help wear them down."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Both eyes cloudy",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "One eye after chasing",
+     "Fight injury",
+     "Plants, fewer puffers"
+    ],
+    [
+     "Eye swollen, not eating",
+     "Infection",
+     "Ask before treating"
+    ],
+    [
+     "Shells and scraps left",
+     "Waste build-up",
+     "Remove leftovers"
+    ],
+    [
+     "Dark or pale belly",
+     "Stress",
+     "Check water and tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.**",
+    "**Remove leftovers.**",
+    "**Watch for fights.**",
+    "**Check the belly colour.**",
+    "**Ask before medicating.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Puffers are sensitive to many medications, including copper. Check before treating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dwarf puffer cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my pea puffer's eyes cloudy?",
+     "a": "Usually water quality; sometimes a fight."
+    },
+    {
+     "q": "Do dwarf puffers fight?",
+     "a": "Yes, with their own kind."
+    },
+    {
+     "q": "What do dwarf puffers eat?",
+     "a": "Snails and meaty foods."
+    },
+    {
+     "q": "Are puffers sensitive to medication?",
+     "a": "Yes, including copper."
+    },
+    {
+     "q": "What water do pea puffers need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Puffer fish diseases",
+     "url": "/guides/puffer-fish-care/diseases/"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Puffer fish care",
+     "url": "/guides/puffer-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-puffer"
+    }
+   ]
+  }
+ ]
+}

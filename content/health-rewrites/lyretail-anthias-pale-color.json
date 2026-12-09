@@ -1,0 +1,170 @@
+{
+ "slug": "lyretail-anthias-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Lyretail Anthias: Females, Hunger or a Bad Start?",
+ "meta_description": "Female lyretail anthias are orange while males turn magenta, and these plankton pickers fade fast when underfed. How to read colour in a group of anthias.",
+ "intro": "Lyretail anthias (Pseudanthias squamipinnis) are small, busy reef fish that hover in groups above the rock, picking food from the water. Their colours are tied to sex and rank, and to how well they are fed. A pale anthias may be a female, a fish that is not getting enough food, or one that is unwell.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Orange females, magenta males"
+  },
+  {
+   "type": "p",
+   "text": "Females are orange-gold with a violet streak under the eye. Males are larger, magenta to purple, with a long third ray on the dorsal fin and a red patch on the pectoral fin. The species profile on this site notes that males have brighter fins. A group of orange fish is not a group of pale males."
+  },
+  {
+   "type": "h2",
+   "text": "A fish changing sex"
+  },
+  {
+   "type": "p",
+   "text": "All anthias start life as females. In a group, the dominant female can change into a male over several weeks, losing her orange colour as the magenta comes in. During that time she may look patchy or washed out. This is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Plankton pickers need many meals"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, anthias pick tiny animals from the water all day. One meal a day is not enough, and underfed anthias lose colour and condition quickly. Feed small amounts of mysis, copepods and finely chopped seafood three or more times a day, or use an automatic feeder."
+  },
+  {
+   "type": "h2",
+   "text": "The bottom of the order"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes anthias prefer their own kind. In a group, the male and dominant females push others away from food and the best spots. A small female at the bottom of the order may fade and hide. A larger group with more females, and only one male, spreads the pressure."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "Pale colour along with fast breathing, scratching or white specks points to marine ich or velvet. Anthias are often hit hard. Fish need to be treated in a separate tank, not the display, as treatments harm corals and invertebrates. The saltwater ich guide explains this."
+  },
+  {
+   "type": "h2",
+   "text": "After shipping"
+  },
+  {
+   "type": "p",
+   "text": "Anthias often ship poorly and arrive pale and stressed. Quarantine helps them start feeding before they compete in a busy display. The profile gives 24–27 °C, pH 8–8.3 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Why",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Orange fish in the group",
+     "Females",
+     "Nothing"
+    ],
+    [
+     "Patchy colour over weeks",
+     "Changing sex",
+     "Nothing"
+    ],
+    [
+     "Fading and thin",
+     "Underfed",
+     "Feed three or more times a day"
+    ],
+    [
+     "One small fish fading",
+     "Low in the order",
+     "Bigger group"
+    ],
+    [
+     "Pale and breathing fast",
+     "Ich or velvet",
+     "Separate treatment tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if it is a female.**",
+    "**Feed more often.**",
+    "**Watch the pecking order.**",
+    "**Look for parasites.**",
+    "**Quarantine new fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Anthias need several small meals a day. Underfeeding is one of the most common causes of fading."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lyretail anthias pale colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my anthias pale?",
+     "a": "It may be a female, underfed or stressed."
+    },
+    {
+     "q": "Do female anthias turn into males?",
+     "a": "Yes, the dominant female can."
+    },
+    {
+     "q": "How often should I feed anthias?",
+     "a": "Three or more times a day."
+    },
+    {
+     "q": "Should I keep one male?",
+     "a": "Yes, with several females."
+    },
+    {
+     "q": "Can I treat anthias in the display?",
+     "a": "Not with copper; use a separate tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Lyretail anthias popeye",
+     "url": "/fish-health/lyretail-anthias-bulging-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/lyretail-anthias"
+    }
+   ]
+  }
+ ]
+}

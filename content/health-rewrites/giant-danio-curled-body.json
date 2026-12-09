@@ -1,0 +1,170 @@
+{
+ "slug": "giant-danio-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Giant Danio With a Bent or Curled Body: Causes",
+ "meta_description": "Giant danios are fast surface swimmers that can hurt themselves when startled. When a curved body means injury, poisoning, a wasting infection or old age.",
+ "intro": "Giant danios (Devario aequipinnatus) are long, fast fish with blue and gold stripes that race along the top of the tank in groups. They are hardy, but they move at speed, and a startled school can crash into glass, lids and decor. A giant danio with a bent or curled body has either been hurt, poisoned, or has a slow illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Fast fish, hard knocks"
+  },
+  {
+   "type": "p",
+   "text": "A school of giant danios spooked by a sudden movement or light can scatter at full speed. A fish that hits the glass or jumps into the lid may come away with a bent spine. If the bend appeared suddenly and the fish is otherwise eating and swimming, it may have been injured. Most such fish live normally with a small curve."
+  },
+  {
+   "type": "h2",
+   "text": "Sudden bend with twitching"
+  },
+  {
+   "type": "p",
+   "text": "A danio that suddenly curls, twitches or spins may be reacting to something in the water. Ammonia, nitrite, untreated tap water or a medication overdose can cause muscle spasms. Test the water and do a large water change with dechlorinated water at the same temperature."
+  },
+  {
+   "type": "h2",
+   "text": "Slow bend, getting thin"
+  },
+  {
+   "type": "p",
+   "text": "A curve that develops over weeks while the fish loses weight may be fish tuberculosis, a slow bacterial infection that is well known in danios. It has no dependable cure and can spread when fish eat dead tankmates. Remove affected fish and dead fish promptly."
+  },
+  {
+   "type": "h2",
+   "text": "Older fish"
+  },
+  {
+   "type": "p",
+   "text": "Giant danios can live several years. Older fish sometimes develop a gentle curve in the spine. If the fish eats and keeps up with the school, it does not need treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Room to run"
+  },
+  {
+   "type": "p",
+   "text": "Giant danios are stream fish that need long tanks and some current. In a small tank, they turn sharply all the time and hit the glass more often. The species profile on this site gives 22–28 °C and pH 6.5–7.5. A tight lid stops jump injuries."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding"
+  },
+  {
+   "type": "p",
+   "text": "Giant danios are omnivores. A varied diet of flake, small pellets and frozen foods keeps them growing normally."
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it started",
+    "Likely cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "After a scare, otherwise fine",
+     "Injury",
+     "Watch"
+    ],
+    [
+     "Sudden curl with twitching",
+     "Water or poisoning",
+     "Large water change"
+    ],
+    [
+     "Slow bend and weight loss",
+     "Fish tuberculosis",
+     "Remove the fish"
+    ],
+    [
+     "Old fish, gentle curve",
+     "Age",
+     "Nothing"
+    ],
+    [
+     "Frequent crashes into glass",
+     "Tank too small",
+     "Longer tank, lid"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note when the bend appeared.**",
+    "**Test the water.**",
+    "**Watch for weight loss.**",
+    "**Fit a tight lid.**",
+    "**Remove dead fish** promptly."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A danio that suddenly curls and twitches needs clean water straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Giant danio curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my giant danio bent?",
+     "a": "Injury, water problems, illness or age."
+    },
+    {
+     "q": "Can a bent danio live normally?",
+     "a": "Often, if the cause was an injury."
+    },
+    {
+     "q": "Is fish tuberculosis contagious?",
+     "a": "Yes, it can spread."
+    },
+    {
+     "q": "Do giant danios jump?",
+     "a": "Yes. Use a lid."
+    },
+    {
+     "q": "What water do giant danios need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Bloated giant danio",
+     "url": "/fish-health/giant-danio-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-danio"
+    }
+   ]
+  }
+ ]
+}

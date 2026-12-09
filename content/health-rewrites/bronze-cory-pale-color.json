@@ -1,0 +1,166 @@
+{
+ "slug": "bronze-cory-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Bronze Corydoras: Lighting, Albino Form or Stress?",
+ "meta_description": "A bronze cory's metallic sheen depends on the light, and many corys sold are albinos. When a pale bronze cory is normal, and when stress or water is the cause.",
+ "intro": "Bronze corys (Corydoras aeneus) are among the most popular catfish in the hobby. The species profile on this site describes them as peaceful schooling bottom-feeders from northern South America and Trinidad. Their colour is a metallic bronze-green sheen over a pinkish-tan body, and that sheen behaves differently from the pigment of most fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A sheen, not a paint"
+  },
+  {
+   "type": "p",
+   "text": "The green-bronze colour comes from reflective skin, so it changes with the angle of light. From above under white light, a bronze cory may look dull tan; from the side under warmer light, it glows green-gold. Before deciding a cory is pale, look at it from several angles."
+  },
+  {
+   "type": "h2",
+   "text": "Albino corys"
+  },
+  {
+   "type": "p",
+   "text": "Most albino corys in shops are albino bronze corys. They are pinkish-white with red eyes and no dark pigment. This is their normal colour. They need the same care as the normal form."
+  },
+  {
+   "type": "h2",
+   "text": "New fish"
+  },
+  {
+   "type": "p",
+   "text": "Corys from a shop tank are often pale after shipping. Their colour returns over a few weeks in a settled tank."
+  },
+  {
+   "type": "h2",
+   "text": "Substrate colour"
+  },
+  {
+   "type": "p",
+   "text": "Many fish adjust their shade to the background. On very light sand, corys may look paler; on darker sand they look richer. The profile warns that coarse, sharp gravel wears down the barbels, so choose soft, rounded sand in a darker shade."
+  },
+  {
+   "type": "h2",
+   "text": "Small groups"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends a group of at least six, with eight to twelve better, and notes that in small numbers bronze corys become skittish and hide. Stressed corys are paler."
+  },
+  {
+   "type": "h2",
+   "text": "Air breathing and water"
+  },
+  {
+   "type": "p",
+   "text": "Bronze corys can breathe air through the gut and dart to the surface to gulp it. The profile notes occasional trips are normal, but frequent dashes point to low oxygen. Pale corys that keep dashing up need aeration and a water test. The profile gives 21–27 °C and pH 6.0–7.8."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Dull from above, gold from the side",
+     "Light angle",
+     "Nothing"
+    ],
+    [
+     "Pinkish-white, red eyes",
+     "Albino",
+     "Nothing"
+    ],
+    [
+     "Pale on light sand",
+     "Background",
+     "Darker sand"
+    ],
+    [
+     "Pale in a small group",
+     "Stress",
+     "Six or more"
+    ],
+    [
+     "Pale and dashing to the surface",
+     "Low oxygen",
+     "Aerate, test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look from several angles.**",
+    "**Check if it is an albino.**",
+    "**Use darker, soft sand.**",
+    "**Keep a bigger group.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A bronze cory's colour is a sheen. It can look very different from above and from the side."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bronze cory pale colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bronze cory pale?",
+     "a": "Lighting, background or stress."
+    },
+    {
+     "q": "Are albino corys bronze corys?",
+     "a": "Most are."
+    },
+    {
+     "q": "How many bronze corys should I keep?",
+     "a": "Six or more; eight to twelve is better."
+    },
+    {
+     "q": "Do corys breathe air?",
+     "a": "Yes, through the gut."
+    },
+    {
+     "q": "What substrate do corys need?",
+     "a": "Soft, rounded sand."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bronze-cory"
+    }
+   ]
+  }
+ ]
+}

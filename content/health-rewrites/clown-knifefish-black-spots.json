@@ -1,0 +1,170 @@
+{
+ "slug": "clown-knifefish-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on a Clown Knifefish: Eye-Spots or Disease?",
+ "meta_description": "Clown knifefish carry a row of dark, ringed eye-spots by nature. How to tell those from black spot disease, stress patches or healing skin, and what to do.",
+ "intro": "The clown knifefish is a long, silver-grey fish with a humped back and a fin that ripples along the underside. Along the rear half of its body runs a line of round black spots, each ringed in white. These eye-spots are the reason for the fish's popularity. When owners search for black spots on a clown knife, the first question is whether the spots are part of the pattern.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spots that belong there"
+  },
+  {
+   "type": "p",
+   "text": "The eye-spots sit along the lower rear of the body, above the long fin. Each fish has its own number and arrangement, and some spots may merge or be incomplete. The white ring around each spot is a good sign that you are looking at a normal marking. These spots do not grow, spread or rise from the skin."
+  },
+  {
+   "type": "h2",
+   "text": "Young fish"
+  },
+  {
+   "type": "p",
+   "text": "Small clown knives often look different from adults, with faint bands and less distinct spots. The spots become clearer as the fish grows. A change in pattern over months in a young fish is development, not disease."
+  },
+  {
+   "type": "h2",
+   "text": "Raised black dots elsewhere"
+  },
+  {
+   "type": "p",
+   "text": "Tiny black dots that sit on the skin like grains of pepper, especially on the head, front of the body or fins, may be black spot disease. Each dot is a fluke larva that the fish has sealed in with its own dark pigment. On a large fish like a clown knife they are easy to count, and a handful is common in wild-caught or pond-raised stock. The fluke cannot complete its life cycle in a tank, so new dots rarely appear after purchase. The black spot disease guide covers treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Dark patches"
+  },
+  {
+   "type": "p",
+   "text": "A clown knife that suddenly darkens in patches may be stressed. These fish are nocturnal and shy in bright, open tanks. Patches that appear after a scrape or a water problem and fade over weeks are usually healing skin. Give the fish dim light and large hiding places such as wide pipes or driftwood caves."
+  },
+  {
+   "type": "h2",
+   "text": "Spots fading or blurring"
+  },
+  {
+   "type": "p",
+   "text": "In a healthy fish the eye-spots are crisp. If they blur and the body looks dull or cloudy, check the water. The species profile on this site gives 22–28 °C, pH 6–7, GH 5–15 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Big fish, big waste"
+  },
+  {
+   "type": "p",
+   "text": "Clown knives grow large and eat meaty foods. Uneaten food breaks down fast. Feed at night, remove leftovers in the morning and keep up regular water changes. The profile describes clown knives as solitary; two in one tank often fight."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where and what",
+    "Probably",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Ringed spots along the rear",
+     "Eye-spots",
+     "Nothing"
+    ],
+    [
+     "Faint bands on a young fish",
+     "Juvenile pattern",
+     "Nothing"
+    ],
+    [
+     "Tiny raised dots on the head",
+     "Black spot disease",
+     "See the guide"
+    ],
+    [
+     "Sudden dark patches",
+     "Stress",
+     "Dim light, cover"
+    ],
+    [
+     "Blurred spots, dull body",
+     "Water quality",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for the white rings.**",
+    "**Check if the dots are raised.**",
+    "**Dim the lights** and add cover.",
+    "**Test the water.**",
+    "**Remove leftovers** each morning."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "The ringed black spots on a clown knifefish are normal and unique to each fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown knifefish black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are black spots on a clown knife normal?",
+     "a": "The ringed eye-spots are."
+    },
+    {
+     "q": "Do the spots change as the fish grows?",
+     "a": "Yes, they become clearer."
+    },
+    {
+     "q": "What is black spot disease?",
+     "a": "Tiny raised cysts around parasite larvae."
+    },
+    {
+     "q": "Why is my clown knife darker than usual?",
+     "a": "Often stress or bright light."
+    },
+    {
+     "q": "Can I keep two clown knives?",
+     "a": "They often fight."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Clown knifefish white spots",
+     "url": "/fish-health/clown-knifefish-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-knifefish"
+    }
+   ]
+  }
+ ]
+}

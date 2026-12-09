@@ -1,0 +1,166 @@
+{
+ "slug": "columbian-tetra-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Columbian Tetras: Cysts, Burns or Nipping?",
+ "meta_description": "Colombian tetras have no natural black spots on the body, so new marks mean something. How to tell black spot disease from healing burns and nipped fins.",
+ "intro": "The Colombian tetra (Hyphessobrycon columbianus), often spelled Columbian, is a lively schooling tetra with a silvery body that flashes blue and bright red fins and tail. The species profile on this site notes it can be sensitive to changes in water quality. Black spots are not part of its normal look, so when they appear, it pays to work out what they are.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Raised or flat?"
+  },
+  {
+   "type": "p",
+   "text": "Look at the spots from the side with a torch. Tiny raised black dots, sitting on the skin like grains of pepper, are usually black spot disease: cysts around parasite larvae. Flat dark patches that are part of the skin are more likely to be healing damage or stress colour."
+  },
+  {
+   "type": "h2",
+   "text": "Black spot disease"
+  },
+  {
+   "type": "p",
+   "text": "Each cyst forms when a fluke larva burrows into the skin and the fish walls it off with dark pigment. The fluke can only finish growing inside a bird that eats the fish, after an earlier stage in a snail, so in a tank with no herons the cycle stops. Fish nearly always arrive with the cysts already in them. The dots often fade over weeks; the black spot disease guide covers when treatment is worth it."
+  },
+  {
+   "type": "h2",
+   "text": "After a water problem"
+  },
+  {
+   "type": "p",
+   "text": "Flat dark patches that appear a week or two after an ammonia spike, a filter crash or a large unmatched water change are often healing burns. As the skin repairs, it can darken before returning to normal. Keep the water stable and clean."
+  },
+  {
+   "type": "h2",
+   "text": "On the fins"
+  },
+  {
+   "type": "p",
+   "text": "Colombian tetras can be nippy, and in a small group they work on each other's fins. Torn fin tissue often grows back with a dark margin before it clears. Smooth, slowly lengthening edges mean healing. Edges that turn white, fray or shrink mean the damage is getting worse: improve the water and check the fish daily."
+  },
+  {
+   "type": "h2",
+   "text": "One fish or many?"
+  },
+  {
+   "type": "p",
+   "text": "Raised dots on several fish that came from the same shop point to black spot disease from the wild or a pond farm. A single fish with dark patches points to injury or stress."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping them settled"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends groups of at least six, with 22–26 °C, pH 6–7 and GH 2–15. A bigger group nips less, and stable water prevents most skin damage."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Check",
+    "Finding",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Torch from the side",
+     "Raised dots",
+     "Black spot disease"
+    ],
+    [
+     "Torch from the side",
+     "Flat patches",
+     "Healing or stress"
+    ],
+    [
+     "Recent water problem",
+     "Yes",
+     "Healing burns likely"
+    ],
+    [
+     "Fin edges",
+     "Dark and regrowing",
+     "Healing nips"
+    ],
+    [
+     "How many fish",
+     "Several from one batch",
+     "Brought-in parasite"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if the spots are raised.**",
+    "**Think back** to recent water problems.",
+    "**Look at the fin edges.**",
+    "**Count** how many fish are affected.",
+    "**Keep a group** of six or more."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Raised dots on a newly bought group usually came with the fish. Without birds and snails, they cannot multiply in your tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Columbian tetra black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do Colombian tetras have black spots normally?",
+     "a": "No, they are silvery blue with red fins."
+    },
+    {
+     "q": "What are raised black dots?",
+     "a": "Usually black spot disease."
+    },
+    {
+     "q": "Do Colombian tetras nip fins?",
+     "a": "They can, especially in small groups."
+    },
+    {
+     "q": "Is it Columbian or Colombian?",
+     "a": "Colombian is the correct spelling."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/columbian-tetra"
+    }
+   ]
+  }
+ ]
+}

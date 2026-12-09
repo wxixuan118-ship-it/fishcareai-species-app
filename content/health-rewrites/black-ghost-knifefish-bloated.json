@@ -1,0 +1,166 @@
+{
+ "slug": "black-ghost-knifefish-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Black Ghost Knifefish: Overfed, Blocked or Ill?",
+ "meta_description": "A black ghost's belly sits just behind the head, so swelling shows there first. How to tell overfeeding and a blocked gut from dropsy in a sensitive fish.",
+ "intro": "The black ghost knifefish (Apteronotus albifrons) is a long, black, eel-like fish with a white blaze on the nose and two pale bands near the tail. It swims by rippling the long fin along its belly and senses its surroundings with a weak electric field. The species profile on this site describes it as nocturnal and solitary. When a black ghost looks bloated, the shape of its body makes the signs easy to miss at first.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where the belly is"
+  },
+  {
+   "type": "p",
+   "text": "Most of a black ghost's length is muscle and fin. Its belly is a short section just behind the head and gills. A bloated black ghost shows a bulge there, behind the head, rather than along the body. Compare it with a photo from when the fish was healthy."
+  },
+  {
+   "type": "h2",
+   "text": "Fed too much, too late"
+  },
+  {
+   "type": "p",
+   "text": "Black ghosts are fed at night, often on bloodworm, and owners easily overdo it because the fish comes out hungry. Large meals of rich frozen food can swell the gut. Feed what it eats in a few minutes, use a mix of frozen bloodworm, brine shrimp, mysis and sinking carnivore pellets, and skip a day each week."
+  },
+  {
+   "type": "h2",
+   "text": "A blocked gut"
+  },
+  {
+   "type": "p",
+   "text": "If the bulge stays and you see little waste, the gut may be blocked. Fast the fish for two days, then offer a small meal of daphnia or mysis. Avoid dry food until it is passing waste again."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "A black ghost with a large, firm swelling, raised scales along the body, bulging eyes or a fish that stays in its tube and refuses food may have dropsy or an internal infection. Black ghosts have very small scales and are known among keepers for reacting badly to some medications. Ask a fish vet before treating, and keep the water very clean."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C and pH 6–7. These fish are sensitive to poor water, and nitrate that builds up over weeks can leave them prone to infection. Test regularly and change water often."
+  },
+  {
+   "type": "h2",
+   "text": "A tube to hide in"
+  },
+  {
+   "type": "p",
+   "text": "Black ghosts spend the day in a tube or cave. A stressed fish with nowhere to hide eats poorly and is more prone to illness. A clear acrylic or PVC tube lets it rest and lets you see it."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Points to",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Bulge behind the head after feeding",
+     "Overfeeding",
+     "Smaller meals"
+    ],
+    [
+     "Bulge stays, little waste",
+     "Blocked gut",
+     "Fast, then daphnia"
+    ],
+    [
+     "Raised scales, bulging eyes",
+     "Dropsy",
+     "Vet advice"
+    ],
+    [
+     "Swollen and hiding all night",
+     "Illness",
+     "Test, observe"
+    ],
+    [
+     "Swelling after weeks of high nitrate",
+     "Water quality",
+     "More water changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look behind the head.**",
+    "**Measure food** at night.",
+    "**Fast for two days** if it stays swollen.",
+    "**Check for raised scales.**",
+    "**Ask a vet** before medicating."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Black ghosts can react badly to some medications. Get advice before treating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated black ghost knifefish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my black ghost bloated?",
+     "a": "Usually overfeeding; sometimes a blocked gut or dropsy."
+    },
+    {
+     "q": "Where is a black ghost's belly?",
+     "a": "Just behind the head."
+    },
+    {
+     "q": "What do black ghosts eat?",
+     "a": "Frozen bloodworm, brine shrimp, mysis and carnivore pellets."
+    },
+    {
+     "q": "Are black ghosts sensitive to medication?",
+     "a": "They can be."
+    },
+    {
+     "q": "Are black ghosts nocturnal?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-ghost-knifefish"
+    }
+   ]
+  }
+ ]
+}

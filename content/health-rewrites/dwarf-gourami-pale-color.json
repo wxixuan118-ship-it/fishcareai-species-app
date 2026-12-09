@@ -1,0 +1,170 @@
+{
+ "slug": "dwarf-gourami-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Dwarf Gourami: Female, Stress or Dwarf Gourami Virus?",
+ "meta_description": "A female dwarf gourami is naturally silver, so pale is not always a problem. When fading in a male points to stress, a rival or dwarf gourami iridovirus.",
+ "intro": "Dwarf gouramis (Trichogaster lalius) are small, calm labyrinth fish. Males carry red and blue stripes, and farmed varieties come in powder blue, flame red and other colours. When a dwarf gourami looks pale, the first question is whether it is a male at all, and the second is whether the paleness came with other signs.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Females are silver"
+  },
+  {
+   "type": "p",
+   "text": "Female dwarf gouramis are plain silvery-grey with faint stripes and are smaller than males. Shops often sell males only, but when females are sold, buyers sometimes think they have a pale male. A pointed dorsal fin and bright colour mark a male; a rounded fin and silver body mark a female."
+  },
+  {
+   "type": "h2",
+   "text": "A male that fades"
+  },
+  {
+   "type": "p",
+   "text": "Males fade when stressed: after a move, when bullied by a stronger male, in a bare and bright tank, or with fast, busy tank mates. A male that is building a bubble nest or displaying shows his strongest colours. Floating plants and calm surface water help males settle."
+  },
+  {
+   "type": "h2",
+   "text": "Rival males"
+  },
+  {
+   "type": "p",
+   "text": "Two male dwarf gouramis in a small tank usually fight, and the loser fades, hides and stops eating. The species profile on this site gives 60 litres as a minimum. In most tanks, one male is safest."
+  },
+  {
+   "type": "h2",
+   "text": "Dwarf gourami iridovirus"
+  },
+  {
+   "type": "p",
+   "text": "A virus known as DGIV affects many farmed dwarf gouramis. The profile notes it causes lethargy, colour loss and swelling, and there is no cure. A gourami that fades along with sores, a swollen belly, hiding and loss of appetite may have it. Isolate the fish to protect other gouramis and watch closely."
+  },
+  {
+   "type": "h2",
+   "text": "Night and early morning"
+  },
+  {
+   "type": "p",
+   "text": "Many fish look paler at night and just after the lights come on. Give the gourami time before judging its colour."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–27 °C and pH 6–7.5. A sudden fade in a settled fish can follow a water problem. Test ammonia, nitrite and nitrate."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Why",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Always silver, rounded fin",
+     "Female",
+     "Nothing"
+    ],
+    [
+     "Fades after a move",
+     "Stress",
+     "Plants, calm water"
+    ],
+    [
+     "Fades with another male",
+     "Rival",
+     "Keep one male"
+    ],
+    [
+     "Fades with sores or swelling",
+     "Possible DGIV",
+     "Isolate"
+    ],
+    [
+     "Pale only at night",
+     "Night colour",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the dorsal fin** shape.",
+    "**Look for a rival male.**",
+    "**Add floating plants.**",
+    "**Look for sores** or swelling.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A dwarf gourami that fades along with sores or swelling may have DGIV. Isolate it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Dwarf gourami pale colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my dwarf gourami pale?",
+     "a": "It may be a female, or a stressed male."
+    },
+    {
+     "q": "Are female dwarf gouramis colourful?",
+     "a": "No, they are silvery."
+    },
+    {
+     "q": "What is DGIV?",
+     "a": "A virus that causes fading, sores and swelling."
+    },
+    {
+     "q": "Can I keep two male dwarf gouramis?",
+     "a": "Usually not."
+    },
+    {
+     "q": "Do gouramis lose colour at night?",
+     "a": "Yes, often."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Dwarf gourami tank size calculator",
+     "url": "/calculators/dwarf-gourami-tank-size/"
+    },
+    {
+     "label": "Dwarf gourami bloated",
+     "url": "/fish-health/dwarf-gourami-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/dwarf-gourami"
+    }
+   ]
+  }
+ ]
+}

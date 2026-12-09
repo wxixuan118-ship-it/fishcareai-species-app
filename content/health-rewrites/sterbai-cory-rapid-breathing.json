@@ -1,0 +1,166 @@
+{
+ "slug": "sterbai-cory-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Sterbai Cory Breathing Fast or Dashing for Air: Causes",
+ "meta_description": "Corys gulp air at the surface, so some dashing is normal. When a sterbai cory's fast breathing points to low oxygen, nitrite, gill flukes or medication.",
+ "intro": "Sterbai corys (Corydoras sterbai) are dark catfish covered in pale spots, with bright orange rays on the front of the pectoral fins. Like other corys, they can breathe air: they dart to the surface, gulp a bubble and swim back down, absorbing oxygen through the gut. That makes reading their breathing a little different from other fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Dashes for air"
+  },
+  {
+   "type": "p",
+   "text": "A sterbai that swims up, gulps air and returns to the bottom a few times an hour is normal. Frequent dashes, many fish at once, or corys hanging at the surface mean the water is short of oxygen or something is irritating the gills."
+  },
+  {
+   "type": "h2",
+   "text": "Gills at rest"
+  },
+  {
+   "type": "p",
+   "text": "Watch a sterbai resting on the bottom. Normal gill movement is gentle and steady. Fast, wide gill movement, often with the mouth open, is a sign of distress."
+  },
+  {
+   "type": "h2",
+   "text": "Warm tanks"
+  },
+  {
+   "type": "p",
+   "text": "Sterbai are often kept with discus and other warm-water fish because they cope with warmer water better than many corys. The species profile on this site gives 22–26 °C. In warmer tanks oxygen is lower, so add surface movement or an air stone."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrite in new tanks"
+  },
+  {
+   "type": "p",
+   "text": "Corys are sensitive to nitrite and ammonia. In a new tank, or after a filter clean, these can rise and damage the gills. Test the water and change some if needed. The profile gives pH 6–7 and soft water, GH 2–10."
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes"
+  },
+  {
+   "type": "p",
+   "text": "Tiny parasites on the gills cause fast breathing, rubbing and clamped fins. They are invisible without a microscope. If the water is fine and corys keep breathing hard and flashing, ask a shop about a fluke treatment that is safe for catfish."
+  },
+  {
+   "type": "h2",
+   "text": "Medication"
+  },
+  {
+   "type": "p",
+   "text": "Corys are sensitive to many medications. Fast breathing after starting a treatment may be a reaction or lower oxygen. Add aeration, and start at half dose with scaleless and armoured catfish where the label allows."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Most likely",
+    "First move"
+   ],
+   "rows": [
+    [
+     "Occasional dash for air",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Many fish dashing up",
+     "Low oxygen",
+     "Aerate"
+    ],
+    [
+     "Fast breathing in a new tank",
+     "Nitrite",
+     "Test, change water"
+    ],
+    [
+     "Fast breathing and flashing",
+     "Gill flukes",
+     "Catfish-safe treatment"
+    ],
+    [
+     "Fast breathing after medication",
+     "Reaction",
+     "Aerate, check dose"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the dashes** for air.",
+    "**Watch the gills** at rest.",
+    "**Add aeration.**",
+    "**Test ammonia and nitrite.**",
+    "**Check any medication** dose."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Corys dashing to the surface again and again are short of oxygen. Add aeration first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sterbai cory rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my sterbai breathing fast?",
+     "a": "Low oxygen, nitrite, gill flukes or medication."
+    },
+    {
+     "q": "Is it normal for corys to swim to the surface?",
+     "a": "Yes, a few times an hour."
+    },
+    {
+     "q": "Do sterbai corys like warm water?",
+     "a": "They cope with it better than many corys."
+    },
+    {
+     "q": "Are corys sensitive to medication?",
+     "a": "Yes. Check the label."
+    },
+    {
+     "q": "What water do sterbai need?",
+     "a": "Soft water, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sterbai-cory"
+    }
+   ]
+  }
+ ]
+}

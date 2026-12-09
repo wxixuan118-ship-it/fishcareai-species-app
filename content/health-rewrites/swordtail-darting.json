@@ -1,0 +1,170 @@
+{
+ "slug": "swordtail-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Swordtail Darting: Chasing Males, Rivals or Parasites?",
+ "meta_description": "Swordtails dart for many reasons, from males chasing females to rivals and jumpy nerves. How to read darting and when it means parasites, soft water or cold.",
+ "intro": "Green swordtails (Xiphophorus hellerii) are lively livebearers from Mexico and Central America. Males carry the long sword on the lower tail fin. They are fast, active fish, and a lot of their darting is social. When darting becomes constant, frantic or comes with other signs, it has a cause you can find.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males chasing females"
+  },
+  {
+   "type": "p",
+   "text": "Male swordtails court females almost constantly, darting after them and flicking their fins. Females dart away. The species profile on this site advises at least three females per male in mixed groups to spread the attention. Plants and decor give females places to escape."
+  },
+  {
+   "type": "h2",
+   "text": "Males sorting rank"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that males in confined spaces compete for rank. Two males often circle, dart at each other and nip. One usually becomes dominant. In a small tank, the loser may be chased all day. More space, more cover or a single male solves it."
+  },
+  {
+   "type": "h2",
+   "text": "Jumpy fish"
+  },
+  {
+   "type": "p",
+   "text": "Swordtails are nervous jumpers. A sudden movement or lights switching on can send them darting and leaping. The profile warns to keep the tank covered. Approach slowly and use gradual lighting."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "Darting along with rubbing against decor, clamped fins or white spots points to parasites such as ich or flukes. Look closely at the fins and gills, and treat once you know the cause."
+  },
+  {
+   "type": "h2",
+   "text": "Water that is too soft or too cold"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 7–8.3 and hard water, GH 12–30. In soft, acidic water livebearers become irritable. It also gives 22–28 °C and notes that a heater that drops overnight causes more symptoms than an infection. Check the heater and the hardness."
+  },
+  {
+   "type": "h2",
+   "text": "A female about to give birth"
+  },
+  {
+   "type": "p",
+   "text": "A heavily pregnant female may become restless, darting away from others and seeking cover before dropping fry. Dense plants give the fry somewhere to hide."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Why",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Male chasing a female",
+     "Courtship",
+     "Three females per male"
+    ],
+    [
+     "Two males circling",
+     "Rank fights",
+     "Space, cover or one male"
+    ],
+    [
+     "Darting at lights on",
+     "Startle",
+     "Gradual lighting, lid"
+    ],
+    [
+     "Darting and rubbing",
+     "Parasites",
+     "Look closely, treat"
+    ],
+    [
+     "Darting after a cold night",
+     "Heater dip",
+     "Check the heater"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count males and females.**",
+    "**Watch for rival males.**",
+    "**Fit a lid.**",
+    "**Look for spots** and rubbing.",
+    "**Check pH, hardness** and heater."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Swordtails jump. Keep the tank covered at all times."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swordtail darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my swordtail darting?",
+     "a": "Courtship, rivals, startle or parasites."
+    },
+    {
+     "q": "How many females per male swordtail?",
+     "a": "At least three."
+    },
+    {
+     "q": "Do swordtails jump?",
+     "a": "Yes. Use a lid."
+    },
+    {
+     "q": "What water do swordtails need?",
+     "a": "Hard, alkaline water, pH 7–8.3."
+    },
+    {
+     "q": "Do male swordtails fight?",
+     "a": "Yes, over rank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Swordtail care and breeding",
+     "url": "/guides/swordtail-fish-care-and-breeding/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/swordtail"
+    }
+   ]
+  }
+ ]
+}

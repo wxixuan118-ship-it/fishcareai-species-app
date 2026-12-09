@@ -1,0 +1,166 @@
+{
+ "slug": "fire-eel-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Fire Eel Not Eating: Night Feeding, Sand and Live Foods",
+ "meta_description": "Fire eels feed at night, hide in sand and often refuse dry food. How to get a new or fussy fire eel eating, and when skin damage or water is the real problem.",
+ "intro": "Fire eels (Mastacembelus erythrotaenia) are spiny eels from Southeast Asia, with a dark body and bright red lines and spots. The species profile on this site describes them as nocturnal bottom dwellers that spend much of the day resting. A fire eel that refuses food is often fed at the wrong time, in the wrong way or on the wrong food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Feed at night"
+  },
+  {
+   "type": "p",
+   "text": "Fire eels hunt after dark. Food dropped in under bright lights is often taken by other fish before the eel comes out. Feed after the lights go out, near where the eel hides. A torch with a red filter lets you watch without disturbing it."
+  },
+  {
+   "type": "h2",
+   "text": "New eels"
+  },
+  {
+   "type": "p",
+   "text": "Newly bought fire eels often arrive thin and nervous, and many do not recognise pellets or flake as food. Start with live blackworms, bloodworms or chopped earthworms. Once the eel is eating well, mix in frozen foods and then sinking pellets."
+  },
+  {
+   "type": "h2",
+   "text": "Somewhere to burrow"
+  },
+  {
+   "type": "p",
+   "text": "Fire eels like to bury themselves in soft sand, with only the head showing. In a tank with coarse gravel, an eel cannot hide, scrapes its skin and may stop eating. A deep layer of fine sand, along with pipes and caves, makes a big difference."
+  },
+  {
+   "type": "h2",
+   "text": "Skin damage"
+  },
+  {
+   "type": "p",
+   "text": "Spiny eels have delicate skin with very small scales. Sharp gravel, rough decor and poor water can cause sores, and an eel with sore skin often stops feeding. Look for red or white patches. Many keepers find spiny eels sensitive to some medications, so clean water is the first treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Competition"
+  },
+  {
+   "type": "p",
+   "text": "Fast, greedy fish can take all the food. The profile notes fire eels may chase smaller fish but should not be kept with aggressive ones. Choose calm tank mates and feed the eel separately at night."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C and pH 6–7. Test the water if an eel that was eating well stops. Fire eels grow long and produce a lot of waste, so regular water changes are needed."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What is going on",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Ignores food under bright light",
+     "Wrong time",
+     "Feed after dark"
+    ],
+    [
+     "New eel refusing pellets",
+     "Does not know the food",
+     "Live worms first"
+    ],
+    [
+     "Eel cannot bury",
+     "Gravel substrate",
+     "Fine sand"
+    ],
+    [
+     "Red or white skin patches",
+     "Skin damage",
+     "Clean water, smooth decor"
+    ],
+    [
+     "Settled eel stops eating",
+     "Water or illness",
+     "Test, look closely"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Feed after the lights go out.**",
+    "**Offer live worms** to new eels.",
+    "**Add fine sand.**",
+    "**Check the skin.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Fire eels feed at night. Many \"not eating\" eels simply never get the chance in daylight."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fire eel not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my fire eel eat?",
+     "a": "Often it is fed in daylight or offered dry food."
+    },
+    {
+     "q": "What do fire eels eat?",
+     "a": "Worms and other meaty foods."
+    },
+    {
+     "q": "Do fire eels need sand?",
+     "a": "Yes, to burrow."
+    },
+    {
+     "q": "Are fire eels nocturnal?",
+     "a": "Yes."
+    },
+    {
+     "q": "Where are fire eels from?",
+     "a": "Southeast Asia."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/fire-eel"
+    }
+   ]
+  }
+ ]
+}

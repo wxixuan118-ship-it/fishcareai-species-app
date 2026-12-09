@@ -1,0 +1,170 @@
+{
+ "slug": "convict-cichlid-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Convict Cichlid: Pink Form, Losing Rank or Stress?",
+ "meta_description": "Convicts change their bars with mood and rank, and the pink form has none. How to tell a normal pale convict from a beaten, stressed or sick one.",
+ "intro": "Convict cichlids (Amatitlania nigrofasciata) are named for the black bars across their grey-white bodies. Those bars are not fixed. They sharpen and fade with mood, rank and breeding state, and some convicts never have them at all. Before deciding a convict is pale because it is ill, check which kind of convict you have and what is happening in the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The pink convict"
+  },
+  {
+   "type": "p",
+   "text": "Pink or white convicts are a common colour form with little or no black pigment. They are pinkish-white all over and have no bars. That is their normal look. Their fins may show a little orange or iridescence."
+  },
+  {
+   "type": "h2",
+   "text": "Females carry orange"
+  },
+  {
+   "type": "p",
+   "text": "Female convicts usually have orange or golden patches on the belly and sometimes the dorsal fin. Males are larger, greyer and have longer, more pointed fins. A greyer fish beside an orange-flecked one is usually just a male beside a female."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding colours"
+  },
+  {
+   "type": "p",
+   "text": "When a pair breeds, the bars become bold and the contrast sharp. The species profile on this site notes that pairs fiercely defend their fry. After the fry have grown, the colours often soften again. A pair that fades after a spawn is not necessarily sick."
+  },
+  {
+   "type": "h2",
+   "text": "The loser fades"
+  },
+  {
+   "type": "p",
+   "text": "A convict that loses a fight, or is driven out of a breeding territory, often turns pale and greyish, with blurred bars. It hides, keeps its fins clamped and eats little. Separate it if the chasing continues, or it may be killed."
+  },
+  {
+   "type": "h2",
+   "text": "Night and fright"
+  },
+  {
+   "type": "p",
+   "text": "Convicts look paler at night and when startled. Give them half an hour after the lights come on before judging their colour."
+  },
+  {
+   "type": "h2",
+   "text": "Water and illness"
+  },
+  {
+   "type": "p",
+   "text": "A whole group fading points to the water. The profile gives 24–28 °C, pH 6.5–8 and nitrate under 30 ppm, with a 120 litre minimum. A single pale fish with white patches, a swollen belly or fast breathing is probably ill."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Pinkish-white, no bars",
+     "Pink colour form",
+     "Nothing"
+    ],
+    [
+     "Orange belly patches",
+     "Female",
+     "Nothing"
+    ],
+    [
+     "Pale, blurred bars, hiding",
+     "Lost a fight",
+     "Separate"
+    ],
+    [
+     "Pale only at night",
+     "Night colour",
+     "Nothing"
+    ],
+    [
+     "Whole group pale",
+     "Water quality",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the colour form.**",
+    "**Check for a breeding pair.**",
+    "**Look for a beaten fish.**",
+    "**Give it time** after lights on.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A pale convict that is being chased may be killed. Separate it promptly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Convict cichlid pale colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my convict pale?",
+     "a": "It may be the pink form, or a stressed or beaten fish."
+    },
+    {
+     "q": "Are pink convicts normal?",
+     "a": "Yes, they are a colour form."
+    },
+    {
+     "q": "How can I tell male and female convicts?",
+     "a": "Females usually show orange on the belly."
+    },
+    {
+     "q": "Do convicts change colour when breeding?",
+     "a": "Yes, the bars become bolder."
+    },
+    {
+     "q": "What water do convicts need?",
+     "a": "24–28 °C, pH 6.5–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Convict cichlid on the bottom",
+     "url": "/fish-health/convict-cichlid-sinking"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/convict-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "peacock-cichlid-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Peacock Cichlid Hiding: Holding Eggs, Bullied or Unwell?",
+ "meta_description": "Female peacocks hide while holding eggs in the mouth, and weaker fish hide from a dominant male. How to read hiding in a Malawi tank and when it means illness.",
+ "intro": "Peacock cichlids (Aulonocara) come from Lake Malawi, where males display bright colours over sand and rock. Like most Malawi cichlids, they are mouthbrooders. The species profile on this site describes males as very aggressive when breeding. In a peacock tank, hiding usually has to do with breeding or rank before it has to do with illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A female holding eggs"
+  },
+  {
+   "type": "p",
+   "text": "Female peacocks carry their eggs and young fry in their mouths for about three to four weeks. A holding female has a swollen throat, keeps her mouth slightly open, chews now and then and does not eat. She often hides among rocks to avoid the male. This is normal. Leave her alone, or move her to a quiet tank if she is harassed."
+  },
+  {
+   "type": "h2",
+   "text": "Hiding from the dominant male"
+  },
+  {
+   "type": "p",
+   "text": "A dominant male chases other males and females that are not ready to spawn. Weaker fish spend their days in the rockwork. A few hiding fish is normal in a Malawi tank; fish that never come out to eat are not. More rockwork, more females per male or fewer males help."
+  },
+  {
+   "type": "h2",
+   "text": "Subordinate males"
+  },
+  {
+   "type": "p",
+   "text": "Male peacocks of lower rank often keep duller colours and stay out of sight. If a male fades and hides after a new, stronger male is added, rank is the likely reason."
+  },
+  {
+   "type": "h2",
+   "text": "New fish"
+  },
+  {
+   "type": "p",
+   "text": "Newly added peacocks often hide for a few days. Rearranging the rockwork when adding fish resets territories and spreads aggression."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A peacock that hides, stops eating and develops a swollen belly, fast breathing or white, stringy droppings may be ill. Malawi cichlids are prone to a condition keepers call bloat, linked to diet and stress. Separate the fish and seek advice quickly."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 7.5–8.5 and nitrate under 20 ppm. In alkaline water, ammonia is more toxic, so test whenever fish start hiding."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Swollen throat, mouth ajar",
+     "Holding eggs",
+     "Leave her alone"
+    ],
+    [
+     "Weaker fish in the rocks",
+     "Dominant male",
+     "More rock, more females"
+    ],
+    [
+     "Dull male hiding",
+     "Low rank",
+     "Watch"
+    ],
+    [
+     "New fish hiding",
+     "Settling in",
+     "Rearrange rocks"
+    ],
+    [
+     "Hiding, swollen, not eating",
+     "Illness",
+     "Separate, seek advice"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for a swollen throat.**",
+    "**Watch the dominant male.**",
+    "**Add rockwork.**",
+    "**Look for illness signs.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A hiding female with a swollen throat is carrying eggs. She will not eat for a few weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peacock cichlid hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my peacock cichlid hiding?",
+     "a": "Holding eggs, low rank or illness."
+    },
+    {
+     "q": "How long do peacock females hold eggs?",
+     "a": "About three to four weeks."
+    },
+    {
+     "q": "Do holding females eat?",
+     "a": "No, not while holding."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "Several."
+    },
+    {
+     "q": "What is Malawi bloat?",
+     "a": "A condition linked to diet and stress."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aggressive peacock cichlids",
+     "url": "/fish-health/peacock-cichlid-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peacock-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "purple-tang-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Purple Tang Fading Over Weeks: Diet, Erosion or Bullying?",
+ "meta_description": "A purple tang that dulls slowly is telling you about its diet, its tank mates or its water. The long-term causes of fading, and how to bring back the purple.",
+ "intro": "The purple tang (Zebrasoma xanthurum) is a deep violet surgeonfish with a bright yellow tail. This page is about colour that fades slowly, over weeks or months. Sudden paleness after a fright, at night or with parasites is covered on the [purple tang pale colour page](/fish-health/purple-tang-pale-color). Slow fading usually has a long-term cause that you can change.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Tangs need greens"
+  },
+  {
+   "type": "p",
+   "text": "Purple tangs are grazers that spend the day picking at algae. Kept on meaty frozen foods and flake, they often lose colour over time. Offer dried seaweed (nori) clipped to the rock every day, marine algae-based pellets and frozen foods with spirulina. Many keepers see the purple deepen within weeks of a diet change. The tang food guide explains what to offer."
+  },
+  {
+   "type": "h2",
+   "text": "Pits around the face"
+  },
+  {
+   "type": "p",
+   "text": "Fading that comes with small pits or pale grooves around the eyes and along the side may be head and lateral line erosion. The causes are debated, but poor diet and long-term water quality are often linked to it. Improving both is the first step, and many fish recover slowly."
+  },
+  {
+   "type": "h2",
+   "text": "Other tangs"
+  },
+  {
+   "type": "p",
+   "text": "Purple tangs are often aggressive to other tangs, especially ones of a similar shape. A tang that loses daily fights may fade, hide and eat less, even if you never see the chasing. Watch at feeding time and when the lights come on."
+  },
+  {
+   "type": "h2",
+   "text": "Water over the long term"
+  },
+  {
+   "type": "p",
+   "text": "Slowly rising nitrate and phosphate, or a pH that drifts down between water changes, can dull colour. The species profile on this site gives pH 8.1–8.4. Test regularly and keep the readings steady."
+  },
+  {
+   "type": "h2",
+   "text": "Room to swim"
+  },
+  {
+   "type": "p",
+   "text": "Tangs are active swimmers that patrol long stretches of reef. In a cramped tank they are stressed all the time, and colour suffers. A long tank with open swimming space and plenty of rock to graze helps."
+  },
+  {
+   "type": "h2",
+   "text": "Is it the lighting?"
+  },
+  {
+   "type": "p",
+   "text": "Purple tangs look very different under blue and white light, and in photos. Before deciding a tang has faded, compare it under the same lights at the same time of day."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Over weeks you notice",
+    "Likely cause",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Dull purple on a meaty diet",
+     "Diet",
+     "Nori and algae foods daily"
+    ],
+    [
+     "Pits around the eyes",
+     "Head and lateral line erosion",
+     "Diet and water"
+    ],
+    [
+     "Fading and hiding",
+     "Bullying by another tang",
+     "Watch, rehome"
+    ],
+    [
+     "Fading as nitrate rises",
+     "Water quality",
+     "More water changes"
+    ],
+    [
+     "Looks different in photos",
+     "Lighting",
+     "Compare under the same light"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Feed nori** every day.",
+    "**Look for pits** around the face.",
+    "**Watch for other tangs** chasing it.",
+    "**Test nitrate and pH.**",
+    "**Compare under the same light.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A daily supply of seaweed is the single biggest help for a fading tang."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Purple tang losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my purple tang fading?",
+     "a": "Usually diet, bullying or water quality over time."
+    },
+    {
+     "q": "What do purple tangs eat?",
+     "a": "Mainly algae and seaweed, with some frozen food."
+    },
+    {
+     "q": "What is head and lateral line erosion?",
+     "a": "Pitting around the head and along the side."
+    },
+    {
+     "q": "Do purple tangs fight other tangs?",
+     "a": "Often, yes."
+    },
+    {
+     "q": "Will the colour come back?",
+     "a": "Often, once the cause is fixed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "What to feed tangs",
+     "url": "/guides/tang-fish-care/food/"
+    },
+    {
+     "label": "Tang diseases",
+     "url": "/guides/tang-fish-care/diseases/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/purple-tang"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-darting",
+ "updated": "2026-12-09",
+ "meta_title": "White Cloud Minnows Darting: Display, Spawning or Stress?",
+ "meta_description": "Male white clouds dart and flare at each other all day, which is normal. When darting means a tank that is too warm, parasites or a water problem.",
+ "intro": "White cloud mountain minnows are small cool-water fish with a red tail and a bright stripe along the side. They are lively and social, and a lot of what looks like darting is display. When darting turns frantic, comes with rubbing or happens in a tank that is too warm, something needs to change.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males showing off"
+  },
+  {
+   "type": "p",
+   "text": "Male white clouds spread their fins and dart at each other in short bursts, circling and flaring. This display is how they sort out rank and impress females. It rarely leads to injury. A tank of displaying males with full colour is a healthy tank."
+  },
+  {
+   "type": "h2",
+   "text": "Morning chases"
+  },
+  {
+   "type": "p",
+   "text": "White clouds often spawn in the morning. Males chase females into plants, darting around them. The eggs are scattered among fine-leaved plants. If the darting is concentrated in the early hours, spawning is the likely reason."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 16–22 °C. White clouds kept in a warm tropical tank are restless, short-lived and more prone to disease. If your tank is above that range, darting may be stress. Many keepers keep them unheated in a cool room."
+  },
+  {
+   "type": "h2",
+   "text": "Darting and rubbing"
+  },
+  {
+   "type": "p",
+   "text": "If darting comes with flashing against decor, clamped fins or white spots, parasites are likely. Look closely and treat once you know the cause."
+  },
+  {
+   "type": "h2",
+   "text": "After a water change"
+  },
+  {
+   "type": "p",
+   "text": "A sudden burst of darting after a water change can mean the new water was a different temperature or not dechlorinated. Match temperatures and always use conditioner."
+  },
+  {
+   "type": "h2",
+   "text": "A bare, bright tank"
+  },
+  {
+   "type": "p",
+   "text": "White clouds feel exposed in bare tanks. Plants, a dark background and a group of eight or more calm them. The profile gives pH 6–8, nitrate under 20 ppm and a 40 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Why",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Males flaring at each other",
+     "Display",
+     "Nothing"
+    ],
+    [
+     "Chasing in the morning",
+     "Spawning",
+     "Fine-leaved plants"
+    ],
+    [
+     "Restless in a warm tank",
+     "Too warm",
+     "Cool the tank"
+    ],
+    [
+     "Darting and rubbing",
+     "Parasites",
+     "Look closely, treat"
+    ],
+    [
+     "Darting after a water change",
+     "New water",
+     "Match temperature, condition"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for flaring males.**",
+    "**Note the time** of day.",
+    "**Check the temperature.**",
+    "**Look for spots** and rubbing.",
+    "**Add plants.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Male white clouds flare and dart at each other all day. It is display, not aggression."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud minnow darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my white clouds darting?",
+     "a": "Usually display or spawning."
+    },
+    {
+     "q": "Do white clouds need a heater?",
+     "a": "Usually not; they prefer 16–22 °C."
+    },
+    {
+     "q": "Do male white clouds fight?",
+     "a": "They display but rarely hurt each other."
+    },
+    {
+     "q": "When do white clouds spawn?",
+     "a": "Often in the morning."
+    },
+    {
+     "q": "How many white clouds should I keep?",
+     "a": "Eight or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aggressive white cloud minnows",
+     "url": "/fish-health/white-cloud-mountain-minnow-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

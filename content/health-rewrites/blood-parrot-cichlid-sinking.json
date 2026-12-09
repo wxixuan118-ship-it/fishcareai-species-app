@@ -1,0 +1,170 @@
+{
+ "slug": "blood-parrot-cichlid-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Blood Parrot Sinking or Stuck on the Bottom: Causes",
+ "meta_description": "Blood parrots have a compressed, hybrid body that makes swim bladder trouble common. When a sinking parrot is resting, overfed, beaten or ill, and what to do.",
+ "intro": "Blood parrots are hybrid cichlids bred for their round body, small beak-like mouth and bright orange colour. That rounded shape comes from a shortened spine, and it affects how they swim. Blood parrots are clumsy swimmers at the best of times, and problems with buoyancy are more common in them than in their parent species.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting at night"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots often rest near the bottom or in caves at night, sometimes tilted. A parrot that sits low in the evening but swims normally once the lights are on is resting."
+  },
+  {
+   "type": "h2",
+   "text": "A body made for trouble"
+  },
+  {
+   "type": "p",
+   "text": "Because the body is so compressed, the swim bladder and gut are squeezed together. Overfeeding, swallowing air at the surface or constipation can press on the swim bladder and make the fish sink. Fast the parrot for two days, then feed smaller meals of soaked sinking pellets and shelled peas."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a small mouth"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots have a small mouth that does not close fully. Large or floating pellets are hard to eat, and the fish may gulp air while trying. Choose small sinking pellets. The parrot fish food guide covers suitable foods."
+  },
+  {
+   "type": "h2",
+   "text": "Beaten by tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Blood parrots cannot bite hard and are often bullied by other cichlids. A parrot that sits on the bottom with torn fins and hides may have been beaten. Watch the tank, and move the parrot or the bully."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C, pH 6.5–7.5, nitrate under 30 ppm and a 200 litre minimum. If the fish sinks and breathes fast, test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A parrot that sinks and shows clamped fins, white patches, raised scales or a swollen belly may have an infection. Move it to a hospital tank with shallow water and seek advice."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Why",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Low at night, fine by day",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Sinks after meals",
+     "Swim bladder squeezed",
+     "Fast, smaller meals"
+    ],
+    [
+     "Gulps air at feeding",
+     "Floating food",
+     "Sinking pellets"
+    ],
+    [
+     "Torn fins, hiding",
+     "Bullied",
+     "Separate"
+    ],
+    [
+     "Sinking with raised scales",
+     "Infection",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the time** of day.",
+    "**Fast for two days.**",
+    "**Switch to small sinking pellets.**",
+    "**Look for bullies.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Blood parrots are prone to swim bladder trouble because of their body shape. Small, sinking meals help."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Blood parrot sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my blood parrot on the bottom?",
+     "a": "Resting, swim bladder trouble or illness."
+    },
+    {
+     "q": "Are blood parrots prone to swim bladder problems?",
+     "a": "Yes, because of their body shape."
+    },
+    {
+     "q": "What should blood parrots eat?",
+     "a": "Small sinking pellets and vegetables."
+    },
+    {
+     "q": "Do blood parrots get bullied?",
+     "a": "Often, by other cichlids."
+    },
+    {
+     "q": "How big a tank do blood parrots need?",
+     "a": "At least 200 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "What to feed parrot fish",
+     "url": "/guides/parrot-fish-care/food/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Bloated blood parrot",
+     "url": "/fish-health/blood-parrot-cichlid-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blood-parrot-cichlid"
+    }
+   ]
+  }
+ ]
+}

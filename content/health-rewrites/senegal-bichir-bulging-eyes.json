@@ -1,0 +1,170 @@
+{
+ "slug": "senegal-bichir-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Senegal Bichir With Popeye: Lid, Caves or Water?",
+ "meta_description": "Senegal bichirs rush up to gulp air and squeeze into tight gaps, so eye injuries are common. How to tell injury from water-related popeye and help it heal.",
+ "intro": "Senegal bichirs (Polypterus senegalus) are grey, eel-like fish with a row of small fins along the back. The species profile on this site notes that they breathe air. They spend much of the day resting on the bottom, then shoot to the surface for a gulp of air and back down again. That habit, and their love of tight spaces, explains many bulging eyes.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Air trips and the lid"
+  },
+  {
+   "type": "p",
+   "text": "A bichir heading up for air moves fast. If the water is close to the lid, or there is a sharp edge on the rim, it can hit its head and eyes. Leave a few centimetres of air between the water and the lid, and check for sharp edges and cable holes."
+  },
+  {
+   "type": "h2",
+   "text": "Caves with tight mouths"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs push into narrow gaps and caves, and often reverse out in a hurry. Rough rock, broken pots and tight openings can scrape the eyes. Use smooth decor and caves with wide entrances."
+  },
+  {
+   "type": "h2",
+   "text": "Night-time collisions"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are most active in the dark. When the lights snap on, a startled bichir may bolt and hit decor. A gradual light change and dim evening light reduce these crashes."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes bulge together, check the water first. Test ammonia, nitrite and nitrate. The profile gives 22–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. Bichirs breathe air and may tolerate poor water for longer than other fish, so problems can be advanced by the time they show."
+  },
+  {
+   "type": "h2",
+   "text": "Treating popeye"
+  },
+  {
+   "type": "p",
+   "text": "Most injury-related popeye clears in two to four weeks of clean water. Many keepers add Epsom salt to reduce swelling; the pop-eye treatment guide explains dosing. If the eye clouds, swells further or the bichir stops eating, ask a fish vet."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are slow, and fin-nipping or curious fish may peck at their eyes. Watch the tank at feeding time and at night."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What is going on",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "One eye, low lid",
+     "Hit the lid",
+     "Leave an air gap"
+    ],
+    [
+     "One eye, tight caves",
+     "Scraped on decor",
+     "Smooth, wide caves"
+    ],
+    [
+     "Swelling after lights on",
+     "Startle collision",
+     "Gradual lighting"
+    ],
+    [
+     "Both eyes bulging",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Eye cloudy and swollen",
+     "Infection",
+     "Vet advice"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the air gap** under the lid.",
+    "**Smooth the caves.**",
+    "**Use gradual lighting.**",
+    "**Test the water.**",
+    "**Use Epsom salt** if advised."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bichirs rush to the surface for air. Keep a gap under the lid to protect their heads and eyes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Senegal bichir popeye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my bichir have a bulging eye?",
+     "a": "Usually an injury from the lid or decor."
+    },
+    {
+     "q": "Do bichirs breathe air?",
+     "a": "Yes, at the surface."
+    },
+    {
+     "q": "Will popeye heal?",
+     "a": "Usually within two to four weeks."
+    },
+    {
+     "q": "What water do Senegal bichirs need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    },
+    {
+     "q": "Do bichirs need a lid?",
+     "a": "Yes, with an air gap."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Senegal bichir cloudy eyes",
+     "url": "/fish-health/senegal-bichir-cloudy-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/senegal-bichir"
+    }
+   ]
+  }
+ ]
+}

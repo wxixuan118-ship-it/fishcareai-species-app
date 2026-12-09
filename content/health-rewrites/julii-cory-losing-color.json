@@ -1,0 +1,166 @@
+{
+ "slug": "julii-cory-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Julii Cory Fading Over Time: Age, Sand or Water?",
+ "meta_description": "A julii cory that slowly loses its fine pattern may be ageing, living on pale sand or coping with poor water. How to tell, and why some \"julii\" never had it.",
+ "intro": "Julii corys (Corydoras julii) are small catfish with a cream body covered in fine black dots and a dark line along the side. This page is about pattern and colour that fade slowly over weeks or months. Sudden paleness after a move or a water problem is covered on the [julii cory pale colour page](/fish-health/julii-cory-pale-color).",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it really a julii?"
+  },
+  {
+   "type": "p",
+   "text": "Many corys sold as julii are actually three-stripe corys (Corydoras trilineatus). Julii have fine, separate dots; three-stripe corys have a bolder, maze-like pattern and a stronger line along the side. If your fish never had the fine dotted pattern, it may simply be a different species, not one that has faded."
+  },
+  {
+   "type": "h2",
+   "text": "Age"
+  },
+  {
+   "type": "p",
+   "text": "Corys can live many years, and older fish often lose some contrast. An old julii that eats, forages with the group and has intact barbels may simply be ageing."
+  },
+  {
+   "type": "h2",
+   "text": "A pale bottom"
+  },
+  {
+   "type": "p",
+   "text": "Corys spend their lives on the substrate, and many fish slowly lighten on pale sand. Over months, a julii on white sand may look washed out. Darker sand often brings back contrast."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "A diet of one type of flake or wafer can leave corys looking dull. Offer sinking pellets, frozen bloodworm, brine shrimp and daphnia. Make sure food reaches the bottom before faster fish eat it."
+  },
+  {
+   "type": "h2",
+   "text": "Slow water problems"
+  },
+  {
+   "type": "p",
+   "text": "Nitrate that builds up between water changes, and waste trapped in the substrate, can wear corys down. Look for reddened bellies, worn barbels and less activity. The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm. Vacuum the substrate and change water regularly."
+  },
+  {
+   "type": "h2",
+   "text": "Chronic stress"
+  },
+  {
+   "type": "p",
+   "text": "A julii kept alone, or with boisterous tank mates, is stressed all the time. Keep a group of six or more and choose calm companions."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Over weeks you notice",
+    "Likely cause",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Never had fine dots",
+     "Different species",
+     "Nothing"
+    ],
+    [
+     "Old fish, less contrast",
+     "Age",
+     "Nothing"
+    ],
+    [
+     "Faded on white sand",
+     "Background",
+     "Darker sand"
+    ],
+    [
+     "Dull on one food",
+     "Diet",
+     "Varied foods"
+    ],
+    [
+     "Faded with worn barbels",
+     "Dirty substrate",
+     "Vacuum, water changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the pattern** against a julii.",
+    "**Consider its age.**",
+    "**Try darker sand.**",
+    "**Vary the diet.**",
+    "**Clean the substrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Many \"julii\" corys are three-stripe corys. A different pattern does not mean fading."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Julii cory losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my julii cory fading?",
+     "a": "Age, pale sand, diet or water quality."
+    },
+    {
+     "q": "How do I tell a julii from a three-stripe cory?",
+     "a": "Julii have fine dots; three-stripe corys a maze pattern."
+    },
+    {
+     "q": "Do corys change colour on light sand?",
+     "a": "They can look paler."
+    },
+    {
+     "q": "How many julii should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "What water do julii need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/julii-cory"
+    }
+   ]
+  }
+ ]
+}

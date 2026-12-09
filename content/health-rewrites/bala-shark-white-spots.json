@@ -1,0 +1,170 @@
+{
+ "slug": "bala-shark-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Bala Sharks: Treating Ich in a Big School",
+ "meta_description": "Ich is easy to miss on a bala's silver body and harder to treat in a large tank. Where to look, how to dose big volumes and keep a jumpy school safe.",
+ "intro": "Bala sharks (Balantiocheilos melanopterus) are large, silver schooling fish with black-edged fins. The species profile on this site gives an adult size of about 35 cm and a 350 litre minimum, and notes they jump when startled. Bala sharks catch ich like any fish, but their size, their shine and their nerves all change how you treat it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spots on a silver fish"
+  },
+  {
+   "type": "p",
+   "text": "Ich grains are white and the bala's body is silver, so the first spots are easy to miss. Look at the black edges of the fins, where white stands out sharply, and at the clear parts of the tail. Fish that flash against decor or clamp their fins should be checked closely."
+  },
+  {
+   "type": "h2",
+   "text": "Dosing a big tank"
+  },
+  {
+   "type": "p",
+   "text": "Bala tanks are large, and medication is dosed by water volume. Work out the real volume: length times width times water depth, minus an allowance for substrate and rock. Overdosing a large tank is expensive and risky; underdosing lets the parasite survive. Read the label carefully."
+  },
+  {
+   "type": "h2",
+   "text": "Heat and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Raising the temperature speeds up the ich life cycle, but warm water holds less oxygen, and a school of large, active fish uses a lot. Raise the temperature slowly and add strong aeration. The profile gives 22–28 °C."
+  },
+  {
+   "type": "h2",
+   "text": "A jumpy school"
+  },
+  {
+   "type": "p",
+   "text": "Treatment means more activity around the tank, and balas startle easily. Keep the lid closed and move slowly. A bala that jumps during treatment can be badly injured."
+  },
+  {
+   "type": "h2",
+   "text": "Keep treating"
+  },
+  {
+   "type": "p",
+   "text": "Continue treatment for several days after the last spot drops off. The ich treatment guide explains why the parasite's free-swimming stage needs to be caught."
+  },
+  {
+   "type": "h2",
+   "text": "Where it came from"
+  },
+  {
+   "type": "p",
+   "text": "Most ich arrives with new fish, or after a temperature drop. Quarantine new balas, and keep the heater reliable. The profile gives pH 6–8 and nitrate under 40 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Observation",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "White grains on black fin edges",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Flashing against decor",
+     "Parasites",
+     "Look closely"
+    ],
+    [
+     "Fish gasping during treatment",
+     "Low oxygen",
+     "More aeration"
+    ],
+    [
+     "Fish jumping",
+     "Startled",
+     "Keep the lid closed"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in ich",
+     "Quarantine next time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the fin edges.**",
+    "**Measure the real volume.**",
+    "**Add strong aeration.**",
+    "**Keep the lid closed.**",
+    "**Keep treating** after spots go."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Bala sharks jump when startled. Keep the lid closed throughout treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bala shark white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I see ich on bala sharks?",
+     "a": "Look at the black fin edges."
+    },
+    {
+     "q": "How do I dose a large tank?",
+     "a": "Calculate the real water volume first."
+    },
+    {
+     "q": "Can I raise the temperature?",
+     "a": "Slowly, with strong aeration."
+    },
+    {
+     "q": "Do bala sharks jump?",
+     "a": "Yes, when startled."
+    },
+    {
+     "q": "How big do bala sharks get?",
+     "a": "About 35 cm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Bloated bala shark",
+     "url": "/fish-health/bala-shark-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bala-shark"
+    }
+   ]
+  }
+ ]
+}

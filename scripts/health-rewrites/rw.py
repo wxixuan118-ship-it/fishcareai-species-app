@@ -128,6 +128,15 @@ SPECIES_NAMES = {
     'gold-barb': ['gold barbs', 'gold barb', 'golden barbs', 'golden barb', 'barbs', 'barb'],
     'lawnmower-blenny': ['lawnmower blennies', 'lawnmower blenny', 'lawnmowers', 'lawnmower', 'blennies', 'blenny'],
     'lemon-tetra': ['lemon tetras', 'lemon tetra', 'lemons', 'tetras', 'tetra'],
+    'black-ghost-knifefish': ['black ghost knifefish', 'black ghost knives', 'black ghosts', 'black ghost', 'bgks', 'bgk', 'knifefish', 'ghosts'],
+    'bronze-cory': ['bronze corydoras', 'bronze corys', 'bronze cory', 'bronze cories', 'corydoras', 'corys', 'cory', 'cories'],
+    'columbian-tetra': ['colombian tetras', 'colombian tetra', 'columbian tetras', 'columbian tetra', 'colombians', 'tetras', 'tetra'],
+    'convict-cichlid': ['convict cichlids', 'convict cichlid', 'convicts', 'convict', 'cichlids', 'cichlid'],
+    'dwarf-puffer': ['dwarf puffers', 'dwarf puffer', 'pea puffers', 'pea puffer', 'puffers', 'puffer'],
+    'fire-eel': ['fire eels', 'fire eel', 'spiny eels', 'spiny eel', 'eels', 'eel'],
+    'sterbai-cory': ['sterbai corydoras', 'sterbai corys', 'sterbai cory', 'sterbai cories', 'sterbais', 'sterbai', 'corydoras', 'corys', 'cory', 'cories'],
+    'swordtail': ['green swordtails', 'green swordtail', 'swordtails', 'swordtail', 'swords'],
+    'zebra-danio': ['zebra danios', 'zebra danio', 'zebrafish', 'zebras', 'danios', 'danio'],
 }
 
 

@@ -1,0 +1,170 @@
+{
+ "slug": "severum-cichlid-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Severum Swimming Sideways: Beaten, Bloated or in Trouble?",
+ "meta_description": "A large severum on its side may have lost a fight, eaten too much or be short of oxygen. How to read a tilting severum and make it comfortable while you check.",
+ "intro": "Severums (Heros efasciatus) are big, slow, deep-bodied cichlids that normally cruise upright and steady. A severum that tilts, leans or lies on its side has a balance problem or is too weak to hold itself level. In a fish this size, the main suspects are a fight, the gut, the water and infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "After a fight"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that severums become territorial when breeding. Fights between severums or with other large cichlids can be rough, with mouth-locking and ramming. A fish that has lost may tilt, hide and lie on its side in a corner. Look for torn fins, missing scales and a fish that is chased whenever it moves."
+  },
+  {
+   "type": "h2",
+   "text": "A full gut"
+  },
+  {
+   "type": "p",
+   "text": "Severums are greedy and are often overfed on dry pellets. A packed gut presses on the swim bladder, and the fish may tip head-down or roll to one side after meals. Fast it for two days, then feed soaked pellets and vegetables such as shelled peas in small amounts."
+  },
+  {
+   "type": "h2",
+   "text": "Short of oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Big fish use a lot of oxygen. After a power cut, a failed filter or on a warm night, large cichlids may tilt and breathe hard at the surface. Restore water movement straight away. The profile gives 24–28 °C; warmer water holds less oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "The water"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite affect balance. Test the water whenever a large fish tilts, especially after cleaning the filter or adding fish. The profile gives pH 6–7.5. Large, regular water changes keep waste down."
+  },
+  {
+   "type": "h2",
+   "text": "Internal infection"
+  },
+  {
+   "type": "p",
+   "text": "A severum that tilts and is also bloated, thin or has raised scales may have an internal infection. Move it to a hospital tank and ask a fish vet for advice."
+  },
+  {
+   "type": "h2",
+   "text": "Making it comfortable"
+  },
+  {
+   "type": "p",
+   "text": "A tilted severum struggles in deep water and strong current. A hospital tank with shallow, gently moving water lets it rest without fighting to stay upright, and keeps it away from tank mates."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign alongside the tilt",
+    "Most likely",
+    "First move"
+   ],
+   "rows": [
+    [
+     "Torn fins, hiding",
+     "Lost a fight",
+     "Separate"
+    ],
+    [
+     "Tilts after meals",
+     "Full gut",
+     "Fast, then peas"
+    ],
+    [
+     "Tilting and gasping",
+     "Low oxygen",
+     "Restore flow"
+    ],
+    [
+     "Several fish affected",
+     "Water",
+     "Test, change water"
+    ],
+    [
+     "Bloated or raised scales",
+     "Infection",
+     "Hospital tank, vet"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for injuries.**",
+    "**Check the filter** and aeration.",
+    "**Test the water.**",
+    "**Fast for two days.**",
+    "**Move it** to shallow water."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A large fish tilting and gasping may be short of oxygen. Restore water movement first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my severum swimming sideways?",
+     "a": "A fight, a full gut, low oxygen or illness."
+    },
+    {
+     "q": "Do severums fight?",
+     "a": "Yes, especially when breeding."
+    },
+    {
+     "q": "Can overfeeding cause tilting?",
+     "a": "Yes."
+    },
+    {
+     "q": "Should I use a hospital tank?",
+     "a": "Yes, with shallow water."
+    },
+    {
+     "q": "What water do severums need?",
+     "a": "24–28 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Bloated severum",
+     "url": "/fish-health/severum-cichlid-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}
