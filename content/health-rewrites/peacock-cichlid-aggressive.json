@@ -1,0 +1,161 @@
+{
+ "slug": "peacock-cichlid-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Peacock Cichlid: Rival Males, Mbuna or Space?",
+ "meta_description": "Male peacock cichlids defend territory and chase rivals of similar colour. How to stock a peacock tank, handle males, and avoid pairing them with mbuna.",
+ "intro": "Peacock cichlids (Aulonocara) come from Lake Malawi in Africa. The species profile on this site describes the males as very aggressive, especially in breeding season, and the females as less so. Males are the colourful ones, in iridescent blue and yellow; females are plainer. Among Malawi cichlids, peacocks are usually considered milder than the rock-dwelling mbuna, and most peacock aggression is male against male.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males target look-alikes"
+  },
+  {
+   "type": "p",
+   "text": "A male peacock treats any male of similar colour as a rival. Two blue males are far more likely to fight than a blue male and a yellow one. If one male is being chased all day, look at whether he matches the dominant fish. Mixing very different colour forms spreads the tension."
+  },
+  {
+   "type": "h2",
+   "text": "All-male or harem"
+  },
+  {
+   "type": "p",
+   "text": "Keepers usually choose one of two setups. An all-male tank of different coloured peacocks and haps removes breeding as a trigger and shows off the best colours. A harem is one male with three or more females, so his attention is shared. A single female with a male is often chased relentlessly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to try"
+   ],
+   "rows": [
+    [
+     "Two similar males fighting",
+     "Rivalry",
+     "Rehome one or add different colours"
+    ],
+    [
+     "Female hiding, torn fins",
+     "Too few females",
+     "Three or more per male"
+    ],
+    [
+     "Peacocks pale and hiding",
+     "Bullied by mbuna",
+     "Separate from mbuna"
+    ],
+    [
+     "Fighting after new fish added",
+     "Territories reset",
+     "Rearrange the rockwork"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peacocks and mbuna"
+  },
+  {
+   "type": "p",
+   "text": "Mbuna are rock-dwelling Malawi cichlids and are generally much more aggressive than peacocks. Peacocks kept with them are bullied, stressed and lose colour. Peacocks do better with other peacocks and with the more peaceful open-water haps."
+  },
+  {
+   "type": "h2",
+   "text": "Space and rockwork"
+  },
+  {
+   "type": "p",
+   "text": "Peacocks are active open-water swimmers. A long tank gives fish room to escape. Build rock piles to break sight lines, but leave open sand and swimming space. When adding new fish, rearrange the rockwork so no fish holds an established territory."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding season"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that males perform elaborate courtship displays. A breeding male colours up, claims a spot and chases females towards it. Peacocks are mouthbrooders: the female carries the eggs in her mouth, hides and eats little for a few weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 7.5–8.5 and nitrate under 20 ppm. Hard, alkaline water suits them."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check who is fighting whom.**",
+    "**Avoid similar-coloured males** together.",
+    "**Give each male three or more females,** or keep males only.",
+    "**Keep peacocks away from mbuna.**",
+    "**Rearrange rocks** when adding fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A holding female with a full throat is carrying eggs, not sick."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive peacock cichlid FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are peacock cichlids aggressive?",
+     "a": "Males can be, especially with other males."
+    },
+    {
+     "q": "Can I keep peacocks with mbuna?",
+     "a": "Usually not. Mbuna bully them."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "Three or more."
+    },
+    {
+     "q": "What is an all-male peacock tank?",
+     "a": "A tank of males only, in different colours."
+    },
+    {
+     "q": "What water do peacocks need?",
+     "a": "Hard and alkaline, pH 7.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peacock-cichlid"
+    }
+   ]
+  }
+ ]
+}

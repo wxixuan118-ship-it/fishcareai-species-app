@@ -1,0 +1,164 @@
+{
+ "slug": "tiger-barb-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Tiger Barbs: Why They Nip and How to Stop It",
+ "meta_description": "Tiger barbs are famous fin-nippers. How group size, tank mates and feeding drive the nipping, and which fish can and cannot live with them.",
+ "intro": "Tiger barbs (Puntigrus tetrazona) have a reputation, and they earn it. The species profile on this site calls them bold, energetic schooling barbs and gives a clear rule: keep at least six to reduce fin nipping. It adds that smaller groups become more aggressive, while ten or more keeps the nipping inside the school. Almost every tiger barb problem comes back to group size and tank mates.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Nipping is how they talk"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs chase and nip each other constantly to sort out who ranks where. In a big school, that energy is spread across many fish and does little harm. Fins may show tiny nicks but heal quickly. The trouble starts when there are too few barbs to absorb it, and the barbs turn on other fish instead."
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "Under six, tiger barbs target other species. Between six and nine, most nipping stays in the group. Ten or more is best. Green, albino and GloFish tiger barbs are the same species and school together, so a mixed group counts as one."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Tank mate",
+    "Risk with tiger barbs"
+   ],
+   "rows": [
+    [
+     "Bettas, fancy guppies, angelfish",
+     "High: slow, long fins"
+    ],
+    [
+     "Pearl and other gouramis",
+     "High: feelers get nipped"
+    ],
+    [
+     "Danios, other fast barbs",
+     "Low"
+    ],
+    [
+     "Corydoras, plecos",
+     "Low"
+    ],
+    [
+     "Clown loaches (large tank)",
+     "Low"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Hunger"
+  },
+  {
+   "type": "p",
+   "text": "Hungry barbs nip more. Feed two or three small meals a day with flakes, pellets and frozen foods. Tiger barbs are omnivores and also eat some plant matter."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 80 litres as a floor and says to plan well above it for a group. A long tank gives the school room to chase without cornering other fish. Plants break up sight lines."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 20–26 °C, pH 6–8 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "If nothing works"
+  },
+  {
+   "type": "p",
+   "text": "If tiger barbs still nip after you have grown the group, rehome either the barbs or the victims."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the barbs.**",
+    "**Grow the group** to ten or more.",
+    "**Remove long-finned tank mates.**",
+    "**Feed more often.**",
+    "**Add plants.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Tiger barbs are great fish in the right tank: a big school with fast tank mates."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive tiger barb FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do tiger barbs nip?",
+     "a": "To sort out rank. Small groups turn on other fish."
+    },
+    {
+     "q": "How many tiger barbs should I keep?",
+     "a": "At least six; ten or more is better."
+    },
+    {
+     "q": "Can tiger barbs live with bettas?",
+     "a": "No."
+    },
+    {
+     "q": "Do GloFish barbs school with tiger barbs?",
+     "a": "Yes."
+    },
+    {
+     "q": "What tank mates suit tiger barbs?",
+     "a": "Fast fish like danios, and corys or plecos."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Tiger barb tank size calculator",
+     "url": "/calculators/tiger-barb-tank-size/"
+    },
+    {
+     "label": "Tiger barb losing colour",
+     "url": "/fish-health/tiger-barb-losing-color"
+    },
+    {
+     "label": "Pearl gourami hiding",
+     "url": "/fish-health/pearl-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tiger-barb"
+    }
+   ]
+  }
+ ]
+}

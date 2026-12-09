@@ -1,0 +1,170 @@
+{
+ "slug": "blood-parrot-cichlid-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Blood Parrot: Territory, Breeding or Bullied?",
+ "meta_description": "Blood parrots are usually gentle, but they claim caves, guard eggs and ram tank mates. Why yours turned aggressive and how to keep a parrot tank calm.",
+ "intro": "Blood parrots are hybrid cichlids, bred for a round body and a small, beak-like mouth. Despite their cartoon look, they keep many cichlid habits. Most are calm, but some become pushy when they claim a cave or start breeding, and others turn out to be the target rather than the bully. Their mouth limits the damage they can do, but constant chasing still stresses tank mates.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "How parrots fight"
+  },
+  {
+   "type": "p",
+   "text": "A blood parrot cannot close its mouth fully, so it rarely bites hard. Instead it rams, pushes and chases. Two parrots may press their mouths together and shove back and forth, a territorial wrestling match that looks dramatic but seldom causes injury. Torn fins and missing scales in a parrot tank are more often caused by other species."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding behaviour"
+  },
+  {
+   "type": "p",
+   "text": "Female blood parrots lay eggs on flat rocks or the glass, often every few weeks. A pair, or a lone female, cleans the spot, digs pits in the gravel and drives every other fish away. Most eggs are infertile because most males are sterile hybrids, but the guarding is just as fierce. The aggression usually stops once the eggs turn white and are eaten or removed."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Chasing fish away from one cave",
+     "Territory",
+     "Add more caves"
+    ],
+    [
+     "Pair digging and guarding a rock",
+     "Breeding",
+     "Wait, or remove the eggs"
+    ],
+    [
+     "Two parrots with mouths locked",
+     "Territorial wrestling",
+     "Usually nothing"
+    ],
+    [
+     "Parrot hiding with torn fins",
+     "Bullied by other cichlids",
+     "Rehome the bully"
+    ],
+    [
+     "Small fish disappearing",
+     "Eaten",
+     "Keep only larger tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Caves and territory"
+  },
+  {
+   "type": "p",
+   "text": "A blood parrot that claims a cave will defend it. In a tank with one good cave and several parrots, the arguments never stop. Provide more caves than fish, spread out so they are not in sight of each other, and rearrange the décor if one parrot has taken over the whole tank."
+  },
+  {
+   "type": "h2",
+   "text": "Often the victim"
+  },
+  {
+   "type": "p",
+   "text": "Many \"aggressive\" parrot tanks turn out to have a different bully. Convicts, Jack Dempseys and other robust cichlids pick on blood parrots, which cannot fight back with their small mouths. A parrot that hides, loses colour or has torn fins is probably being bullied. The tank mates guide lists safer choices."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Good companions are calm fish of similar size: other blood parrots, severums, larger tetras and plecos. Very small fish, such as neon tetras, may be eaten. Fin-nippers and aggressive cichlids should be avoided."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C, pH 6.5–7.5, nitrate under 30 ppm and 200 litres as a minimum. Crowded parrots in dirty water fight more."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch who starts the fights.**",
+    "**Add caves** and rearrange décor.",
+    "**Wait out a breeding cycle,** or remove the eggs.",
+    "**Rehome bullying tank mates.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A pair guarding infertile eggs may stay pushy for a week or two. That is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive blood parrot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are blood parrots aggressive?",
+     "a": "Usually not, but they defend caves and eggs."
+    },
+    {
+     "q": "Why do blood parrots lock mouths?",
+     "a": "It is territorial wrestling."
+    },
+    {
+     "q": "Do blood parrots lay eggs?",
+     "a": "Yes, but most are infertile."
+    },
+    {
+     "q": "Can blood parrots be bullied?",
+     "a": "Yes, often by other cichlids."
+    },
+    {
+     "q": "Do blood parrots eat small fish?",
+     "a": "Very small fish may be eaten."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Blood parrot tank mates",
+     "url": "/guides/parrot-fish-care/tank-mates/"
+    },
+    {
+     "label": "What blood parrots eat",
+     "url": "/guides/parrot-fish-care/food/"
+    },
+    {
+     "label": "Bloated blood parrot",
+     "url": "/fish-health/blood-parrot-cichlid-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blood-parrot-cichlid"
+    }
+   ]
+  }
+ ]
+}

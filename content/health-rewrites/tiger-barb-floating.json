@@ -1,0 +1,168 @@
+{
+ "slug": "tiger-barb-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Tiger Barb Floating or Head-Down: Rest or Swim Bladder?",
+ "meta_description": "Tiger barbs often hang head-down at rest, which looks alarming. How to tell that from floating with swim bladder trouble, swallowed air or poor water.",
+ "intro": "Tiger barbs are busy, bold fish. When they rest, and when they pick at the bottom, they often tilt head-down at a steep angle. Owners see the angle and fear swim bladder disease. A barb that drifts to the surface, cannot swim down or floats on its side is a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Head-down is normal"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs often rest at night at an angle near plants, and forage nose-down during the day. If the fish swims normally when disturbed, there is nothing wrong."
+  },
+  {
+   "type": "h2",
+   "text": "Greedy surface feeders"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs gulp floating flakes and air at the surface. Dry food swells in the gut. A barb may tilt or float after a big meal. Soak food, feed small amounts, and use some sinking food."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Head-down at rest, swims normally",
+     "Normal"
+    ],
+    [
+     "Floating after feeding",
+     "Swallowed air or swollen food"
+    ],
+    [
+     "Floating on its side, can't swim down",
+     "Swim bladder trouble"
+    ],
+    [
+     "Floating and gasping",
+     "Poor water"
+    ],
+    [
+     "Floating limp, thin",
+     "Dying fish"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "p",
+   "text": "Fast the fish for a day or two, then feed daphnia or skinned peas. If a barb has floated for weeks but still eats, the swim bladder may be permanently damaged."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 20–26 °C, pH 6–8 and nitrate under 20 ppm. Warm water holds less oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "A hospital tank for a floater"
+  },
+  {
+   "type": "p",
+   "text": "A barb that cannot hold its depth tires itself out fighting to swim down. A hospital tank with shallow water, around 15–20 cm deep, lets it rest without struggling. Keep the water clean and at the same temperature as the main tank, and feed it on its own so it does not have to compete."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding to prevent it"
+  },
+  {
+   "type": "p",
+   "text": "Most floating barbs are greedy barbs. Feed two small meals a day instead of one large one, soak flakes for a few seconds before adding them so they sink, mix in sinking pellets, and skip feeding one day a week. Frozen daphnia once or twice a week helps keep the gut moving."
+  },
+  {
+   "type": "h2",
+   "text": "Bullying"
+  },
+  {
+   "type": "p",
+   "text": "A barb at the bottom of the pecking order may hang near the surface or in a corner, exhausted. The profile recommends groups of six or more."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish swim.**",
+    "**Fast it** for a day or two.",
+    "**Feed sinking food.**",
+    "**Test the water.**",
+    "**Check the group size.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A dying barb may float limp. If a fish has been thin and pale for days, consider humane euthanasia."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tiger barb floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my tiger barb swimming head-down?",
+     "a": "It is often normal resting or foraging."
+    },
+    {
+     "q": "Why is my tiger barb floating?",
+     "a": "Swallowed air, swollen food or swim bladder trouble."
+    },
+    {
+     "q": "What should I feed a floating barb?",
+     "a": "Fast it, then feed daphnia."
+    },
+    {
+     "q": "Can swim bladder damage be permanent?",
+     "a": "Sometimes."
+    },
+    {
+     "q": "How many tiger barbs should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Tiger barb tank size calculator",
+     "url": "/calculators/tiger-barb-tank-size/"
+    },
+    {
+     "label": "Bloated tiger barb",
+     "url": "/fish-health/tiger-barb-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tiger-barb"
+    }
+   ]
+  }
+ ]
+}

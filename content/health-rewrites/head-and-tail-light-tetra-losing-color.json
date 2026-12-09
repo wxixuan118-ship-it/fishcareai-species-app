@@ -1,0 +1,173 @@
+{
+ "slug": "head-and-tail-light-tetra-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Head and Tail Light Tetra Losing Its Shine: What to Check",
+ "meta_description": "Head and tail light tetras are named for glowing spots over the eye and tail. Why the lights dim, from stress and water to diet, and how to bring them back.",
+ "intro": "Head and tail light tetras (Hemigrammus ocellifer), also called beacon tetras, are named for two reflective spots: one on the top of the eye and one at the base of the tail. Under good light they glow gold to red. The species profile on this site also notes black markings on the tail and anal fin. When the fish are stressed or unwell, the lights dim and the body looks plain silver.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where to look"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "**Top of the eye:** a bright gold to red patch.",
+    "**Tail base:** a glowing spot next to a dark patch.",
+    "**Anal fin:** black and white markings.",
+    "**Body:** silvery, slightly translucent."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lights off at night"
+  },
+  {
+   "type": "p",
+   "text": "Like most tetras, head and tail lights dull at night and early in the morning. Flat, white lighting can also make them look plain. Judge their colour an hour after the lights come on, against a dark background."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Whole group dull for weeks",
+     "Water or diet"
+    ],
+    [
+     "Dull and hiding, small group",
+     "Stress"
+    ],
+    [
+     "One fish faded and thin",
+     "Illness"
+    ],
+    [
+     "Faded with white patches in the muscle",
+     "Possible neon tetra disease"
+    ],
+    [
+     "Faded in a bare, bright tank",
+     "Lighting and background"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Group"
+  },
+  {
+   "type": "p",
+   "text": "These tetras are calmest and brightest in a group of six or more. A few fish kept alone or with much larger fish fade and hide."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile describes them as hardy, but colour still suffers in poor water. It gives 22–28 °C, pH 6–7 and nitrate under 20 ppm. A slow fade often follows weeks of skipped water changes."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Feed a varied diet: quality flake, small pellets, and frozen foods like daphnia, bloodworms and brine shrimp. A diet of only one dry food often leads to duller fish."
+  },
+  {
+   "type": "h2",
+   "text": "Plants and background"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends a well-planted tank with open swimming space. Dark substrate and plants make the lights stand out, and the fish feel safer."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "Neon tetra disease, caused by a microsporidian parasite, can infect other tetras. Signs include fading, pale patches in the muscle and a bent spine. Remove affected fish."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check colour an hour after lights on.**",
+    "**Test the water.**",
+    "**Grow the group.**",
+    "**Vary the diet.**",
+    "**Add plants** and dark substrate."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bright eye and tail spots are a quick health check for the whole group."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Head and tail light tetra losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my head and tail lights dull?",
+     "a": "Stress, water or diet."
+    },
+    {
+     "q": "Are they dull at night?",
+     "a": "Yes, that is normal."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Can they get neon tetra disease?",
+     "a": "Yes, other tetras can."
+    },
+    {
+     "q": "What do they eat?",
+     "a": "Flake, small pellets and frozen foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/head-and-tail-light-tetra"
+    }
+   ]
+  }
+ ]
+}

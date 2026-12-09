@@ -1,0 +1,164 @@
+{
+ "slug": "sailfin-molly-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Sailfin Molly White Spots: Ich, Columnaris or Pattern?",
+ "meta_description": "White spots on a sailfin molly are usually ich, but cotton-like patches can be columnaris and some forms are spotted. How to tell them apart and treat.",
+ "intro": "Sailfin mollies (Poecilia velifera) come in many colour forms, from black to gold to white-and-black dalmatian. On a dark molly, raised white grains stand out clearly, and they are usually ich. Cottony white patches around the mouth or across the back are a different, faster disease called columnaris. Mollies have one advantage over most community fish: the species profile on this site notes that they adapt to varying salinity, so salt is a practical treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Pattern or parasite?"
+  },
+  {
+   "type": "p",
+   "text": "Dalmatian and marbled sailfins are white or silver with black patches by nature. Scales on silver or gold forms can catch the light and look like spots. Ich looks different: small, raised, salt-like grains spread over the body and the big sail, and their number grows over a few days. Look from the side under good light."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Raised white grains, more each day",
+     "Ich"
+    ],
+    [
+     "Cottony white patch on the mouth",
+     "Columnaris"
+    ],
+    [
+     "Pale saddle-shaped patch near the dorsal fin",
+     "Columnaris"
+    ],
+    [
+     "Fluffy tufts on a torn sail",
+     "Fungus"
+    ],
+    [
+     "Black and white patches since purchase",
+     "Dalmatian pattern"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Salt suits mollies"
+  },
+  {
+   "type": "p",
+   "text": "Mollies tolerate salt far better than most freshwater fish, and many live in brackish water in the wild. Aquarium salt at 1–3 grams per litre, added in stages over a day or two, is a gentle and effective help against ich. Check tank mates and plants first: corys, many tetras and some plants do not like salt."
+  },
+  {
+   "type": "h2",
+   "text": "Heat for ich, not for columnaris"
+  },
+  {
+   "type": "p",
+   "text": "For ich, raising the temperature slowly by a couple of degrees, to about 28–29 °C, speeds up the parasite's life cycle so treatment works sooner. The profile gives 23–27 °C as the normal range. Do not raise the heat if you suspect columnaris: that bacterium spreads faster in warm water. Columnaris needs an antibacterial treatment and clean water."
+  },
+  {
+   "type": "h2",
+   "text": "The sail"
+  },
+  {
+   "type": "p",
+   "text": "The large dorsal fin of male sailfins is often where spots show first, and where fungus takes hold if the sail is torn. Check it closely."
+  },
+  {
+   "type": "h2",
+   "text": "Pregnant females"
+  },
+  {
+   "type": "p",
+   "text": "Sailfins are livebearers. Moving a heavily pregnant female to a hospital tank stresses her, so treat in the main tank if you can."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 7–8 and nitrate under 20 ppm. Hard, alkaline water suits mollies."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is pattern, ich or columnaris.**",
+    "**Add salt** gradually for ich.",
+    "**Raise the heat** for ich only.",
+    "**Treat columnaris** with an antibacterial.",
+    "**Change water** regularly."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Columnaris can kill within days. Act quickly on cottony patches."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sailfin molly white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is it ich or columnaris?",
+     "a": "Ich is raised grains; columnaris is cottony patches."
+    },
+    {
+     "q": "Is salt safe for mollies?",
+     "a": "Yes, mollies tolerate it well."
+    },
+    {
+     "q": "Should I raise the heat?",
+     "a": "For ich, yes; not for columnaris."
+    },
+    {
+     "q": "Are dalmatian mollies spotted?",
+     "a": "Yes, naturally."
+    },
+    {
+     "q": "Can I treat pregnant females?",
+     "a": "Yes, preferably in the main tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Molly fish care",
+     "url": "/guides/molly-fish-care/"
+    },
+    {
+     "label": "Aggressive sailfin molly",
+     "url": "/fish-health/sailfin-molly-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sailfin-molly"
+    }
+   ]
+  }
+ ]
+}

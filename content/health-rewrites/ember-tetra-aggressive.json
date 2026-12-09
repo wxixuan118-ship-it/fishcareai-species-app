@@ -1,0 +1,166 @@
+{
+ "slug": "ember-tetra-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Ember Tetras Chasing Each Other: Displays, Not Fights",
+ "meta_description": "Ember tetras are peaceful, but males flare and chase each other and a small group can turn snappy. What is normal, what is not, and how to calm the group.",
+ "intro": "Ember tetras are among the gentlest fish in the hobby, only about 2 cm long according to the species profile on this site. The profile also notes that adult males are more intensely coloured than females. When owners see embers chasing each other, they are usually watching those males show off. Real aggression in embers is rare, and when it happens it almost always points to a small group, a cramped tank or hungry fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males sparring"
+  },
+  {
+   "type": "p",
+   "text": "A displaying male turns a deeper orange-red, spreads his fins and darts at another male for a second or two before both break away. It happens most often in the morning and around the plants where females gather. Nobody is injured, fins stay intact, and the fish go straight back to feeding. That is display, not fighting, and it is a sign of healthy, well-fed embers."
+  },
+  {
+   "type": "h2",
+   "text": "When a small group turns snappy"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends at least 8–10 embers. In a group of three to five, one fish often takes charge and chases the rest all day, and the others hide and lose colour. In a larger group the displays are spread around so no single fish carries the stress. New embers added to an established group may also be chased for a day or two until they mix in."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Brief darts between bright males",
+     "Display",
+     "Nothing"
+    ],
+    [
+     "One fish chasing all the others",
+     "Group too small",
+     "Add more embers"
+    ],
+    [
+     "Newcomers chased for a day or two",
+     "Settling in",
+     "Wait, add cover"
+    ],
+    [
+     "Baby shrimp disappearing",
+     "Feeding, not fighting",
+     "Give shrimplets dense moss"
+    ],
+    [
+     "Torn fins on a tank mate",
+     "Usually another species",
+     "Watch who is nipping"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Do embers nip other fish?"
+  },
+  {
+   "type": "p",
+   "text": "Rarely. Their mouths are tiny and they are not built for nipping. If a betta or a long-finned guppy in an ember tank has torn fins, look at the other species first. Embers will, however, pick off newborn shrimp and eggs, which some keepers mistake for aggression. Adult shrimp are safe."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a group"
+  },
+  {
+   "type": "p",
+   "text": "A dominant male may guard the spot where food lands. Spread tiny foods such as crushed flake, micro pellets and baby brine shrimp across the surface, and feed two or three small meals a day rather than one large one, so every fish gets a share."
+  },
+  {
+   "type": "h2",
+   "text": "Space and cover"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a minimum of 38 litres. A longer, planted tank lets a big group spread out, and stems, moss and floating plants break up sight lines so a chased fish can slip out of view. The profile also warns against boisterous or much larger tank mates, which make the whole group jumpy."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 5.5–7 and nitrate under 20 ppm. Stressed fish are more irritable, so test the water if chasing suddenly increases."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for injuries** before deciding it is a problem.",
+    "**Grow the group** to 8–10 or more.",
+    "**Add plants** to break up sight lines.",
+    "**Spread food** over the surface.",
+    "**Test the water** if behaviour changes suddenly."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bright, displaying males are a good sign. Pale embers that hide are the ones to worry about."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive ember tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are ember tetras aggressive?",
+     "a": "No. Males display to each other, which looks like chasing."
+    },
+    {
+     "q": "Why is one ember chasing the others?",
+     "a": "The group is probably too small."
+    },
+    {
+     "q": "How many ember tetras should I keep?",
+     "a": "At least 8–10."
+    },
+    {
+     "q": "Do ember tetras eat shrimp?",
+     "a": "Baby shrimp sometimes; adults are safe."
+    },
+    {
+     "q": "Can embers live with bettas?",
+     "a": "Often yes. Embers rarely nip."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "Ember tetras hiding",
+     "url": "/fish-health/ember-tetra-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "slug": "senegal-bichir-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Senegal Bichir: Night Hunter or Cave Squabbles?",
+ "meta_description": "Senegal bichirs are calm by day but hunt small fish at night and squabble over caves. How to pick tank mates and stop bichirs biting each other at feeding time.",
+ "intro": "Senegal bichirs (Polypterus senegalus) are the bichir most often seen in shops. The species profile on this site calls them tolerant community fish that are occasionally territorial. They look prehistoric and move slowly, so it comes as a surprise when small tank mates start disappearing or fins get torn. Most of it is night-time hunting. The rest is usually bichirs arguing over caves or snapping at food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Disappearing tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs have poor eyesight and hunt by smell, mostly after dark. Small fish resting near the bottom at night, such as neon tetras, guppies or small corys, are easy prey. If something fits in a bichir's mouth, it will probably be eaten eventually. Bichirs keep growing for years, and adults are much larger than the juveniles sold in shops, so plan tank mates for the adult."
+  },
+  {
+   "type": "h2",
+   "text": "Bichirs against bichirs"
+  },
+  {
+   "type": "p",
+   "text": "Several Senegal bichirs can share a tank, but they squabble over the best caves. You may see lunges, a nip at a tail or the dorsal finlets, and one bichir pushing another out of a cave. It rarely causes real damage. Provide more caves and hiding places than there are bichirs, spread across the tank so each one can claim its own."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Small fish vanishing overnight",
+     "Night hunting",
+     "Keep only fish too big to swallow"
+    ],
+    [
+     "Bichirs nipping each other",
+     "Cave rivalry",
+     "Add more caves"
+    ],
+    [
+     "Bites during feeding",
+     "Snapping at the smell of food",
+     "Feed with tongs, spread food"
+    ],
+    [
+     "Torn dorsal finlets on the bichir",
+     "Fin-nipping tank mates",
+     "Remove the nippers"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding-time bites"
+  },
+  {
+   "type": "p",
+   "text": "Because they find food by smell, bichirs snap at anything that smells of food, including the fins of tank mates and the hand holding the tongs. Spread food in several places, feed after the lights go off near their caves, and use tongs rather than fingers."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates that work"
+  },
+  {
+   "type": "p",
+   "text": "Good companions are fish too large to swallow and not prone to nipping: larger gouramis, peaceful cichlids such as severums or good-sized angelfish, and larger catfish and plecos. Fin-nippers like tiger barbs pick at the bichir's finlets, and a bullied bichir stays hidden."
+  },
+  {
+   "type": "h2",
+   "text": "Water and air"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. Bichirs breathe air from the surface, so leave a gap under the lid. They also escape through small openings, so the lid needs to fit tightly."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count your small fish.**",
+    "**Remove anything that fits** in the bichir's mouth.",
+    "**Add caves,** more than you have bichirs.",
+    "**Feed with tongs** after dark.",
+    "**Remove fin-nippers.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A bichir that eats a tank mate is not ill or spiteful. It is doing what it evolved to do."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive Senegal bichir FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are Senegal bichirs aggressive?",
+     "a": "Not really, but they eat small fish at night."
+    },
+    {
+     "q": "Can I keep several bichirs together?",
+     "a": "Yes, with plenty of caves."
+    },
+    {
+     "q": "Why do bichirs bite at feeding time?",
+     "a": "They snap at the smell of food."
+    },
+    {
+     "q": "What tank mates suit bichirs?",
+     "a": "Fish too large to swallow that do not nip."
+    },
+    {
+     "q": "Do bichirs need a lid?",
+     "a": "Yes, tight-fitting, with an air gap."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Senegal bichir hiding",
+     "url": "/fish-health/senegal-bichir-hiding"
+    },
+    {
+     "label": "Senegal bichir at the surface",
+     "url": "/fish-health/senegal-bichir-floating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/senegal-bichir"
+    }
+   ]
+  }
+ ]
+}

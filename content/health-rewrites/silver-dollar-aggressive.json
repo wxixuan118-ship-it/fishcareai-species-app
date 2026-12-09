@@ -1,0 +1,176 @@
+{
+ "slug": "silver-dollar-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Silver Dollars: Feeding Frenzy, Plants or Pacu?",
+ "meta_description": "Silver dollars are peaceful plant-eaters, but they crowd food and strip plants. When it is real aggression, and how to check you don't have a young pacu.",
+ "intro": "Silver dollars are related to piranhas and pacus and share their deep, round, silver shape, but they are mostly peaceful plant-eaters. The species profile on this site describes them as peaceful and warns against keeping them with fin-nippers, because silver dollars are more often the victims. Most \"aggression\" owners report is boisterous feeding, plant destruction, or a fish that is not a silver dollar at all.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Feeding frenzy"
+  },
+  {
+   "type": "p",
+   "text": "A school of silver dollars rushes food as a group and can bump smaller fish out of the way. Tank mates may go hungry. Spread food across the tank and offer vegetables as well as pellets."
+  },
+  {
+   "type": "h2",
+   "text": "Plants are food"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars eat most soft plants. Owners often call this aggressive, but it is diet. Use tough plants like anubias and java fern, and feed lettuce, spinach or zucchini."
+  },
+  {
+   "type": "h2",
+   "text": "Is it really a silver dollar?"
+  },
+  {
+   "type": "p",
+   "text": "Young pacus are sometimes sold alongside silver dollars or mislabelled as them. They look very similar when small, but pacus grow many times larger and need huge tanks. If your \"silver dollar\" is growing fast and much bigger than the rest, it may be a pacu."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Rushing food, bumping tank mates",
+     "Feeding frenzy"
+    ],
+    [
+     "Plants eaten",
+     "Normal diet"
+    ],
+    [
+     "One fish much bigger and growing fast",
+     "Possibly a pacu"
+    ],
+    [
+     "Males chasing females",
+     "Breeding"
+    ],
+    [
+     "Fry disappearing",
+     "Eaten"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Skittish, not spiteful"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars panic easily. A sudden light, a hand at the glass or a door slamming can send the whole school bolting, and in a crowded tank they barge into slower fish and décor on the way. That can look like an attack, but it is fear. Dim the room lights before switching the tank on, cover the back glass and keep the tank away from busy doorways."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding males"
+  },
+  {
+   "type": "p",
+   "text": "In many silver dollars, males have a longer, often reddish anal fin and chase females when spawning. The chasing comes in bursts and rarely causes damage."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates that suit them"
+  },
+  {
+   "type": "p",
+   "text": "Good companions are calm but sturdy fish of similar size, such as larger rainbowfish, peaceful cichlids like severums, and plecos. The profile warns against fin-nippers such as tiger barbs. Very small fish are risky, because a big school can swallow fry and tiny tetras."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6–7 and nitrate under 20 ppm. A big school of plant-eaters produces a lot of waste, so filtration and weekly water changes matter."
+  },
+  {
+   "type": "h2",
+   "text": "Group and space"
+  },
+  {
+   "type": "p",
+   "text": "Keep at least five. The profile gives 200 litres as a minimum. Skittish and crowded silver dollars are more chaotic."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Spread food.**",
+    "**Feed vegetables.**",
+    "**Use tough plants.**",
+    "**Check for a pacu.**",
+    "**Keep a group** of five or more."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Silver dollars can eat fry and very small fish, though they are mostly herbivores."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive silver dollar FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are silver dollars aggressive?",
+     "a": "Not really. They are boisterous feeders."
+    },
+    {
+     "q": "Do silver dollars eat plants?",
+     "a": "Yes."
+    },
+    {
+     "q": "How can I tell a silver dollar from a pacu?",
+     "a": "Pacus grow much bigger and faster."
+    },
+    {
+     "q": "How many silver dollars should I keep?",
+     "a": "At least five."
+    },
+    {
+     "q": "Do silver dollars eat small fish?",
+     "a": "Sometimes fry."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Silver dollar black spots",
+     "url": "/fish-health/silver-dollar-black-spots"
+    },
+    {
+     "label": "Silver dollar swimming sideways",
+     "url": "/fish-health/silver-dollar-swimming-sideways"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-dollar"
+    }
+   ]
+  }
+ ]
+}

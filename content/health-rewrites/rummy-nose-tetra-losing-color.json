@@ -1,0 +1,160 @@
+{
+ "slug": "rummy-nose-tetra-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Rummy Nose Losing Colour Over Weeks: Water, Age or Species?",
+ "meta_description": "When rummy nose tetras slowly lose their red and their tail stripes blur, long-term water problems, age or simply the species you have can explain it.",
+ "intro": "Rummy nose tetras pale for a few minutes when something scares them; the [pale rummy nose page](/fish-health/rummy-nose-tetra-pale-color) covers that. This page is about a slower change: noses that never quite return to full red, red that shrinks to a small patch on the snout, and black-and-white tail stripes that blur over several weeks. A slow fade like this usually has a slow cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Three fish sold as rummy nose"
+  },
+  {
+   "type": "p",
+   "text": "Three similar tetras are sold as rummy noses, and they do not all carry the same amount of red. The species profile on this site covers Hemigrammus rhodostomus. Hemigrammus bleheri usually has the most extensive red, running back past the gill cover. Petitella georgiae, the false rummy nose, typically shows less. If your fish have never been as red as the photos you saw, you may simply have a different species."
+  },
+  {
+   "type": "h2",
+   "text": "Soft water over the long run"
+  },
+  {
+   "type": "p",
+   "text": "Rummies come from soft, acidic water, and the profile gives pH 5.5–6.5. They survive in harder, more alkaline water, but over months the red tends to shrink and dull. If your tap water is hard, mix it with RO water or rainwater to soften it, and make any change gradually over a few weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrate creep"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a nitrate target under 10 ppm, stricter than most community fish. In a tank that is fine for platies or danios, nitrate can sit at 20–40 ppm for months, and the rummies slowly fade. Test nitrate, not just ammonia, and increase the size or frequency of water changes if it is high."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Whole school dull for weeks, eating well",
+     "Hard water or nitrate"
+    ],
+    [
+     "Red smaller than in photos since purchase",
+     "A different rummy species"
+    ],
+    [
+     "Tail stripes blurred, school loose",
+     "Long-term stress"
+    ],
+    [
+     "One fish fading and thin",
+     "Illness or parasites"
+    ],
+    [
+     "Oldest fish fading first",
+     "Age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–26 °C. Rummies kept in a cool community tank, at 22–23 °C, are often duller and less active. Check the thermometer, including at night."
+  },
+  {
+   "type": "h2",
+   "text": "The tail as a second gauge"
+  },
+  {
+   "type": "p",
+   "text": "Healthy rummies have crisp black and white stripes on the tail. When those blur or fade along with the nose, the fish have been stressed for a while. When the nose is pale but the tail is sharp, the stress is usually recent."
+  },
+  {
+   "type": "h2",
+   "text": "Age and illness"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a lifespan of about six years, and older fish often lose some red. A single fish that fades while losing weight may have internal parasites or another chronic illness and is worth isolating."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check which rummy you have.**",
+    "**Test pH, hardness and nitrate.**",
+    "**Check the temperature.**",
+    "**Soften the water gradually** if it is hard.",
+    "**Isolate a thin, fading fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Colour can take several weeks to return after long-term water problems are fixed."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rummy nose losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my rummy nose tetras losing colour?",
+     "a": "Usually hard water, nitrate, cool water or age."
+    },
+    {
+     "q": "Are there different rummy nose species?",
+     "a": "Yes. Three are sold under the name."
+    },
+    {
+     "q": "Which rummy has the most red?",
+     "a": "Hemigrammus bleheri usually does."
+    },
+    {
+     "q": "What nitrate do rummies need?",
+     "a": "Under 10 ppm, according to the profile."
+    },
+    {
+     "q": "How long do rummies live?",
+     "a": "About six years."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Rummy nose tetra white spots",
+     "url": "/fish-health/rummy-nose-tetra-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rummy-nose-tetra"
+    }
+   ]
+  }
+ ]
+}

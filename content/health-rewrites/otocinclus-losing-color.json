@@ -1,0 +1,164 @@
+{
+ "slug": "otocinclus-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Otocinclus Losing Colour Over Weeks: Starving or Stressed?",
+ "meta_description": "When otos slowly fade to grey and their side stripe blurs, slow starvation is the usual cause. How to check the belly, feed them and fix the tank.",
+ "intro": "Otocinclus fade quickly when frightened and recover within minutes; the [pale otocinclus page](/fish-health/otocinclus-pale-color) covers that. This page is about a slower change: the dark side stripe blurring, the body turning grey or washed out, and fish looking thinner over several weeks. In otos, that kind of fade very often means they are slowly running out of food.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The algae runs out"
+  },
+  {
+   "type": "p",
+   "text": "Otos graze soft diatoms and biofilm. The species profile on this site warns that a group of six can strip a tank of diatoms within weeks. Otos that looked fine when they arrived can be starving a month or two later, while still grazing busily over bare surfaces. The fade is gradual, so it is easy to miss until the fish are very thin."
+  },
+  {
+   "type": "h2",
+   "text": "Check the belly"
+  },
+  {
+   "type": "p",
+   "text": "Watch an oto on the front glass. A well-fed oto has a gently rounded belly. A flat or hollow belly means it is not getting enough. Check several fish, because the weakest lose out first."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely cause"
+   ],
+   "rows": [
+    [
+     "Fading plus hollow bellies",
+     "Starvation"
+    ],
+    [
+     "Fading in summer, fish near the surface",
+     "Warm water, low oxygen"
+    ],
+    [
+     "Fading after nitrate crept up",
+     "Water quality"
+    ],
+    [
+     "Stripe broken into a spot at the tail",
+     "A different oto species; normal"
+    ],
+    [
+     "One old fish slowly dulling",
+     "Age"
+    ]
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Feeding otos properly"
+  },
+  {
+   "type": "p",
+   "text": "Supplement from the start. Offer blanched zucchini, cucumber or spinach weighed down on the bottom, plus spirulina wafers. Put food in after the lights dim so faster fish do not take it, leave vegetables overnight and remove them in the morning. Stop scraping the back and side glass: let soft algae grow there as a grazing patch."
+  },
+  {
+   "type": "h2",
+   "text": "Which oto do you have?"
+  },
+  {
+   "type": "p",
+   "text": "Several species are sold as otocinclus. The profile notes that Otocinclus vittatus has a continuous stripe running into the tail, while O. macrospilus has a separate dark spot at the tail base. A fish with a \"broken\" stripe may simply be a different species, not one that is fading."
+  },
+  {
+   "type": "h2",
+   "text": "Heat and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 21–26 °C and warns against spikes above 28 °C, which reduce oxygen. Otos in a warm summer tank often fade and hang near the surface. Add surface movement and keep the tank cool."
+  },
+  {
+   "type": "h2",
+   "text": "Water and age"
+  },
+  {
+   "type": "p",
+   "text": "Otos tolerate shifting nitrogen levels poorly. Keep up weekly water changes. The profile gives a lifespan of three to five years; old otos may slowly dull even with good care."
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check bellies.**",
+    "**Feed vegetables and wafers** every day or two.",
+    "**Leave algae** on the back glass.",
+    "**Check the temperature.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Keep otos in a group of six or more. Lone otos stay pale."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Otocinclus losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my oto losing colour?",
+     "a": "Often slow starvation."
+    },
+    {
+     "q": "How do I know if my oto is starving?",
+     "a": "Its belly looks flat or hollow."
+    },
+    {
+     "q": "What should I feed otos?",
+     "a": "Blanched vegetables and spirulina wafers."
+    },
+    {
+     "q": "Is a broken stripe normal?",
+     "a": "In some oto species, yes."
+    },
+    {
+     "q": "How long do otos live?",
+     "a": "Three to five years."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Otocinclus tank size calculator",
+     "url": "/calculators/otocinclus-tank-size/"
+    },
+    {
+     "label": "Algae eater fish guide",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Otocinclus hiding",
+     "url": "/fish-health/otocinclus-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/otocinclus"
+    }
+   ]
+  }
+ ]
+}

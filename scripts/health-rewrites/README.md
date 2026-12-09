@@ -53,6 +53,7 @@ database row (body, intro, title, description, updated date).
 | 19 | 24 | ranks 25-48 of the same CTR queue: 20 species (13 new), sources b19_ctr_a/b/c |
 | 20 | 24 | ranks 49-72 of the same CTR queue: 22 species (11 new), sources b20_ctr_a/b/c |
 | 21 | 24 | ranks 73-96 of the same CTR queue: 20 species (9 new), sources b21_ctr_a/b/c |
+| 22 | 12 | ranks 97-108, the end of the CTR queue: 12 species (2 new), sources b22_ctr_a/b |
 
 Batch 7 finished the six core species (betta fish, goldfish, guppy, neon
 tetra, angelfish, molly): every remaining symptom slug for them is now

@@ -101,6 +101,8 @@ SPECIES_NAMES = {
     'clown-killifish': ['clown killifishes', 'clown killifish', 'clown killies', 'clown killis', 'clown killi', 'killifish', 'killies', 'killis', 'killi'],
     'royal-gramma': ['royal grammas', 'royal gramma', 'grammas', 'gramma'],
     'purple-tang': ['purple tangs', 'purple tang', 'tangs', 'tang'],
+    'peacock-cichlid': ['peacock cichlids', 'peacock cichlid', 'aulonocara', 'peacocks', 'peacock', 'cichlids', 'cichlid'],
+    'head-and-tail-light-tetra': ['head and tail light tetras', 'head and tail light tetra', 'head and tail lights', 'beacon tetras', 'beacon tetra', 'tetras', 'tetra'],
 }
 
 
