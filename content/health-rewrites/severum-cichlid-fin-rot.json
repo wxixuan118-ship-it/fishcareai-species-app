@@ -1,0 +1,170 @@
+{
+ "slug": "severum-cichlid-fin-rot",
+ "updated": "2026-12-09",
+ "meta_title": "Severum Fin Rot: Bitten Fins or Real Rot?",
+ "meta_description": "Severums squabble, so torn fins are common. How to tell bites from fin rot, spot milky edges, treat in a big-fish tank and watch regrowth.",
+ "intro": "Severums (Heros efasciatus) are large, calm South American cichlids that become territorial when breeding. Torn fins are common in severum tanks. The question is whether the damage is a bite that will heal, or fin rot that keeps eating the fin away.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Bitten or rotting?"
+  },
+  {
+   "type": "p",
+   "text": "A bite leaves a clean, sudden tear or a missing chunk, and the edge stays the same or heals over days. Fin rot makes the edge ragged and uneven, often with a pale or red rim, and the fin gets shorter over time."
+  },
+  {
+   "type": "h2",
+   "text": "Milky edges"
+  },
+  {
+   "type": "p",
+   "text": "A white or milky rim along the edge of a fin, spreading quickly, can mean a fast bacterial infection. Act straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding fights"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that severums are territorial when breeding. A pair guarding eggs may tear the fins of other fish. Watch for chasing."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment in a big-fish tank"
+  },
+  {
+   "type": "p",
+   "text": "Treat a single fish in a hospital tank where possible, as dosing a large display is costly and can harm the filter bacteria. Clean water is the most important part of treatment. The fin rot treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "A healed fin grows back with a clear, thin edge. Regrowth can be slow in a large cichlid. If it stops or the edge turns ragged again, look at the water."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C and pH 6–7.5. Large cichlids produce a lot of waste, so keep up with water changes."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Edge looks",
+    "Cause",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Clean tear, not growing",
+     "Bite",
+     "Watch, separate bully"
+    ],
+    [
+     "Ragged, shrinking",
+     "Fin rot",
+     "Water change, treat"
+    ],
+    [
+     "Milky rim, spreading",
+     "Fast infection",
+     "Treat now"
+    ],
+    [
+     "Torn near a spawning pair",
+     "Breeding fight",
+     "Divide the tank"
+    ],
+    [
+     "Clear new edge",
+     "Healing",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at the fin edge.**",
+    "**Watch for chasing.**",
+    "**Test the water.**",
+    "**Treat in a hospital tank.**",
+    "**Check regrowth.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A milky edge that spreads quickly needs treatment the same day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum fin rot FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my severum's fin torn or rotting?",
+     "a": "Ragged, shrinking edges mean rot."
+    },
+    {
+     "q": "Do severums fight?",
+     "a": "When breeding."
+    },
+    {
+     "q": "What does healing look like?",
+     "a": "A clear new edge."
+    },
+    {
+     "q": "Can fins grow back?",
+     "a": "Yes, slowly."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Severum cloudy eyes",
+     "url": "/fish-health/severum-cichlid-cloudy-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

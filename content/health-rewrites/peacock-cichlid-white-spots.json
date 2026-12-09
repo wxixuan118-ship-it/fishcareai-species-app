@@ -1,0 +1,170 @@
+{
+ "slug": "peacock-cichlid-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Peacock Cichlids: Grains, Patches or Scrapes?",
+ "meta_description": "White on a peacock cichlid can be ich grains, rock scrapes from fights or fungus. How to tell the difference in a Malawi tank and what to do.",
+ "intro": "Peacock cichlids (Aulonocara) are Lake Malawi cichlids kept in rocky tanks with other Malawi species. White marks on a peacock can come from parasites, injuries or fungus. Looking closely at the shape and number of marks usually tells you which.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Grains like salt"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised white grains scattered over the body and fins, multiplying over a few days, are ich. In Malawi tanks, ich often follows the arrival of new fish. The ich treatment guide covers treatment. Treat the whole tank."
+  },
+  {
+   "type": "h2",
+   "text": "Patches from rock"
+  },
+  {
+   "type": "p",
+   "text": "Flat, pale patches or missing scales are usually scrapes. Peacocks chase each other around rockwork, and the species profile on this site notes that males are very aggressive when breeding. Check for chasing and torn fins."
+  },
+  {
+   "type": "h2",
+   "text": "Fluffy tufts"
+  },
+  {
+   "type": "p",
+   "text": "Cotton-like tufts, often on an injury, are fungus. Clean water and treatment usually clear them."
+  },
+  {
+   "type": "h2",
+   "text": "A single white spot"
+  },
+  {
+   "type": "p",
+   "text": "One raised white spot that does not multiply may be a small injury or cyst. Watch it for a few days, and photograph it if you can so you can compare. A spot that stays the same size while the fish eats and behaves normally is rarely urgent."
+  },
+  {
+   "type": "h2",
+   "text": "After new fish"
+  },
+  {
+   "type": "p",
+   "text": "New Malawi cichlids often bring parasites, and many arrive after long journeys through wholesalers and shops. Quarantine new fish for several weeks in a separate tank, and watch them for spots, scratching and fast breathing before adding them to the main tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 7.5–8.5 and nitrate under 20 ppm. Clean water helps injuries heal and reduces infection."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Marks",
+    "Cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Raised grains, multiplying",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Flat patches, missing scales",
+     "Rock scrapes",
+     "Reduce fighting"
+    ],
+    [
+     "Cotton tufts",
+     "Fungus",
+     "Treat"
+    ],
+    [
+     "One spot, not spreading",
+     "Injury or cyst",
+     "Watch"
+    ],
+    [
+     "After new fish",
+     "Parasites",
+     "Quarantine next time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the spots.**",
+    "**Check if they are raised.**",
+    "**Watch for chasing.**",
+    "**Test the water.**",
+    "**Quarantine new fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Flat white patches on a peacock are usually rock scrapes, not ich."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peacock cichlid white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my peacock have white spots?",
+     "a": "Ich or scrapes."
+    },
+    {
+     "q": "What do ich spots look like?",
+     "a": "Raised grains like salt."
+    },
+    {
+     "q": "Do peacocks fight?",
+     "a": "Males do, especially when breeding."
+    },
+    {
+     "q": "Should I quarantine new Malawis?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 7.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Pale peacock cichlid",
+     "url": "/fish-health/peacock-cichlid-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peacock-cichlid"
+    }
+   ]
+  }
+ ]
+}

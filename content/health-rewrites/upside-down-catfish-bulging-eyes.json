@@ -1,0 +1,170 @@
+{
+ "slug": "upside-down-catfish-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Upside-Down Catfish With Bulging Eyes: Big Eyes or Pop-Eye?",
+ "meta_description": "Upside-down catfish have large eyes for a night-time life. How to tell normal eyes from pop-eye caused by injury, spines caught in nets, water or infection.",
+ "intro": "Upside-down catfish (Synodontis nigriventris) are small catfish from the Congo basin that swim belly-up beneath wood and leaves. They feed mostly at night, and like many night-active fish, they have large eyes. Owners who see them close up for the first time sometimes think the eyes are bulging. Pop-eye looks different.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Big eyes are normal"
+  },
+  {
+   "type": "p",
+   "text": "Compare with others in the group. The species profile on this site suggests keeping four or five. If all of them have similarly large, round, clear eyes, that is how the species looks."
+  },
+  {
+   "type": "h2",
+   "text": "One eye swollen"
+  },
+  {
+   "type": "p",
+   "text": "A single eye that swells, often cloudy, is usually an injury. Upside-down catfish spend a lot of time against the underside of wood and rock, and can scrape an eye. Check decor for sharp edges."
+  },
+  {
+   "type": "h2",
+   "text": "Nets and spines"
+  },
+  {
+   "type": "p",
+   "text": "Synodontis catfish have stiff spines on the dorsal and pectoral fins that lock in place. These catch easily in nets, and a struggling catfish can damage an eye. Move them in a container."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes swollen"
+  },
+  {
+   "type": "p",
+   "text": "Both eyes swelling together points to the water or an infection. Test ammonia, nitrite and nitrate. A fish that also stops feeding at night, or shows red patches, needs treatment. The pop-eye treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding at night"
+  },
+  {
+   "type": "p",
+   "text": "Because they are night feeders, upside-down catfish often go hungry in busy tanks. A weak, underfed fish is more likely to get infections. Feed sinking food after lights-out."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives about 24–26 °C and pH 6.0–7.5."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Eyes",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Large, clear, all fish",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "One swollen, cloudy",
+     "Injury",
+     "Check decor, clean water"
+    ],
+    [
+     "After being netted",
+     "Spine injury",
+     "Use a container"
+    ],
+    [
+     "Both swollen",
+     "Water or infection",
+     "Test, treat"
+    ],
+    [
+     "Swollen, not feeding",
+     "Serious",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with the group.**",
+    "**Check one eye or both.**",
+    "**Inspect the decor.**",
+    "**Test the water.**",
+    "**Feed after lights-out.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Upside-down catfish have large eyes by nature. Compare the group before worrying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Upside-down catfish bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my catfish's eyes so big?",
+     "a": "They are night feeders."
+    },
+    {
+     "q": "What causes one swollen eye?",
+     "a": "Usually an injury."
+    },
+    {
+     "q": "Can I net an upside-down catfish?",
+     "a": "A container is safer."
+    },
+    {
+     "q": "When do they feed?",
+     "a": "Mostly at night."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "About 24–26 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Upside-down catfish floating",
+     "url": "/fish-health/upside-down-catfish-floating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/upside-down-catfish"
+    }
+   ]
+  }
+ ]
+}

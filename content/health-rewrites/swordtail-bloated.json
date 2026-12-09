@@ -1,0 +1,170 @@
+{
+ "slug": "swordtail-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Swordtail: Pregnant Female, Full Male or Dropsy?",
+ "meta_description": "A round swordtail is usually a pregnant female, even without a male in the tank. How to tell pregnancy from overfeeding, constipation and dropsy.",
+ "intro": "Swordtails (Xiphophorus hellerii) are livebearers, so a swollen belly very often means fry on the way. The first job is to work out whether the round fish is a female. A male, with the long sword on the lower edge of his tail, cannot be pregnant, so a bloated male has a different explanation.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "First, male or female?"
+  },
+  {
+   "type": "p",
+   "text": "Males have a sword on the tail and a pointed, rod-like anal fin. Females have no sword and a fan-shaped anal fin. Sort that out before anything else."
+  },
+  {
+   "type": "h2",
+   "text": "A pregnant female"
+  },
+  {
+   "type": "p",
+   "text": "A pregnant female grows steadily rounder over three to four weeks. A dark patch near the vent, called the gravid spot, darkens as birth approaches, and just before birth her belly can look almost square from the side. She still eats and swims normally."
+  },
+  {
+   "type": "h2",
+   "text": "Babies with no male?"
+  },
+  {
+   "type": "p",
+   "text": "Female livebearers can store sperm and give birth several times from one mating. A female bought alone, or kept for months without a male, can still be pregnant."
+  },
+  {
+   "type": "h2",
+   "text": "A bloated male, or a female between broods"
+  },
+  {
+   "type": "p",
+   "text": "Swordtails are greedy. A belly that is round after feeding and slimmer the next day is food. If it stays swollen and the fish produces little waste, try a day without food, then smaller meals with some vegetable matter."
+  },
+  {
+   "type": "h2",
+   "text": "Pine-cone scales"
+  },
+  {
+   "type": "p",
+   "text": "Scales that lift away from the body, seen best from above, mean dropsy. The fish is seriously ill. Move it to a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C, pH 7–8.3, GH 12–30, nitrate under 25 ppm and a 110 litre minimum, with three or more females per male. Hard, clean water keeps livebearers healthier."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Female, round, dark gravid spot",
+     "Pregnant",
+     "Cover for fry"
+    ],
+    [
+     "Female alone for months, round",
+     "Stored sperm",
+     "Prepare for fry"
+    ],
+    [
+     "Round after meals only",
+     "Food",
+     "Smaller meals"
+    ],
+    [
+     "Swollen, little waste",
+     "Constipation",
+     "Fast, then vegetables"
+    ],
+    [
+     "Scales lifting",
+     "Dropsy",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check male or female.**",
+    "**Look for a gravid spot.**",
+    "**Watch the belly over a day.**",
+    "**Look from above for raised scales.**",
+    "**Check hardness and nitrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Female swordtails can give birth for months after a single mating, even without a male in the tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated swordtail FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my swordtail pregnant?",
+     "a": "If it is a round female, very likely."
+    },
+    {
+     "q": "Can a swordtail be pregnant without a male?",
+     "a": "Yes, from stored sperm."
+    },
+    {
+     "q": "What is a gravid spot?",
+     "a": "A dark patch near the vent."
+    },
+    {
+     "q": "What does dropsy look like?",
+     "a": "Scales lifting like a pine cone."
+    },
+    {
+     "q": "What water do swordtails need?",
+     "a": "22–28 °C, pH 7–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Swordtail sinking",
+     "url": "/fish-health/swordtail-sinking"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/swordtail"
+    }
+   ]
+  }
+ ]
+}

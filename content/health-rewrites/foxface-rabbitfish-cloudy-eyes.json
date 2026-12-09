@@ -1,0 +1,170 @@
+{
+ "slug": "foxface-rabbitfish-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Foxface With Cloudy Eyes: Nets, Water or Infection?",
+ "meta_description": "A foxface's venomous spines tangle in nets, and a scratched eye often follows a move. How to tell injury from water problems and infection.",
+ "intro": "Foxface rabbitfish are hardy reef grazers. Their fins carry venomous spines, which they raise when threatened. That defence causes a common problem: the spines catch in nets, and a struggling foxface can scratch an eye. A cloudy eye after a move is often the result.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye after a move"
+  },
+  {
+   "type": "p",
+   "text": "A single cloudy eye, appearing after the fish was caught, shipped or moved, is usually an injury. In clean, stable water, it often clears within a week or two. Move foxfaces in a container instead of a net."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes"
+  },
+  {
+   "type": "p",
+   "text": "Both eyes clouding at the same time points to the water or an infection. Test ammonia, nitrite and nitrate. The species profile on this site gives nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Rough rock"
+  },
+  {
+   "type": "p",
+   "text": "A foxface that panics when the lights go out suddenly may dash into rock and scrape an eye. Gradual lighting changes reduce this, and leaving a dim room light on for a while after the tank lights switch off helps it find its usual resting place."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "A cloudy eye that spreads, with fuzzy or white patches, or a fish that stops eating, may have a bacterial infection. Treat in a quarantine tank. The cloudy eye treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Handling"
+  },
+  {
+   "type": "p",
+   "text": "Never handle a foxface with bare hands. The spines can deliver a painful sting, and a fish that feels trapped raises them at once."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C and pH 8–8.3. Stable water helps an eye heal."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "One eye after a move",
+     "Net injury",
+     "Clean water, time"
+    ],
+    [
+     "Both eyes",
+     "Water or infection",
+     "Test, treat"
+    ],
+    [
+     "After a night panic",
+     "Rock injury",
+     "Gradual lighting"
+    ],
+    [
+     "Spreading, fuzzy",
+     "Infection",
+     "Quarantine tank"
+    ],
+    [
+     "Not eating",
+     "Serious",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think about recent handling.**",
+    "**Check one eye or both.**",
+    "**Test the water.**",
+    "**Use a container to move it.**",
+    "**Treat if it spreads.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Foxface spines tangle in nets and can sting. Move foxfaces in a container."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Foxface cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my foxface have a cloudy eye?",
+     "a": "Often a net injury."
+    },
+    {
+     "q": "Will a cloudy eye heal?",
+     "a": "Often, in clean water."
+    },
+    {
+     "q": "Should I net a foxface?",
+     "a": "A container is safer."
+    },
+    {
+     "q": "Are foxface spines venomous?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Foxface rabbitfish white spots",
+     "url": "/fish-health/foxface-rabbitfish-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/foxface-rabbitfish"
+    }
+   ]
+  }
+ ]
+}

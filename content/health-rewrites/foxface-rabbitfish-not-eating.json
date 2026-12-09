@@ -1,0 +1,170 @@
+{
+ "slug": "foxface-rabbitfish-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Foxface Rabbitfish Not Eating: Seaweed, Settling or Rivals?",
+ "meta_description": "Foxfaces are grazers that may ignore meaty foods and sulk for days after a move. How to get one eating, from seaweed clips to calmer feeding spots.",
+ "intro": "Foxface rabbitfish are reef grazers that spend most of the day picking at algae. They are hardy fish once settled, but a new foxface, or one that has been upset, can refuse food for several days. Most feeding problems come down to the wrong food, a fish that has not settled or competition from other grazers.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Seaweed first"
+  },
+  {
+   "type": "p",
+   "text": "Foxfaces are herbivores. They may ignore frozen meaty foods and pellets at first. Dried seaweed, attached to a clip on the glass, is often the first food a new foxface accepts. Once it is eating, add marine herbivore pellets and frozen foods with algae."
+  },
+  {
+   "type": "h2",
+   "text": "Settling in"
+  },
+  {
+   "type": "p",
+   "text": "A foxface that has just been moved may hide among rocks with blotchy colours and refuse food for a few days. The species profile on this site notes that foxfaces change colour with mood. Keep the lights low and offer seaweed daily."
+  },
+  {
+   "type": "h2",
+   "text": "Competition"
+  },
+  {
+   "type": "p",
+   "text": "Tangs and other grazers can take the seaweed before a shy foxface gets any. Use two clips in different places."
+  },
+  {
+   "type": "h2",
+   "text": "Rock to graze"
+  },
+  {
+   "type": "p",
+   "text": "In a mature tank with algae on the rocks, a foxface may graze between meals and seem to eat less from the clip. Watch it pick at the rock before worrying."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A foxface that refuses food, breathes fast and scratches, or shows white spots, may have parasites. The saltwater quarantine guide explains how to treat new fish safely."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 8–8.3 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Why it is not eating",
+    "Try"
+   ],
+   "rows": [
+    [
+     "Ignores pellets and frozen food",
+     "Herbivore",
+     "Seaweed on a clip"
+    ],
+    [
+     "Just moved, blotchy",
+     "Settling",
+     "Low light, patience"
+    ],
+    [
+     "Tangs at the clip first",
+     "Competition",
+     "Two clips"
+    ],
+    [
+     "Grazing rocks",
+     "Eating anyway",
+     "Nothing"
+    ],
+    [
+     "Scratching, spots",
+     "Parasites",
+     "Quarantine, treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Offer seaweed on a clip.**",
+    "**Keep the lights low.**",
+    "**Use two feeding spots.**",
+    "**Watch it graze the rock.**",
+    "**Check for spots.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "New foxfaces often start with seaweed on a clip before they take anything else."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Foxface not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my foxface not eating?",
+     "a": "Settling in or the wrong food."
+    },
+    {
+     "q": "What do foxfaces eat?",
+     "a": "Mainly algae and seaweed."
+    },
+    {
+     "q": "How long can a new foxface refuse food?",
+     "a": "Often a few days."
+    },
+    {
+     "q": "Do tangs compete with foxfaces?",
+     "a": "Yes, at feeding."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Aggressive foxface rabbitfish",
+     "url": "/fish-health/foxface-rabbitfish-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/foxface-rabbitfish"
+    }
+   ]
+  }
+ ]
+}

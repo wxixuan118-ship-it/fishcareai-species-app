@@ -1,0 +1,170 @@
+{
+ "slug": "siamese-algae-eater-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Siamese Algae Eater: Food Thief or Real Swelling?",
+ "meta_description": "Siamese algae eaters raid every meal in the tank and look round afterwards. How to tell a full SAE from a plump female, constipation, dropsy or worms.",
+ "intro": "Siamese algae eaters are sold as algae grazers, but adults are enthusiastic eaters of anything that falls into the tank. Flakes, pellets, wafers meant for catfish and even fish food on the substrate all disappear into an SAE. A round belly is often the result. Whether it matters depends on how long the swelling lasts and what comes with it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "After a feast"
+  },
+  {
+   "type": "p",
+   "text": "An SAE that has raced around the tank stealing food often looks plump for a few hours afterwards. If the belly is slim again by the next morning, it was simply full. Feeding the SAE some blanched vegetables before the main meal can slow it down."
+  },
+  {
+   "type": "h2",
+   "text": "Females from above"
+  },
+  {
+   "type": "p",
+   "text": "SAEs are hard to sex, but females tend to look broader across the body when seen from above. A plump SAE that has always looked that way, and eats and swims normally, may simply be a female."
+  },
+  {
+   "type": "h2",
+   "text": "The swelling that stays"
+  },
+  {
+   "type": "p",
+   "text": "A belly that stays round for days, with little or no waste, may be constipation. Skip a day of feeding, then offer vegetable foods and some frozen food rather than dry pellets."
+  },
+  {
+   "type": "h2",
+   "text": "When the body itself changes"
+  },
+  {
+   "type": "p",
+   "text": "A full stomach only rounds the underside. Be more concerned if the whole body thickens, the eyes start to bulge or the scales along the flanks stand out instead of lying flat. That combination, usually called dropsy, means fluid is building up inside the fish. An SAE in that state rarely eats and often hangs near the surface. Give it a separate tank with clean water and seek treatment advice."
+  },
+  {
+   "type": "h2",
+   "text": "Thin along the back"
+  },
+  {
+   "type": "p",
+   "text": "An adult SAE whose belly bulges while the muscle along its back and behind the head wastes away is not overeating. Worms and other gut parasites, more common in imported fish, can cause this. Pale, thread-like droppings that trail from the vent support the idea, and a dewormer may be needed."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–26 °C, pH 6.5–7, nitrate under 20 ppm and a 110 litre minimum. Adults reach 12–15 cm and produce a fair amount of waste. The algae eater guide covers feeding."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Round after meals, slim next day",
+     "Full stomach",
+     "Feed vegetables first"
+    ],
+    [
+     "Always broad from above",
+     "Female",
+     "Nothing"
+    ],
+    [
+     "Round for days, little waste",
+     "Constipation",
+     "Fast, then vegetables"
+    ],
+    [
+     "Whole body thick, scales standing out",
+     "Dropsy",
+     "Separate tank"
+    ],
+    [
+     "Wasting back, thread-like droppings",
+     "Gut parasites",
+     "Dewormer"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the belly the next morning.**",
+    "**Look from above.**",
+    "**Watch the waste.**",
+    "**Check the back for wasting.**",
+    "**Feed less dry food.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Adult SAEs steal food from every corner. A round belly after meals is common."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated Siamese algae eater FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my SAE bloated?",
+     "a": "Usually overeating."
+    },
+    {
+     "q": "Do SAEs eat flakes?",
+     "a": "Adults eat almost anything."
+    },
+    {
+     "q": "Are female SAEs rounder?",
+     "a": "They look broader from above."
+    },
+    {
+     "q": "When is a round SAE ill?",
+     "a": "When the whole body swells or the back wastes."
+    },
+    {
+     "q": "What water do SAEs need?",
+     "a": "24–26 °C, pH 6.5–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Algae eater fish",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Lethargic Siamese algae eater",
+     "url": "/fish-health/siamese-algae-eater-lethargic"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/siamese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "jack-dempsey-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Jack Dempsey Losing Colour: Ageing, Rank or Head Pits?",
+ "meta_description": "Jack Dempseys change colour as they age and with rank. When gradual fading points to diet, nitrate, the electric blue form or head pits instead.",
+ "intro": "Jack Dempseys (Rocio octofasciata) are large, territorial cichlids from Central America. Adults are dark, with blue-green spangles over the body and fins. Their colour changes a lot over a lifetime and with mood, so a Jack Dempsey that looks different over several weeks may be changing naturally, or may be reacting to its tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Age changes colour"
+  },
+  {
+   "type": "p",
+   "text": "Juveniles are greyish with darker bars and fewer spangles. As they mature, the blue-green spots spread and the body darkens. Very old fish can become very dark, so the spangles stand out less. A slow change over months, in a fish that still eats and patrols, is usually age."
+  },
+  {
+   "type": "h2",
+   "text": "The electric blue form"
+  },
+  {
+   "type": "p",
+   "text": "Electric blue Jack Dempseys are a pale blue colour form, often smaller and more delicate than the standard fish. They are not faded normal Jack Dempseys."
+  },
+  {
+   "type": "h2",
+   "text": "Rank"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site describes Jack Dempseys as aggressive and territorial. A fish that has lost a fight, or lives with a more dominant cichlid, may stay dull and keep to a corner."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "A Jack Dempsey fed only one type of pellet for months may lose colour. Vary the diet with good cichlid pellets, frozen shrimp and other meaty foods."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrate and head pits"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives nitrate under 30 ppm and a 200 litre minimum. Large cichlids produce a lot of waste. Pale pits or erosion on the head, often called hole-in-the-head, are linked to poor water and diet in large cichlids. Test nitrate and keep up with water changes."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6.5–8 and GH 9–20."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Probable cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Slow change over months",
+     "Age",
+     "Nothing"
+    ],
+    [
+     "Pale blue from the start",
+     "Electric blue form",
+     "Nothing"
+    ],
+    [
+     "Dull and avoiding others",
+     "Lost rank",
+     "Check tank mates"
+    ],
+    [
+     "Dull on one food",
+     "Diet",
+     "Vary foods"
+    ],
+    [
+     "Pits on the head",
+     "Water and diet",
+     "Test nitrate, vary diet"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think about its age.**",
+    "**Check the form.**",
+    "**Watch for dominance.**",
+    "**Vary the diet.**",
+    "**Test nitrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Jack Dempseys darken as they age. A slow change in a healthy fish is usually normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Jack Dempsey losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Jack Dempsey losing colour?",
+     "a": "Age, rank, diet or water."
+    },
+    {
+     "q": "Are electric blue Jack Dempseys faded?",
+     "a": "No, they are a colour form."
+    },
+    {
+     "q": "What is hole-in-the-head?",
+     "a": "Pitting on the head of large cichlids."
+    },
+    {
+     "q": "Do Jack Dempseys change with age?",
+     "a": "Yes, they darken."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6.5–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Jack Dempsey hiding",
+     "url": "/fish-health/jack-dempsey-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/jack-dempsey"
+    }
+   ]
+  }
+ ]
+}

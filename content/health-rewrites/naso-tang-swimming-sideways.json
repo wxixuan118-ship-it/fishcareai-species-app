@@ -1,0 +1,166 @@
+{
+ "slug": "naso-tang-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Naso Tang Swimming Sideways: Display, Flashing or Crash?",
+ "meta_description": "Naso tangs turn side-on to show their tail spines and flash against rock when itchy. How to tell those from crashes, poor water or a failing fish.",
+ "intro": "Naso tangs (Naso lituratus) are large, active surgeonfish. The species profile on this site describes them as skittish and in need of a well-established tank with plenty of swimming space. A naso that turns or swims on its side may be doing something perfectly normal, or may be in trouble.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A side-on display"
+  },
+  {
+   "type": "p",
+   "text": "Naso tangs have two bright orange, fixed spines near the base of the tail. When threatened or challenging another fish, a naso turns side-on to show them. This display lasts seconds."
+  },
+  {
+   "type": "h2",
+   "text": "Flashing against rock"
+  },
+  {
+   "type": "p",
+   "text": "A tang that rolls onto its side to scrape against rock or sand is scratching. That often means skin parasites such as marine ich or velvet. Look for white specks or a dusty sheen. The saltwater ich guide covers treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Crashing in the dark"
+  },
+  {
+   "type": "p",
+   "text": "Skittish tangs can panic when the lights go out suddenly, hit rock or glass and swim unevenly afterwards. Use a gradual lighting schedule and give the fish room."
+  },
+  {
+   "type": "h2",
+   "text": "Tilting all the time"
+  },
+  {
+   "type": "p",
+   "text": "A naso that cannot hold itself upright, breathes fast and refuses food is seriously unwell. Test the water and look for injuries or parasites."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 8.1–8.4 and nitrate under 20 ppm. A sudden swing in temperature or salinity can leave a tang struggling."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "A new naso may swim erratically for a day or two while it learns the layout of the tank. The saltwater quarantine guide covers settling new fish, including how to watch for parasites before they reach the display."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Movement",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Side-on, spines shown",
+     "Display",
+     "Nothing"
+    ],
+    [
+     "Rolling against rock",
+     "Scratching, parasites",
+     "Check for specks"
+    ],
+    [
+     "Uneven after lights-out",
+     "Crash injury",
+     "Gradual lighting"
+    ],
+    [
+     "Tilting, not eating",
+     "Serious illness",
+     "Test, separate"
+    ],
+    [
+     "Erratic after arrival",
+     "Settling",
+     "Quarantine, time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for spine displays.**",
+    "**Look for white specks.**",
+    "**Check the lighting schedule.**",
+    "**Test the water.**",
+    "**Quarantine new tangs.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Naso tangs turn side-on to show their tail spines. That display is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Naso tang swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my naso tang swimming sideways?",
+     "a": "Display, scratching or illness."
+    },
+    {
+     "q": "Do naso tangs have spines?",
+     "a": "Yes, near the tail."
+    },
+    {
+     "q": "What is flashing?",
+     "a": "Scraping against rock, often parasites."
+    },
+    {
+     "q": "Are naso tangs skittish?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/naso-tang"
+    }
+   ]
+  }
+ ]
+}

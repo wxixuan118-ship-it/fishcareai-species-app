@@ -1,0 +1,170 @@
+{
+ "slug": "black-neon-tetra-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Black Neon Tetra Jumping: When It Happens Tells You Why",
+ "meta_description": "Black neons rarely jump without a trigger. Whether it happened at lights-on, at night, after a water change or after new fish points to the cause and the fix.",
+ "intro": "Black neon tetras (Hyphessobrycon herbertaxelrodi) are slim, peaceful tetras with a bright white line over a black band. They live in the middle of the tank and are not known as jumpers. So when one turns up on the floor, or the school keeps breaking the surface, the timing is the best clue to what went wrong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "At lights-on"
+  },
+  {
+   "type": "p",
+   "text": "A tank light that snaps on in a dark room can send a whole school bolting, and a fish near the top may clear the water. Switch the room light on first, or use a light with a slow sunrise setting. The same applies to a sudden lights-off in the evening."
+  },
+  {
+   "type": "h2",
+   "text": "In the night"
+  },
+  {
+   "type": "p",
+   "text": "Fish found on the floor in the morning often jumped in the dark, after a knock, a cat on the cabinet or a fish being chased by a nocturnal tank mate. Look for anything that hunts or roams at night, such as a large catfish or loach."
+  },
+  {
+   "type": "h2",
+   "text": "After a water change"
+  },
+  {
+   "type": "p",
+   "text": "New water that is colder, harder or differently treated can make small tetras restless for an hour or two. The species profile on this site gives 20–28 °C and pH 5.0–7.5. Match the temperature and add new water slowly."
+  },
+  {
+   "type": "h2",
+   "text": "After new fish arrive"
+  },
+  {
+   "type": "p",
+   "text": "A new, boisterous tank mate that chases the school may push black neons up towards the surface. Watch for a day. Barbs, larger tetras and young cichlids are common culprits."
+  },
+  {
+   "type": "h2",
+   "text": "With no obvious trigger"
+  },
+  {
+   "type": "p",
+   "text": "A school of black neons that keeps darting upwards for no visible reason may be reacting to poor water. Test ammonia, nitrite and nitrate. A small group is also nervous: the profile suggests eight to ten fish."
+  },
+  {
+   "type": "h2",
+   "text": "Close the gaps"
+  },
+  {
+   "type": "p",
+   "text": "Whatever the cause, a lid without gaps stops a jump from ending badly. Cover the cut-outs around filters and heaters."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it jumped",
+    "Likely trigger",
+    "Prevention"
+   ],
+   "rows": [
+    [
+     "At lights-on or lights-off",
+     "Sudden change",
+     "Room light first"
+    ],
+    [
+     "Overnight",
+     "Disturbance or night hunter",
+     "Check tank mates"
+    ],
+    [
+     "After a water change",
+     "Different water",
+     "Match temperature"
+    ],
+    [
+     "After new fish",
+     "Chasing",
+     "Watch, rehome bully"
+    ],
+    [
+     "Any time, school restless",
+     "Water or small group",
+     "Test, eight to ten fish"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note when it happened.**",
+    "**Check the light routine.**",
+    "**Watch for chasing.**",
+    "**Test the water.**",
+    "**Cover every gap.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Black neons are not natural jumpers. A jump usually has a trigger you can find."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black neon tetra jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my black neon jump out?",
+     "a": "Usually a fright, chasing or water."
+    },
+    {
+     "q": "Do black neons jump at night?",
+     "a": "They can, if disturbed."
+    },
+    {
+     "q": "How many black neons should I keep?",
+     "a": "Eight to ten."
+    },
+    {
+     "q": "Do tetras need a lid?",
+     "a": "A lid prevents losses."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "20–28 °C, pH 5.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to cycle a fish tank",
+     "url": "/guides/how-to-cycle-a-fish-tank/"
+    },
+    {
+     "label": "Black neon tetra white spots",
+     "url": "/fish-health/black-neon-tetra-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-neon-tetra"
+    }
+   ]
+  }
+ ]
+}

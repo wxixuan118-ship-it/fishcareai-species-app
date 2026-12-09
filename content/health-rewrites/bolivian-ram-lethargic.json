@@ -1,0 +1,170 @@
+{
+ "slug": "bolivian-ram-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Bolivian Ram: Normal Pauses, Cold or Thin?",
+ "meta_description": "Bolivian rams move in stops and starts, so they can look sluggish. When a slow ram is cold, wasting, worn out from spawning, old or in poor water.",
+ "intro": "Bolivian rams (Mikrogeophagus altispinosus) have a distinctive way of moving: a short glide, a pause, a peck at the sand, another glide. Owners used to busy tetras can mistake this for lethargy. A ram that sits still for long periods, though, and stops sifting the sand, is telling you something is off.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The normal stop-start"
+  },
+  {
+   "type": "p",
+   "text": "Watch for a few minutes. If the ram keeps moving in short bursts, picks at the substrate and comes to food, it is behaving normally. Rams are calm fish, not slow ones."
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C. Rams are sensitive to cool water. A heater that has failed or is too small for the tank leaves them sluggish and slow to feed."
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic and getting thinner"
+  },
+  {
+   "type": "p",
+   "text": "A ram that loses weight while eating, especially with pale, stringy waste, may have internal parasites. These are more common in imported fish. Treatment for internal parasites may be needed."
+  },
+  {
+   "type": "h2",
+   "text": "After spawning"
+  },
+  {
+   "type": "p",
+   "text": "A pair that has just spawned and spent days guarding eggs or fry may rest more afterwards. This passes."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "Rams are not long-lived fish. An older ram may slow down gradually over months, spending more time resting near cover while still feeding. If it keeps its colour and appetite, keep the tank stable and let it be."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.0–7.5 and GH 1–10, and notes that rams are not suited to immature tanks. Rising nitrate in an established tank can also leave them dull and slow. Test and keep up with water changes."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Lethargy with...",
+    "Likely cause",
+    "First step"
+   ],
+   "rows": [
+    [
+     "Stop-start movement, eating",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Cool tank",
+     "Cold",
+     "Check heater"
+    ],
+    [
+     "Weight loss",
+     "Internal parasites",
+     "Consider treatment"
+    ],
+    [
+     "Just after spawning",
+     "Tired parents",
+     "Wait"
+    ],
+    [
+     "Gradual over months",
+     "Age",
+     "Keep comfortable"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch its movement pattern.**",
+    "**Check the temperature.**",
+    "**Look at its weight.**",
+    "**Think about recent spawning.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bolivian rams move in short glides and pauses. That is normal, not lethargy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic Bolivian ram FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Bolivian ram lethargic?",
+     "a": "Cold water, parasites or age."
+    },
+    {
+     "q": "Do rams move slowly?",
+     "a": "They move in stops and starts."
+    },
+    {
+     "q": "What temperature do rams need?",
+     "a": "24–28 °C."
+    },
+    {
+     "q": "Can rams have parasites?",
+     "a": "Yes, especially imports."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "pH 6.0–7.5, GH 1–10."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Bolivian ram hiding",
+     "url": "/fish-health/bolivian-ram-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bolivian-ram"
+    }
+   ]
+  }
+ ]
+}

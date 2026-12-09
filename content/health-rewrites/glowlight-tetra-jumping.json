@@ -1,0 +1,170 @@
+{
+ "slug": "glowlight-tetra-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Glowlight Tetra Jumping: One Fish, Several or New?",
+ "meta_description": "Glowlights are calm tetras that seldom jump. Whether one fish, several or a newcomer jumped points to the cause, from bullies to new tanks.",
+ "intro": "Glowlight tetras (Hemigrammus erythrozonus) are calm, mid-water tetras with a glowing orange-red line along the body. They are not known as jumpers. When one ends up on the floor, ask which fish jumped. The answer points to the cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One fish, once"
+  },
+  {
+   "type": "p",
+   "text": "A single jump, with no repeat, is often a fright, such as a sudden light, a hand over the tank or a door slamming nearby. Close the gaps and turn on the room light before the tank light. If the rest of the school swims normally afterwards, there is little else to do."
+  },
+  {
+   "type": "h2",
+   "text": "The same fish again"
+  },
+  {
+   "type": "p",
+   "text": "A glowlight that keeps leaping may be chased by a tank mate. Watch for barbs, larger tetras or young cichlids following it."
+  },
+  {
+   "type": "h2",
+   "text": "Several fish"
+  },
+  {
+   "type": "p",
+   "text": "When several glowlights jump or keep darting at the surface, look at the water. Test ammonia, nitrite and nitrate. The species profile on this site gives 22–26 °C and pH 6–7."
+  },
+  {
+   "type": "h2",
+   "text": "A newly added fish"
+  },
+  {
+   "type": "p",
+   "text": "New glowlights may be skittish for a few days. A small school of four or five is especially nervous. A group of eight or more settles better."
+  },
+  {
+   "type": "h2",
+   "text": "In a new tank"
+  },
+  {
+   "type": "p",
+   "text": "Fish in a tank that has not finished cycling may be restless because of ammonia and nitrite. The cycling guide explains the process."
+  },
+  {
+   "type": "h2",
+   "text": "Close the gaps"
+  },
+  {
+   "type": "p",
+   "text": "A lid with no gaps around equipment stops a jump from being fatal. Floating plants also help, as glowlights near the surface feel more secure under cover."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Who jumped",
+    "What it suggests",
+    "Response"
+   ],
+   "rows": [
+    [
+     "One fish, once",
+     "Fright",
+     "Close gaps, gentle lighting"
+    ],
+    [
+     "Same fish repeatedly",
+     "Being chased",
+     "Watch tank mates"
+    ],
+    [
+     "Several fish",
+     "Water",
+     "Test"
+    ],
+    [
+     "New arrivals",
+     "Nervous",
+     "Bigger group"
+    ],
+    [
+     "Fish in a new tank",
+     "Cycling",
+     "Test, small changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note which fish jumped.**",
+    "**Watch for chasing.**",
+    "**Test the water.**",
+    "**Grow the school.**",
+    "**Cover every gap.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Glowlights rarely jump. If several do, test the water first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Glowlight tetra jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my glowlight jump?",
+     "a": "Fright, chasing or water."
+    },
+    {
+     "q": "Are glowlights jumpers?",
+     "a": "Not usually."
+    },
+    {
+     "q": "How many glowlights should I keep?",
+     "a": "Eight or more."
+    },
+    {
+     "q": "Can a new tank make fish jump?",
+     "a": "Yes, through ammonia."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to cycle a fish tank",
+     "url": "/guides/how-to-cycle-a-fish-tank/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Glowlight tetra gasping",
+     "url": "/fish-health/glowlight-tetra-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glowlight-tetra"
+    }
+   ]
+  }
+ ]
+}

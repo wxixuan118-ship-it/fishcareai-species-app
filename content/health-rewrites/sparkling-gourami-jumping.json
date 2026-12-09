@@ -1,0 +1,170 @@
+{
+ "slug": "sparkling-gourami-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Sparkling Gourami Jumping: Why the Lid Does Two Jobs",
+ "meta_description": "Sparkling gouramis are tiny surface fish that need warm air and can jump through small gaps. How a lid helps, plus sparring males and cover.",
+ "intro": "Sparkling gouramis (Trichopsis pumila) are tiny labyrinth fish that spend much of their time near the surface among floating plants. Like other labyrinth fish, they take air from the surface. That habit puts them close to the top, where a startled fish can easily leap out.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A lid does two jobs"
+  },
+  {
+   "type": "p",
+   "text": "A lid keeps sparkling gouramis in the tank, and it also keeps the air above the water warm and moist. Labyrinth fish breathe this air. A close-fitting lid with a small gap for air exchange suits them best."
+  },
+  {
+   "type": "h2",
+   "text": "Sparring males"
+  },
+  {
+   "type": "p",
+   "text": "Male sparkling gouramis display to each other, spreading their fins and making small croaking sounds. Most contests are short, but a chased male near the surface may jump. Plenty of plants reduce the chasing."
+  },
+  {
+   "type": "h2",
+   "text": "Surface cover"
+  },
+  {
+   "type": "p",
+   "text": "Floating plants give these small fish somewhere to hide near the top. Without cover, they are more nervous and more likely to bolt. The plant care guide covers floating plants."
+  },
+  {
+   "type": "h2",
+   "text": "Startles"
+  },
+  {
+   "type": "p",
+   "text": "A sudden light, a hand over the tank or a knock on the glass can send a sparkling gourami upwards. Turn on the room light first."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 23–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. A fish that keeps jumping may be reacting to poor water. Test it."
+  },
+  {
+   "type": "h2",
+   "text": "A fish on the floor"
+  },
+  {
+   "type": "p",
+   "text": "Put it back at once. Tiny fish dry out quickly, but some recover."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Clue",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Gap in the lid",
+     "Fish found outside",
+     "Close gaps, small air gap"
+    ],
+    [
+     "Male sparring",
+     "Chasing near the top",
+     "More plants"
+    ],
+    [
+     "No cover",
+     "Nervous, darting",
+     "Floating plants"
+    ],
+    [
+     "Sudden light",
+     "Jump at lights-on",
+     "Room light first"
+    ],
+    [
+     "Poor water",
+     "Restless group",
+     "Test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fit a close lid.**",
+    "**Add floating plants.**",
+    "**Watch the males.**",
+    "**Turn on room lights first.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A lid keeps sparkling gouramis in and keeps their breathing air warm."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sparkling gourami jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my sparkling gourami jump?",
+     "a": "Gaps, chasing or a fright."
+    },
+    {
+     "q": "Do sparkling gouramis need a lid?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do they croak?",
+     "a": "Males make small croaking sounds."
+    },
+    {
+     "q": "Do they like floating plants?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Sparkling gourami hiding",
+     "url": "/fish-health/sparkling-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sparkling-gourami"
+    }
+   ]
+  }
+ ]
+}

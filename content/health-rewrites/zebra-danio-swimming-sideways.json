@@ -1,0 +1,170 @@
+{
+ "slug": "zebra-danio-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Zebra Danio Swimming Sideways: Watch It for One Minute",
+ "meta_description": "A zebra danio that tilts or rolls is struggling with balance. A one-minute watch, plus feeding, water, fin type and age, shows which cause fits.",
+ "intro": "Zebra danios (Danio rerio) are tough, fast little fish that dash about near the surface. A zebra that tilts, rolls onto its side or swims nose-down stands out at once. Before doing anything, spend one minute watching it closely. What it does in that minute tells you a lot.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Can it right itself?"
+  },
+  {
+   "type": "p",
+   "text": "A fish that tilts but rights itself when it swims forward is having balance trouble but still has control. A fish that cannot stay upright at all is more seriously affected."
+  },
+  {
+   "type": "h2",
+   "text": "Does it chase food?"
+  },
+  {
+   "type": "p",
+   "text": "A zebra that still races for food is often suffering from a full gut pressing on the swim bladder. Skip a day of feeding, then feed small meals, including some soaked or frozen food."
+  },
+  {
+   "type": "h2",
+   "text": "Is it the long-finned kind?"
+  },
+  {
+   "type": "p",
+   "text": "The sourced profile on this site mentions long-finned strains. Their heavy fins can tire them in a strong current, so they may tilt or get pushed sideways. Give them a calmer area."
+  },
+  {
+   "type": "h2",
+   "text": "Is its spine straight?"
+  },
+  {
+   "type": "p",
+   "text": "Mass-bred zebras sometimes have a bent spine, which makes them swim at an angle. If the bend has always been there and the fish feeds normally, it is not an illness."
+  },
+  {
+   "type": "h2",
+   "text": "Are others affected?"
+  },
+  {
+   "type": "p",
+   "text": "If several zebras are struggling, test the water. The profile gives 18–24 °C and pH 6.5–7.5. A tropical tank kept warmer than this for other fish can stress danios over time."
+  },
+  {
+   "type": "h2",
+   "text": "Is it old or wasting?"
+  },
+  {
+   "type": "p",
+   "text": "A zebra that has slowed down, lost weight and now leans may be old or have a long-term infection such as fish tuberculosis, which is well known in zebra danios. Separate it if it keeps getting thinner."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Observation",
+    "Points to",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Rights itself, still feeds",
+     "Full gut",
+     "Fast, then small meals"
+    ],
+    [
+     "Long fins, strong current",
+     "Tired swimmer",
+     "Calmer area"
+    ],
+    [
+     "Bent spine since young",
+     "Deformity",
+     "Nothing"
+    ],
+    [
+     "Several fish struggling",
+     "Water",
+     "Test, water change"
+    ],
+    [
+     "Thin and leaning",
+     "Age or infection",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it for one minute.**",
+    "**Skip a day of feeding.**",
+    "**Check the current.**",
+    "**Test the water.**",
+    "**Separate a thin fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A zebra danio that still races for food is often just overfed. Fast it for a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Zebra danio swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my zebra danio swimming sideways?",
+     "a": "Often overfeeding."
+    },
+    {
+     "q": "Do long-finned danios struggle?",
+     "a": "In strong currents."
+    },
+    {
+     "q": "Is a bent spine an illness?",
+     "a": "Not if it was always there."
+    },
+    {
+     "q": "Can zebras get fish TB?",
+     "a": "Yes, it is well known in them."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "18–24 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Bloated zebra danio",
+     "url": "/fish-health/zebra-danio-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/zebra-danio"
+    }
+   ]
+  }
+ ]
+}

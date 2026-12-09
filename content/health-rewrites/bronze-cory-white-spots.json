@@ -1,0 +1,170 @@
+{
+ "slug": "bronze-cory-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Bronze Corys: Albino, Ich or Sore Barbels?",
+ "meta_description": "White on a bronze cory can be an albino fish, ich grains, worn barbels or fuzzy tufts. How to tell them apart and treat corys carefully.",
+ "intro": "Bronze corys (Corydoras aeneus) are sturdy, bronze-green catfish that root through the substrate in groups. An albino form, pinkish-white with red eyes, is just as common in shops. Before treating white spots, decide whether you are looking at a fish that was born pale, or one with real spots or patches.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Albino or spotted?"
+  },
+  {
+   "type": "p",
+   "text": "Albino bronze corys are white all over, with pink or red eyes. They do not have spots. Real spots are small, raised marks on an otherwise normal body."
+  },
+  {
+   "type": "h2",
+   "text": "Grains like salt"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised white grains on the body and fins, which multiply over a few days, are ich. Corys often show it first on the fins. The ich treatment guide covers treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Corys and medicine"
+  },
+  {
+   "type": "p",
+   "text": "Corys are armoured catfish, and some medications can be harsh on them. Follow the label closely, use the dose suggested for sensitive fish where given, and add aeration."
+  },
+  {
+   "type": "h2",
+   "text": "White on the barbels"
+  },
+  {
+   "type": "p",
+   "text": "Pale, worn or shortened barbels are not spots. The sourced profile on this site notes that sharp gravel wears the barbels. Fine sand and a clean substrate help them grow back."
+  },
+  {
+   "type": "h2",
+   "text": "White tufts"
+  },
+  {
+   "type": "p",
+   "text": "Cotton-like tufts on the body or fins are fungus, often on an injury. Clean water and treatment usually clear them."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 21–27 °C, pH 6.0–7.8, a 75 litre minimum and groups of six, eight to twelve being better. The corydoras care guide covers their needs."
+  },
+  {
+   "type": "table",
+   "head": [
+    "White where",
+    "What it is",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Whole body, red eyes",
+     "Albino",
+     "Nothing"
+    ],
+    [
+     "Raised grains, multiplying",
+     "Ich",
+     "Treat carefully"
+    ],
+    [
+     "Worn barbels",
+     "Rough substrate",
+     "Fine sand"
+    ],
+    [
+     "Cotton tufts",
+     "Fungus",
+     "Treat"
+    ],
+    [
+     "Spots plus scratching",
+     "Parasites",
+     "Treat the group"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is albino.**",
+    "**Look for raised grains.**",
+    "**Check the barbels.**",
+    "**Read medication labels.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Some medications are harsh on corys. Read the label and add aeration."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bronze cory white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my bronze cory have white spots?",
+     "a": "Often ich."
+    },
+    {
+     "q": "Are albino corys ill?",
+     "a": "No, they are a colour form."
+    },
+    {
+     "q": "Are corys sensitive to medicine?",
+     "a": "Some treatments are harsh on them."
+    },
+    {
+     "q": "Can gravel damage barbels?",
+     "a": "Yes, sharp gravel can."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "21–27 °C, pH 6.0–7.8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Pale bronze cory",
+     "url": "/fish-health/bronze-cory-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bronze-cory"
+    }
+   ]
+  }
+ ]
+}

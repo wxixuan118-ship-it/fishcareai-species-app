@@ -1,0 +1,170 @@
+{
+ "slug": "swordtail-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Swordtail Jumping Out: Too Many Males, Too Little Cover",
+ "meta_description": "Swordtails are known jumpers, and most leaps come from males chasing females or rivals. How the right ratio, cover, space and a lid keep them in.",
+ "intro": "Swordtails (Xiphophorus hellerii) are lively livebearers with a reputation as jumpers. Males, with their long sword-shaped tail extension, chase females almost constantly and spar with other males. A swordtail that ends up on the floor has usually been running from one of them.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why swordtails jump"
+  },
+  {
+   "type": "p",
+   "text": "Swordtails are fast, active fish that spend time near the surface. When chased, they can leap clear of the water. In the wild this helps them escape predators. In an aquarium it can be fatal, and owners often only find out from a dried fish behind the cabinet."
+  },
+  {
+   "type": "h2",
+   "text": "Too many males"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site suggests three or more females per male. With too many males, females are chased all day and males fight each other. Rebalance the group."
+  },
+  {
+   "type": "h2",
+   "text": "Somewhere to escape to"
+  },
+  {
+   "type": "p",
+   "text": "Dense planting and floating plants give chased fish somewhere to hide rather than leap. A bare tank leaves them nowhere to go but up."
+  },
+  {
+   "type": "h2",
+   "text": "Room to run"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 110 litre minimum. Swordtails need swimming space. In a small tank, chases end at the glass or the surface."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 7–8.3, GH 12–30 and nitrate under 25 ppm. Fish in poor water may be restless. Test if jumping starts suddenly."
+  },
+  {
+   "type": "h2",
+   "text": "The lid"
+  },
+  {
+   "type": "p",
+   "text": "Even with everything else right, swordtails may jump. A lid without gaps is essential, including the cut-outs around the filter, heater cable and feeding hatch. If a fish does land on the floor, put it back at once and keep the lights low for the rest of the day."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Problem",
+    "Sign",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Too many males",
+     "Constant chasing",
+     "Three females per male"
+    ],
+    [
+     "Bare tank",
+     "Fish leap when chased",
+     "Dense and floating plants"
+    ],
+    [
+     "Small tank",
+     "Chases end at the top",
+     "Bigger tank"
+    ],
+    [
+     "Poor water",
+     "Sudden restlessness",
+     "Test"
+    ],
+    [
+     "Gaps in the lid",
+     "Fish on the floor",
+     "Close every gap"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count males and females.**",
+    "**Add plants.**",
+    "**Check the tank size.**",
+    "**Test the water.**",
+    "**Fit a tight lid.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Swordtails are strong jumpers. A tight lid is essential."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swordtail jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do swordtails jump?",
+     "a": "Usually chasing."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "Three or more."
+    },
+    {
+     "q": "Do plants help?",
+     "a": "Yes, they give cover."
+    },
+    {
+     "q": "Do swordtails need a lid?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 7–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Swordtail darting",
+     "url": "/fish-health/swordtail-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/swordtail"
+    }
+   ]
+  }
+ ]
+}

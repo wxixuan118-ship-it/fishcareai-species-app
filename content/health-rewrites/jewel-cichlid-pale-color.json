@@ -1,0 +1,170 @@
+{
+ "slug": "jewel-cichlid-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Jewel Cichlid: Out of Breeding Colours or Stressed?",
+ "meta_description": "Jewel cichlids glow red when breeding and fade between spawns. How to tell that from paling after a fight, a move, lights-off or poor water.",
+ "intro": "Jewel cichlids (Hemichromis bimaculatus) are small West African cichlids known for their deep red colour, sprinkled with blue spots. That colour is strongest when they breed. The species profile on this site notes that colour peaks when breeding, so a jewel that looks pale is often simply between spawns.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Breeding red and everyday colours"
+  },
+  {
+   "type": "p",
+   "text": "When ready to spawn, both sexes turn deep red with bright blue spangles. Between spawns, they are paler, more yellow-brown or olive, with dark spots on the side. The same fish can look like two different species."
+  },
+  {
+   "type": "h2",
+   "text": "After raising fry"
+  },
+  {
+   "type": "p",
+   "text": "A pair that has just finished guarding fry often fades over a few days. This is normal."
+  },
+  {
+   "type": "h2",
+   "text": "After a fight"
+  },
+  {
+   "type": "p",
+   "text": "The profile describes males as territorial. A jewel that loses a fight may turn pale quickly and stay near the surface or in a corner. Watch for chasing and torn fins."
+  },
+  {
+   "type": "h2",
+   "text": "Lights and moves"
+  },
+  {
+   "type": "p",
+   "text": "Jewels can look pale at night, when the lights first come on or after being moved to a new tank. Wait a few hours or days before deciding."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 7–8, nitrate under 20 ppm and an 80 litre minimum. A pale jewel that also hides, breathes fast or refuses food may be reacting to the water. Test it."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "Paleness with clamped fins, white spots or a swollen belly needs a closer look."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Colour",
+    "Meaning",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Red with blue spots",
+     "Breeding",
+     "Nothing"
+    ],
+    [
+     "Olive with dark spots",
+     "Between spawns",
+     "Nothing"
+    ],
+    [
+     "Pale after a chase",
+     "Lost a fight",
+     "More cover, watch"
+    ],
+    [
+     "Pale after lights-on",
+     "Waking up",
+     "Wait"
+    ],
+    [
+     "Pale, hiding, fast gills",
+     "Water or illness",
+     "Test, inspect"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for breeding activity.**",
+    "**Watch for chasing.**",
+    "**Look again after a few hours.**",
+    "**Test the water.**",
+    "**Check for other symptoms.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Jewel cichlids are only deep red when breeding. Paler colours between spawns are normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale jewel cichlid FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my jewel cichlid pale?",
+     "a": "Often it is between spawns."
+    },
+    {
+     "q": "When are jewels most red?",
+     "a": "When breeding."
+    },
+    {
+     "q": "Can a fight make them pale?",
+     "a": "Yes, quickly."
+    },
+    {
+     "q": "Do jewels change colour at night?",
+     "a": "Often."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 7–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Jewel cichlid losing colour",
+     "url": "/fish-health/jewel-cichlid-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/jewel-cichlid"
+    }
+   ]
+  }
+ ]
+}

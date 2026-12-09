@@ -1,0 +1,170 @@
+{
+ "slug": "cherry-barb-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Cherry Barb Floating at the Top: Resting or Swim Bladder?",
+ "meta_description": "Cherry barbs often rest under floating plants. How to tell that from a barb stuck at the surface after a big meal, in poor water or near the end.",
+ "intro": "Cherry barbs are small, peaceful barbs that like dim, planted tanks. Males turn cherry red in breeding condition; females are brownish. They often hang quietly under floating plants. That can look worrying, but a barb that is truly floating, unable to swim down, is a different thing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting under plants"
+  },
+  {
+   "type": "p",
+   "text": "A cherry barb that hovers under floating leaves, fins spread, and swims off normally when disturbed is resting. This is common, especially in the evening."
+  },
+  {
+   "type": "h2",
+   "text": "Stuck at the top after eating"
+  },
+  {
+   "type": "p",
+   "text": "A barb that floats tail-up or on its side, struggling to swim down, may have a swim bladder problem. Floating flakes, gulped quickly with air, and overfeeding are common triggers. Skip a day of feeding, then feed small meals of sinking or soaked food."
+  },
+  {
+   "type": "h2",
+   "text": "Floating and swollen"
+  },
+  {
+   "type": "p",
+   "text": "A barb that floats with a swollen belly may be constipated. Offer a little blanched, peeled pea or other vegetable food."
+  },
+  {
+   "type": "h2",
+   "text": "Poor water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives nitrate under 30 ppm. Fish weakened by poor water may drift near the surface. Test ammonia, nitrite and nitrate."
+  },
+  {
+   "type": "h2",
+   "text": "Near the end"
+  },
+  {
+   "type": "p",
+   "text": "A barb that floats with little movement and does not respond to food may be dying. Move it to a calm hospital tank with shallow water, so it does not have to fight to reach the bottom or the surface, and keep the lights low while you watch it."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C and pH 6–8."
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it floats",
+    "Explanation",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Under plants, swims off",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Tail up after a meal",
+     "Swim bladder",
+     "Fast, then sinking food"
+    ],
+    [
+     "Swollen belly",
+     "Constipation",
+     "Vegetable food"
+    ],
+    [
+     "Several fish drifting",
+     "Water",
+     "Test"
+    ],
+    [
+     "Motionless, not eating",
+     "Very ill",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch whether it swims off.**",
+    "**Think about the last meal.**",
+    "**Check the belly.**",
+    "**Test the water.**",
+    "**Move a very weak fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Cherry barbs often rest under floating plants. If it swims off when disturbed, it is fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cherry barb floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my cherry barb floating?",
+     "a": "Resting, overfeeding or illness."
+    },
+    {
+     "q": "Is resting at the top normal?",
+     "a": "Under plants, yes."
+    },
+    {
+     "q": "Can floating flakes cause problems?",
+     "a": "They can, if gulped with air."
+    },
+    {
+     "q": "What helps constipation?",
+     "a": "Vegetable food."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Cherry barb sinking",
+     "url": "/fish-health/cherry-barb-sinking"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cherry-barb"
+    }
+   ]
+  }
+ ]
+}

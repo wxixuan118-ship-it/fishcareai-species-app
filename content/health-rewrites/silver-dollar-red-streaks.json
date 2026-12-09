@@ -1,0 +1,170 @@
+{
+ "slug": "silver-dollar-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on Silver Dollars: Colour, Panic or Infection?",
+ "meta_description": "Silver dollars often carry natural red on the fins. How to tell it from red veins caused by ammonia, bruises after a stampede and a spreading infection.",
+ "intro": "Silver dollars are large, round, silver schooling fish. Several of the fish sold under that name have red on the anal fin, and males of some forms have a bright red, hooked anal fin. Red streaks are a different thing: thin red lines in the fins or under the skin, where blood vessels have become inflamed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Red that belongs"
+  },
+  {
+   "type": "p",
+   "text": "Compare several fish. A red band along the anal fin, in the same place on similar fish, is natural colour. It does not look like thin red lines running through the fin."
+  },
+  {
+   "type": "h2",
+   "text": "Red veins in the fins"
+  },
+  {
+   "type": "p",
+   "text": "Thin red lines along the fin rays of several fish point to the water. Silver dollars are large fish that eat a lot and produce a lot of waste. Test ammonia, nitrite and nitrate. The species profile on this site gives nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Red after a stampede"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars panic easily and race around the tank, hitting the glass and decor. Red streaks or patches after a fright are usually bruises. They fade over days in clean water."
+  },
+  {
+   "type": "h2",
+   "text": "Red that spreads"
+  },
+  {
+   "type": "p",
+   "text": "Red streaks that spread across the body, with ragged fins, clamped fins or loss of appetite, suggest a bacterial infection. Treat in a hospital tank. The fin rot treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Large fish, large waste"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 200 litre minimum. Overcrowded silver dollars in a small tank foul the water quickly. Larger, regular water changes help."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C and pH 6–7."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Red where",
+    "Cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Anal fin, all similar fish",
+     "Natural colour",
+     "Nothing"
+    ],
+    [
+     "Thin lines, several fish",
+     "Water",
+     "Test, water change"
+    ],
+    [
+     "Patches after panic",
+     "Bruises",
+     "Clean water"
+    ],
+    [
+     "Spreading over body",
+     "Infection",
+     "Hospital tank"
+    ],
+    [
+     "Small, crowded tank",
+     "Waste",
+     "More water changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare several fish.**",
+    "**Test ammonia and nitrate.**",
+    "**Think about recent panics.**",
+    "**Watch for spreading.**",
+    "**Check the tank size.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Red on the anal fin is often natural. Thin red lines in several fish point to the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver dollar red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my silver dollar have red streaks?",
+     "a": "Water, bruises or infection."
+    },
+    {
+     "q": "Is red on the fins normal?",
+     "a": "On the anal fin, often."
+    },
+    {
+     "q": "Do silver dollars bruise?",
+     "a": "Yes, after panics."
+    },
+    {
+     "q": "How big a tank do they need?",
+     "a": "At least 200 litres."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Silver dollar spots on fins",
+     "url": "/fish-health/silver-dollar-spots-on-fins"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-dollar"
+    }
+   ]
+  }
+ ]
+}

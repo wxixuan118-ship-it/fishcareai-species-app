@@ -1,0 +1,170 @@
+{
+ "slug": "ember-tetra-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Ember Tetra: How Much Food Is Too Much?",
+ "meta_description": "Ember tetras are tiny, so a pinch of food can overfill them. How to tell a full stomach from eggs, constipation, dropsy and internal parasites.",
+ "intro": "Ember tetras are among the smallest tetras in the hobby, reaching about 2 cm. Their stomachs are tiny. A belly that looks swollen often has a simple explanation, but in a fish this small, a real problem can move quickly, so it is worth checking carefully.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A pinch is a lot"
+  },
+  {
+   "type": "p",
+   "text": "A pinch of flakes that suits a tank of larger fish can be far too much for a school of embers. Fish that gorge look round straight after feeding. Feed small amounts two or three times a day instead of one large meal."
+  },
+  {
+   "type": "h2",
+   "text": "Eggs in a female"
+  },
+  {
+   "type": "p",
+   "text": "Female embers carrying eggs look fuller than males, with a rounded belly but otherwise normal behaviour. In a group of eight to ten, the species profile on this site's suggestion, several round females are normal."
+  },
+  {
+   "type": "h2",
+   "text": "Round for days"
+  },
+  {
+   "type": "p",
+   "text": "A belly that stays round for several days, with little waste, may be constipation. Skip a day of feeding, then offer tiny frozen foods such as daphnia, which are easier to pass than dry flakes that swell after they are eaten."
+  },
+  {
+   "type": "h2",
+   "text": "Raised scales"
+  },
+  {
+   "type": "p",
+   "text": "From above, a fish with dropsy swells so much that the scales lift, like a pine cone. Move it to a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Swollen and thin elsewhere"
+  },
+  {
+   "type": "p",
+   "text": "A swollen belly with a thin back and pale, stringy waste can mean internal parasites. Treatment may be needed."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 5.5–7 and nitrate under 20 ppm. The tank size calculator helps plan the group."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Timing",
+    "Belly",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Straight after feeding",
+     "Round, firm",
+     "Full stomach"
+    ],
+    [
+     "All the time, female",
+     "Round, active fish",
+     "Eggs"
+    ],
+    [
+     "Several days, little waste",
+     "Swollen",
+     "Constipation"
+    ],
+    [
+     "Any time",
+     "Scales lifting",
+     "Dropsy"
+    ],
+    [
+     "Over weeks",
+     "Swollen, thin back",
+     "Parasites"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Cut the portion size.**",
+    "**Feed small meals.**",
+    "**Check males and females.**",
+    "**Look from above for raised scales.**",
+    "**Watch the waste.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Ember tetras are tiny. Feed small amounts several times a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated ember tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my ember tetra bloated?",
+     "a": "Often overfeeding."
+    },
+    {
+     "q": "How much should I feed embers?",
+     "a": "Tiny amounts, two or three times daily."
+    },
+    {
+     "q": "Are female embers rounder?",
+     "a": "Yes."
+    },
+    {
+     "q": "What is dropsy?",
+     "a": "Swelling with raised scales."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 5.5–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "Ember tetra sinking",
+     "url": "/fish-health/ember-tetra-sinking"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "otocinclus-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Otocinclus With a Sunken Belly: Starving or Sick?",
+ "meta_description": "Many otos arrive thin and starve in tanks that look clean. How to read the belly, what to feed, how to stop bigger algae eaters taking it, and worms.",
+ "intro": "Otocinclus are tiny catfish that graze the thin film of algae and microbes on glass, leaves and wood. A healthy oto has a gently rounded belly when seen from below or from the side. A belly that is hollow or pinched, so the fish looks scooped out behind the head, means it is not getting enough to eat, or something is taking the food it does eat.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Why many otos arrive thin"
+  },
+  {
+   "type": "p",
+   "text": "Most otocinclus in shops are wild-caught. Between collection, export and the shop tank, they may go weeks with little suitable food. A thin oto on the day you buy it is common, and the first fortnight in your tank decides whether it recovers."
+  },
+  {
+   "type": "h2",
+   "text": "A tank that is too clean"
+  },
+  {
+   "type": "p",
+   "text": "Otos do best in a mature tank with a film of soft algae and biofilm on surfaces. A brand-new or spotless tank has little for them. Leave the back glass unscrubbed and add wood and plants with broad leaves."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a thin oto"
+  },
+  {
+   "type": "p",
+   "text": "Offer blanched courgette or cucumber, algae wafers and spinach. Put food in the evening when the tank is quiet, near where the otos rest, and remove leftovers the next morning. Look for a fuller belly within a week or two."
+  },
+  {
+   "type": "h2",
+   "text": "Bigger fish at the food"
+  },
+  {
+   "type": "p",
+   "text": "Plecos, larger algae eaters and corys often reach wafers first. Feed in several places, or after lights-out, so the otos get a share."
+  },
+  {
+   "type": "h2",
+   "text": "Worms"
+  },
+  {
+   "type": "p",
+   "text": "An oto that eats well but stays thin, or produces long, pale, stringy waste, may have internal worms, which are common in wild-caught fish. A treatment for internal parasites may be needed."
+  },
+  {
+   "type": "h2",
+   "text": "Group and water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 21–26 °C, avoiding spikes above 28 °C, pH 6.0–7.5 and groups of six. Lonely otos eat less. The tank size calculator helps plan the group."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Belly from below",
+    "Meaning",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Gently rounded",
+     "Healthy",
+     "Nothing"
+    ],
+    [
+     "Flat, fish new",
+     "Arrived thin",
+     "Feed daily, mature tank"
+    ],
+    [
+     "Hollow, tank very clean",
+     "Not enough grazing",
+     "Leave algae, add wafers"
+    ],
+    [
+     "Hollow, others take food",
+     "Outcompeted",
+     "Feed after lights-out"
+    ],
+    [
+     "Hollow despite eating",
+     "Worms",
+     "Treat for parasites"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at the belly from below.**",
+    "**Leave some algae.**",
+    "**Feed vegetables and wafers.**",
+    "**Feed after lights-out.**",
+    "**Treat if it stays thin.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A thin oto needs food quickly. Do not wait for algae to grow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Otocinclus sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my oto have a sunken belly?",
+     "a": "Usually starvation."
+    },
+    {
+     "q": "What do otos eat?",
+     "a": "Biofilm, soft algae, vegetables, wafers."
+    },
+    {
+     "q": "Are otos wild-caught?",
+     "a": "Most are."
+    },
+    {
+     "q": "Can otos have worms?",
+     "a": "Yes, often."
+    },
+    {
+     "q": "How many otos should I keep?",
+     "a": "At least six."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Algae eater fish",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Otocinclus tank size calculator",
+     "url": "/calculators/otocinclus-tank-size/"
+    },
+    {
+     "label": "Bloated otocinclus",
+     "url": "/fish-health/otocinclus-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/otocinclus"
+    }
+   ]
+  }
+ ]
+}

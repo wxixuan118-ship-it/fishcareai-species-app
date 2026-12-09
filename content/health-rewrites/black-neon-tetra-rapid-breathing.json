@@ -1,0 +1,170 @@
+{
+ "slug": "black-neon-tetra-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Black Neon Tetra Breathing Fast: Compare It With the School",
+ "meta_description": "Black neons are small fish with quick gills, so fast breathing is easy to misread. How to compare with the school, then check water, heat and parasites.",
+ "intro": "Black neon tetras (Hyphessobrycon herbertaxelrodi) are small, active fish, and small fish breathe faster than large ones. Before deciding that a black neon is breathing too fast, compare it with the rest of the school. A fish breathing noticeably faster than its neighbours, or a whole school breathing hard, tells you where to look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Compare with the school"
+  },
+  {
+   "type": "p",
+   "text": "Watch the gill covers of three or four fish. If one fish is clearly faster, with gills flared and fins clamped, the problem is with that fish. If they are all breathing hard, the problem is the tank."
+  },
+  {
+   "type": "h2",
+   "text": "The whole school"
+  },
+  {
+   "type": "p",
+   "text": "When the whole school breathes hard, test the water straight away. Ammonia and nitrite burn gills. Check the temperature too: the species profile on this site gives 20–28 °C, and warmer water holds less oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "One fish"
+  },
+  {
+   "type": "p",
+   "text": "A single fish breathing fast, scratching against plants or holding one gill cover open may have gill parasites. A fish that was just chased may breathe fast for a few minutes, then recover."
+  },
+  {
+   "type": "h2",
+   "text": "After a treatment"
+  },
+  {
+   "type": "p",
+   "text": "Some medications reduce oxygen or irritate gills. If fast breathing started after dosing, add aeration."
+  },
+  {
+   "type": "h2",
+   "text": "Soft-water swings"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 5.0–7.5. In very soft water with little buffering, pH can fall quickly between water changes. A sudden drop stresses gills. Test pH regularly in soft-water tanks."
+  },
+  {
+   "type": "h2",
+   "text": "Surface movement"
+  },
+  {
+   "type": "p",
+   "text": "A still surface, under a blanket of floating plants, can reduce oxygen. The guide on keeping fish without an air pump covers surface movement."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Who",
+    "Check",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Whole school",
+     "Ammonia, nitrite, temperature",
+     "Water change, cool slowly"
+    ],
+    [
+     "One fish, scratching",
+     "Gill parasites",
+     "Treat"
+    ],
+    [
+     "One fish after a chase",
+     "Recovery",
+     "Watch for minutes"
+    ],
+    [
+     "After dosing",
+     "Medication",
+     "Aerate"
+    ],
+    [
+     "Soft water",
+     "pH drop",
+     "Test pH, smaller gaps between changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with the school.**",
+    "**Test ammonia and nitrite.**",
+    "**Check the temperature.**",
+    "**Test pH.**",
+    "**Add aeration.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A whole school breathing hard means the water needs testing now."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black neon tetra rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my black neon breathing fast?",
+     "a": "Water, heat or gill parasites."
+    },
+    {
+     "q": "Do small fish breathe faster?",
+     "a": "Yes, compare with the school."
+    },
+    {
+     "q": "Can pH drop in soft water?",
+     "a": "Yes, quickly."
+    },
+    {
+     "q": "Can medication cause it?",
+     "a": "Some treatments can."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "20–28 °C, pH 5.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Black neon tetra swimming sideways",
+     "url": "/fish-health/black-neon-tetra-swimming-sideways"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-neon-tetra"
+    }
+   ]
+  }
+ ]
+}

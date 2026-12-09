@@ -1,0 +1,170 @@
+{
+ "slug": "giant-danio-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Giant Danio Hiding: Why an Open-Water Fish Takes Cover",
+ "meta_description": "Giant danios are fast, open-water schooling fish, so one that hides is unusual. How group size, tank space, bigger fish, frights and illness explain it.",
+ "intro": "Giant danios (Devario aequipinnatus) are big, fast danios that race up and down the tank in a tight school. They are built for open water. When one starts tucking itself behind plants or decor, it is not behaving like a giant danio, and something is pushing it there.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Too few in the group"
+  },
+  {
+   "type": "p",
+   "text": "A giant danio kept alone, or in a group of two or three, is often nervous and may hide. In a group of six or more, they swim confidently in the open."
+  },
+  {
+   "type": "h2",
+   "text": "Too little room"
+  },
+  {
+   "type": "p",
+   "text": "Giant danios grow larger than most danios and need long swimming space. In a short tank they cannot run, and a nervous fish may hide instead."
+  },
+  {
+   "type": "h2",
+   "text": "Bigger neighbours"
+  },
+  {
+   "type": "p",
+   "text": "Large cichlids or aggressive fish may chase a giant danio away from open water. A danio with torn fins that stays behind decor is probably being bullied."
+  },
+  {
+   "type": "h2",
+   "text": "After a fright"
+  },
+  {
+   "type": "p",
+   "text": "A danio that has crashed into the glass or the lid after a fright may hide for a day while it recovers. Look for a scrape or a torn fin."
+  },
+  {
+   "type": "h2",
+   "text": "When hiding means illness"
+  },
+  {
+   "type": "p",
+   "text": "A danio that hides, clamps its fins, breathes fast or refuses food is unwell. Check the water and look for spots or swelling."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C and pH 6.5–7.5. Test ammonia, nitrite and nitrate if hiding starts suddenly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hiding where",
+    "Likely reason",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Behind plants, small group",
+     "Nervous",
+     "Group of six or more"
+    ],
+    [
+     "Corners of a short tank",
+     "No room to run",
+     "Longer tank"
+    ],
+    [
+     "Behind decor, torn fins",
+     "Bullied",
+     "Separate the bully"
+    ],
+    [
+     "Under cover after a crash",
+     "Recovering",
+     "Calm, wait"
+    ],
+    [
+     "Near the bottom, clamped",
+     "Unwell",
+     "Test, inspect"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the danios.**",
+    "**Check the tank length.**",
+    "**Look for chasing.**",
+    "**Look for injuries.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Giant danios are open-water fish. In a group of six or more, they rarely hide."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Giant danio hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my giant danio hiding?",
+     "a": "Small group, small tank or bullying."
+    },
+    {
+     "q": "How many giant danios should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Do giant danios need a long tank?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can a fright make it hide?",
+     "a": "Yes, for a day or so."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Giant danio curled body",
+     "url": "/fish-health/giant-danio-curled-body"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-danio"
+    }
+   ]
+  }
+ ]
+}

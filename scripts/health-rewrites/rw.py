@@ -170,6 +170,8 @@ SPECIES_NAMES = {
     'french-angelfish': ['french angelfish', 'french angels', 'french angel', 'angelfish', 'angels'],
     'midas-blenny': ['midas blennies', 'midas blenny', 'blennies', 'blenny'],
     'thick-lipped-gourami': ['thick-lipped gouramis', 'thick-lipped gourami', 'thick lipped gouramis', 'thick lipped gourami', 'gouramis', 'gourami'],
+    'naso-tang': ['naso tangs', 'naso tang', 'orangespine unicornfish', 'unicornfish', 'nasos', 'naso', 'tangs', 'tang'],
+    'powder-blue-tang': ['powder blue tangs', 'powder blue tang', 'powder blues', 'powder blue', 'tangs', 'tang'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

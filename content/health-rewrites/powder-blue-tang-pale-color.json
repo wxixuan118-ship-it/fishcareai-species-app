@@ -1,0 +1,166 @@
+{
+ "slug": "powder-blue-tang-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Powder Blue Tang: Night Colours, Stress or Ich?",
+ "meta_description": "Powder blue tangs fade at night and when stressed, and are prone to marine ich. How to read a pale powder blue and what to change.",
+ "intro": "Powder blue tangs (Acanthurus leucosternon) are striking Indian Ocean surgeonfish, bright blue with a black face, white throat and yellow dorsal fin. The species profile on this site describes them as sensitive to stress and in need of plenty of swimming space. Their blue can dull quickly when something is wrong, and also for reasons that are harmless.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Night colours"
+  },
+  {
+   "type": "p",
+   "text": "Many tangs look paler or blotchy at night and just after the lights come on. If the blue returns within an hour, this is normal."
+  },
+  {
+   "type": "h2",
+   "text": "The first weeks"
+  },
+  {
+   "type": "p",
+   "text": "Powder blues are known to be difficult to settle. A new fish may look washed out and hide for days or weeks. Quarantine, quiet surroundings and a varied diet help. The saltwater quarantine guide covers the process."
+  },
+  {
+   "type": "h2",
+   "text": "Other tangs"
+  },
+  {
+   "type": "p",
+   "text": "Powder blues often fight with other tangs, especially those of similar shape or colour. A tang that loses these contests may stay pale and keep to the corners."
+  },
+  {
+   "type": "h2",
+   "text": "White specks too?"
+  },
+  {
+   "type": "p",
+   "text": "Powder blues are particularly prone to marine ich. A pale tang with fine white specks, scratching against rock or breathing fast, needs treatment. The saltwater ich guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Powder blues are grazers that need plenty of algae and seaweed. A tang fed mostly meaty foods may dull over weeks. Offer seaweed daily."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 8.1–8.4 and nitrate under 20 ppm. Pale pitted patches on the head point to head and lateral line erosion, which is linked to water and diet."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Possible reason",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Night or just after lights-on",
+     "Normal",
+     "Wait an hour"
+    ],
+    [
+     "First weeks",
+     "Settling",
+     "Quarantine, quiet"
+    ],
+    [
+     "With another tang",
+     "Losing fights",
+     "Rehome one tang"
+    ],
+    [
+     "With white specks",
+     "Marine ich",
+     "Treat"
+    ],
+    [
+     "Over weeks, meaty diet",
+     "Diet",
+     "Seaweed daily"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the time of day.**",
+    "**Look for white specks.**",
+    "**Watch other tangs.**",
+    "**Review the diet.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Powder blue tangs are prone to marine ich. Check for white specks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale powder blue tang FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my powder blue tang pale?",
+     "a": "Night, stress or ich."
+    },
+    {
+     "q": "Are powder blues hard to keep?",
+     "a": "They are sensitive to stress."
+    },
+    {
+     "q": "Do they fight other tangs?",
+     "a": "Often."
+    },
+    {
+     "q": "What do powder blues eat?",
+     "a": "Mostly algae and seaweed."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/powder-blue-tang"
+    }
+   ]
+  }
+ ]
+}
