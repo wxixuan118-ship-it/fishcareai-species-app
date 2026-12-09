@@ -1,0 +1,170 @@
+{
+ "slug": "chinese-algae-eater-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on a Chinese Algae Eater: Pattern or Problem?",
+ "meta_description": "Chinese algae eaters change their dark markings with mood and age, so most black spots are normal. When spots point to parasites or healing burns instead.",
+ "intro": "The Chinese algae eater (Gyrinocheilus aymonieri) is a sucker-mouthed fish sold for algae control. Wild-type fish have a dark stripe along the side that can break up into blotches, and the common gold form often shows dark flecks. These markings change with mood and age, so black spots are usually not a problem. A few causes are worth checking.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Mood and age"
+  },
+  {
+   "type": "p",
+   "text": "A Chinese algae eater's dark side stripe can turn into a row of blotches when the fish is resting, stressed or excited, and back again later. As the fish grows, its pattern often becomes more mottled. Gold fish may develop black flecks that come and go. If the fish is active and eating, these changes are normal."
+  },
+  {
+   "type": "h2",
+   "text": "Black spot disease"
+  },
+  {
+   "type": "p",
+   "text": "Black spot disease is caused by the larvae of a fluke that burrow into the skin. The fish forms a dark cyst around each one, making tiny raised black dots, often on the fins and body. The parasite needs snails and birds to complete its life cycle, so it rarely spreads in an aquarium. The black spot disease guide explains how to tell it apart and when to treat."
+  },
+  {
+   "type": "h2",
+   "text": "Healing ammonia burns"
+  },
+  {
+   "type": "p",
+   "text": "After an ammonia spike, some fish develop dark patches as the skin heals. If black patches appear a week or two after a water problem, they are often part of healing and fade over time. Keep the water clean and they usually disappear."
+  },
+  {
+   "type": "h2",
+   "text": "Fighting"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that Chinese algae eaters become aggressive as adults. They chase other fish and each other, and may latch onto flat-bodied fish such as discus and angelfish. Bruises from fights can show as dark marks. Two adults in one tank often fight."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding"
+  },
+  {
+   "type": "p",
+   "text": "Adults eat less algae and more prepared food. A hungry adult is more aggressive. Offer algae wafers, blanched vegetables and some frozen food, especially in a tank with little algae."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 25–28 °C, pH 6–8 and a 150 litre minimum. Test the water if spots appear together with lethargy, clamped fins or loss of appetite."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Stripe breaks into blotches",
+     "Mood",
+     "Nothing"
+    ],
+    [
+     "Pattern more mottled with age",
+     "Normal change",
+     "Nothing"
+    ],
+    [
+     "Tiny raised black dots",
+     "Black spot disease",
+     "See the guide"
+    ],
+    [
+     "Dark patches after a water problem",
+     "Healing burns",
+     "Clean water"
+    ],
+    [
+     "Dark marks after fights",
+     "Bruises",
+     "Separate fish"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch if the pattern changes** through the day.",
+    "**Look for raised dots.**",
+    "**Think back** to recent water problems.",
+    "**Watch for fighting.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Changing dark markings are normal in Chinese algae eaters."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Chinese algae eater black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my algae eater have black spots?",
+     "a": "Usually its normal changing pattern."
+    },
+    {
+     "q": "Is black spot disease dangerous?",
+     "a": "Rarely. It cannot complete its life cycle in most tanks."
+    },
+    {
+     "q": "Do Chinese algae eaters change colour?",
+     "a": "Yes, with mood and age."
+    },
+    {
+     "q": "Are Chinese algae eaters aggressive?",
+     "a": "Adults often are."
+    },
+    {
+     "q": "What do adult Chinese algae eaters eat?",
+     "a": "Algae wafers, vegetables and frozen food."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Aggressive Chinese algae eaters",
+     "url": "/fish-health/chinese-algae-eater-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chinese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

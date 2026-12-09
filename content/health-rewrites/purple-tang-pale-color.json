@@ -1,0 +1,170 @@
+{
+ "slug": "purple-tang-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Purple Tang Turning Pale: Night Colour, Stress or Diet?",
+ "meta_description": "Purple tangs fade at night, when stressed and on a poor diet. How to tell normal colour change from a problem, and how to keep the deep purple coming back.",
+ "intro": "The purple tang (Zebrasoma xanthurum) is a reef tang with a deep purple body and a bright yellow tail. When it turns pale, blotchy or greyish, the change is often temporary: tangs change colour at night and when frightened. Fading that lasts for days points to stress, diet, water or illness, and each has a fix.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Night colours"
+  },
+  {
+   "type": "p",
+   "text": "Many tangs show a paler, blotchy pattern at night and first thing in the morning. A purple tang may look washed out or show light patches on its sides when the lights first come on. The colour returns within minutes to an hour. If your tang is pale only at those times, there is nothing to worry about."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and new arrivals"
+  },
+  {
+   "type": "p",
+   "text": "A newly added purple tang is often pale for the first days or weeks. Shipping, a new tank and new tank mates all take time. Give it caves and overhangs to hide in, keep the lights a little lower at first and avoid adding more fish. Quarantine helps here too: a tang that settles in a quiet quarantine tank arrives in the display in better shape."
+  },
+  {
+   "type": "h2",
+   "text": "Other tangs"
+  },
+  {
+   "type": "p",
+   "text": "Zebrasoma tangs are often aggressive towards each other, and especially towards tangs of a similar shape such as yellow and sailfin tangs. A purple tang that is being chased will stay pale and hide. A purple tang that is the bully stays brightly coloured. Watch the tank to see which fish is losing."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Purple tangs are grazers that eat algae throughout the day. On a diet of mostly meaty frozen food, they lose colour and condition. Offer dried marine algae such as nori clipped to the rock every day, along with algae-based pellets and some frozen foods. Colour usually improves within a few weeks of a better diet."
+  },
+  {
+   "type": "h2",
+   "text": "HLLE"
+  },
+  {
+   "type": "p",
+   "text": "Head and lateral line erosion shows as pale pits or lines around the face and along the side. It is common in tangs and is linked to poor diet, stray electrical current and poor water. Pitting is different from overall fading. Improve the diet and water, and check equipment for stray voltage."
+  },
+  {
+   "type": "h2",
+   "text": "Water and illness"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives pH 8.1–8.4. Tangs show stress in their colour when nitrate rises or salinity drifts, so test regularly. Tangs are also prone to marine ich. A pale tang that rubs against rock, breathes fast or shows white spots needs treatment. The tang diseases guide covers the common problems."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Pale only at night or early morning",
+     "Night colour",
+     "Nothing"
+    ],
+    [
+     "Pale new arrival",
+     "Stress",
+     "Cover, time, low light"
+    ],
+    [
+     "Pale and chased",
+     "Another tang",
+     "Remove the bully"
+    ],
+    [
+     "Pale on a meaty diet",
+     "Diet",
+     "Daily algae"
+    ],
+    [
+     "Pale pits on the face",
+     "HLLE",
+     "Improve diet and water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check again an hour after lights on.**",
+    "**Watch for chasing.**",
+    "**Feed algae daily.**",
+    "**Test nitrate and salinity.**",
+    "**Look for spots** and rubbing."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A pale purple tang in the morning is normal. Pale all day is a sign to look closer."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Purple tang pale colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my purple tang pale?",
+     "a": "Night colour, stress, bullying or diet."
+    },
+    {
+     "q": "Do tangs change colour at night?",
+     "a": "Yes, many turn pale and blotchy."
+    },
+    {
+     "q": "What should I feed a purple tang?",
+     "a": "Marine algae every day, plus pellets and frozen food."
+    },
+    {
+     "q": "Can I keep two tangs together?",
+     "a": "Zebrasoma tangs often fight."
+    },
+    {
+     "q": "What is HLLE?",
+     "a": "Pitting on the head and side, linked to diet and water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "What tangs eat",
+     "url": "/guides/tang-fish-care/food/"
+    },
+    {
+     "label": "Tang diseases",
+     "url": "/guides/tang-fish-care/diseases/"
+    },
+    {
+     "label": "Purple tang white spots",
+     "url": "/fish-health/purple-tang-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/purple-tang"
+    }
+   ]
+  }
+ ]
+}

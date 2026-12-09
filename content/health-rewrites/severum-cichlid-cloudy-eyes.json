@@ -1,0 +1,170 @@
+{
+ "slug": "severum-cichlid-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Severum With Cloudy Eyes: Water, Injury or Infection?",
+ "meta_description": "Cloudy eyes in a severum usually come from poor water in a big cichlid tank, an injury or an infection. How to tell which, and how to help the eyes clear.",
+ "intro": "Severums (Heros efasciatus) are large cichlids with big eyes. When an eye turns milky or white, the cause is usually water quality, an injury or a bacterial infection. Cloudy eyes are a sign rather than a disease, so finding the cause is the first step. Most cases clear once the cause is fixed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Both eyes: water quality"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes turn cloudy, the water is the first suspect. Severums are large fish that eat a lot and produce a lot of waste. Test ammonia, nitrite and nitrate, and do a water change if anything is off. The species profile on this site gives 24–28 °C and pH 6–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "One eye: injury"
+  },
+  {
+   "type": "p",
+   "text": "A single cloudy eye often follows an injury. Severums can scrape an eye on rocks or wood, or be hit in a fight with another cichlid. The profile notes that severums become territorial when breeding. Check for sharp decor and watch for fights."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "If the cloudiness spreads, the eye swells or the fish stops eating, a bacterial infection may be involved. Move the fish to a hospital tank and use an antibacterial treatment. The cloudy eye treatment guide explains when treatment is needed."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "Severums can live for many years. Older fish sometimes develop a permanent cloudiness in the eye. If the fish is old, eats well and the cloudiness does not change, it may be age-related."
+  },
+  {
+   "type": "h2",
+   "text": "Netting injuries"
+  },
+  {
+   "type": "p",
+   "text": "Eyes can be damaged when a fish is netted. Remove decor around the fish before netting, or guide it into a container rather than chasing it."
+  },
+  {
+   "type": "h2",
+   "text": "Clean water heals"
+  },
+  {
+   "type": "p",
+   "text": "Most cloudy eyes caused by water or minor injury clear within one to two weeks of clean water. Keep up regular water changes and feed a varied diet to help the fish heal."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Both eyes cloudy",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "One eye after a fight",
+     "Injury",
+     "Clean water"
+    ],
+    [
+     "Eye swollen and cloudy",
+     "Infection",
+     "Hospital tank, treat"
+    ],
+    [
+     "Old fish, stable cloudiness",
+     "Age",
+     "Nothing"
+    ],
+    [
+     "Cloudy after netting",
+     "Handling injury",
+     "Clean water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide if it is one eye or both.**",
+    "**Test the water.**",
+    "**Check decor** for sharp edges.",
+    "**Watch for fights.**",
+    "**Treat if it spreads.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Most cloudy eyes in severums clear up in clean water within a couple of weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my severum's eyes cloudy?",
+     "a": "Usually water quality, injury or infection."
+    },
+    {
+     "q": "Will the cloudy eye clear?",
+     "a": "Usually, within one to two weeks."
+    },
+    {
+     "q": "Do severums fight?",
+     "a": "They can be territorial when breeding."
+    },
+    {
+     "q": "Is cloudy eye contagious?",
+     "a": "The infection behind it may be."
+    },
+    {
+     "q": "What water do severums need?",
+     "a": "24–28 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Severum losing colour",
+     "url": "/fish-health/severum-cichlid-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

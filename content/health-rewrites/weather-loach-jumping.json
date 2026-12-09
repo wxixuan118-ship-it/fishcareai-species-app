@@ -1,0 +1,166 @@
+{
+ "slug": "weather-loach-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Weather Loach Jumping or Escaping: Why It Happens",
+ "meta_description": "Weather loaches are famous for restlessness and escape attempts. Why they dash to the surface, how weather and warm water play a part, and how to stop jumps.",
+ "intro": "Weather loaches (Misgurnus anguillicaudatus) are long, eel-shaped cool-water loaches from East Asia. They are known for getting restless, swimming up and down the glass, and sometimes jumping or squeezing out of the tank. Their common name comes from the old belief that they become active before storms. Most jumps have a cause you can fix, and a lid solves the rest.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Restless before a storm"
+  },
+  {
+   "type": "p",
+   "text": "Weather loaches are said to become restless when the air pressure drops before a storm. Many keepers notice bursts of activity on stormy days, with fish racing up and down the glass. This is normal for the species. The danger is that a restless loach finds a gap in the lid. A tight cover is essential."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 15–22 °C. Weather loaches are cool-water fish, and in a heated tropical tank they are stressed and short of oxygen. They can gulp air at the surface, and frequent trips upward in warm water often end in a jump. Keep them in an unheated tank and add surface movement."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "Weather loaches spend much of their time in the substrate, where waste builds up. The profile gives pH 6.5–7.5 and nitrate under 20 ppm. A sudden increase in surface trips or jumping points to the water. Test ammonia, nitrite and nitrate, and vacuum the substrate."
+  },
+  {
+   "type": "h2",
+   "text": "Escape routes"
+  },
+  {
+   "type": "p",
+   "text": "These loaches are slippery and can squeeze through surprisingly small gaps around filters, heaters and cables. Seal gaps with mesh or sponge and keep the lid closed. A loach found on the floor may still be alive if it has not dried out; return it to the tank gently."
+  },
+  {
+   "type": "h2",
+   "text": "Substrate and cover"
+  },
+  {
+   "type": "p",
+   "text": "Weather loaches like to burrow. Soft sand lets them dig and hide, and they are calmer when they can. On bare or sharp gravel they are more restless. Add plants, wood and caves so they have places to retreat."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that weather loaches can be aggressive towards similar species and fish with similar body shapes. Chasing between loaches can also lead to jumping. Give them enough space; the profile gives a 50 litre minimum, and these loaches grow long, so more is better."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Restless on stormy days",
+     "Pressure change",
+     "Normal, keep a lid"
+    ],
+    [
+     "Frequent trips to the surface",
+     "Warm water, low oxygen",
+     "Cool the tank"
+    ],
+    [
+     "Jumping after a change",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Loach found outside the tank",
+     "Escape through a gap",
+     "Seal gaps"
+    ],
+    [
+     "Restless on bare gravel",
+     "No place to burrow",
+     "Add sand"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fit a tight lid** and seal gaps.",
+    "**Check the temperature.**",
+    "**Test the water.**",
+    "**Add sand** for burrowing.",
+    "**Watch for chasing.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Weather loaches escape through tiny gaps. Seal openings around filters and cables."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Weather loach jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my weather loach jumping?",
+     "a": "Restlessness, warm water, poor water or chasing."
+    },
+    {
+     "q": "Do weather loaches predict the weather?",
+     "a": "They are said to get restless before storms."
+    },
+    {
+     "q": "Do weather loaches need a heater?",
+     "a": "Usually not. They prefer 15–22 °C."
+    },
+    {
+     "q": "Can weather loaches breathe air?",
+     "a": "Yes, they gulp air at the surface."
+    },
+    {
+     "q": "What substrate do they need?",
+     "a": "Soft sand for burrowing."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/weather-loach"
+    }
+   ]
+  }
+ ]
+}

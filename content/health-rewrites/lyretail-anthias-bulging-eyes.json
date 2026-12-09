@@ -1,0 +1,166 @@
+{
+ "slug": "lyretail-anthias-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Lyretail Anthias With Popeye: Injury, Water or Transport?",
+ "meta_description": "Popeye in a lyretail anthias may come from a crash into rock, poor water, or damage before it reached the shop. How to tell the cause and help the eye heal.",
+ "intro": "The lyretail anthias (Pseudanthias squamipinnis) is an active, colourful reef fish that lives in groups. Females are orange-gold; males are larger and usually more purple, with brighter fins, as the species profile on this site notes. When an anthias's eye bulges, the cause is usually an injury, the water, or damage that happened before the fish reached your tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye: often an injury"
+  },
+  {
+   "type": "p",
+   "text": "Anthias are fast swimmers, and a startled fish can crash into rock or glass. A single bulging eye, appearing suddenly in a fish that is still eating, is usually an injury. In clean, stable water, it often heals over one to three weeks. Keep the lights steady and avoid sudden movement near the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Damage before you bought it"
+  },
+  {
+   "type": "p",
+   "text": "Anthias are collected from the reef and shipped long distances. Some arrive with eye problems caused by rough handling or by being brought up too quickly from deeper water. These fish may show popeye within days of arriving. Quarantining new fish lets you treat them without risking the main tank."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: look at the water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes bulge, the water is the first suspect. The profile gives 24–27 °C, pH 8–8.3 and nitrate under 20 ppm. Test ammonia, nitrite, nitrate and salinity, and do a water change if anything is off. A bacterial infection can also cause both eyes to swell."
+  },
+  {
+   "type": "h2",
+   "text": "Fights within the group"
+  },
+  {
+   "type": "p",
+   "text": "Anthias live in groups with one male and several females. Two males in the same tank may fight, and eye injuries are common. Keep one male per group, or a large enough tank for several groups."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "p",
+   "text": "Clean water is the main treatment. Many keepers use Epsom salt to reduce swelling; the pop-eye treatment guide explains dosing. If the eye gets worse, turns cloudy or the fish stops eating, ask a marine fish vet about antibiotics in a quarantine tank."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding and stress"
+  },
+  {
+   "type": "p",
+   "text": "Anthias feed on plankton and need several small meals a day. Hungry, stressed anthias are more prone to illness. Feed small portions of frozen foods such as mysis and copepods several times a day. The profile gives a 125 litre minimum; a group needs much more swimming space."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "One eye after a fright",
+     "Injury",
+     "Clean water, wait"
+    ],
+    [
+     "Popeye in a new fish",
+     "Damage in transit",
+     "Quarantine, watch"
+    ],
+    [
+     "Both eyes bulging",
+     "Water or infection",
+     "Test, change water"
+    ],
+    [
+     "Two males fighting",
+     "Rivalry",
+     "One male per group"
+    ],
+    [
+     "Eye worsening, cloudy",
+     "Infection",
+     "Vet advice"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide if it is one eye or both.**",
+    "**Test the water** and salinity.",
+    "**Check for fighting.**",
+    "**Quarantine** new arrivals.",
+    "**Feed small meals** often."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Popeye from a single injury usually heals in clean water within a few weeks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lyretail anthias bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my anthias's eye bulging?",
+     "a": "Usually injury; water or infection if both eyes."
+    },
+    {
+     "q": "Will the eye heal?",
+     "a": "Often, within one to three weeks."
+    },
+    {
+     "q": "How many anthias should I keep?",
+     "a": "One male with several females."
+    },
+    {
+     "q": "How often should I feed anthias?",
+     "a": "Several small meals a day."
+    },
+    {
+     "q": "Should I quarantine anthias?",
+     "a": "Yes. Many arrive stressed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/lyretail-anthias"
+    }
+   ]
+  }
+ ]
+}

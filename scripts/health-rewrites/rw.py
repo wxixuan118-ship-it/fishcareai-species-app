@@ -114,6 +114,13 @@ SPECIES_NAMES = {
     'julii-cory': ['julii corys', 'julii cory', 'julii corydoras', 'julii cories', 'corydoras', 'cories', 'corys', 'cory'],
     'glass-catfish': ['glass catfish', 'ghost catfish', 'glass cats', 'kryptopterus', 'catfish'],
     'yoyo-loach': ['yoyo loaches', 'yoyo loach', 'yo-yo loach', 'yoyos', 'yoyo', 'botia', 'loaches', 'loach'],
+    'bala-shark': ['bala sharks', 'bala shark', 'silver sharks', 'silver shark', 'balas', 'bala', 'sharks', 'shark'],
+    'banggai-cardinalfish': ['banggai cardinalfish', 'banggai cardinals', 'banggai cardinal', 'banggais', 'banggai', 'cardinalfish', 'cardinals'],
+    'celestial-pearl-danio': ['celestial pearl danios', 'celestial pearl danio', 'galaxy rasboras', 'galaxy rasbora', 'cpds', 'cpd', 'danios', 'danio'],
+    'featherfin-catfish': ['featherfin catfish', 'featherfin squeakers', 'featherfin squeaker', 'featherfins', 'featherfin', 'synodontis', 'squeakers', 'catfish'],
+    'lyretail-anthias': ['lyretail anthias', 'lyretails', 'lyretail', 'anthias'],
+    'tinfoil-barb': ['tinfoil barbs', 'tinfoil barb', 'tinfoils', 'tinfoil', 'barbs', 'barb'],
+    'weather-loach': ['weather loaches', 'weather loach', 'weatherfish', 'dojo loaches', 'dojo loach', 'dojos', 'dojo', 'loaches', 'loach'],
 }
 
 

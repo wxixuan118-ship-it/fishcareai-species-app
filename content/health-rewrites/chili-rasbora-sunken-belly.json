@@ -1,0 +1,166 @@
+{
+ "slug": "chili-rasbora-sunken-belly",
+ "updated": "2026-12-09",
+ "meta_title": "Chili Rasbora With a Sunken Belly: Too Little Food?",
+ "meta_description": "Chili rasboras are tiny and often lose out at feeding time. Why their bellies sink, how to feed micro fish properly, and when thinness points to illness.",
+ "intro": "Chili rasboras (Boraras brigittae) are among the smallest fish kept in aquariums, with tiny mouths to match. A healthy chili has a gently rounded belly. A sunken, hollow belly means the fish is not getting enough food, or that something is using up the food it does eat. In such small fish, weight loss can become serious within a couple of weeks.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Losing out at feeding time"
+  },
+  {
+   "type": "p",
+   "text": "In a community tank, chilis are often too slow and too small to compete. Larger fish eat the food before it reaches them, and flakes may be too big for their mouths. Watch at feeding time: if the chilis dart at food but rarely catch it, they are probably going hungry. Feed in two places at once, or keep chilis in a tank of their own."
+  },
+  {
+   "type": "h2",
+   "text": "Food size matters"
+  },
+  {
+   "type": "p",
+   "text": "Chilis need very small food. Crushed flake, micro pellets, powdered fry food, baby brine shrimp and frozen cyclops are all good sizes. Feed small portions two or three times a day. Live or frozen foods are usually taken eagerly and help thin fish regain condition quickly."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "Many chilis are thin when they arrive in shops, after a long journey without food. A new group with sunken bellies often recovers within two weeks on plenty of small, frequent meals. If a fish does not fill out after that, look for other causes."
+  },
+  {
+   "type": "h2",
+   "text": "Internal parasites"
+  },
+  {
+   "type": "p",
+   "text": "A chili that eats well but stays thin, or gets thinner, may have internal parasites. White, stringy droppings support this. Ask a shop or fish vet about treatment; use the lowest dose, as tiny fish are easily overdosed. Wasting in one fish while others are fine points to illness rather than diet."
+  },
+  {
+   "type": "h2",
+   "text": "Males and females"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that males are redder. Males also tend to be slimmer than females. A slim but bright red male is not necessarily underfed. Compare fish of the same sex, and look for a hollow belly rather than a narrow body."
+  },
+  {
+   "type": "h2",
+   "text": "Water and tank"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C. Chilis do best in a planted, mature tank with plenty of fine surfaces where tiny food organisms grow between meals. Stable, clean water keeps appetite up. Test the water if a group stops eating."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Chilis miss food at feeding",
+     "Competition",
+     "Feed in two places"
+    ],
+    [
+     "Food too big",
+     "Mouth size",
+     "Micro foods"
+    ],
+    [
+     "New group thin",
+     "Shipping",
+     "Frequent small meals"
+    ],
+    [
+     "Eats well but stays thin",
+     "Parasites",
+     "Treatment, vet advice"
+    ],
+    [
+     "Slim red fish",
+     "Male shape",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch at feeding time.**",
+    "**Use micro foods.**",
+    "**Feed small meals** two or three times a day.",
+    "**Check droppings.**",
+    "**Test the water** if appetite drops."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A chili with a sunken belly can recover quickly on small, frequent meals if fed early."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Chili rasbora sunken belly FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my chili rasbora thin?",
+     "a": "Usually not enough food it can eat."
+    },
+    {
+     "q": "What should I feed chili rasboras?",
+     "a": "Micro foods, baby brine shrimp and frozen cyclops."
+    },
+    {
+     "q": "How often should I feed them?",
+     "a": "Two or three small meals a day."
+    },
+    {
+     "q": "Can chilis live with bigger fish?",
+     "a": "They often go hungry with fast tank mates."
+    },
+    {
+     "q": "Are male chilis slimmer?",
+     "a": "Yes, and they are redder."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Chili rasbora losing colour",
+     "url": "/fish-health/chili-rasbora-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chili-rasbora"
+    }
+   ]
+  }
+ ]
+}

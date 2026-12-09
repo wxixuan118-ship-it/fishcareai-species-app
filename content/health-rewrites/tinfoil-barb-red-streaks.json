@@ -1,0 +1,166 @@
+{
+ "slug": "tinfoil-barb-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Tinfoil Barb Red Streaks: Natural Fins, Crashes or Water?",
+ "meta_description": "Tinfoil barbs have red fins by nature, so streaks can be hard to read. How to tell normal colour from injury, poor water and infection in a big schooling fish.",
+ "intro": "Tinfoil barbs are large, silvery schooling fish with bright red fins edged in black. Because red is already part of their colour, owners are sometimes unsure whether red marks are normal. Natural colour is even and stays the same. Streaks, thin red lines in the body or patches on the snout and sides, usually come from injury, poor water or infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Normal colour"
+  },
+  {
+   "type": "p",
+   "text": "Healthy tinfoils have red or orange fins with a black edge on the dorsal fin and tail. The colour is even and bright. The body is silver or gold. Red appearing in the silver body, red lines in the fins running towards the body, or blotches around the mouth are not normal."
+  },
+  {
+   "type": "h2",
+   "text": "Crash injuries"
+  },
+  {
+   "type": "p",
+   "text": "Tinfoils are fast and nervous. When a light switches on suddenly or someone walks past, the school can bolt and crash into the glass or decor. Red marks on the snout, head or sides often follow. Dim the lights before switching them on, keep the tank away from busy doorways and use a lid."
+  },
+  {
+   "type": "h2",
+   "text": "Big fish, small tanks"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site lists 15–20 cm and a 60 litre tank, but tinfoil barbs commonly grow much larger, so this page does not use those figures. A school of big, hungry fish in a small tank fills the water with waste. Ammonia and nitrate irritate the fins and skin and cause red streaks. These fish need a very large tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6–7.5, hardness 5–15 dGH and nitrate under 20 ppm. Test ammonia, nitrite and nitrate. If any reading is high, do a partial water change and feed less until the filter catches up. Streaks from water quality usually fade within a week."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "Red streaks that spread, together with lethargy, ulcers or loss of appetite, suggest a bacterial infection. Move the fish to a hospital tank and use an antibacterial treatment. Ask a fish vet for advice on dosing large fish."
+  },
+  {
+   "type": "h2",
+   "text": "A proper school"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends at least six tinfoils to prevent bullying. In smaller groups, one fish may be chased and injured. A large group in a long tank spreads out the activity and reduces stress."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Even red fins with black edges",
+     "Natural colour",
+     "Nothing"
+    ],
+    [
+     "Red marks on the snout",
+     "Crash injury",
+     "Dim lights, lid"
+    ],
+    [
+     "Red lines in fins, crowded tank",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Spreading red, ulcers",
+     "Infection",
+     "Antibacterial"
+    ],
+    [
+     "One fish injured",
+     "Bullying",
+     "Bigger group"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with normal colour.**",
+    "**Test the water.**",
+    "**Check for crash injuries.**",
+    "**Treat if streaks spread.**",
+    "**Plan for a big tank.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Red fins are normal in tinfoils. Red in the silver body is not."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tinfoil barb red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are red fins normal on tinfoil barbs?",
+     "a": "Yes, with black edges."
+    },
+    {
+     "q": "Why does my tinfoil have red marks on its nose?",
+     "a": "Usually a crash into the glass."
+    },
+    {
+     "q": "How big do tinfoil barbs get?",
+     "a": "Much bigger than most tanks allow."
+    },
+    {
+     "q": "How many tinfoil barbs should I keep?",
+     "a": "At least six."
+    },
+    {
+     "q": "Will the red streaks fade?",
+     "a": "Usually, once the cause is fixed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tinfoil-barb"
+    }
+   ]
+  }
+ ]
+}

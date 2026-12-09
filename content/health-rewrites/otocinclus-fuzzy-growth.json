@@ -1,0 +1,170 @@
+{
+ "slug": "otocinclus-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Patches on Otocinclus: Columnaris, Fungus or Injury?",
+ "meta_description": "White fuzz on an oto is often columnaris in new arrivals, or fungus on a wound from being pulled off the glass. How to tell, and treat such a delicate fish.",
+ "intro": "Otocinclus are small, delicate catfish that cling to glass and leaves with a sucker mouth. Fuzzy white or grey patches on an oto usually mean one of two things: columnaris, a bacterial infection that is common in newly imported otos, or water mould growing on a wound. Both can move fast in a fish this small, so it pays to act early.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "New otos and columnaris"
+  },
+  {
+   "type": "p",
+   "text": "Most otos in shops have travelled a long way and been kept in crowded tanks. Columnaris often shows up in the first two weeks. It looks like flat greyish-white patches on the body, lips or fins, not like cotton. The patches spread quickly, and several fish in the same group are often affected. This is the more urgent of the two causes."
+  },
+  {
+   "type": "h2",
+   "text": "Cotton tufts on a wound"
+  },
+  {
+   "type": "p",
+   "text": "Water mould looks like white cotton with fine threads. It grows on damaged skin, and otos are easily damaged. The commonest cause is pulling an oto off the glass with a net or by hand; their sucker mouth holds on tightly and the skin tears. Always ease otos into a net or cup instead. Scrapes from rough decor are another cause."
+  },
+  {
+   "type": "h2",
+   "text": "Treating such a small fish"
+  },
+  {
+   "type": "p",
+   "text": "Otos are sensitive to many medications, and many keepers avoid salt with small catfish. Use a hospital tank if you can, dose exactly as the label says, never more, and add extra aeration because medication reduces oxygen. For columnaris, use an antibacterial treatment labelled for it; for cotton tufts, an antifungal. Ask a fish vet if you are unsure which one you are seeing."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature during treatment"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 21–26 °C and warns against spikes above 28 °C. Columnaris spreads faster in warm water, so keep the tank at the lower end of the range during treatment, not the top. Do not raise the heat as you would for ich."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a sick oto"
+  },
+  {
+   "type": "p",
+   "text": "Otos need to graze almost constantly, and a sick oto that stops feeding weakens quickly. Offer blanched courgette or spinach and an algae wafer in the hospital tank, and remove leftovers each morning. A fish that is still grazing has a much better chance of recovery."
+  },
+  {
+   "type": "h2",
+   "text": "A dead oto in the tank"
+  },
+  {
+   "type": "p",
+   "text": "Small fish that die among plants are easy to miss, and a dead oto quickly grows fuzzy fungus. If you see a motionless, fuzzy oto, check whether it is still alive. Remove dead fish quickly, as they foul the water and can spread infection to the rest of the group."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Flat grey patches, new fish",
+     "Columnaris",
+     "Antibacterial, urgent"
+    ],
+    [
+     "Cotton threads on a wound",
+     "Water mould",
+     "Antifungal, clean water"
+    ],
+    [
+     "Patch where the fish was netted",
+     "Injury, then fungus",
+     "Handle with a cup"
+    ],
+    [
+     "Several otos affected",
+     "Columnaris",
+     "Treat the group"
+    ],
+    [
+     "Motionless fuzzy fish",
+     "Possibly dead",
+     "Check and remove"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look closely**: flat patch or cotton tufts?",
+    "**Move the fish** to a hospital tank.",
+    "**Use the right treatment** at label dose.",
+    "**Keep the temperature moderate.**",
+    "**Keep feeding** vegetables and wafers."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never pull an oto off the glass. Their skin tears easily, and the wound often gets infected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Otocinclus fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white fuzz on my oto?",
+     "a": "Columnaris if it is a flat patch; fungus if it looks like cotton."
+    },
+    {
+     "q": "Can I use salt on otos?",
+     "a": "Many keepers avoid it with small catfish."
+    },
+    {
+     "q": "Should I raise the temperature?",
+     "a": "Not for columnaris. Keep it moderate."
+    },
+    {
+     "q": "How do I catch an oto safely?",
+     "a": "Ease it into a cup or net. Never pull it off the glass."
+    },
+    {
+     "q": "Why do new otos get sick?",
+     "a": "They are often stressed and weak after shipping."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Otocinclus tank size calculator",
+     "url": "/calculators/otocinclus-tank-size/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Otocinclus rapid breathing",
+     "url": "/fish-health/otocinclus-rapid-breathing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/otocinclus"
+    }
+   ]
+  }
+ ]
+}

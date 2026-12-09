@@ -1,0 +1,166 @@
+{
+ "slug": "banggai-cardinalfish-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Banggai Cardinalfish Not Eating: Mouthbrooding or Stress?",
+ "meta_description": "A Banggai cardinal that refuses food may be a male carrying eggs in his mouth. Other causes, from wild collection to bullying, and how to get it eating.",
+ "intro": "The Banggai cardinalfish (Pterapogon kauderni) is a slow, elegant reef fish with long fins and white spots on a silver and black body. It comes from a small group of islands in Indonesia and is listed as endangered, so the species profile on this site recommends captive-bred fish. A Banggai that stops eating may be doing something entirely normal: brooding eggs.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A male with a mouthful"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that the male carries the eggs and then the fry in his mouth for about three to four weeks, and does not eat during that time. A brooding male has a swollen throat and keeps his mouth slightly open. He hides near the rock and refuses all food. This is normal. Leave him alone, keep the water clean and offer food once he has released the young."
+  },
+  {
+   "type": "h2",
+   "text": "Wild-caught or captive-bred"
+  },
+  {
+   "type": "p",
+   "text": "Wild-caught Banggais often arrive stressed and in poor condition, and many refuse food in the first weeks. Captive-bred fish usually adapt much faster and take frozen foods readily. If you are buying, choose captive-bred. If you already have a wild fish that will not eat, try live brine shrimp or mysis to start it feeding."
+  },
+  {
+   "type": "h2",
+   "text": "Slow feeders lose out"
+  },
+  {
+   "type": "p",
+   "text": "Banggais move slowly and feed calmly. In a tank with fast, greedy fish, they may miss most of the food. Feed near where the Banggai rests, or use a feeding tube or pipette to deliver food close to it. Small, frequent meals of mysis, brine shrimp and other small frozen foods work best."
+  },
+  {
+   "type": "h2",
+   "text": "Bullying among Banggais"
+  },
+  {
+   "type": "p",
+   "text": "The profile says Banggais can be kept in groups if space allows. In a smaller tank, adults often become territorial and chase each other, especially when pairs form. A Banggai that is chased away from food will hide and stop eating. Watch the group; you may need to rehome some fish."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 8.1–8.4, alkalinity 8–12 dKH and nitrate under 5 ppm, a stricter nitrate target than for many reef fish. Test the water if a Banggai stops eating, and keep salinity stable."
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine and illness"
+  },
+  {
+   "type": "p",
+   "text": "New fish can carry disease, and a Banggai that stops eating, breathes fast or shows spots may be ill. Quarantining new arrivals lets you watch them and treat problems before they reach your main tank."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Swollen throat, mouth ajar",
+     "Male brooding",
+     "Leave him alone"
+    ],
+    [
+     "New fish refusing food",
+     "Wild-caught stress",
+     "Live food to start"
+    ],
+    [
+     "Misses food to faster fish",
+     "Competition",
+     "Target feed"
+    ],
+    [
+     "Chased by other Banggais",
+     "Territory",
+     "Rehome some fish"
+    ],
+    [
+     "Not eating, fast breathing",
+     "Illness or water",
+     "Test, quarantine"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for a swollen throat.**",
+    "**Watch at feeding time.**",
+    "**Offer live or frozen mysis.**",
+    "**Test nitrate and salinity.**",
+    "**Watch for bullying.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A brooding male can go three to four weeks without food. Do not try to force him to eat."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Banggai cardinalfish not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Banggai not eating?",
+     "a": "He may be brooding eggs, or stressed."
+    },
+    {
+     "q": "How long do Banggai males brood?",
+     "a": "About three to four weeks."
+    },
+    {
+     "q": "What do Banggai cardinals eat?",
+     "a": "Mysis, brine shrimp and small frozen foods."
+    },
+    {
+     "q": "Are Banggai cardinals endangered?",
+     "a": "Yes. Choose captive-bred fish."
+    },
+    {
+     "q": "Can I keep a group?",
+     "a": "In a large tank, yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/banggai-cardinalfish"
+    }
+   ]
+  }
+ ]
+}

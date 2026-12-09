@@ -1,0 +1,170 @@
+{
+ "slug": "figure-eight-puffer-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Figure Eight Puffer: Ich in a Brackish Fish",
+ "meta_description": "Figure eight puffers often catch ich in freshwater shop tanks. How to spot it, why puffers need gentle treatment, and how brackish water helps prevent it.",
+ "intro": "The figure eight puffer (Dichotomyctere ocellatus) is a small brackish-water puffer with a gold and dark green pattern on its back and a pale belly. Its belly is normally white, so white on the underside is not a disease. Small white grains scattered over the fins, back and eyes are a different matter: that is usually ich.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What ich looks like on a puffer"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as tiny raised white dots, about the size of grains of salt. On a puffer, they are easiest to see against the dark back and on the clear fins. Affected puffers may rub against decor, stop eating, stay pale and hang near the surface or the filter. The number of spots grows from day to day."
+  },
+  {
+   "type": "h2",
+   "text": "Freshwater shop tanks"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site describes the figure eight as a brackish fish. Many shops keep them in fresh water, where they are stressed and prone to ich. Freshwater ich does not survive well in brackish water, which is one reason figure eights kept at the right salinity rarely get it. Many outbreaks start just after purchase."
+  },
+  {
+   "type": "h2",
+   "text": "Gentle treatment"
+  },
+  {
+   "type": "p",
+   "text": "Puffers have no scales and are sensitive to many medications, especially those containing copper. Use treatments labelled safe for scaleless fish or invertebrates, at the lowest effective dose, and watch the fish closely. Many keepers treat ich in brackish puffers by slowly raising the salinity over several days, which freshwater ich cannot tolerate. Ask a fish vet or experienced shop if you are unsure."
+  },
+  {
+   "type": "h2",
+   "text": "Raising salinity slowly"
+  },
+  {
+   "type": "p",
+   "text": "Change salinity gradually, in small steps over days, using marine salt mixed in a separate container. Sudden changes stress puffers more than the ich does. A hydrometer or refractometer is essential. The figure eight puffer care guide explains the right range for this species."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding during treatment"
+  },
+  {
+   "type": "p",
+   "text": "Puffers are carnivores. Offer small snails, frozen bloodworm and other meaty foods to keep a sick puffer eating. A puffer that keeps eating usually recovers well. Snails also wear down the puffer's teeth, which keep growing throughout its life."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 8–8.5, nitrate under 20 ppm and a 100 litre minimum. Puffers produce a lot of waste and are sensitive to ammonia and nitrite. Keep the water clean during treatment, and test it whenever the puffer looks unwell."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "White belly",
+     "Normal colour",
+     "Nothing"
+    ],
+    [
+     "Salt-like grains on back and fins",
+     "Ich",
+     "Gentle treatment"
+    ],
+    [
+     "Spots soon after purchase",
+     "Shop tank ich",
+     "Treat; check salinity"
+    ],
+    [
+     "Pale puffer, not eating",
+     "Stress or illness",
+     "Test water, check spots"
+    ],
+    [
+     "Fish rubbing on decor",
+     "Parasites",
+     "Look closely"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for raised white grains.**",
+    "**Avoid copper** and harsh medications.",
+    "**Raise salinity slowly** if you keep it brackish.",
+    "**Keep feeding** meaty foods.",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Puffers have no scales and react badly to copper. Check every medication label before using it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Figure eight puffer white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is my puffer's white belly normal?",
+     "a": "Yes. The belly is naturally pale."
+    },
+    {
+     "q": "How do I treat ich on a puffer?",
+     "a": "Gently, with puffer-safe treatment or slowly raised salinity."
+    },
+    {
+     "q": "Do figure eight puffers need salt?",
+     "a": "They are brackish fish."
+    },
+    {
+     "q": "Can I use copper on puffers?",
+     "a": "No. Puffers are sensitive to it."
+    },
+    {
+     "q": "What do figure eight puffers eat?",
+     "a": "Snails and meaty foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Figure 8 puffer care",
+     "url": "/guides/puffer-fish-care/figure-8-puffer/"
+    },
+    {
+     "label": "Puffer fish diseases",
+     "url": "/guides/puffer-fish-care/diseases/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/figure-eight-puffer"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "rainbow-shark-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Rainbow Shark: Females, Feeding or Dropsy?",
+ "meta_description": "Female rainbow sharks are fuller than males, and these grazers can swell on rich food. How to tell a normal female from overfeeding, constipation or dropsy.",
+ "intro": "Rainbow sharks (Epalzeorhynchos frenatum) are slim, dark-bodied fish with red fins that patrol the bottom of the tank and claim a territory. The species profile on this site describes them as aggressive towards their own kind. A rainbow shark that suddenly looks thicker through the middle is usually either a mature female or a fish eating the wrong things, and only occasionally a sick one.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Reading the outline"
+  },
+  {
+   "type": "p",
+   "text": "Seen from the side, a healthy rainbow shark has a straight, almost flat belly line. Mature females are deeper through the middle; males stay slimmer, and many show a thin black edge along the anal fin. If your fish has always been a little deeper and still patrols, chases and feeds, its shape is probably just its sex."
+  },
+  {
+   "type": "h2",
+   "text": "A grazer that steals pellets"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, rainbow sharks rasp algae, biofilm and tiny animals off rocks and wood. In a community tank, the territory holder often takes the sinking pellets meant for catfish and loaches, and gets far more rich food than it needs. That can leave it swollen. Feed the bottom dwellers after lights out, and give the rainbow shark algae wafers and blanched courgette instead."
+  },
+  {
+   "type": "h2",
+   "text": "When nothing is coming out"
+  },
+  {
+   "type": "p",
+   "text": "If the swelling sits towards the back of the belly and you have not seen droppings for a couple of days, the gut may be blocked. Skip feeding for a day or two, then give a few pieces of shelled pea or some frozen daphnia, both of which help things move. Avoid dry pellets until it is passing waste again."
+  },
+  {
+   "type": "h2",
+   "text": "Fluid under the scales"
+  },
+  {
+   "type": "p",
+   "text": "Fluid building up in the body pushes the scales outward so they stand away from the skin, and the eyes may bulge. This is dropsy, usually caused by an infection or organ damage. Move the fish to a hospital tank and ask a fish vet what to treat with. When the scales have already lifted, recovery is uncommon."
+  },
+  {
+   "type": "h2",
+   "text": "Losing a territory war"
+  },
+  {
+   "type": "p",
+   "text": "Two rainbow sharks, or a rainbow shark and a red-tailed black shark, will fight over the same ground. The loser hides, eats in snatches and is stressed all the time, which leaves it open to internal infection. One rainbow shark per tank, with plenty of caves and wood to break up sight lines, prevents most of this."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 6.5–7.5 and a 200 litre minimum. Check ammonia, nitrite and nitrate whenever a fish changes shape, because poor water is behind many cases of dropsy."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Deeper body, active and territorial",
+     "Mature female",
+     "Nothing"
+    ],
+    [
+     "Swollen after catfish pellets",
+     "Rich diet",
+     "Feed algae, feed others later"
+    ],
+    [
+     "No droppings for two days",
+     "Blocked gut",
+     "Fast, then peas"
+    ],
+    [
+     "Scales standing out",
+     "Dropsy",
+     "Hospital tank, vet"
+    ],
+    [
+     "Swollen and hiding from a rival",
+     "Stress",
+     "One shark per tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at the belly line** from the side.",
+    "**Watch who eats the sinking food.**",
+    "**Check for droppings.**",
+    "**Look at the scales** from above.",
+    "**Keep one rainbow shark** per tank."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Feed bottom dwellers after lights out so the rainbow shark cannot take all the rich food."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated rainbow shark FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my rainbow shark fat?",
+     "a": "It may be a female, or eating too many pellets."
+    },
+    {
+     "q": "How can I tell male and female rainbow sharks?",
+     "a": "Females are deeper; males slimmer, often with a black edge on the anal fin."
+    },
+    {
+     "q": "What do rainbow sharks eat?",
+     "a": "Mostly algae and vegetables, with some meaty food."
+    },
+    {
+     "q": "Can I keep two rainbow sharks?",
+     "a": "Usually not. They fight over territory."
+    },
+    {
+     "q": "What size tank do rainbow sharks need?",
+     "a": "At least 200 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Rainbow shark jumping",
+     "url": "/fish-health/rainbow-shark-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-shark"
+    }
+   ]
+  }
+ ]
+}

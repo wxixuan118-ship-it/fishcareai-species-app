@@ -1,0 +1,178 @@
+{
+ "slug": "severum-cichlid-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Severum Losing Colour: Mood, Rank or Diet?",
+ "meta_description": "Severums change colour with mood, rank and breeding, and some types are pale by nature. How to tell normal changes from a fish that is stressed or unwell.",
+ "intro": "Severums (Heros efasciatus) are large South American cichlids that come in several colour forms, from the greenish-gold wild type to the pale gold severum. They also change colour with mood. A severum that looks paler than usual is not always sick. The key is to know what is normal for your fish and look at the rest of its behaviour.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Colour forms"
+  },
+  {
+   "type": "p",
+   "text": "Gold severums are naturally pale yellow, and red-spotted forms have scattered red dots. Wild-type severums are greener, with a dark band near the tail. A gold severum will never look like a wild one. Compare your fish with how it looked when it was healthy, not with photos of other forms."
+  },
+  {
+   "type": "h2",
+   "text": "Mood and dark bars"
+  },
+  {
+   "type": "p",
+   "text": "Severums can show dark vertical bars or fade them out within minutes. A frightened fish may turn pale or darken. Young fish often show bars more strongly than adults. These changes are normal if they come and go."
+  },
+  {
+   "type": "h2",
+   "text": "Rank and bullying"
+  },
+  {
+   "type": "p",
+   "text": "In a tank with other cichlids, the dominant fish is usually the most colourful. A subordinate severum may stay pale and hide. Watch at feeding time and look for chasing. More cover, a bigger tank or rehoming the bully helps."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that severums become territorial when breeding. Breeding pairs often change colour, sometimes darkening or showing stronger markings. A pair that is guarding a spot and chasing others is behaving normally."
+  },
+  {
+   "type": "h2",
+   "text": "Juveniles and adults"
+  },
+  {
+   "type": "p",
+   "text": "Young severums often look very different from adults. They are paler and show stronger vertical bars, and the full colour of the adult develops slowly over the first year or two. A juvenile that looks washed out next to an adult is usually just young. Males often develop more red-brown spotting and patterning on the face as they mature, while females stay plainer."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "A varied diet with spirulina pellets, vegetables and some frozen food helps keep colour. Fish fed only one cheap pellet may fade over time."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C and pH 6–7.5. Rising nitrate is a common cause of slow fading in large cichlids. Test the water and keep up regular water changes. A fish that is pale, hiding and not eating may be ill."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Pale yellow fish",
+     "Gold form",
+     "Nothing"
+    ],
+    [
+     "Bars come and go",
+     "Mood",
+     "Nothing"
+    ],
+    [
+     "Pale and chased",
+     "Low rank",
+     "More cover"
+    ],
+    [
+     "Pair changes colour",
+     "Breeding",
+     "Normal"
+    ],
+    [
+     "Slow fading, high nitrate",
+     "Water quality",
+     "Water changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Know your colour form.**",
+    "**Watch for chasing.**",
+    "**Vary the diet.**",
+    "**Test nitrate.**",
+    "**Watch for other signs** of illness."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Severums change colour with mood. A pale fish that eats and swims normally is usually fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my severum pale?",
+     "a": "Mood, rank, diet or water."
+    },
+    {
+     "q": "Are gold severums naturally pale?",
+     "a": "Yes, they are pale yellow."
+    },
+    {
+     "q": "Do severums change colour?",
+     "a": "Yes, with mood and breeding."
+    },
+    {
+     "q": "Can diet improve colour?",
+     "a": "A varied diet helps."
+    },
+    {
+     "q": "What water do severums need?",
+     "a": "24–28 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Severum not eating",
+     "url": "/fish-health/severum-cichlid-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

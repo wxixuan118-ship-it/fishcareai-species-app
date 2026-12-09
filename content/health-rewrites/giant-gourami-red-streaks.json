@@ -1,0 +1,170 @@
+{
+ "slug": "giant-gourami-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on a Giant Gourami: Injury, Water or Infection?",
+ "meta_description": "Red streaks in a giant gourami's fins or body often follow ammonia, injury or infection. How to tell normal red fins from a warning sign and what to do.",
+ "intro": "Giant gouramis grow into very large, long-lived fish. The species profile on this site describes them as air-breathers that tolerate a wide range of temperatures and pH. Red streaks, thin red lines in the fins or patches on the body, are blood vessels showing through irritated tissue. In a fish this big, they usually point to water quality, injury or infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Natural red fins"
+  },
+  {
+   "type": "p",
+   "text": "Some giant gouramis, such as the red-tail form, have red or orange fins naturally. That colour is even and present all the time. Streaks are different: they are thin, darker red lines that appear where the fins were clear before, often running along the fin rays, or red patches on the body."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia in a big fish's tank"
+  },
+  {
+   "type": "p",
+   "text": "A large gourami eats a lot and produces a lot of waste. In a tank that is too small or poorly filtered, ammonia and nitrate build up and irritate the fins and gills, causing red streaks. Test the water first. If ammonia or nitrite is above zero, do a partial water change and feed less until the filter catches up."
+  },
+  {
+   "type": "h2",
+   "text": "Injury"
+  },
+  {
+   "type": "p",
+   "text": "Giant gouramis are powerful and can bump into decor, the glass or the lid when startled. They also need to reach the surface to breathe. A fish that hits the lid while rushing to the surface may have red marks on its head or back. Keep a gap under the lid and avoid sudden noise and movement near the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Bacterial infection"
+  },
+  {
+   "type": "p",
+   "text": "Red streaks that spread, together with lethargy, clamped fins, ulcers or a loss of appetite, suggest a bacterial infection. Move the fish to a hospital tank if you have one big enough, or treat the main tank with an antibacterial treatment after removing filter carbon. Ask a fish vet for advice on dosing for a large fish."
+  },
+  {
+   "type": "h2",
+   "text": "Clean water heals"
+  },
+  {
+   "type": "p",
+   "text": "Mild streaks from water quality usually fade within a week once the water improves. Keep up regular water changes and vacuum the substrate, as large fish produce waste quickly. The profile gives 20–30 °C and pH 6.5–8.0, so a steady temperature in that range is enough."
+  },
+  {
+   "type": "h2",
+   "text": "Space for a big fish"
+  },
+  {
+   "type": "p",
+   "text": "Giant gouramis outgrow most home tanks, and a cramped fish lives in poor water. Plan for a very large tank or pond. More water dilutes waste and gives the fish room to turn without hitting things."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Even red colour on fins",
+     "Natural colour",
+     "Nothing"
+    ],
+    [
+     "Thin red lines in clear fins",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Red marks on head or back",
+     "Injury",
+     "Keep a gap under the lid"
+    ],
+    [
+     "Spreading streaks, ulcers",
+     "Infection",
+     "Antibacterial, vet advice"
+    ],
+    [
+     "Streaks in a crowded tank",
+     "Waste build-up",
+     "Bigger tank, more filtration"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia, nitrite and nitrate.**",
+    "**Do a partial water change.**",
+    "**Check for injuries.**",
+    "**Treat if streaks spread.**",
+    "**Plan for adult size.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Red streaks from water problems usually fade within a week of clean water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Giant gourami red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my giant gourami have red streaks?",
+     "a": "Usually water quality, injury or infection."
+    },
+    {
+     "q": "Are red fins normal?",
+     "a": "In some forms, yes. Streaks are not."
+    },
+    {
+     "q": "Do giant gouramis need air?",
+     "a": "Yes. They breathe from the surface."
+    },
+    {
+     "q": "How big do giant gouramis get?",
+     "a": "Very large; they outgrow most home tanks."
+    },
+    {
+     "q": "Will the red streaks go away?",
+     "a": "Usually, once the cause is fixed."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Giant gourami not eating",
+     "url": "/fish-health/giant-gourami-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-gourami"
+    }
+   ]
+  }
+ ]
+}

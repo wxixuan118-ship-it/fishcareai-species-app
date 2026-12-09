@@ -1,0 +1,170 @@
+{
+ "slug": "peppered-cory-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Peppered Corys: Ich and Gentle Treatment",
+ "meta_description": "Peppered corys catch ich like other fish but are sensitive to some treatments. How to tell ich from normal markings and treat bottom-dwelling catfish safely.",
+ "intro": "Peppered corys (Corydoras paleatus) are hardy, peaceful catfish with a mottled grey-green body and a pale belly. Their pale underside and silvery patches are normal. Small raised white dots scattered over the fins and body are not; they are usually ich. Corys catch it like other fish, but they need a little more care during treatment.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What ich looks like on corys"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as small white grains about the size of salt, on the fins, body and sometimes the barbels. On a cory, they are easiest to see on the dark blotches and the clear fins. Affected corys may dart to the surface more often, scratch against the substrate and clamp their fins. The number of spots grows daily."
+  },
+  {
+   "type": "h2",
+   "text": "Normal markings"
+  },
+  {
+   "type": "p",
+   "text": "Peppered corys have a pale belly and light patches between the dark blotches on the sides. These are flat and stay the same. White fuzz on the barbels or mouth is different again and may be a bacterial infection rather than ich."
+  },
+  {
+   "type": "h2",
+   "text": "Gentle treatment"
+  },
+  {
+   "type": "p",
+   "text": "Catfish such as corys are sensitive to some medications. Many keepers use ich treatments at half the recommended dose with corys, and check whether the product is labelled safe for catfish. Add extra aeration, as medication reduces oxygen. The ich treatment guide covers the full process."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. Peppered corys prefer cooler water than many tropical fish. Raising the temperature speeds up the ich life cycle, but with peppered corys raise it only a little and slowly, and rely on medication more than heat."
+  },
+  {
+   "type": "h2",
+   "text": "Keep treating"
+  },
+  {
+   "type": "p",
+   "text": "Ich has stages in the water and substrate that medication cannot reach until they hatch. Keep treating for several days after the last spot falls off. Vacuuming the substrate during treatment removes some of the parasites before they hatch."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "Most ich outbreaks start with new fish or a sudden drop in temperature. Quarantine new fish for a few weeks and keep the heater stable. The profile gives pH 6–7 and nitrate under 20 ppm; clean water keeps corys resistant."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it is",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Salt-like grains on fins and body",
+     "Ich",
+     "Gentle treatment"
+    ],
+    [
+     "Pale belly and light patches",
+     "Normal markings",
+     "Nothing"
+    ],
+    [
+     "White fuzz on barbels",
+     "Possible infection",
+     "Clean water, watch"
+    ],
+    [
+     "Spots after new fish",
+     "Ich from newcomers",
+     "Treat; quarantine next time"
+    ],
+    [
+     "Spots after a cold night",
+     "Temperature drop",
+     "Check the heater"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Confirm the spots are ich.**",
+    "**Use a catfish-safe treatment** at half dose.",
+    "**Add aeration.**",
+    "**Raise the temperature slightly.**",
+    "**Vacuum the substrate** and keep treating."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Corys are sensitive to some ich medications. Check the label and start at half dose."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peppered cory white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I treat ich on corys?",
+     "a": "Use a catfish-safe treatment, often at half dose."
+    },
+    {
+     "q": "Is my cory's pale belly normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can I raise the temperature for corys?",
+     "a": "A little, slowly."
+    },
+    {
+     "q": "How long does treatment take?",
+     "a": "Usually one to two weeks."
+    },
+    {
+     "q": "Why do corys get ich?",
+     "a": "Usually from new fish or a temperature drop."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Peppered cory darting",
+     "url": "/fish-health/peppered-cory-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

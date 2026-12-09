@@ -1,0 +1,170 @@
+{
+ "slug": "yoyo-loach-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on a Yoyo Loach: Substrate, Water or Infection?",
+ "meta_description": "Yoyo loaches dig and graze on the bottom, so red streaks often start where they touch dirty or sharp substrate. How to find the cause and treat it.",
+ "intro": "Yoyo loaches spend their days digging through the substrate, poking their barbels into every gap. That makes the bottom of the tank the first place to look when red streaks appear on their fins, belly or around the mouth. Red streaks are blood vessels showing through irritated or infected tissue, and they are a sign to act rather than wait.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Dirty substrate"
+  },
+  {
+   "type": "p",
+   "text": "Food and waste sink into the substrate and rot there. A loach that digs through that layer all day is exposed to bacteria and ammonia right at its skin and gills. Red streaks on the belly and fins are a common result. Vacuum the substrate during water changes, and do not overfeed sinking food."
+  },
+  {
+   "type": "h2",
+   "text": "Sharp gravel"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site suggests sand or fine gravel for yoyo loaches. Sharp or coarse gravel scratches the belly and wears down the barbels. Those scratches can become infected and show as red marks. Switching to soft sand protects the fish."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "If several fish show red streaks, test the water. Ammonia and nitrite burn the fins and gills and cause redness. The profile gives nitrate under 20 ppm. Do a partial water change and test again the next day. Streaks caused by water quality usually fade within a week."
+  },
+  {
+   "type": "h2",
+   "text": "Bacterial infection"
+  },
+  {
+   "type": "p",
+   "text": "Streaks that spread, ulcers, red patches at the base of the fins or a loach that stops eating point to a bacterial infection. Move the fish to a hospital tank and use an antibacterial treatment. Loaches can be sensitive to some medications, so follow the label and add extra aeration."
+  },
+  {
+   "type": "h2",
+   "text": "Fighting"
+  },
+  {
+   "type": "p",
+   "text": "Yoyo loaches are lively and play-fight, chasing and nipping each other. Small marks from this are normal. A fish with repeated injuries may be bullied, especially in a small group. Keep at least five so the activity is spread out."
+  },
+  {
+   "type": "h2",
+   "text": "Hiding places"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that yoyo loaches are shy and need plenty of hiding places, with a 100 litre minimum. A stressed loach is more prone to infection. Caves, wood and plants help them settle. The profile gives 22–26 °C and pH 6.5–7.5."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Red belly, dirty substrate",
+     "Waste in the substrate",
+     "Vacuum, water change"
+    ],
+    [
+     "Red scratches, coarse gravel",
+     "Injury",
+     "Switch to sand"
+    ],
+    [
+     "Several fish with streaks",
+     "Ammonia or nitrite",
+     "Test, change water"
+    ],
+    [
+     "Spreading red, ulcers",
+     "Infection",
+     "Antibacterial"
+    ],
+    [
+     "Small marks after chasing",
+     "Play-fighting",
+     "Normal"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test the water.**",
+    "**Vacuum the substrate.**",
+    "**Check the gravel** for sharp edges.",
+    "**Treat if streaks spread.**",
+    "**Keep a group** of five or more."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Clean, soft sand prevents many belly and barbel problems in loaches."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Yoyo loach red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my yoyo loach have red streaks?",
+     "a": "Dirty substrate, poor water or infection."
+    },
+    {
+     "q": "What substrate do yoyo loaches need?",
+     "a": "Sand or fine gravel."
+    },
+    {
+     "q": "Do yoyo loaches fight?",
+     "a": "They play-fight, which is normal."
+    },
+    {
+     "q": "Will red streaks go away?",
+     "a": "Usually, once the cause is fixed."
+    },
+    {
+     "q": "Are loaches sensitive to medication?",
+     "a": "Some are. Follow the label and add aeration."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Bloated yoyo loach",
+     "url": "/fish-health/yoyo-loach-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/yoyo-loach"
+    }
+   ]
+  }
+ ]
+}

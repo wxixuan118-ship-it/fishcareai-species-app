@@ -1,0 +1,174 @@
+{
+ "slug": "bala-shark-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Bala Shark: Overfed, Constipated or Dropsy?",
+ "meta_description": "Bala sharks are greedy and grow large. Why a bala looks bloated, how to tell overfeeding from constipation or dropsy, and how to feed a school properly.",
+ "intro": "Bala sharks are not sharks but large, silver cyprinids from Southeast Asia with black-edged fins. The species profile on this site gives an adult size of about 35 cm and a 350 litre minimum. Balas have a slim, torpedo-shaped body, so a swollen belly is easy to spot. Most bloating comes from feeding, and a few cases from illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it bloating or just a big bala?"
+  },
+  {
+   "type": "p",
+   "text": "Young balas are slim, but adults fill out into a deep, muscular torpedo. Look from above: a healthy bala narrows evenly from head to tail. A bloated one bulges behind the pectoral fins and the belly sags below the line of the body. Swimming should be smooth, with the black-edged fins held open. A fish that struggles to hold its position, or tilts, needs a closer look."
+  },
+  {
+   "type": "h2",
+   "text": "Overfeeding"
+  },
+  {
+   "type": "p",
+   "text": "Balas eat eagerly and race for food. A school fed large amounts of flake or pellets can look swollen after meals. The swelling should go down within a day. Feed what the school finishes in two minutes, once or twice a day, and skip a day each week."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "A bala that stops passing droppings, or trails long strings, may be constipated. A diet of only dry food is the usual cause. Fast the fish for a day, then offer shelled peas, blanched vegetables or frozen daphnia. Balas are omnivores and do better with variety."
+  },
+  {
+   "type": "h2",
+   "text": "Mature females"
+  },
+  {
+   "type": "p",
+   "text": "Adult female balas are often a little fuller in the belly than males. A slightly rounder fish that eats and swims normally is likely a female and healthy."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "If the scales lift like a pine cone, the eyes bulge or the swelling stays for days, the fish may have dropsy, a build-up of fluid from infection or organ damage. Move it to a hospital tank and ask a fish vet about an antibacterial treatment. Advanced cases rarely recover."
+  },
+  {
+   "type": "h2",
+   "text": "Cramped tanks"
+  },
+  {
+   "type": "p",
+   "text": "The profile describes balas as peaceful schooling fish that need very large tanks. Balas kept in small tanks live in poor water and are stressed, which makes internal illness more likely. Plan for their adult size from the start."
+  },
+  {
+   "type": "h2",
+   "text": "Water and lids"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6–8 and nitrate under 40 ppm, and warns that balas jump when startled. Keep a tight lid on the tank and test the water if a fish looks bloated."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Swollen after a meal",
+     "Overfeeding",
+     "Smaller meals"
+    ],
+    [
+     "No droppings",
+     "Constipation",
+     "Fast, then peas"
+    ],
+    [
+     "Slightly rounder fish",
+     "Female",
+     "Nothing"
+    ],
+    [
+     "Scales raised",
+     "Dropsy",
+     "Hospital tank, vet"
+    ],
+    [
+     "Bloated in a small tank",
+     "Stress and poor water",
+     "Bigger tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fast for a day.**",
+    "**Offer peas** or vegetables.",
+    "**Check the scales.**",
+    "**Test the water.**",
+    "**Plan for adult size.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Most bloated balas are overfed. Smaller, varied meals usually fix it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated bala shark FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bala shark bloated?",
+     "a": "Usually overfeeding or constipation."
+    },
+    {
+     "q": "What should I feed bala sharks?",
+     "a": "A varied diet with vegetables and frozen food."
+    },
+    {
+     "q": "How big do bala sharks get?",
+     "a": "About 35 cm."
+    },
+    {
+     "q": "Do bala sharks jump?",
+     "a": "Yes, when startled. Keep a lid on."
+    },
+    {
+     "q": "Can bala sharks get dropsy?",
+     "a": "Yes. Look for raised scales."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bala-shark"
+    }
+   ]
+  }
+ ]
+}

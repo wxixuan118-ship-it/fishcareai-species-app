@@ -1,0 +1,166 @@
+{
+ "slug": "featherfin-catfish-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Featherfin Catfish: Swallowed Tank Mate or Illness?",
+ "meta_description": "Featherfin catfish eat small fish and gorge at night, so a sudden bulge is often a meal. How to tell that from illness in a catfish with no scales.",
+ "intro": "The featherfin catfish (Synodontis eupterus) is a large African catfish named for the long, feathery extensions on its dorsal fin. The species profile on this site notes that it is sold small but can reach 30 cm and live more than 15 years, and that it may eat small tank mates. A bloated featherfin is often simply well fed, or has eaten another fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A missing tank mate"
+  },
+  {
+   "type": "p",
+   "text": "Featherfins are active at night and will eat any fish small enough to swallow. If a small tetra or rasbora disappears and the catfish has a sudden, lumpy bulge, it has probably eaten it. The swelling goes down over a day or two as the meal is digested. The answer is to keep the catfish with fish too big to swallow."
+  },
+  {
+   "type": "h2",
+   "text": "Greedy feeding at night"
+  },
+  {
+   "type": "p",
+   "text": "Synodontis catfish are greedy and eat most at night. A featherfin that gets all the sinking pellets after lights out can look round the next morning. Feed measured amounts, soak dry pellets first and include frozen foods and some vegetables. One fast day a week helps."
+  },
+  {
+   "type": "h2",
+   "text": "Upside down is normal"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes, from FishBase, that this catfish can swim upside down. A featherfin swimming or resting belly-up under wood is behaving normally and does not have a swim bladder problem. Check the belly shape instead."
+  },
+  {
+   "type": "h2",
+   "text": "No scales, no pine cone"
+  },
+  {
+   "type": "p",
+   "text": "In scaled fish, dropsy makes the scales stand out like a pine cone. Catfish such as Synodontis have no scales, so that sign cannot appear. Look instead for a tight, shiny, swollen belly that stays for days, bulging eyes, red patches on the skin and a fish that stops eating. These point to infection or fluid build-up and need a hospital tank and vet advice."
+  },
+  {
+   "type": "h2",
+   "text": "Young fish growing"
+  },
+  {
+   "type": "p",
+   "text": "Featherfins grow a lot in their first years. A juvenile that fills out evenly as it grows is not bloated. Compare its shape with photos of adults: a healthy adult has a deep body with a broad head and a gentle belly curve."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6.5–7.5, hardness 5–15 dGH, nitrate under 20 ppm and a 200 litre minimum. It also notes that featherfins become territorial with other Synodontis, so each needs its own cave or wood. Test the water if a catfish looks bloated for more than a couple of days."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Sudden bulge, small fish missing",
+     "Ate a tank mate",
+     "Bigger tank mates"
+    ],
+    [
+     "Round in the morning",
+     "Night feeding",
+     "Measured meals"
+    ],
+    [
+     "Swimming upside down",
+     "Normal behaviour",
+     "Nothing"
+    ],
+    [
+     "Tight, shiny belly for days",
+     "Infection or fluid",
+     "Hospital tank, vet"
+    ],
+    [
+     "Juvenile filling out",
+     "Growth",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the small fish.**",
+    "**Feed measured amounts** at night.",
+    "**Watch the belly** for a few days.",
+    "**Test the water.**",
+    "**Isolate** if the swelling stays."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Featherfins eat small fish. Choose tank mates too big to swallow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated featherfin catfish FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my featherfin catfish bloated?",
+     "a": "Often a big meal or a swallowed tank mate."
+    },
+    {
+     "q": "Do featherfin catfish eat other fish?",
+     "a": "Yes, if they fit in their mouth."
+    },
+    {
+     "q": "Is swimming upside down normal?",
+     "a": "Yes, for this catfish."
+    },
+    {
+     "q": "Can catfish get dropsy?",
+     "a": "Yes, but without the pine-cone scales."
+    },
+    {
+     "q": "How big do featherfin catfish get?",
+     "a": "Up to 30 cm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/featherfin-catfish"
+    }
+   ]
+  }
+ ]
+}

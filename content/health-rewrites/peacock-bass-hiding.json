@@ -1,0 +1,170 @@
+{
+ "slug": "peacock-bass-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Peacock Bass Hiding: New Tank, Bullying or Illness?",
+ "meta_description": "Peacock bass are bold predators, so one that hides stands out. Why young or new fish hide, how a rival or bright light plays a part, and when it means illness.",
+ "intro": "Peacock bass (Cichla ocellaris) are large predatory cichlids from the Amazon. The species profile on this site describes them as aggressive, also towards their own kind, and notes that they grow to 60–70 cm and need a very large tank. Adults are bold and active. A peacock bass that hides is usually young, new, outcompeted or unwell.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "New and young fish"
+  },
+  {
+   "type": "p",
+   "text": "Young peacock bass are often shy, especially when first moved. A new fish may hide for days. Give it cover such as large wood and plants, keep the lights low at first and avoid moving decor. Most settle within a week."
+  },
+  {
+   "type": "h2",
+   "text": "Rivals"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that males hold territories and that peacock bass are aggressive to their own kind. In a tank with two or more, the weaker fish may hide all day. Watch for chasing and torn fins. Usually one fish has to be moved."
+  },
+  {
+   "type": "h2",
+   "text": "Bright light and open tanks"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, peacock bass often lurk near cover. In a bright, bare tank, a nervous fish has nowhere to feel safe and may hide behind the filter or in a corner. Add large wood, rocks and some floating cover to give it shelter."
+  },
+  {
+   "type": "h2",
+   "text": "Injury from leaping"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that peacock bass leap for prey. A fish that has jumped into the lid may be bruised and hide while it recovers. Look for marks on the head and back, and keep a gap under the lid."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A peacock bass that hides, refuses food and shows other signs such as cloudy eyes, white spots or clamped fins may be ill. Feeder fish often bring disease into predator tanks. Switch to frozen and prepared foods where possible."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 6.5–7.5, nitrate under 30 ppm and 1,000 litres as a minimum. Large predators produce a lot of waste. Test the water if a fish starts hiding."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "New fish hiding",
+     "Settling in",
+     "Cover, low light"
+    ],
+    [
+     "One fish hiding from another",
+     "Rival",
+     "Separate"
+    ],
+    [
+     "Hiding in a bare tank",
+     "No cover",
+     "Add wood and rock"
+    ],
+    [
+     "Marks on head, hiding",
+     "Leap injury",
+     "Gap under the lid"
+    ],
+    [
+     "Hiding and not eating",
+     "Illness",
+     "Check for signs"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Give new fish time.**",
+    "**Watch for rivals.**",
+    "**Add cover.**",
+    "**Check for injuries.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Feeder fish often carry disease. Prepared and frozen foods are safer for predators."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peacock bass hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my peacock bass hiding?",
+     "a": "It may be new, bullied or ill."
+    },
+    {
+     "q": "Are peacock bass aggressive?",
+     "a": "Yes, especially to their own kind."
+    },
+    {
+     "q": "How big do peacock bass get?",
+     "a": "About 60–70 cm."
+    },
+    {
+     "q": "Should I feed live fish?",
+     "a": "Prepared and frozen foods are safer."
+    },
+    {
+     "q": "Do peacock bass jump?",
+     "a": "They leap for prey. Use a lid."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aggressive peacock bass",
+     "url": "/fish-health/peacock-bass-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peacock-bass"
+    }
+   ]
+  }
+ ]
+}

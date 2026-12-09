@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "White Cloud Minnow With Clamped Fins: Too Warm or Unwell?",
+ "meta_description": "White clouds hold their fins tight when kept too warm, in tiny groups or when sick. How to read clamped fins in this cool-water minnow and what to check first.",
+ "intro": "White cloud mountain minnows are small, cool-water fish. Healthy white clouds swim with their fins spread, and males flare their red and white fins at each other in brief displays. Clamped fins, held tight against the body, are one of the earliest signs that something is wrong. With white clouds, the first thing to check is often the temperature.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A cool-water fish in a warm tank"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 16–22 °C and describes white clouds as a cool-water fish for unheated tanks. Many are kept in heated tropical community tanks at 26 °C or more. In warm water they are stressed, breathe harder and often clamp their fins. If your tank is warm, consider moving them to an unheated tank or keeping cooler tank mates instead."
+  },
+  {
+   "type": "h2",
+   "text": "A small group"
+  },
+  {
+   "type": "p",
+   "text": "White clouds are shoaling fish and feel safe in numbers. Two or three on their own often hide, clamp their fins and lose colour. In a group of six or more, males display, the fish explore the tank and fins stay open. Add more of the same species before looking for other causes."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "Clamped fins often come before visible signs of parasites. Look closely each day for white spots, a fine gold dust that shows best under a torch, or fish rubbing against decor. Ich and velvet both cause clamping. The ich treatment guide covers treatment; with a cool-water fish, raise the temperature only a little and rely on medication."
+  },
+  {
+   "type": "h2",
+   "text": "The water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–8 and nitrate under 20 ppm. Ammonia, nitrite and high nitrate all make fish hold their fins in. If several fish clamp at once, especially after a filter clean or new fish, test the water and do a partial water change."
+  },
+  {
+   "type": "h2",
+   "text": "Bullies and tank mates"
+  },
+  {
+   "type": "p",
+   "text": "White clouds are gentle and small. Larger or boisterous fish can keep them stressed, and they may clamp their fins and stay near the bottom. Bettas, many barbs and most cichlids are poor tank mates. Other cool-water fish such as some danios and small loaches suit them better."
+  },
+  {
+   "type": "h2",
+   "text": "Space and cover"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 40 litre minimum. A planted tank with open swimming space along the front lets the group move together and gives shy fish places to retreat. Floating plants soften bright light, which helps nervous fish relax and spread their fins."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Clamped fins in a warm tank",
+     "Too warm",
+     "Cool the tank"
+    ],
+    [
+     "Few fish, all clamped",
+     "Group too small",
+     "Six or more"
+    ],
+    [
+     "Clamping, then white spots",
+     "Ich",
+     "Treat"
+    ],
+    [
+     "Several fish clamped after a change",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Clamped and hiding from tank mates",
+     "Bullying",
+     "Rehome the bully"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the temperature.**",
+    "**Count the group.**",
+    "**Look for spots** and rubbing.",
+    "**Test the water.**",
+    "**Watch the tank mates.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "White clouds do best in unheated tanks. Many fin and colour problems clear up once they are kept cool."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my white cloud's fins clamped?",
+     "a": "Often warm water, a small group or parasites."
+    },
+    {
+     "q": "Do white clouds need a heater?",
+     "a": "Usually not. They prefer 16–22 °C."
+    },
+    {
+     "q": "How many white clouds should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Is clamped fins a disease?",
+     "a": "It is a sign, not a disease. Look for the cause."
+    },
+    {
+     "q": "Can white clouds live with tropical fish?",
+     "a": "Only with fish that like cooler water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "White cloud minnows floating",
+     "url": "/fish-health/white-cloud-mountain-minnow-floating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

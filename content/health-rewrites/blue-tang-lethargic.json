@@ -1,0 +1,170 @@
+{
+ "slug": "blue-tang-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Blue Tang: Resting, Ich or Something Else?",
+ "meta_description": "Blue tangs wedge into rock and lie on their side to rest, which can look alarming. When stillness is normal, and when it points to ich, water or diet.",
+ "intro": "The blue tang (Paracanthurus hepatus) is an active reef fish that spends the day swimming and grazing. It also has some habits that alarm new owners: blue tangs wedge themselves into rock or lie on their side, especially at night or when frightened. That is normal. A tang that stays still during the day, stops eating or breathes hard is a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting in the rock"
+  },
+  {
+   "type": "p",
+   "text": "Blue tangs often squeeze into a gap in the rock and lie on their side, looking dead. This is how they hide and sleep. When disturbed they swim off quickly. If your tang does this at night or after a fright and is active again later, there is nothing wrong."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "A newly added blue tang may hide and swim little for the first days. Give it time, keep the lights low and make sure there are plenty of rock caves. A new tang that does not start eating within a few days needs a closer look."
+  },
+  {
+   "type": "h2",
+   "text": "Marine ich"
+  },
+  {
+   "type": "p",
+   "text": "Blue tangs are very prone to marine ich. Before white spots appear, a tang may become sluggish, breathe faster and rub against rock. Look closely for small white dots on the fins and body. The saltwater ich guide covers treatment, which is best done in a separate tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water and salinity"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–27 °C and pH 8.1–8.4. A sudden drop in temperature or a salinity swing can make tangs sluggish. Test temperature, salinity, ammonia and nitrate."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "The profile describes the blue tang as an algae grazer. Tangs that do not get enough algae lose condition and energy. Offer marine algae every day, along with algae-based pellets and frozen foods."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "Blue tangs are active swimmers and grow large. In a cramped tank they are stressed, which makes illness more likely. The profile notes that their colour changes as they mature; a dull, inactive adult in a small tank may need more room."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Lying on its side in rock",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "New tang hiding",
+     "Settling in",
+     "Time, low lights"
+    ],
+    [
+     "Sluggish, breathing fast",
+     "Ich",
+     "Look for spots"
+    ],
+    [
+     "Sluggish after a change",
+     "Water or salinity",
+     "Test"
+    ],
+    [
+     "Thin and slow",
+     "Diet",
+     "Daily algae"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch if it swims off** when disturbed.",
+    "**Look for white spots.**",
+    "**Test water and salinity.**",
+    "**Feed algae daily.**",
+    "**Give it space.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Blue tangs lying in the rock at night are usually just asleep."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic blue tang FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my blue tang lying on its side?",
+     "a": "It is usually resting or hiding."
+    },
+    {
+     "q": "Do blue tangs play dead?",
+     "a": "They wedge into rock and lie still, which can look like it."
+    },
+    {
+     "q": "Are blue tangs prone to ich?",
+     "a": "Yes, very."
+    },
+    {
+     "q": "What do blue tangs eat?",
+     "a": "Algae, plus pellets and frozen food."
+    },
+    {
+     "q": "Why is my new tang not moving?",
+     "a": "It may be settling in."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Tang diseases",
+     "url": "/guides/tang-fish-care/diseases/"
+    },
+    {
+     "label": "Blue tang white spots",
+     "url": "/fish-health/blue-tang-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blue-tang"
+    }
+   ]
+  }
+ ]
+}

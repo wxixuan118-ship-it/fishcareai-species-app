@@ -1,0 +1,170 @@
+{
+ "slug": "yoyo-loach-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Yoyo Loach Breathing Fast: Oxygen, Water or Gill Parasites?",
+ "meta_description": "Yoyo loaches are lively, but fast gill movement at rest is a warning. Common causes, from rotting snails and warm water to gill parasites, and what to do.",
+ "intro": "Yoyo loaches are busy, playful fish that chase each other and dig through the substrate. After a burst of play, they breathe faster for a moment, which is normal. A yoyo that breathes hard while resting, hides more than usual or hangs near the surface is telling you something is wrong. The cause is usually oxygen, the water or parasites.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Rotting snails and food"
+  },
+  {
+   "type": "p",
+   "text": "Yoyo loaches eat snails, and a loach that clears out a snail population can leave dead snails rotting in the rock and substrate. Uneaten sinking food does the same. Rotting matter releases ammonia, which burns the gills and makes fish breathe fast. Look for dead snails, vacuum the substrate and test ammonia."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. Above that, the water holds less oxygen while the fish need more. On a hot day, check the temperature and add surface movement with an air stone or by raising the filter outlet. Lower the temperature slowly if it is too high."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites and ich"
+  },
+  {
+   "type": "p",
+   "text": "Loaches are often among the first fish to catch ich in a tank. Before white spots appear, the parasite attacks the gills and makes the fish breathe fast. Gill flukes, small worms that live on the gills, cause the same. Look for white spots and rubbing. Many keepers treat loaches at a reduced dose because they can be sensitive to medication."
+  },
+  {
+   "type": "h2",
+   "text": "Medication and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Many treatments reduce oxygen in the water. Loaches may breathe hard during treatment. Add extra aeration whenever you medicate, and do a partial water change if the fish struggle."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and hiding"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that yoyo loaches are shy and need plenty of hiding places. A new loach, or one being chased, may breathe fast from stress. Caves, wood and plants help them settle. Keep at least five so the group feels secure."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm. Test ammonia, nitrite and nitrate whenever breathing changes. Ammonia and nitrite should always be zero. The emergency aeration guide explains what to do if oxygen is low."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Fast breathing after play",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Fast breathing, dead snails in tank",
+     "Ammonia",
+     "Remove, water change"
+    ],
+    [
+     "Fast breathing on a hot day",
+     "Low oxygen",
+     "Cool, add aeration"
+    ],
+    [
+     "Fast breathing, then white spots",
+     "Ich",
+     "Treat at reduced dose"
+    ],
+    [
+     "Fast breathing during treatment",
+     "Medication",
+     "More aeration"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for dead snails** and leftover food.",
+    "**Test ammonia and nitrite.**",
+    "**Check the temperature.**",
+    "**Add aeration.**",
+    "**Look for spots** and rubbing."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fast breathing in several loaches at once is a water emergency. Test and change water straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Yoyo loach rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my yoyo loach breathing fast?",
+     "a": "Poor water, low oxygen or gill parasites."
+    },
+    {
+     "q": "Is fast breathing after play normal?",
+     "a": "Yes, briefly."
+    },
+    {
+     "q": "Can dead snails harm fish?",
+     "a": "Yes. Rotting snails release ammonia."
+    },
+    {
+     "q": "Are loaches sensitive to medication?",
+     "a": "Some are. Use a reduced dose and aeration."
+    },
+    {
+     "q": "What temperature do yoyo loaches need?",
+     "a": "22–26 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fish without oxygen: emergency aeration",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Yoyo loach red streaks",
+     "url": "/fish-health/yoyo-loach-red-streaks"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/yoyo-loach"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "rope-fish-floating",
+ "updated": "2026-12-09",
+ "meta_title": "Rope Fish Floating at the Top: Normal Resting or a Problem?",
+ "meta_description": "Rope fish breathe air and often rest near the surface or drape over plants. When floating is normal, and when it points to illness, poor water or bloating.",
+ "intro": "Rope fish (Erpetoichthys calabaricus) are long, eel-like fish from West Africa. The species profile on this site notes that they breathe air, are active at night and are escape artists. Because they gulp air, rope fish often rest near the surface, hang among floating plants or drape themselves over decor. A rope fish at the top of the tank is usually doing something normal.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting near the surface"
+  },
+  {
+   "type": "p",
+   "text": "Rope fish come up to breathe air regularly. Many rest near the surface, with their head among floating plants or against the glass, so they do not have to swim far to breathe. If your rope fish floats near the top but swims off when disturbed and eats normally, it is resting."
+  },
+  {
+   "type": "h2",
+   "text": "Draped over plants and decor"
+  },
+  {
+   "type": "p",
+   "text": "Rope fish like to rest in odd places: wrapped around plant stems, lying across rocks or tucked into filter intakes. It can look strange, but it is normal behaviour for this fish."
+  },
+  {
+   "type": "h2",
+   "text": "When floating is a problem"
+  },
+  {
+   "type": "p",
+   "text": "A rope fish that floats limp, belly-up or tilted, does not react when the tank is tapped gently, or has a swollen belly, needs attention. Check the water first and look for signs of illness such as red patches, cloudy eyes or a loss of appetite."
+  },
+  {
+   "type": "h2",
+   "text": "Air-breathers hide water problems"
+  },
+  {
+   "type": "p",
+   "text": "Because rope fish can breathe air, they survive in poor water longer than many fish, and they may show problems later. Test ammonia, nitrite and nitrate if a rope fish behaves differently. The profile gives 24–28 °C and pH 6.5–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "Bloating"
+  },
+  {
+   "type": "p",
+   "text": "Rope fish are greedy eaters at night. One that has eaten a large meal may look swollen and rest more. Feed measured amounts of meaty foods such as bloodworm and prawn, and skip a day each week."
+  },
+  {
+   "type": "h2",
+   "text": "Keep the lid on"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that rope fish are escape artists. Use a tight lid with no gaps, but leave air space under it so the fish can breathe. A rope fish that escapes may survive a short time out of water, but it needs to be returned quickly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Resting near the surface",
+     "Normal breathing habit",
+     "Nothing"
+    ],
+    [
+     "Draped over plants",
+     "Normal resting",
+     "Nothing"
+    ],
+    [
+     "Floating limp, no reaction",
+     "Illness or poor water",
+     "Test, check"
+    ],
+    [
+     "Swollen belly, resting",
+     "Big meal",
+     "Measured feeding"
+    ],
+    [
+     "Fish missing from tank",
+     "Escape",
+     "Search, seal gaps"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if it reacts** when disturbed.",
+    "**Test the water.**",
+    "**Look for other signs** of illness.",
+    "**Feed measured amounts.**",
+    "**Seal the lid.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Rope fish often rest at the surface to breathe. A fish that reacts and eats is usually fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rope fish floating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my rope fish floating?",
+     "a": "Usually resting near the surface to breathe."
+    },
+    {
+     "q": "Do rope fish breathe air?",
+     "a": "Yes."
+    },
+    {
+     "q": "Is it normal for rope fish to lie on plants?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do rope fish need a lid?",
+     "a": "Yes, with air space underneath."
+    },
+    {
+     "q": "What do rope fish eat?",
+     "a": "Meaty foods such as bloodworm and prawn."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Rope fish jumping",
+     "url": "/fish-health/rope-fish-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rope-fish"
+    }
+   ]
+  }
+ ]
+}
