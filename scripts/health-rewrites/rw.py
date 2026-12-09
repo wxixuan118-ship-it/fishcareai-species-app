@@ -175,6 +175,10 @@ SPECIES_NAMES = {
     'pearl-danio': ['pearl danios', 'pearl danio', 'danios', 'danio'],
     'filament-barb': ['filament barbs', 'filament barb', 'filamentosa barbs', 'barbs', 'barb'],
     'flame-angelfish': ['flame angelfish', 'flame angels', 'flame angel', 'dwarf angels', 'dwarf angel', 'angelfish', 'angels'],
+    'blue-dolphin-cichlid': ['blue dolphin cichlids', 'blue dolphin cichlid', 'blue dolphins', 'blue dolphin', 'dolphins', 'cichlids', 'cichlid'],
+    'keyhole-cichlid': ['keyhole cichlids', 'keyhole cichlid', 'keyholes', 'keyhole', 'cichlids', 'cichlid'],
+    'phoenix-rasbora': ['phoenix rasboras', 'phoenix rasbora', 'rasboras', 'rasbora'],
+    'sterbas-cory': ["sterba's corys", "sterba's cory", 'sterbai corys', 'sterbai cory', 'sterbai', 'corys', 'cory', 'corydoras'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

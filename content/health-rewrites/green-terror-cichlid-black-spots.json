@@ -1,0 +1,170 @@
+{
+ "slug": "green-terror-cichlid-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on a Green Terror: Mood Marks, Cysts or Burns?",
+ "meta_description": "Green terrors flash dark marks with mood and breeding. How to tell those from black spot cysts, healing ammonia burns and dark pits on the head.",
+ "intro": "Green terrors (Andinoacara rivulatus) are bold, metallic green-blue cichlids from South America, with a dark blotch on the side and, in many males, an orange edge to the fins. Like most cichlids, they can switch dark markings on and off with mood. Before treating black spots, find out whether they come and go.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Marks that come and go"
+  },
+  {
+   "type": "p",
+   "text": "A green terror that is stressed, frightened or getting ready to breed can darken its side blotch and show dark bars or patches within minutes. When it calms down, they fade again. Watch the fish over a day. Marks that change with its mood are colour, not disease."
+  },
+  {
+   "type": "h2",
+   "text": "Breeding colours"
+  },
+  {
+   "type": "p",
+   "text": "Pairs preparing to spawn often turn darker overall, and females may show strong dark patterning. The species profile on this site notes that green terrors can eat their own eggs, so breeding pairs are often restless and changeable in colour."
+  },
+  {
+   "type": "h2",
+   "text": "Small black dots that stay"
+  },
+  {
+   "type": "p",
+   "text": "Tiny raised black dots scattered on the skin and fins, which never fade, are usually black spot cysts picked up before the fish reached you. They do not spread in an aquarium. The black spot disease guide explains them."
+  },
+  {
+   "type": "h2",
+   "text": "Dark patches after a water problem"
+  },
+  {
+   "type": "p",
+   "text": "Skin burned by ammonia can darken as it heals. If dark patches followed a spike in ammonia and are slowly fading, they are healing marks. Keep the water clean."
+  },
+  {
+   "type": "h2",
+   "text": "Dark pits on the head"
+  },
+  {
+   "type": "p",
+   "text": "Small pits or holes on the head that look dark against the skin may be the start of head and lateral line erosion, seen in large cichlids. Poor water and diet are often involved."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6–8, nitrate under 20 ppm and a 200 litre minimum. Large cichlids produce plenty of waste, so test nitrate regularly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Dark mark",
+    "Comes and goes?",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Side blotch, bars",
+     "Yes, with mood",
+     "Normal colour"
+    ],
+    [
+     "Darker all over, pair",
+     "Yes, with breeding",
+     "Breeding colours"
+    ],
+    [
+     "Tiny raised dots",
+     "No",
+     "Black spot cysts"
+    ],
+    [
+     "Patches after ammonia",
+     "Fades slowly",
+     "Healing burns"
+    ],
+    [
+     "Pits on the head",
+     "No",
+     "Head erosion"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the marks over a day.**",
+    "**Look for breeding behaviour.**",
+    "**Check whether dots are raised.**",
+    "**Test ammonia and nitrate.**",
+    "**Look closely at the head.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Green terrors switch dark markings on and off with mood. Marks that fade are not disease."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Green terror black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my green terror have black spots?",
+     "a": "Often mood or breeding colours."
+    },
+    {
+     "q": "Do cichlids change colour quickly?",
+     "a": "Yes, within minutes."
+    },
+    {
+     "q": "What are tiny black dots?",
+     "a": "Usually black spot cysts."
+    },
+    {
+     "q": "Can ammonia leave dark marks?",
+     "a": "Yes, as burns heal."
+    },
+    {
+     "q": "What water do green terrors need?",
+     "a": "22–28 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aggressive green terror",
+     "url": "/fish-health/green-terror-cichlid-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/green-terror-cichlid"
+    }
+   ]
+  }
+ ]
+}

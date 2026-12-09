@@ -1,0 +1,162 @@
+{
+ "slug": "swordtail-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Swordtails Gasping: A Tank That Outgrew Itself",
+ "meta_description": "Swordtails breed fast, and a tank full of fry can run short of oxygen. How crowding, waste, heat, medication and gill trouble make swordtails gasp.",
+ "intro": "Swordtails (Xiphophorus hellerii) are lively livebearers, and in a well-kept tank they breed almost continuously. Owners who started with a handful of fish often find, a few months later, that the tank holds three or four times as many. That growth is one of the most common reasons swordtails end up gasping at the surface.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A tank that grew without you noticing"
+  },
+  {
+   "type": "p",
+   "text": "Count the fish, including half-grown young hiding in the plants. Every extra fish uses oxygen and adds waste. A tank that was comfortable at the start may now be overcrowded. Rehome some of the young or move them to a second tank."
+  },
+  {
+   "type": "h2",
+   "text": "Waste builds up"
+  },
+  {
+   "type": "p",
+   "text": "More fish means more ammonia and nitrite. Gills burned by ammonia cannot take up oxygen properly, so fish gasp even when oxygen is adequate. Test both. The species profile on this site gives nitrate under 25 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C. In a hot room, or with a heater stuck on, the water holds less oxygen. Check the thermometer."
+  },
+  {
+   "type": "h2",
+   "text": "Rule out the other suspects"
+  },
+  {
+   "type": "p",
+   "text": "If the tank is not crowded and the water tests clean, think about what else changed. A course of medicine can strip oxygen from the water for a few days. A single swordtail that pumps its gills, flicks against decor and holds one gill cover open, while its tank mates breathe normally, may be carrying gill flukes picked up from new fish."
+  },
+  {
+   "type": "h2",
+   "text": "Getting oxygen back quickly"
+  },
+  {
+   "type": "p",
+   "text": "Start an air stone, or lower the water level slightly so the filter return splashes and breaks the surface. Thin out any floating plants that cover the whole top. A partial water change with temperature-matched water helps on both fronts. The guide on keeping fish without an air pump explains the options. The profile gives a 110 litre minimum and three or more females per male."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Cause",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Many more fish than you started with",
+     "Crowding",
+     "Rehome young fish"
+    ],
+    [
+     "Ammonia or nitrite present",
+     "Waste",
+     "Water change, test"
+    ],
+    [
+     "Tank above 28 °C",
+     "Heat",
+     "Cool slowly"
+    ],
+    [
+     "Started after dosing",
+     "Medication",
+     "Aerate"
+    ],
+    [
+     "One fish scratching",
+     "Gill flukes",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count every fish.**",
+    "**Test ammonia and nitrite.**",
+    "**Check the temperature.**",
+    "**Add aeration.**",
+    "**Rehome young fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Swordtails breed quickly. A tank that has filled up with young can run short of oxygen."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swordtail gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my swordtails gasping?",
+     "a": "Often crowding or waste."
+    },
+    {
+     "q": "Do swordtails breed fast?",
+     "a": "Yes, very."
+    },
+    {
+     "q": "Can ammonia cause gasping?",
+     "a": "Yes."
+    },
+    {
+     "q": "Does medication affect oxygen?",
+     "a": "Some can."
+    },
+    {
+     "q": "What water do swordtails need?",
+     "a": "22–28 °C, pH 7–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Swordtail jumping",
+     "url": "/fish-health/swordtail-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/swordtail"
+    }
+   ]
+  }
+ ]
+}

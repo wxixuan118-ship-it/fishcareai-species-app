@@ -1,0 +1,170 @@
+{
+ "slug": "peacock-cichlid-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on a Peacock Cichlid: Strain, Bars or Disease?",
+ "meta_description": "Many peacock strains carry dark blotches, and peacocks flash bars with mood. A simple photo check over three days separates those from cysts and damage.",
+ "intro": "Peacock cichlids (Aulonocara) from Lake Malawi are bred in many colour forms. Some, such as the \"OB\" or orange-blotch types, are covered in dark blotches by design. Peacocks also flash dark vertical bars when stressed. So black on a peacock is very often colour. A simple photo check tells you when it is not.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Start with the strain"
+  },
+  {
+   "type": "p",
+   "text": "Check the name the fish was sold under. Blotched strains, many of them hybrids, carry irregular dark patches that are different on every fish and stay for life. Females and young fish of many types also have darker bars than mature males."
+  },
+  {
+   "type": "h2",
+   "text": "Bars that flicker"
+  },
+  {
+   "type": "p",
+   "text": "A male that has just lost a contest, or a fish that has been chased, may show dark bars for minutes or hours. The species profile on this site notes that males are very aggressive when breeding. Bars that fade when the tank calms are mood, not disease."
+  },
+  {
+   "type": "h2",
+   "text": "The three-day photo check"
+  },
+  {
+   "type": "p",
+   "text": "Take a clear photo of the marks today and again in three days. Marks that look the same are likely pattern or harmless cysts. Small raised black dots that never change are usually black spot cysts. Marks that grow, spread or come with damage need action."
+  },
+  {
+   "type": "h2",
+   "text": "When dark means damage"
+  },
+  {
+   "type": "p",
+   "text": "Fin edges that darken, fray and shorten may have fin rot. Scrapes from rockwork can darken as they heal. Check for chasing."
+  },
+  {
+   "type": "h2",
+   "text": "After ammonia"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia burns can leave dark patches as they heal. Test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 7.5–8.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "In the photo",
+    "Three days later",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Irregular blotches",
+     "Same",
+     "Strain pattern"
+    ],
+    [
+     "Dark bars",
+     "Gone",
+     "Mood"
+    ],
+    [
+     "Tiny raised dots",
+     "Same",
+     "Black spot cysts"
+    ],
+    [
+     "Dark, ragged fin edges",
+     "Worse",
+     "Fin rot"
+    ],
+    [
+     "Dark patch after a spike",
+     "Fading",
+     "Healing burn"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the strain name.**",
+    "**Watch for mood bars.**",
+    "**Photograph the marks.**",
+    "**Compare in three days.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Blotched peacock strains carry dark patches for life. Compare photos over a few days before worrying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peacock cichlid black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my peacock have black spots?",
+     "a": "Often its strain pattern or mood bars."
+    },
+    {
+     "q": "What is an OB peacock?",
+     "a": "An orange-blotch form with dark patches."
+    },
+    {
+     "q": "Do peacocks show bars when stressed?",
+     "a": "Yes."
+    },
+    {
+     "q": "What are tiny raised black dots?",
+     "a": "Usually black spot cysts."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 7.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Peacock cichlid not eating",
+     "url": "/fish-health/peacock-cichlid-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peacock-cichlid"
+    }
+   ]
+  }
+ ]
+}

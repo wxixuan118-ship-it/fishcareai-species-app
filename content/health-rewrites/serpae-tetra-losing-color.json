@@ -1,0 +1,170 @@
+{
+ "slug": "serpae-tetra-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Serpae Tetra Losing Colour: Diet, Light, Group or Age?",
+ "meta_description": "Serpae tetras lose their red slowly when diet, light, group size or water slip. How to bring back the colour, and when a fading serpae is just ageing.",
+ "intro": "Serpae tetras (Hyphessobrycon eques) are deep red tetras with a dark shoulder spot and black-edged fins. Their red is their best feature, and it can slowly fade over weeks. That kind of gradual change usually has a cause in the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Diet for red fish"
+  },
+  {
+   "type": "p",
+   "text": "Red colour in fish comes partly from pigments in their food. Serpaes fed only one basic flake for months can lose depth of colour. Add a good colour-enhancing food and frozen foods such as bloodworm, daphnia and brine shrimp."
+  },
+  {
+   "type": "h2",
+   "text": "Light and background"
+  },
+  {
+   "type": "p",
+   "text": "Over pale sand under bright light, many tetras look washed out. A darker substrate, plants and softer lighting make serpaes look richer."
+  },
+  {
+   "type": "h2",
+   "text": "The group"
+  },
+  {
+   "type": "p",
+   "text": "Serpaes are known for nipping, especially in small groups. In a group of six or more, they spread their attention among themselves and stay calmer. Stressed fish lose colour."
+  },
+  {
+   "type": "h2",
+   "text": "Age"
+  },
+  {
+   "type": "p",
+   "text": "Older serpaes may fade slowly over months. If the fish still feeds and swims with the group, age is a likely reason, especially if younger fish in the same tank keep their colour."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C, pH 6–7, GH 5–15 and nitrate under 20 ppm. Nitrate creeping up over weeks can dull colour. Test it."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "Fading with clamped fins, weight loss or spots needs a closer look. A serpae that loses colour quickly, over a day or two, rather than over weeks, is usually reacting to stress or the water rather than diet or age."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fading with...",
+    "Probable cause",
+    "Change"
+   ],
+   "rows": [
+    [
+     "One food for months",
+     "Diet",
+     "Colour foods, frozen foods"
+    ],
+    [
+     "Pale substrate, bright light",
+     "Background",
+     "Darker setup"
+    ],
+    [
+     "Small, nippy group",
+     "Stress",
+     "Six or more"
+    ],
+    [
+     "Old fish, still active",
+     "Age",
+     "Nothing"
+    ],
+    [
+     "Nitrate rising",
+     "Water",
+     "More water changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Review the diet.**",
+    "**Darken the setup.**",
+    "**Grow the group.**",
+    "**Test nitrate.**",
+    "**Check for other symptoms.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Serpae tetras keep their red best on a varied diet in a darker, planted tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Serpae tetra losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my serpae tetra losing colour?",
+     "a": "Diet, light, stress or age."
+    },
+    {
+     "q": "Do colour foods help?",
+     "a": "They can."
+    },
+    {
+     "q": "Are serpaes nippy?",
+     "a": "In small groups, yes."
+    },
+    {
+     "q": "Does nitrate affect colour?",
+     "a": "It can dull it."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Pale serpae tetra",
+     "url": "/fish-health/serpae-tetra-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/serpae-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "sterbas-cory-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Sterba's Cory: Eggs, Air, Food or Dropsy?",
+ "meta_description": "A round Sterba's cory is often a female full of eggs. How to tell that from swallowed air, overfeeding and dropsy in a warm-water cory.",
+ "intro": "Sterba's corys (Corydoras sterbai) are spotted catfish with bright orange pectoral fins, from the upper Rio Guaporé on the Brazil–Bolivia border. The species profile on this site notes that they are one of the few corys that do well at the high temperatures kept for discus. A cory that looks swollen has several possible explanations, most of them harmless.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A female full of eggs"
+  },
+  {
+   "type": "p",
+   "text": "Seen from above, females are broader than males, and a female ready to spawn becomes noticeably round. She still forages and swims with the group. If several females look full and the group is active, spawning may follow."
+  },
+  {
+   "type": "h2",
+   "text": "A gulp of air"
+  },
+  {
+   "type": "p",
+   "text": "Corys breathe air from the surface, which they absorb through the gut. Occasionally one takes in more air than usual and looks swollen or floats briefly. If it rights itself within hours, there is no problem."
+  },
+  {
+   "type": "h2",
+   "text": "Too much food"
+  },
+  {
+   "type": "p",
+   "text": "Corys forage all day and will keep eating sinking pellets as long as they find them. A belly that is round after feeding and slimmer the next day is food. Feed smaller amounts."
+  },
+  {
+   "type": "h2",
+   "text": "Raised scales"
+  },
+  {
+   "type": "p",
+   "text": "Corys have bony plates rather than ordinary scales, so dropsy shows as general swelling, often with bulging eyes and a fish that stops eating. Move it to a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water and appetite"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 25–30 °C. In warm water, corys are more active and eat more. Balance feeding with their activity."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–7.5, GH 2–15, nitrate under 15 ppm, an 80 litre minimum and groups of six or more."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Belly",
+    "Most likely",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Broad female, active",
+     "Eggs",
+     "Nothing"
+    ],
+    [
+     "Swollen, floats briefly",
+     "Air",
+     "Watch"
+    ],
+    [
+     "Round after feeding",
+     "Food",
+     "Smaller meals"
+    ],
+    [
+     "Swollen, eyes bulging, not eating",
+     "Dropsy",
+     "Hospital tank"
+    ],
+    [
+     "Several fish swollen",
+     "Water",
+     "Test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look from above.**",
+    "**Watch for a few hours.**",
+    "**Cut back the food.**",
+    "**Check appetite.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Female Sterba's corys look broad from above, especially when full of eggs."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated Sterba's cory FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Sterba's cory bloated?",
+     "a": "Often eggs or food."
+    },
+    {
+     "q": "Do corys swallow air?",
+     "a": "Yes, to breathe."
+    },
+    {
+     "q": "Are female corys rounder?",
+     "a": "Yes, from above."
+    },
+    {
+     "q": "Can Sterba's corys live with discus?",
+     "a": "They handle warm water well."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "25–30 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sterbas-cory"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "three-spot-gourami-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Three Spot Gourami With Torn Fins: Whose Fins, and Why?",
+ "meta_description": "Three spot gouramis tear each other's fins, lose their feelers to nippers and sometimes do the nipping. How to read the damage and stop it.",
+ "intro": "Three spot gouramis (Trichopodus trichopterus) are sold in blue, gold, opaline and other colour forms, all the same species. The species profile on this site describes their temperament as \"peaceful to spiteful\", and males can be territorial. Torn fins in a three spot tank can be damage done to the gourami or by it, so start by working out whose fins are torn.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The gourami's feelers"
+  },
+  {
+   "type": "p",
+   "text": "Gouramis have long, thread-like ventral fins that they use to feel their surroundings. These are tempting targets for nippy fish such as tiger barbs and serpae tetras. Short, ragged feelers point to nippers."
+  },
+  {
+   "type": "h2",
+   "text": "Dorsal and tail after a fight"
+  },
+  {
+   "type": "p",
+   "text": "Two male three spots often fight over territory, especially in smaller tanks. Torn dorsal fins and tails, with one fish hiding, point to a rival. One male per tank, or a much larger tank with plenty of plants, usually solves it."
+  },
+  {
+   "type": "h2",
+   "text": "Another fish's fins"
+  },
+  {
+   "type": "p",
+   "text": "A spiteful three spot may chase and nip smaller or slower fish. If other fish have torn fins and the gourami patrols the tank, it may be the culprit."
+  },
+  {
+   "type": "h2",
+   "text": "Ragged, shrinking edges"
+  },
+  {
+   "type": "p",
+   "text": "Fins that keep getting shorter, with pale or red edges, may have fin rot. Test the water and see the fin rot treatment guide."
+  },
+  {
+   "type": "h2",
+   "text": "Torn on decor"
+  },
+  {
+   "type": "p",
+   "text": "A single clean tear can come from sharp decor. Check rocks and ornaments."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C and pH 6.0–8.0. Clean water helps fins grow back. A healing fin regrows with a thin, clear edge."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Damage",
+    "Cause",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Short, ragged feelers",
+     "Nippy tank mates",
+     "Remove nippers"
+    ],
+    [
+     "Torn dorsal and tail",
+     "Rival male",
+     "One male, more plants"
+    ],
+    [
+     "Other fish torn",
+     "Gourami nipping",
+     "Rehome or separate"
+    ],
+    [
+     "Shrinking edges",
+     "Fin rot",
+     "Water change, treat"
+    ],
+    [
+     "Single clean tear",
+     "Decor",
+     "Check ornaments"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whose fins are torn.**",
+    "**Count the males.**",
+    "**Look for nippy fish.**",
+    "**Test the water.**",
+    "**Check the decor.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Three spot gouramis can be both victims and culprits. Work out whose fins are torn first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Three spot gourami torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my gourami's fins torn?",
+     "a": "Fights, nippers or fin rot."
+    },
+    {
+     "q": "Do male three spots fight?",
+     "a": "Often."
+    },
+    {
+     "q": "Do barbs nip gourami feelers?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can fins grow back?",
+     "a": "Yes, in clean water."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.0–8.0."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aggressive three spot gourami",
+     "url": "/fish-health/three-spot-gourami-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/three-spot-gourami"
+    }
+   ]
+  }
+ ]
+}

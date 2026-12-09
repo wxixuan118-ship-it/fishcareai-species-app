@@ -1,0 +1,170 @@
+{
+ "slug": "head-and-tail-light-tetra-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Head and Tail Light Tetra Swimming Sideways: When It Started",
+ "meta_description": "A head and tail light tetra that tilts or rolls is struggling with balance. Whether it started after a meal, a water change or slowly points to the cause.",
+ "intro": "Head and tail light tetras (Hemigrammus ocellifer) are small, silvery tetras with a glowing spot near the eye and another at the base of the tail. They swim level in a loose school. A fish that tilts, rolls or swims on its side has lost its balance. When the problem started is the best clue.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Minutes after feeding"
+  },
+  {
+   "type": "p",
+   "text": "A tetra that tilts soon after a meal, especially one of floating flakes, may have swallowed air or overeaten, pressing on its swim bladder. Skip a day of feeding, then offer smaller meals of soaked or frozen food."
+  },
+  {
+   "type": "h2",
+   "text": "The morning after a water change"
+  },
+  {
+   "type": "p",
+   "text": "If several fish are off balance after a water change, the new water may have been colder, differently treated or very different in pH. Test the water and change smaller amounts next time. The species profile on this site gives 22–28 °C and pH 6–7."
+  },
+  {
+   "type": "h2",
+   "text": "After a fright"
+  },
+  {
+   "type": "p",
+   "text": "A tetra that hit the glass or lid during a panic may swim lopsided for a day or two. Keep the lights low."
+  },
+  {
+   "type": "h2",
+   "text": "Slowly over a week"
+  },
+  {
+   "type": "p",
+   "text": "A fish that has slowly lost weight and colour before starting to lean may have an internal infection or be old. Separate it to watch it."
+  },
+  {
+   "type": "h2",
+   "text": "Only in the current"
+  },
+  {
+   "type": "p",
+   "text": "A weak tetra may be pushed around by a strong filter outlet. Watch it in a calmer corner."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives nitrate under 20 ppm. Test ammonia and nitrite if more than one fish is affected."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "What it points to",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Minutes after feeding",
+     "Swim bladder pressure",
+     "Fast, then small meals"
+    ],
+    [
+     "After a water change",
+     "Water shock",
+     "Test, smaller changes"
+    ],
+    [
+     "After a panic",
+     "Injury",
+     "Dim lights, wait"
+    ],
+    [
+     "Slowly over a week",
+     "Illness or age",
+     "Separate"
+    ],
+    [
+     "Only in strong flow",
+     "Weak fish",
+     "Calmer spot"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think back to when it started.**",
+    "**Skip a day of feeding.**",
+    "**Test the water.**",
+    "**Dim the lights.**",
+    "**Separate a fish that is getting thinner.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Tilting soon after a meal is often a full gut. Fast the fish for a day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Head and tail light tetra swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my tetra swimming sideways?",
+     "a": "Overeating, water or injury."
+    },
+    {
+     "q": "Can floating flakes cause it?",
+     "a": "They can."
+    },
+    {
+     "q": "Can a water change cause it?",
+     "a": "Yes, if very different."
+    },
+    {
+     "q": "Should I separate it?",
+     "a": "If it is thin or getting worse."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Bloated head and tail light tetra",
+     "url": "/fish-health/head-and-tail-light-tetra-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/head-and-tail-light-tetra"
+    }
+   ]
+  }
+ ]
+}

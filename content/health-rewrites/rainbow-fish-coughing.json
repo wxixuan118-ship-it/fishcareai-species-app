@@ -1,0 +1,170 @@
+{
+ "slug": "rainbow-fish-coughing",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbowfish Coughing: Clearing Gills or a Warning Sign?",
+ "meta_description": "Fish cough to flush their gills, and an occasional cough is normal. When frequent coughing in rainbowfish points to particles, ammonia, flukes or low oxygen.",
+ "intro": "Rainbowfish such as Melanotaenia lacustris are active, deep-bodied schooling fish. Like all fish, they sometimes \"cough\": a sudden jerk of the head as they flush water backwards over the gills. A cough clears something irritating. The question is how often it happens.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What a cough looks like"
+  },
+  {
+   "type": "p",
+   "text": "The fish stops, jerks its head and opens its gill covers wide, often with a small puff of water from the mouth. Then it carries on swimming."
+  },
+  {
+   "type": "h2",
+   "text": "Once in a while is normal"
+  },
+  {
+   "type": "p",
+   "text": "An occasional cough, a few times a day, is like a person clearing their throat. If the fish eats, colours up and swims normally with the school, there is nothing to worry about."
+  },
+  {
+   "type": "h2",
+   "text": "After feeding"
+  },
+  {
+   "type": "p",
+   "text": "Coughing during or just after a meal often means food particles in the gills. Feed foods of a suitable size, and soak dry pellets briefly so they break up less."
+  },
+  {
+   "type": "h2",
+   "text": "Fine particles in the water"
+  },
+  {
+   "type": "p",
+   "text": "New sand, a disturbed substrate or a filter that has just been cleaned can leave fine particles in the water. Fish may cough until it clears."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Frequent coughing in several fish points to gill irritation. Test ammonia and nitrite. The species profile on this site gives nitrate under 30 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes and oxygen"
+  },
+  {
+   "type": "p",
+   "text": "One fish coughing often, with fast breathing and scratching, may have gill flukes. Coughing combined with fish at the surface suggests low oxygen. The guide on keeping fish without an air pump covers oxygen."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Coughing when",
+    "Likely cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "A few times a day",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "During meals",
+     "Food particles",
+     "Suitable food size"
+    ],
+    [
+     "After new sand",
+     "Fine particles",
+     "Wait, filter"
+    ],
+    [
+     "Several fish, often",
+     "Ammonia or nitrite",
+     "Test, water change"
+    ],
+    [
+     "One fish, scratching",
+     "Gill flukes",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the coughs.**",
+    "**Watch at feeding time.**",
+    "**Think about recent changes.**",
+    "**Test the water.**",
+    "**Check for scratching.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "An occasional cough is normal. Frequent coughing in several fish points to the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbowfish coughing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my rainbowfish coughing?",
+     "a": "To clear its gills."
+    },
+    {
+     "q": "Is coughing normal?",
+     "a": "Now and then, yes."
+    },
+    {
+     "q": "Can new sand cause it?",
+     "a": "Yes, from fine particles."
+    },
+    {
+     "q": "Can ammonia cause coughing?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do rainbowfish need?",
+     "a": "22–27 °C, pH 7–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Rainbowfish care",
+     "url": "/guides/rainbow-fish-care/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Rainbowfish gasping",
+     "url": "/fish-health/rainbow-fish-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-fish"
+    }
+   ]
+  }
+ ]
+}

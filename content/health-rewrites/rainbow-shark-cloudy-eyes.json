@@ -1,0 +1,170 @@
+{
+ "slug": "rainbow-shark-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Rainbow Shark With Cloudy Eyes: Fights, Crashes or Water?",
+ "meta_description": "Rainbow sharks fight their own kind and dash into decor, so one cloudy eye is often an injury. When both eyes clouding points to water or infection.",
+ "intro": "Rainbow sharks (Epalzeorhynchos frenatum) are slim, dark-bodied fish with red fins, and an albino form with a white body and pink-red eyes is also common. The species profile on this site describes them as aggressive towards their own kind and lookalikes. That temperament explains many cloudy eyes.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye after a fight"
+  },
+  {
+   "type": "p",
+   "text": "Two rainbow sharks, or a rainbow shark and a red-tailed shark, often fight hard. A single cloudy eye, with torn fins or scrapes, is usually an injury. Keep one shark per tank unless the tank is very large."
+  },
+  {
+   "type": "h2",
+   "text": "One eye after a crash"
+  },
+  {
+   "type": "p",
+   "text": "Rainbow sharks dart quickly and can hit rocks, glass or the lid, especially when startled. A sudden cloudy eye with no fighting may be from a collision."
+  },
+  {
+   "type": "h2",
+   "text": "Albino eyes"
+  },
+  {
+   "type": "p",
+   "text": "Albino rainbow sharks have pink or red eyes, which can look pale in some light. Compare both eyes. A cloudy eye has a milky film over it."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes"
+  },
+  {
+   "type": "p",
+   "text": "Both eyes clouding together points to the water. Test ammonia, nitrite and nitrate. The profile gives 24–27 °C, pH 6.5–7.5 and a 200 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "A cloudy eye that spreads, swells or comes with fuzz or lost appetite suggests a bacterial infection. The cloudy eye treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "An injured eye usually clears within a week or two in clean water. Keep the shark calm and well fed."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "One eye, torn fins",
+     "Fight",
+     "One shark per tank"
+    ],
+    [
+     "One eye, no fighting",
+     "Collision",
+     "Check decor, gentle lighting"
+    ],
+    [
+     "Pink eyes, albino",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Both eyes",
+     "Water",
+     "Test, water change"
+    ],
+    [
+     "Spreading, not eating",
+     "Infection",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check one eye or both.**",
+    "**Look for fight damage.**",
+    "**Check the decor.**",
+    "**Test the water.**",
+    "**Treat if it spreads.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A single cloudy eye in a rainbow shark is often an injury from a fight or a crash."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbow shark cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my rainbow shark have a cloudy eye?",
+     "a": "Often a fight or a crash."
+    },
+    {
+     "q": "Do rainbow sharks fight each other?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do albino sharks have pink eyes?",
+     "a": "Yes."
+    },
+    {
+     "q": "Will a cloudy eye heal?",
+     "a": "Usually, in clean water."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Rainbow shark jumping",
+     "url": "/fish-health/rainbow-shark-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-shark"
+    }
+   ]
+  }
+ ]
+}

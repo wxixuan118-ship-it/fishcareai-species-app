@@ -1,0 +1,170 @@
+{
+ "slug": "endlers-livebearer-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Endlers: Male Pattern, Gravid Spot or Cysts?",
+ "meta_description": "Male Endlers carry black spots as part of their pattern, and females show a dark gravid spot. How to tell those from cysts, fin rot and ammonia marks.",
+ "intro": "Endler's livebearers (Poecilia wingei) are tiny, brightly coloured livebearers about 3 cm long. Males are covered in patterns of orange, green and black that vary from fish to fish. Females are plainer. Black marks on an Endler are very often part of the fish, but a few are worth a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Males: black is part of the pattern"
+  },
+  {
+   "type": "p",
+   "text": "Many male Endlers have black spots, bars or a black sword-like edge on the tail. These marks are present from the time the fish colours up and do not change day to day. Line strains such as \"black bar\" are bred for them."
+  },
+  {
+   "type": "h2",
+   "text": "Females: the gravid spot"
+  },
+  {
+   "type": "p",
+   "text": "A pregnant female develops a dark patch near the vent, called the gravid spot. It darkens as birth approaches. That is a sign of pregnancy, not illness."
+  },
+  {
+   "type": "h2",
+   "text": "Tiny black dots in the skin"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised black dots that appear on any fish and stay are usually black spot cysts. They do not spread in an aquarium. The black spot disease guide explains them."
+  },
+  {
+   "type": "h2",
+   "text": "Fins darkening at the edges"
+  },
+  {
+   "type": "p",
+   "text": "Fin edges that turn dark, ragged and shorter may have fin rot. Test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Dark patches after ammonia"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia burns can leave dark patches as they heal. Keep the water clean."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C, pH 7–8.5, medium to hard water, nitrate under 20 ppm and a 40 litre minimum, and recommends more females than males."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Who has it",
+    "What it is",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Male, part of his pattern",
+     "Natural colour",
+     "Nothing"
+    ],
+    [
+     "Female, near the vent",
+     "Gravid spot",
+     "Prepare for fry"
+    ],
+    [
+     "Any fish, tiny raised dots",
+     "Black spot cysts",
+     "Usually leave"
+    ],
+    [
+     "Any fish, dark ragged fins",
+     "Fin rot",
+     "Test, treat"
+    ],
+    [
+     "After ammonia",
+     "Healing burns",
+     "Clean water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check male or female.**",
+    "**Look near the vent.**",
+    "**Check whether dots are raised.**",
+    "**Look at the fin edges.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Male Endlers often carry black spots as part of their pattern. Females show a dark gravid spot when pregnant."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Endler black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my Endler have black spots?",
+     "a": "Usually its natural pattern."
+    },
+    {
+     "q": "What is a gravid spot?",
+     "a": "A dark patch near the vent in pregnant females."
+    },
+    {
+     "q": "What are tiny raised black dots?",
+     "a": "Often black spot cysts."
+    },
+    {
+     "q": "Can fins turn black?",
+     "a": "With fin rot, the edges can darken."
+    },
+    {
+     "q": "What water do Endlers need?",
+     "a": "24–28 °C, pH 7–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Aggressive Endler's livebearers",
+     "url": "/fish-health/endlers-livebearer-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/endlers-livebearer"
+    }
+   ]
+  }
+ ]
+}

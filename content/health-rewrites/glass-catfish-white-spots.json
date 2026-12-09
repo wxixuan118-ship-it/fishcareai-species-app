@@ -1,0 +1,170 @@
+{
+ "slug": "glass-catfish-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Glass Catfish: Ich or a Body Turning White?",
+ "meta_description": "On a see-through glass catfish, white grains and a whole body clouding over mean very different things. How to tell them apart and act on each.",
+ "intro": "Glass catfish (Kryptopterus vitreolus) are so transparent that you can see their spine and organs through the skin. A healthy group hangs in mid-water facing the current, their long whisker-like barbels pointing forward. Owners use the phrase \"white spots\" for two different things on this fish, and the difference decides what to do next.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Problem one: grains sitting on a clear fish"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised white dots, like grains of salt, scattered on the fins and body and increasing day by day, are ich. Against glass-clear skin they are unusually easy to see, which is an advantage: you can catch the outbreak early. Treat the whole group, following the ich treatment guide."
+  },
+  {
+   "type": "h2",
+   "text": "Problem two: the fish itself turning white"
+  },
+  {
+   "type": "p",
+   "text": "A glass catfish should stay clear. If its body becomes cloudy, milky or opaque, the fish is badly stressed or seriously ill, and many do not recover once fully white. This is an emergency for the water, not a parasite. Test ammonia, nitrite and pH immediately and change water."
+  },
+  {
+   "type": "h2",
+   "text": "Before you dose anything"
+  },
+  {
+   "type": "p",
+   "text": "Being scaleless catfish, glass catfish can react strongly to some treatments. Read the label, choose the lower dose offered for sensitive species where there is one, and run an air stone while treating."
+  },
+  {
+   "type": "h2",
+   "text": "A fish leaving the school"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site suggests groups of six or more and notes they are shy in small tanks. A single fish drifting away from the group, hiding or hanging low is often the first to show spots or clouding. Watch the school every day."
+  },
+  {
+   "type": "h2",
+   "text": "Coloured dots on other glass fish"
+  },
+  {
+   "type": "p",
+   "text": "Painted glassfish, a different species, have in the past been sold with injected colour dots. Those marks are dye. Glass catfish are not sold dyed."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6.5–7.5, GH 2–15 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Spots or body change?",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Raised white grains",
+     "Spots (ich)",
+     "Treat the group"
+    ],
+    [
+     "Body cloudy or milky",
+     "Body change",
+     "Test water, change water"
+    ],
+    [
+     "One fish away from the school",
+     "Early warning",
+     "Watch closely"
+    ],
+    [
+     "Bright coloured dots",
+     "Dye on another species",
+     "Not disease"
+    ],
+    [
+     "Lone glass catfish",
+     "Stress",
+     "Group of six"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide: spots, or a white body?**",
+    "**Test the water.**",
+    "**Treat ich across the group.**",
+    "**Aerate while dosing.**",
+    "**Watch the school daily.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A glass catfish turning milky white is an emergency. Test and change the water at once."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Glass catfish white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my glass catfish have white spots?",
+     "a": "Usually ich."
+    },
+    {
+     "q": "Why is my glass catfish turning white?",
+     "a": "Severe stress or illness."
+    },
+    {
+     "q": "Are glass catfish sensitive to medicine?",
+     "a": "They can be."
+    },
+    {
+     "q": "Are glass catfish dyed?",
+     "a": "No."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Glass catfish curled body",
+     "url": "/fish-health/glass-catfish-curled-body"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glass-catfish"
+    }
+   ]
+  }
+ ]
+}

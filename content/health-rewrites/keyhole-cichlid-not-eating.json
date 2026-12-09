@@ -1,0 +1,166 @@
+{
+ "slug": "keyhole-cichlid-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Keyhole Cichlid Not Eating: Shy, Outpaced or Unsettled?",
+ "meta_description": "Keyhole cichlids are shy and often lose food to faster fish. How dark colours, a young tank, tank mates and guarding fry explain a keyhole that will not eat.",
+ "intro": "Keyhole cichlids (Cleithracara maronii) are among the gentlest cichlids sold: small, pale gold fish with a dark blotch on each side that gives them their name. They come from slow, leaf-filled blackwater creeks in north-eastern South America. Their shyness shapes almost every feeding problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Read the colour first"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that a frightened keyhole darkens its colours and presses itself against wood or leaves. A dark keyhole that will not come out to eat feels unsafe. More cover, such as driftwood, leaf litter and plants, usually brings it out."
+  },
+  {
+   "type": "h2",
+   "text": "Outpaced by faster fish"
+  },
+  {
+   "type": "p",
+   "text": "The profile warns that in a busy community tank, tetras can clear the food before it reaches the bottom. A keyhole waiting below may get nothing. Use sinking pellets and drop some food near its cover."
+  },
+  {
+   "type": "h2",
+   "text": "A tank that is too new"
+  },
+  {
+   "type": "p",
+   "text": "Keyholes react badly to poor water and should not go into a newly set-up tank. In a young tank, they may stop eating. The cycling guide explains how a tank matures."
+  },
+  {
+   "type": "h2",
+   "text": "Guarding eggs or fry"
+  },
+  {
+   "type": "p",
+   "text": "Pairs stay together and both parents guard eggs and fry. A pair with young may eat less for a while."
+  },
+  {
+   "type": "h2",
+   "text": "Bullied"
+  },
+  {
+   "type": "p",
+   "text": "Keyholes are easily bullied. Boisterous cichlids, barbs and other fin-nippers can stop them feeding altogether."
+  },
+  {
+   "type": "h2",
+   "text": "Food and water"
+  },
+  {
+   "type": "p",
+   "text": "In the wild they eat worms, small crustaceans and insects, and captive fish accept prepared foods. Frozen bloodworm, brine shrimp and daphnia tempt a reluctant fish. The profile gives 21–28 °C, pH 6.0–7.5 for farmed fish and 2–15 dGH."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "What it suggests",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Dark colour, pressed to wood",
+     "Feels unsafe",
+     "More cover"
+    ],
+    [
+     "Food gone before it sinks",
+     "Outpaced",
+     "Sinking food near cover"
+    ],
+    [
+     "Tank only weeks old",
+     "Unsettled water",
+     "Test, wait"
+    ],
+    [
+     "Pair with fry",
+     "Guarding",
+     "Leave them"
+    ],
+    [
+     "Chased by others",
+     "Bullied",
+     "Rehome the bully"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check its colour.**",
+    "**Add cover.**",
+    "**Feed sinking food near its hiding place.**",
+    "**Test the water.**",
+    "**Check tank mates.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A dark keyhole cichlid feels unsafe. More cover often brings back its appetite."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Keyhole cichlid not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my keyhole cichlid not eating?",
+     "a": "Shyness, competition or a young tank."
+    },
+    {
+     "q": "Why does it turn dark?",
+     "a": "It is frightened."
+    },
+    {
+     "q": "Do keyholes need cover?",
+     "a": "Yes, plenty."
+    },
+    {
+     "q": "Can tetras steal its food?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "21–28 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to cycle a fish tank",
+     "url": "/guides/how-to-cycle-a-fish-tank/"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/keyhole-cichlid"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "foxface-rabbitfish-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Foxface With Bulging Eyes: Injury, Bubbles or Infection?",
+ "meta_description": "A foxface with a bulging eye usually has an injury, but gas bubbles and infection also cause it. Five questions help you find the cause.",
+ "intro": "Foxface rabbitfish are hardy yellow reef grazers with venomous fin spines. A bulging eye, called pop-eye, can affect one or both eyes. Working through a few questions narrows down the cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One eye or both?"
+  },
+  {
+   "type": "p",
+   "text": "One bulging eye usually means an injury, from a collision with rock, a scuffle or handling. Both eyes bulging together points to the water or an infection."
+  },
+  {
+   "type": "h2",
+   "text": "Is there a bubble behind the eye?"
+  },
+  {
+   "type": "p",
+   "text": "Small gas bubbles in or behind the eye can mean gas bubble disease, caused by water that is supersaturated with gas. A leak on the intake side of a pump can do this, producing a mist of tiny bubbles. Check equipment for air leaks."
+  },
+  {
+   "type": "h2",
+   "text": "Was it recently moved?"
+  },
+  {
+   "type": "p",
+   "text": "Foxface spines catch easily in nets, and a struggling fish can damage an eye. If the bulge followed handling, it is likely an injury. Use a container next time."
+  },
+  {
+   "type": "h2",
+   "text": "Is the water clean?"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 23–27 °C, pH 8–8.3 and nitrate under 20 ppm. Test ammonia, nitrite and nitrate."
+  },
+  {
+   "type": "h2",
+   "text": "Is it eating?"
+  },
+  {
+   "type": "p",
+   "text": "A foxface with a bulging eye that still grazes and eats will often recover in clean water. One that stops eating, or whose eye gets worse, needs treatment. The pop-eye treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "Pop-eye from injury usually goes down slowly over a week or two. Keep the water stable and avoid netting the fish again while the eye heals."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Question",
+    "If yes",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Only one eye?",
+     "Injury",
+     "Clean water, time"
+    ],
+    [
+     "Bubbles visible?",
+     "Gas supersaturation",
+     "Check pump intakes"
+    ],
+    [
+     "Recently handled?",
+     "Net injury",
+     "Use a container"
+    ],
+    [
+     "Water off?",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Stopped eating?",
+     "Serious",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check one eye or both.**",
+    "**Look for bubbles.**",
+    "**Think about handling.**",
+    "**Test the water.**",
+    "**Watch its appetite.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Foxface spines are venomous. Handle with care and move the fish in a container."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Foxface bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my foxface have a bulging eye?",
+     "a": "Usually an injury."
+    },
+    {
+     "q": "What causes both eyes to bulge?",
+     "a": "Water or infection."
+    },
+    {
+     "q": "What is gas bubble disease?",
+     "a": "Bubbles from supersaturated water."
+    },
+    {
+     "q": "Will pop-eye heal?",
+     "a": "Often, in clean water."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Foxface cloudy eyes",
+     "url": "/fish-health/foxface-rabbitfish-cloudy-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/foxface-rabbitfish"
+    }
+   ]
+  }
+ ]
+}

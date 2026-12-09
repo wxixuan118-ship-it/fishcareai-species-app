@@ -1,0 +1,170 @@
+{
+ "slug": "siamese-algae-eater-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Siamese Algae Eater Gasping: Big Fish, Small Oxygen Supply",
+ "meta_description": "Adult SAEs are large, active fish that need plenty of oxygen. Why they gasp in the morning, in warm water, in crowded tanks or with gill trouble.",
+ "intro": "Siamese algae eaters grow into large, active fish, 12–15 cm long according to the species profile on this site. They come from flowing water and use a lot of oxygen. When an SAE hangs at the surface with its mouth working, or breathes fast near the filter outlet, the tank is not giving it enough.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Mornings are worst"
+  },
+  {
+   "type": "p",
+   "text": "At night, plants and algae stop producing oxygen and use it instead. In a heavily planted or crowded tank, oxygen is lowest at dawn. SAEs that gasp in the morning and recover by afternoon point to this. Add an air stone overnight."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–26 °C. Warmer water holds less oxygen. In summer, a tank can climb well above this. Check the thermometer."
+  },
+  {
+   "type": "h2",
+   "text": "A crowded tank"
+  },
+  {
+   "type": "p",
+   "text": "A tank stocked when the SAEs were small may be overcrowded once they are adults. The profile gives a 110 litre minimum. More fish means more oxygen demand and more waste."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Damaged gills cannot take up oxygen well. Test ammonia and nitrite, especially after a filter clean or a missed water change."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "An SAE that gasps, scratches and holds one gill open, in good water, may have gill flukes."
+  },
+  {
+   "type": "h2",
+   "text": "Surface movement"
+  },
+  {
+   "type": "p",
+   "text": "Make sure the filter outlet ripples the surface, and clean a clogged filter sponge so the flow stays strong. The guide on keeping fish without an air pump covers oxygen."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it gasps",
+    "Likely cause",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Early morning",
+     "Night-time oxygen drop",
+     "Air stone overnight"
+    ],
+    [
+     "Hot weather",
+     "Warm water",
+     "Cool the tank"
+    ],
+    [
+     "After the fish grew",
+     "Crowding",
+     "Rehome some fish"
+    ],
+    [
+     "After filter work",
+     "Ammonia",
+     "Test, water change"
+    ],
+    [
+     "With scratching",
+     "Gill flukes",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note the time of day.**",
+    "**Check the temperature.**",
+    "**Add aeration.**",
+    "**Test the water.**",
+    "**Review stocking.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Adult SAEs need plenty of oxygen. Gasping means the tank is not supplying enough."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Siamese algae eater gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my SAE gasping?",
+     "a": "Low oxygen or gill trouble."
+    },
+    {
+     "q": "Why is gasping worse in the morning?",
+     "a": "Plants use oxygen at night."
+    },
+    {
+     "q": "Do SAEs need a big tank?",
+     "a": "At least 110 litres."
+    },
+    {
+     "q": "Can heat cause gasping?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do SAEs need?",
+     "a": "24–26 °C, pH 6.5–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Algae eater fish",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Bloated Siamese algae eater",
+     "url": "/fish-health/siamese-algae-eater-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/siamese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

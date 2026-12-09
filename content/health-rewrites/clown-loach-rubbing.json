@@ -1,0 +1,170 @@
+{
+ "slug": "clown-loach-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Loach Rubbing on Gravel: Ich Magnet or Just Resting?",
+ "meta_description": "Clown loaches lie on their sides to rest, which looks alarming. When repeated flashing against gravel points to ich, flukes or water, and how to treat.",
+ "intro": "Clown loaches are orange and black striped loaches that live in groups and grow large. They have some odd habits. They lie on their sides, wedge themselves into gaps and click when excited. Owners new to them often mistake these habits for illness. Repeated rubbing against gravel and decor is different.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Lying on the side is not rubbing"
+  },
+  {
+   "type": "p",
+   "text": "A clown loach lying still on its side, or even upside down, is often just resting. It looks alarming but is normal, especially in a group. If it swims off normally when disturbed, it is fine."
+  },
+  {
+   "type": "h2",
+   "text": "Flashing again and again"
+  },
+  {
+   "type": "p",
+   "text": "A loach that darts at the gravel and scrapes its side, many times an hour, is trying to scratch. This flashing means irritated skin or gills."
+  },
+  {
+   "type": "h2",
+   "text": "Ich comes first"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are notorious for catching ich, especially when new. Raised white grains on the body and fins confirm it. Treat the whole tank, following the ich treatment guide."
+  },
+  {
+   "type": "h2",
+   "text": "Careful with medicine"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches have tiny scales and are sensitive to some medications. Many keepers use the reduced dose suggested for sensitive fish. Read the label and add aeration."
+  },
+  {
+   "type": "h2",
+   "text": "No spots, but still scratching"
+  },
+  {
+   "type": "p",
+   "text": "A group that scratches and pants with clean skin may be carrying flukes, which are too small to see. If the scratching began within an hour or two of topping up, suspect chlorine or chloramine in the new water: dose conditioner for the whole tank volume next time and match the temperature."
+  },
+  {
+   "type": "h2",
+   "text": "Big fish, big tank"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are sold small but grow into large, long-lived fish. The species profile on this site gives 25–30 °C, pH 6–7.5, nitrate under 15 ppm, a 400 litre minimum and groups of six or more. Cramped, lonely loaches are stressed, and stressed loaches pick up ich first."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Loach behaviour",
+    "Reading",
+    "Response"
+   ],
+   "rows": [
+    [
+     "On its side, swims off when disturbed",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Darting at gravel many times an hour",
+     "Itchy skin or gills",
+     "Look closely"
+    ],
+    [
+     "Salt-like grains on fins",
+     "Ich",
+     "Reduced-dose treatment"
+    ],
+    [
+     "Panting, clean skin",
+     "Possible flukes",
+     "Treat the group"
+    ],
+    [
+     "Started right after a top-up",
+     "Chlorine",
+     "Dose conditioner"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Tell resting from rubbing.**",
+    "**Look for white grains.**",
+    "**Check the breathing.**",
+    "**Use medicine carefully.**",
+    "**Keep a group of six or more.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Clown loaches catch ich easily and are sensitive to some medications. Read the label."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown loach rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my clown loach rubbing?",
+     "a": "Often ich or flukes."
+    },
+    {
+     "q": "Is lying on its side normal?",
+     "a": "Yes, they rest that way."
+    },
+    {
+     "q": "Are clown loaches prone to ich?",
+     "a": "Yes."
+    },
+    {
+     "q": "Are they sensitive to medicine?",
+     "a": "Some treatments can be harsh."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "25–30 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "How to prepare water for a fish tank",
+     "url": "/guides/how-to-prepare-water-for-fish-tank/"
+    },
+    {
+     "label": "Clown loach white spots",
+     "url": "/fish-health/clown-loach-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-loach"
+    }
+   ]
+  }
+ ]
+}

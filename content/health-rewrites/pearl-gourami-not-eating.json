@@ -1,0 +1,170 @@
+{
+ "slug": "pearl-gourami-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Pearl Gourami Not Eating: Slow Feeder, Nest Guard or Unwell?",
+ "meta_description": "Pearl gouramis feel food with their feelers and eat slowly, so faster fish often get there first. When a nest, cold water or illness stops them eating.",
+ "intro": "Pearl gouramis are graceful, slow-moving labyrinth fish covered in pearly dots. They feed in an unhurried way, often touching food with the long, thread-like feelers under the body before taking it. In a busy tank that style of eating can look like a fish refusing food, when really it is being beaten to it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A slow, careful eater"
+  },
+  {
+   "type": "p",
+   "text": "Watch a meal from start to finish. A pearl gourami that approaches food, touches it with its feelers and then takes it is eating normally. If tetras or barbs clear the food before the gourami reaches it, it is losing out rather than refusing. Feed in two places, or near the surface where gouramis like to feed."
+  },
+  {
+   "type": "h2",
+   "text": "A male with a bubble nest"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that males build bubble nests when breeding. A male guarding a nest may eat little for a few days and chase other fish away. This passes."
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C. In a cooler tank, pearl gouramis slow down and eat less. Check the heater."
+  },
+  {
+   "type": "h2",
+   "text": "New to the tank"
+  },
+  {
+   "type": "p",
+   "text": "New gouramis are often shy and may not eat for a few days. Floating plants make them feel safer near the surface."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A gourami that refuses food and also hides, breathes fast, shows spots or has a swollen belly is unwell. Test the water and look closely. The profile gives pH 6.5–8.5 and nitrate under 30 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Food choice"
+  },
+  {
+   "type": "p",
+   "text": "Pearl gouramis accept flakes and pellets but often prefer small frozen foods such as bloodworm and brine shrimp. A change of food can tempt a reluctant fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you notice",
+    "Likely reason",
+    "What to try"
+   ],
+   "rows": [
+    [
+     "Others reach food first",
+     "Outcompeted",
+     "Feed in two places"
+    ],
+    [
+     "Male near a nest",
+     "Guarding",
+     "Wait a few days"
+    ],
+    [
+     "Sluggish, cool tank",
+     "Too cold",
+     "Check heater"
+    ],
+    [
+     "Newly added",
+     "Shy",
+     "Floating plants"
+    ],
+    [
+     "Hiding, fast breathing",
+     "Illness",
+     "Test, inspect"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch a whole meal.**",
+    "**Feed in two places.**",
+    "**Look for a bubble nest.**",
+    "**Check the temperature.**",
+    "**Try frozen foods.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pearl gouramis eat slowly and test food with their feelers. Faster fish often beat them to it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pearl gourami not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pearl gourami not eating?",
+     "a": "Often it is being outcompeted."
+    },
+    {
+     "q": "Do pearl gouramis eat slowly?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do males stop eating when nesting?",
+     "a": "Some eat less."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "24–28 °C."
+    },
+    {
+     "q": "What foods do they like?",
+     "a": "Flakes, pellets and frozen foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Pearl gourami white spots",
+     "url": "/fish-health/pearl-gourami-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pearl-gourami"
+    }
+   ]
+  }
+ ]
+}

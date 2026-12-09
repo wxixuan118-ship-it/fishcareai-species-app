@@ -1,0 +1,166 @@
+{
+ "slug": "phoenix-rasbora-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Phoenix Rasbora Losing Colour: Six Questions to Ask",
+ "meta_description": "Phoenix rasboras are tiny red fish whose colour fades over weeks when water, food, light or company are off. Six questions point to the cause.",
+ "intro": "Phoenix rasboras (Boraras merah) are among the smallest fish in the hobby, glowing red with dark markings. They come from soft, tea-coloured waters and look their best in a planted, dimly lit tank. When their red fades gradually over weeks, a few questions usually find the reason.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it a female?"
+  },
+  {
+   "type": "p",
+   "text": "Males are usually the reddest fish in the group. Females are paler and rounder. A group of mostly females never looks as bright as photos of displaying males."
+  },
+  {
+   "type": "h2",
+   "text": "Is the water soft and slightly acidic?"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives pH 6–7 and GH 5–15. In hard, alkaline water, phoenix rasboras often look washed out. Leaf litter or botanicals that stain the water a little can help."
+  },
+  {
+   "type": "h2",
+   "text": "What does it eat?"
+  },
+  {
+   "type": "p",
+   "text": "Tiny fish need tiny food. A diet of crushed flakes alone may not keep their colour. Offer small frozen or live foods such as baby brine shrimp, daphnia and microworms."
+  },
+  {
+   "type": "h2",
+   "text": "How bright is the tank?"
+  },
+  {
+   "type": "p",
+   "text": "Under strong light, over pale sand, they look pale and nervous. Floating plants and a dark substrate bring out their red. The plant care guide covers planted setups."
+  },
+  {
+   "type": "h2",
+   "text": "How many are there?"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends groups of at least six. A small group stays nervous and dull, while a larger one spreads out, displays and shows more colour."
+  },
+  {
+   "type": "h2",
+   "text": "Is nitrate creeping up?"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives nitrate under 20 ppm and 22–26 °C. In a small tank, nitrate can rise quickly. Test regularly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Question",
+    "If the answer points here",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Mostly females?",
+     "Natural",
+     "Nothing"
+    ],
+    [
+     "Hard, alkaline water?",
+     "Wrong water",
+     "Softer water, leaves"
+    ],
+    [
+     "Flakes only?",
+     "Diet",
+     "Tiny frozen and live foods"
+    ],
+    [
+     "Bright and bare?",
+     "Stress",
+     "Floating plants, dark substrate"
+    ],
+    [
+     "Fewer than six?",
+     "Nervous",
+     "Bigger group"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check males and females.**",
+    "**Test pH and hardness.**",
+    "**Offer tiny live foods.**",
+    "**Dim the tank.**",
+    "**Test nitrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Phoenix rasboras show their best red in soft, dimly lit, planted tanks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Phoenix rasbora losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my phoenix rasbora losing colour?",
+     "a": "Water, diet, light or group size."
+    },
+    {
+     "q": "Are females less red?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do they like soft water?",
+     "a": "Yes."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "At least six."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/phoenix-rasbora"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "blue-dolphin-cichlid-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Blue Dolphin Cichlid Black Spots: Young, Stressed or Ill?",
+ "meta_description": "Young blue dolphins and stressed adults often show dark blotches. How age and situation tell you whether black marks are colour, cysts or damage.",
+ "intro": "Blue dolphin cichlids (Cyrtocara moorii) are large, sky-blue cichlids from Lake Malawi, named for the rounded hump that develops on the forehead, especially in males. They spend their time in open water over sand. Dark marks on a blue dolphin often depend on the age of the fish and what has just happened in the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "In a young fish"
+  },
+  {
+   "type": "p",
+   "text": "Young blue dolphins are often paler and many show dark blotches along the side. These fade as the fish matures and turns fully blue. A juvenile with even, matching blotches is normal."
+  },
+  {
+   "type": "h2",
+   "text": "In an adult that has just been chased or moved"
+  },
+  {
+   "type": "p",
+   "text": "Adults can flash dark blotches when stressed: after a move, a fight or a fright. If the marks fade within hours or days as the fish settles, they were mood."
+  },
+  {
+   "type": "h2",
+   "text": "In an adult that has always had them"
+  },
+  {
+   "type": "p",
+   "text": "Some adults keep faint dark markings. If they have been there since you bought the fish and do not change, they are part of its colour."
+  },
+  {
+   "type": "h2",
+   "text": "In a fish you have just bought"
+  },
+  {
+   "type": "p",
+   "text": "Pin-head black specks embedded in the skin of a newly arrived dolphin were most likely picked up at the farm or in a pond, from a parasite whose life cycle needs snails and birds. Without those hosts it cannot multiply in your tank, so the specks stay as they are. The black spot disease guide explains them."
+  },
+  {
+   "type": "h2",
+   "text": "In a fish that has been hurt or kept in poor water"
+  },
+  {
+   "type": "p",
+   "text": "Blue dolphins are large and can scrape themselves on rockwork when chased. Scrapes and fin damage may darken while they heal, and so can skin burned by an ammonia spike. Fins whose edges blacken and keep fraying need a water test and possibly fin rot treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 7–8 and nitrate under 20 ppm. Like other Malawi cichlids, they need hard, alkaline water and a spacious tank."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Age and situation",
+    "Meaning",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Juvenile, even blotches",
+     "Young colour",
+     "Nothing"
+    ],
+    [
+     "Adult after stress",
+     "Mood blotches",
+     "Wait"
+    ],
+    [
+     "Adult, always there",
+     "Natural markings",
+     "Nothing"
+    ],
+    [
+     "New fish, raised dots",
+     "Black spot cysts",
+     "Usually leave"
+    ],
+    [
+     "Ragged dark fins",
+     "Fin rot",
+     "Test, treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note how old the fish is.**",
+    "**Recall any move, fight or fright this week.**",
+    "**Compare the marks with photos from when you bought it.**",
+    "**Inspect rockwork for sharp edges.**",
+    "**Run a full water test.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Young blue dolphins often show dark blotches that fade as they mature."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Blue dolphin cichlid black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my blue dolphin have black spots?",
+     "a": "Age, stress or cysts."
+    },
+    {
+     "q": "Do young blue dolphins have blotches?",
+     "a": "Many do."
+    },
+    {
+     "q": "Where are blue dolphins from?",
+     "a": "Lake Malawi."
+    },
+    {
+     "q": "Do they need hard water?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 7–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blue-dolphin-cichlid"
+    }
+   ]
+  }
+ ]
+}

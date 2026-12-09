@@ -1,0 +1,170 @@
+{
+ "slug": "pygmy-cory-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Pygmy Cory: Leaf Perching or Real Trouble?",
+ "meta_description": "Pygmy corys rest on leaves between bursts of hovering, which is normal. When a still pygmy cory is cold, hungry, newly shipped or reacting to water.",
+ "intro": "Pygmy corys (Corydoras pygmaeus) are tiny catfish that, unlike most corys, spend much of their time hovering in mid-water in small groups. Between bursts of swimming they often settle on a leaf, a piece of wood or the glass and sit very still. New owners sometimes worry that these resting fish are ill.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Perching on leaves"
+  },
+  {
+   "type": "p",
+   "text": "A pygmy cory resting on a broad leaf, fins open, that swims off with the group when they move, is behaving normally. They often perch together on the same plant."
+  },
+  {
+   "type": "h2",
+   "text": "Too cold"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. In a cooler tank, these tiny fish become sluggish. Check the thermometer and the heater."
+  },
+  {
+   "type": "h2",
+   "text": "Not getting enough food"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys are small and slow to reach food. Larger fish often eat everything first. A pygmy cory that is still and getting thin may be hungry. Feed small sinking foods and some frozen food after the lights dim."
+  },
+  {
+   "type": "h2",
+   "text": "After shipping"
+  },
+  {
+   "type": "p",
+   "text": "Newly bought pygmy corys are often weak from the journey and rest a lot for the first days. Keep the tank calm and feed small amounts."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm. A whole group sitting still, breathing fast, points to the water. Test ammonia and nitrite."
+  },
+  {
+   "type": "h2",
+   "text": "A small group"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys feel safest in groups of six or more. A lone fish may sit still and hide. The tank size calculator helps plan the group."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it sits still",
+    "Likely reason",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "On a leaf, then swims off",
+     "Normal perching",
+     "Nothing"
+    ],
+    [
+     "In a cool tank",
+     "Cold",
+     "Check heater"
+    ],
+    [
+     "Getting thin",
+     "Hungry",
+     "Feed after lights dim"
+    ],
+    [
+     "Just bought",
+     "Tired from travel",
+     "Calm, small meals"
+    ],
+    [
+     "Whole group, fast gills",
+     "Water",
+     "Test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch whether it rejoins the group.**",
+    "**Check the temperature.**",
+    "**Watch it at feeding time.**",
+    "**Test the water.**",
+    "**Keep six or more.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pygmy corys rest on leaves between swims. That is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic pygmy cory FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pygmy cory not moving?",
+     "a": "Often it is resting on a leaf."
+    },
+    {
+     "q": "Do pygmy corys swim mid-water?",
+     "a": "Yes, more than most corys."
+    },
+    {
+     "q": "Can they go hungry?",
+     "a": "Yes, if larger fish eat first."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Pygmy cory rubbing",
+     "url": "/fish-health/pygmy-cory-rubbing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

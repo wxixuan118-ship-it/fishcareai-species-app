@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Growth on White Cloud Minnows: Fungus in Cool Water",
+ "meta_description": "White clouds live in cool water, where true fungus thrives on wounds and eggs. How to tell fungus from mouth fuzz and treat it within their range.",
+ "intro": "White cloud mountain minnows are small, hardy fish from cool streams in southern China. They are kept cooler than most aquarium fish, and that matters when fuzzy growths appear. Cool water suits the water moulds that cause true fungus, which usually takes hold on damaged skin or fins.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Cotton on a wound"
+  },
+  {
+   "type": "p",
+   "text": "Soft, white or greyish cotton-like tufts growing from a torn fin, a scrape or a bite are typical fungus. It grows on tissue that is already damaged. Look for the injury underneath and think about what caused it."
+  },
+  {
+   "type": "h2",
+   "text": "Fuzz around the mouth"
+  },
+  {
+   "type": "p",
+   "text": "A white, fuzzy or cottony patch on the lips or mouth, especially in warmer water, may be a bacterial infection often called mouth fungus. It can spread quickly. Treat promptly."
+  },
+  {
+   "type": "h2",
+   "text": "Fuzzy eggs"
+  },
+  {
+   "type": "p",
+   "text": "White clouds scatter eggs among plants. Unfertilised eggs turn white and grow fungus within a day or two. Fuzzy white balls on plants are eggs, not a sick fish."
+  },
+  {
+   "type": "h2",
+   "text": "Treating in a cool tank"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 16–22 °C. Keep treatment within that range. Clean water is the most important part of recovery. Remove the cause of injuries, such as sharp decor or a fin-nipping tank mate."
+  },
+  {
+   "type": "h2",
+   "text": "Uneaten food"
+  },
+  {
+   "type": "p",
+   "text": "Food left on the substrate grows fungus quickly and fouls the water. Feed small amounts and remove leftovers."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–8, nitrate under 20 ppm and a 40 litre minimum. The tank size calculator helps plan the group."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fuzz on",
+    "Probable cause",
+    "Action"
+   ],
+   "rows": [
+    [
+     "A wound or torn fin",
+     "Fungus",
+     "Clean water, treat"
+    ],
+    [
+     "The mouth",
+     "Bacterial infection",
+     "Treat promptly"
+    ],
+    [
+     "White balls on plants",
+     "Unfertilised eggs",
+     "Remove"
+    ],
+    [
+     "Leftover food",
+     "Mould on food",
+     "Feed less"
+    ],
+    [
+     "Several fish",
+     "Poor water",
+     "Test, water change"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find the injury.**",
+    "**Check the mouth.**",
+    "**Look for fuzzy eggs.**",
+    "**Remove leftover food.**",
+    "**Treat within their temperature range.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Fungus grows on damaged tissue. Find and fix what caused the injury."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud minnow fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my white cloud have fuzz?",
+     "a": "Usually fungus on an injury."
+    },
+    {
+     "q": "Is mouth fuzz fungus?",
+     "a": "Often a bacterial infection."
+    },
+    {
+     "q": "Do eggs grow fungus?",
+     "a": "Unfertilised ones do."
+    },
+    {
+     "q": "What temperature do white clouds need?",
+     "a": "16–22 °C."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "pH 6–8, nitrate under 20 ppm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "White cloud minnow tank size calculator",
+     "url": "/calculators/white-cloud-minnow-tank-size/"
+    },
+    {
+     "label": "White cloud minnow spots on fins",
+     "url": "/fish-health/white-cloud-mountain-minnow-spots-on-fins"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

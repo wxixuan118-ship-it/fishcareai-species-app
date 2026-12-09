@@ -1,0 +1,170 @@
+{
+ "slug": "pygmy-cory-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Growth on a Pygmy Cory: On the Fish or Near It?",
+ "meta_description": "Fuzz near a pygmy cory may be mouldy leftover food. On the fish, it can be fungus on a wound or a fast bacterial infection on the mouth or barbels.",
+ "intro": "Pygmy corys (Corydoras pygmaeus) are tiny catfish, so small that a patch of fuzz near one can be hard to place. Before treating, check whether the fuzz is actually on the fish, or on something nearby.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "On the food, not the fish"
+  },
+  {
+   "type": "p",
+   "text": "Uneaten pellets and wafers left on the substrate grow white mould within a day or two. Corys forage among it, and it can look as if the fish is fuzzy. Remove leftovers and feed smaller amounts."
+  },
+  {
+   "type": "h2",
+   "text": "On the mouth or barbels"
+  },
+  {
+   "type": "p",
+   "text": "White, fuzzy or eroded patches around the mouth and barbels may be a bacterial infection, often called mouth fungus. In such small fish it can spread fast. Act quickly."
+  },
+  {
+   "type": "h2",
+   "text": "On a wound"
+  },
+  {
+   "type": "p",
+   "text": "Cotton-like tufts on a torn fin or scrape are usually fungus growing on damaged tissue. Clean water and treatment usually clear it. Find what caused the injury."
+  },
+  {
+   "type": "h2",
+   "text": "On the body"
+  },
+  {
+   "type": "p",
+   "text": "Grey-white patches that spread across the body suggest a bacterial infection. Fish may stop eating and hide."
+  },
+  {
+   "type": "h2",
+   "text": "Treating tiny corys"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys can be sensitive to some medications. Follow the label carefully, add aeration and watch closely. The fin rot treatment guide covers bacterial infections."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm. Clean substrate, small meals and smooth sand protect them. The tank size calculator helps plan the group."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Fuzz is on",
+    "What it is",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Leftover food",
+     "Mould",
+     "Remove, feed less"
+    ],
+    [
+     "Mouth or barbels",
+     "Bacterial infection",
+     "Treat quickly"
+    ],
+    [
+     "A wound",
+     "Fungus",
+     "Clean water, treat"
+    ],
+    [
+     "Spreading body patches",
+     "Bacterial infection",
+     "Treat"
+    ],
+    [
+     "Several fish",
+     "Poor water",
+     "Test, water change"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether the fuzz is on the fish.**",
+    "**Remove leftover food.**",
+    "**Look at the mouth and barbels.**",
+    "**Test the water.**",
+    "**Dose carefully.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Mouth infections spread quickly in tiny pygmy corys. Act the same day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pygmy cory fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is there fuzz on my pygmy cory?",
+     "a": "Fungus or a bacterial infection."
+    },
+    {
+     "q": "Can leftover food look like fuzz?",
+     "a": "Yes, mouldy food."
+    },
+    {
+     "q": "Is mouth fungus a fungus?",
+     "a": "Usually a bacterial infection."
+    },
+    {
+     "q": "Are pygmy corys sensitive to medicine?",
+     "a": "Some treatments can be harsh."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Pygmy corydoras tank size calculator",
+     "url": "/calculators/pygmy-corydoras-tank-size/"
+    },
+    {
+     "label": "Lethargic pygmy cory",
+     "url": "/fish-health/pygmy-cory-lethargic"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "black-phantom-tetra-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Black Phantom Tetras: Count Them First",
+ "meta_description": "Dozens of tiny grains, one slow-growing lump, cotton tufts or flat grey patches mean different things on a black phantom tetra. What each needs.",
+ "intro": "Black phantom tetras (Hyphessobrycon megalopterus) are grey-silver Amazon tetras with a black shoulder patch. Males have taller, more pointed, darker fins; females show red in the lower fins. When white marks appear, the simplest first step is to count them and look at their shape.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Dozens of tiny grains"
+  },
+  {
+   "type": "p",
+   "text": "Many small, raised white dots, like grains of salt, spread over the body and fins and increasing each day, are ich. Treat the whole tank, following the ich treatment guide, and keep going for the full course even after the spots fall off. The parasite is still in the water then."
+  },
+  {
+   "type": "h2",
+   "text": "One lump that grows slowly"
+  },
+  {
+   "type": "p",
+   "text": "A single white or pinkish lump, often on a fin, that grows slowly over weeks and looks a little like cauliflower, may be lymphocystis. It is a viral condition that is usually harmless and often falls away on its own in clean water. It does not need ich medicine."
+  },
+  {
+   "type": "h2",
+   "text": "Cotton tufts"
+  },
+  {
+   "type": "p",
+   "text": "Fluffy white growths, often on a torn fin or scrape, are fungus. Clean water and treatment usually clear it. Find out what caused the injury: black phantom males often spar, but usually without real damage."
+  },
+  {
+   "type": "h2",
+   "text": "Flat grey-white patches"
+  },
+  {
+   "type": "p",
+   "text": "Flat, greyish patches that spread across the body, sometimes with frayed fins, suggest a bacterial infection. Treat promptly. The fin rot treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "A sick fish in the school"
+  },
+  {
+   "type": "p",
+   "text": "A tetra with white marks that also leaves the school, clamps its fins or stops eating needs a closer look and possibly a hospital tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C, pH 6–7, GH 5–15 and nitrate under 20 ppm. Clean water helps every one of these conditions."
+  },
+  {
+   "type": "table",
+   "head": [
+    "How many",
+    "Look",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Dozens, more each day",
+     "Salt-like grains",
+     "Ich"
+    ],
+    [
+     "One",
+     "Slow-growing lump",
+     "Likely lymphocystis"
+    ],
+    [
+     "A few",
+     "Cotton tufts",
+     "Fungus"
+    ],
+    [
+     "Patches",
+     "Flat, grey-white",
+     "Bacterial infection"
+    ],
+    [
+     "Any, with clamped fins",
+     "Fish unwell",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the white marks.**",
+    "**Check their shape.**",
+    "**Watch for a few days.**",
+    "**Test the water.**",
+    "**Treat the whole tank for ich.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Ich makes many tiny grains. A single slow-growing lump is something else."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black phantom tetra white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my black phantom tetra have white spots?",
+     "a": "Most often ich."
+    },
+    {
+     "q": "What is a single white lump?",
+     "a": "Possibly lymphocystis."
+    },
+    {
+     "q": "Is lymphocystis dangerous?",
+     "a": "Usually not."
+    },
+    {
+     "q": "What is white fluff?",
+     "a": "Fungus."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Aggressive black phantom tetras",
+     "url": "/fish-health/black-phantom-tetra-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-phantom-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "rummy-nose-tetra-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Rummy Nose Tetras: Check the Red Nose First",
+ "meta_description": "Rummy noses have black and white tail stripes by nature. How to tell those from cysts and burns, and how the red nose shows whether the water is right.",
+ "intro": "Rummy nose tetras are slim, silver tetras with a bright red head and a black and white striped tail. They are sensitive fish, and their red nose is a useful gauge: when water quality or mood slips, the red often fades. That makes it a handy second check whenever black marks appear.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "First: the tail"
+  },
+  {
+   "type": "p",
+   "text": "Every rummy nose has bold black and white horizontal stripes on the tail. Those are part of the fish, not spots. Look for black marks anywhere else."
+  },
+  {
+   "type": "h2",
+   "text": "Second: check the nose"
+  },
+  {
+   "type": "p",
+   "text": "A rummy with a bright red head is usually comfortable. If new dark marks appear and the red has faded on several fish, suspect the water first. The species profile on this site gives nitrate under 10 ppm, stricter than for most tetras."
+  },
+  {
+   "type": "h2",
+   "text": "Raised dots that stay"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised black dots in the skin or fins, which stay the same and do not spread, are usually black spot cysts picked up before the fish reached you. The black spot disease guide explains them."
+  },
+  {
+   "type": "h2",
+   "text": "Patches after a water problem"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia burns can leave dark patches as they heal. If they appeared after a spike and are fading, keep the water clean and let them heal."
+  },
+  {
+   "type": "h2",
+   "text": "Dark areas that spread"
+  },
+  {
+   "type": "p",
+   "text": "Dark, spreading areas with ragged fins or a fish leaving the school point to infection or poor water. Act quickly."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–26 °C, pH 5.5–6.5 and an 80 litre minimum. Soft, acidic, very clean water keeps rummies at their best."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Check",
+    "Normal",
+    "Concern"
+   ],
+   "rows": [
+    [
+     "Tail stripes",
+     "Black and white bands",
+     "Marks elsewhere"
+    ],
+    [
+     "Nose colour",
+     "Bright red",
+     "Faded on several fish"
+    ],
+    [
+     "Black dots",
+     "Same over days",
+     "Spreading"
+    ],
+    [
+     "Patches",
+     "Fading after a spike",
+     "Growing"
+    ],
+    [
+     "Behaviour",
+     "In the school",
+     "Alone, clamped"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Ignore the tail stripes.**",
+    "**Check the red noses.**",
+    "**Test nitrate and ammonia.**",
+    "**Watch the dots for a few days.**",
+    "**Separate a fish that gets worse.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A rummy nose's red head fades when conditions slip. Check the noses whenever something looks wrong."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rummy nose tetra black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my rummy nose have black spots?",
+     "a": "Often cysts or healing burns."
+    },
+    {
+     "q": "Are the tail stripes normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "Why has the red nose faded?",
+     "a": "Often water quality or stress."
+    },
+    {
+     "q": "Are rummies sensitive?",
+     "a": "Yes, keep nitrate under 10 ppm."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–26 °C, pH 5.5–6.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Rummy nose tetra losing colour",
+     "url": "/fish-health/rummy-nose-tetra-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rummy-nose-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "porcupine-puffer-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Porcupine Puffer: Hunter, Nipper or Just Hungry?",
+ "meta_description": "Porcupine puffers eat shrimp, crabs and snails, nip slow fish and bite fingers. Which of these is normal, which is fixable and which tank mates work.",
+ "intro": "Porcupine puffers (Diodon holocanthus) are spiny marine puffers with big eyes and a powerful beak. They are curious, personable fish, often called the puppies of the marine hobby. They are also predators. Much of what owners call aggression is simply a puffer doing what it was built to do.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Eating the clean-up crew"
+  },
+  {
+   "type": "p",
+   "text": "Porcupine puffers eat shrimp, crabs, snails and other invertebrates. Clean-up crews and ornamental shrimp often vanish in a puffer tank. That is feeding, not aggression, and it cannot be trained out."
+  },
+  {
+   "type": "h2",
+   "text": "Nipping slow fish"
+  },
+  {
+   "type": "p",
+   "text": "Slow, long-finned fish and fish that sleep on the bottom may have their fins nipped. Fast, robust tank mates of similar size do better."
+  },
+  {
+   "type": "h2",
+   "text": "Biting fingers"
+  },
+  {
+   "type": "p",
+   "text": "Puffers learn that hands bring food and may bite at fingers in the water. The beak is strong. Use feeding tongs."
+  },
+  {
+   "type": "h2",
+   "text": "A hungry puffer"
+  },
+  {
+   "type": "p",
+   "text": "An underfed puffer is more likely to harass tank mates. Feed hard-shelled foods such as clams, mussels and crab legs, which also keep its beak trim. The puffer care guide covers diet."
+  },
+  {
+   "type": "h2",
+   "text": "Inflating is defence"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that porcupine puffers inflate when threatened. Inflating is a defence, not an attack. A puffer that inflates often is stressed by something in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 21–27 °C and pH 8–8.5. Puffers are messy eaters, so remove shell fragments and leftovers after meals. Quarantine new tank mates first. The saltwater quarantine guide covers the steps."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Target",
+    "Why",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Shrimp, crabs, snails",
+     "Natural prey",
+     "Do not keep them together"
+    ],
+    [
+     "Slow, long-finned fish",
+     "Easy to nip",
+     "Robust tank mates"
+    ],
+    [
+     "Your fingers",
+     "Learned feeding",
+     "Feeding tongs"
+    ],
+    [
+     "Any fish, puffer thin",
+     "Hunger",
+     "Feed more, hard foods"
+    ],
+    [
+     "Puffer inflates often",
+     "Stress",
+     "Find the cause"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Remove invertebrates.**",
+    "**Choose robust tank mates.**",
+    "**Use feeding tongs.**",
+    "**Feed hard-shelled foods.**",
+    "**Watch for stress.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Porcupine puffers eat invertebrates and bite. Use tongs and keep shrimp and crabs elsewhere."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive porcupine puffer FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are porcupine puffers aggressive?",
+     "a": "They are predators that nip."
+    },
+    {
+     "q": "Will a puffer eat my shrimp?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do puffers bite fingers?",
+     "a": "They can."
+    },
+    {
+     "q": "Is inflating aggressive?",
+     "a": "No, it is defensive."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "21–27 °C, pH 8–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Puffer fish care",
+     "url": "/guides/puffer-fish-care/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Porcupine puffer not eating",
+     "url": "/fish-health/porcupine-puffer-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/porcupine-puffer"
+    }
+   ]
+  }
+ ]
+}
