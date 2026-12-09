@@ -1,0 +1,170 @@
+{
+ "slug": "giant-gourami-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Giant Gourami: Slow by Nature or Something Wrong?",
+ "meta_description": "Adult giant gouramis cruise slowly and rest a lot. How to spot real lethargy from cold, a blocked surface, waste in a big tank, diet or age.",
+ "intro": "Giant gouramis (Osphronemus goramy) are huge, long-lived labyrinth fish that can live for more than twenty years. Adults move slowly and deliberately, often hanging in mid-water or resting near the bottom between meals. That makes it hard to tell when one is truly lethargic. A few checks help.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Slow by nature"
+  },
+  {
+   "type": "p",
+   "text": "A healthy adult giant gourami may hang still for long spells, then glide over to food or to inspect its owner. If it responds, eats eagerly and has clear eyes and open fins, slowness is normal for its size."
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 20–30 °C. A heater that is too small for a very large tank, or one that has failed, can leave a giant gourami sluggish. Check the temperature at both ends of the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Blocked from the surface"
+  },
+  {
+   "type": "p",
+   "text": "Giant gouramis must breathe air from the surface. A fish that cannot easily reach the top, because of a lid that sits on the water or dense floating plants, becomes stressed and lethargic. Keep an air gap and a clear patch of surface."
+  },
+  {
+   "type": "h2",
+   "text": "Waste in a big-fish tank"
+  },
+  {
+   "type": "p",
+   "text": "Large fish produce large amounts of waste. Rising ammonia or nitrate leaves them dull and slow. Test regularly and keep up with big water changes."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Adults eat a lot of plant matter as well as pellets. A gourami fed only one type of pellet may lose condition. Add vegetables such as lettuce, peas and courgette."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "A very old giant gourami may slow down over months. Keep conditions stable."
+  },
+  {
+   "type": "table",
+   "head": [
+    "If it also...",
+    "Suspect",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Eats and responds",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Feels cool to the hand",
+     "Cold",
+     "Bigger heater"
+    ],
+    [
+     "Struggles to reach air",
+     "Blocked surface",
+     "Clear the top"
+    ],
+    [
+     "Lives in murky water",
+     "Waste",
+     "Test, water change"
+    ],
+    [
+     "Eats pellets only",
+     "Diet",
+     "Add vegetables"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check its response to food.**",
+    "**Check the temperature.**",
+    "**Clear the surface.**",
+    "**Test the water.**",
+    "**Add vegetables.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Giant gouramis must reach the surface to breathe. Never let a lid or plants block it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic giant gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my giant gourami lethargic?",
+     "a": "Cold, blocked surface or water."
+    },
+    {
+     "q": "Are giant gouramis slow?",
+     "a": "Adults move slowly."
+    },
+    {
+     "q": "Do they need air?",
+     "a": "Yes, they breathe at the surface."
+    },
+    {
+     "q": "What do they eat?",
+     "a": "Pellets and plenty of vegetables."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "20–30 °C, pH 6.5–8.0."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Giant gourami gasping",
+     "url": "/fish-health/giant-gourami-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-gourami"
+    }
+   ]
+  }
+ ]
+}

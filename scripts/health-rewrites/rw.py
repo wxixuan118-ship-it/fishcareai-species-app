@@ -172,6 +172,9 @@ SPECIES_NAMES = {
     'thick-lipped-gourami': ['thick-lipped gouramis', 'thick-lipped gourami', 'thick lipped gouramis', 'thick lipped gourami', 'gouramis', 'gourami'],
     'naso-tang': ['naso tangs', 'naso tang', 'orangespine unicornfish', 'unicornfish', 'nasos', 'naso', 'tangs', 'tang'],
     'powder-blue-tang': ['powder blue tangs', 'powder blue tang', 'powder blues', 'powder blue', 'tangs', 'tang'],
+    'pearl-danio': ['pearl danios', 'pearl danio', 'danios', 'danio'],
+    'filament-barb': ['filament barbs', 'filament barb', 'filamentosa barbs', 'barbs', 'barb'],
+    'flame-angelfish': ['flame angelfish', 'flame angels', 'flame angel', 'dwarf angels', 'dwarf angel', 'angelfish', 'angels'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

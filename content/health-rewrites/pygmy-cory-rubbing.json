@@ -1,0 +1,170 @@
+{
+ "slug": "pygmy-cory-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Pygmy Cory Rubbing on Sand: Water Change, Ich or Gills?",
+ "meta_description": "Pygmy corys that flick against sand or decor are itchy. How to read rubbing after a water change, with white grains, with fast gills or with ammonia.",
+ "intro": "Pygmy corys (Corydoras pygmaeus) are tiny catfish that often hover in small groups in mid-water rather than staying on the bottom. A cory that flicks its body against sand, a leaf or decor, sometimes called flashing, is trying to scratch. One flick now and then is normal. Repeated rubbing is a sign of irritation.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "One flick or many?"
+  },
+  {
+   "type": "p",
+   "text": "Watch the group for ten minutes. A single flick from one fish is nothing to worry about. Several fish rubbing again and again means something is irritating their skin or gills."
+  },
+  {
+   "type": "h2",
+   "text": "After a water change"
+  },
+  {
+   "type": "p",
+   "text": "Rubbing that starts soon after a water change often means the new water was not properly treated, or was a very different temperature. Use a dechlorinator that handles chloramine, and match the temperature. The guide on preparing water covers this."
+  },
+  {
+   "type": "h2",
+   "text": "With white grains"
+  },
+  {
+   "type": "p",
+   "text": "Small white grains on the body or fins point to ich. Tiny fish are affected quickly. The ich treatment guide covers treatment."
+  },
+  {
+   "type": "h2",
+   "text": "With fast breathing"
+  },
+  {
+   "type": "p",
+   "text": "Rubbing with fast breathing and flared gills, in water that tests fine, may mean gill flukes. These often arrive with new fish."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite irritate skin and gills. Test straight away. The species profile on this site gives nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Treating tiny corys"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys are very small and can be sensitive to some medications. Follow the label carefully, add aeration and watch closely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Rubbing plus",
+    "Likely",
+    "Act"
+   ],
+   "rows": [
+    [
+     "Just after a water change",
+     "Untreated or cold water",
+     "Dechlorinate, match temperature"
+    ],
+    [
+     "White grains",
+     "Ich",
+     "Treat carefully"
+    ],
+    [
+     "Fast breathing",
+     "Gill flukes",
+     "Treat"
+    ],
+    [
+     "Ammonia detected",
+     "Water",
+     "Water change"
+    ],
+    [
+     "Single flick",
+     "Normal",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for ten minutes.**",
+    "**Think about the last water change.**",
+    "**Look for white grains.**",
+    "**Test the water.**",
+    "**Dose medicine carefully.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "One flick is normal. Repeated rubbing by several pygmy corys means irritation."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pygmy cory rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pygmy cory rubbing?",
+     "a": "Water, ich or gill parasites."
+    },
+    {
+     "q": "Is a single flick normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can untreated tap water cause it?",
+     "a": "Yes."
+    },
+    {
+     "q": "Are pygmy corys sensitive to medicine?",
+     "a": "Some treatments can be harsh."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to prepare water for a fish tank",
+     "url": "/guides/how-to-prepare-water-for-fish-tank/"
+    },
+    {
+     "label": "Pygmy corydoras tank size calculator",
+     "url": "/calculators/pygmy-corydoras-tank-size/"
+    },
+    {
+     "label": "Pygmy cory rapid breathing",
+     "url": "/fish-health/pygmy-cory-rapid-breathing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

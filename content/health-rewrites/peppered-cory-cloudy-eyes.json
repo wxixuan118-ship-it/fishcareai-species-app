@@ -1,0 +1,170 @@
+{
+ "slug": "peppered-cory-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Peppered Cory With Cloudy Eyes: Five Questions to Answer",
+ "meta_description": "Corys roll their eyes downward, which can look odd. Five questions tell real cloudiness apart and point to substrate, scratches, water or infection.",
+ "intro": "Peppered corys (Corydoras paleatus) are hardy, speckled catfish that forage across the bottom in groups. Corys can roll their eyes downward, a quick flick that looks like a wink and can make the eye seem pale for a moment. A truly cloudy eye stays milky. These questions help you work out what is going on.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Question one: is it really cloudy?"
+  },
+  {
+   "type": "p",
+   "text": "Watch the fish for a minute. If the eye looks normal again after it \"winks\", nothing is wrong. A milky film that stays in place is real cloudiness."
+  },
+  {
+   "type": "h2",
+   "text": "Question two: one eye or both?"
+  },
+  {
+   "type": "p",
+   "text": "One cloudy eye usually means a scratch or knock. Both eyes, or several fish affected, point to the water or an infection."
+  },
+  {
+   "type": "h2",
+   "text": "Question three: when was the substrate last cleaned?"
+  },
+  {
+   "type": "p",
+   "text": "Corys feed with their faces in the substrate. Waste and old food build up bacteria where they forage. Vacuum the substrate and test ammonia and nitrate. The species profile on this site gives nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Question four: is the gravel sharp?"
+  },
+  {
+   "type": "p",
+   "text": "Sharp or rough gravel can scratch eyes and barbels. Fine, smooth sand is safer for corys. The corydoras care guide covers substrate."
+  },
+  {
+   "type": "h2",
+   "text": "Question five: is it still eating?"
+  },
+  {
+   "type": "p",
+   "text": "A cory with a cloudy eye that still forages and eats will often heal in clean water. One that stops eating, clamps its fins or develops fuzz needs treatment. The cloudy eye treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C and pH 6–7. Peppered corys do best at the cooler end of the tropical range."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Question",
+    "If yes",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Eye clears after a wink?",
+     "Normal eye roll",
+     "Nothing"
+    ],
+    [
+     "Only one eye?",
+     "Scratch or knock",
+     "Clean water, watch"
+    ],
+    [
+     "Substrate dirty?",
+     "Bacteria",
+     "Vacuum, test"
+    ],
+    [
+     "Gravel sharp?",
+     "Abrasion",
+     "Fine sand"
+    ],
+    [
+     "Stopped eating?",
+     "Infection",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for the wink.**",
+    "**Check one eye or both.**",
+    "**Clean the substrate.**",
+    "**Check the gravel.**",
+    "**Watch its appetite.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Corys roll their eyes downward. A brief \"wink\" is not a cloudy eye."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peppered cory cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my cory have a cloudy eye?",
+     "a": "Scratch, dirty substrate or infection."
+    },
+    {
+     "q": "Do corys wink?",
+     "a": "They roll their eyes downward."
+    },
+    {
+     "q": "Can sharp gravel hurt corys?",
+     "a": "Yes."
+    },
+    {
+     "q": "Will a cloudy eye heal?",
+     "a": "Often, in clean water."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "Lethargic peppered cory",
+     "url": "/fish-health/peppered-cory-lethargic"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "chili-rasbora-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Chili Rasboras: Markings, Cysts or Burns?",
+ "meta_description": "Chili rasboras have dark markings by nature. How to tell those from black spot cysts, darkened healing skin after ammonia and stress darkening.",
+ "intro": "Chili rasboras (Boraras brigittae) are tiny, bright red fish that live in small groups among plants. They carry a dark line along the body and dark marks in the fins, and males are redder than females. On a fish this small, any extra dark mark stands out. Most have simple explanations.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Markings they are born with"
+  },
+  {
+   "type": "p",
+   "text": "Compare several fish. Dark lines and fin marks in the same place on every rasbora are their natural pattern. Females and young fish are paler, which makes their markings look stronger."
+  },
+  {
+   "type": "h2",
+   "text": "Black specks after arrival"
+  },
+  {
+   "type": "p",
+   "text": "Tiny black dots that appear on newly bought fish are often black spot cysts, picked up before the fish reached the shop. They do not spread in a home aquarium. The black spot disease guide covers them."
+  },
+  {
+   "type": "h2",
+   "text": "Dark patches after ammonia"
+  },
+  {
+   "type": "p",
+   "text": "Skin that has been burned by ammonia can darken as it heals. If dark patches appeared after a water problem and are fading, they are healing marks. Test ammonia to make sure it is under control."
+  },
+  {
+   "type": "h2",
+   "text": "Darker when stressed"
+  },
+  {
+   "type": "p",
+   "text": "Stressed rasboras may look darker and duller overall, with less red. A bare, bright tank or busy tank mates often cause this. Dense plants and calm company help."
+  },
+  {
+   "type": "h2",
+   "text": "Spreading dark areas"
+  },
+  {
+   "type": "p",
+   "text": "Dark patches that spread, with fin damage or lost appetite, point to infection or poor water. Act quickly with such small fish."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Dark mark",
+    "Likely meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Same pattern on every fish",
+     "Natural markings",
+     "Nothing"
+    ],
+    [
+     "Tiny dots on new fish",
+     "Black spot cysts",
+     "Usually leave"
+    ],
+    [
+     "Patches after ammonia",
+     "Healing burns",
+     "Keep water clean"
+    ],
+    [
+     "Whole fish darker",
+     "Stress",
+     "Plants, calm tank"
+    ],
+    [
+     "Spreading, fish unwell",
+     "Infection or water",
+     "Test, treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare several fish.**",
+    "**Think about recent water problems.**",
+    "**Test ammonia.**",
+    "**Add plants.**",
+    "**Watch whether marks spread.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Chili rasboras have dark markings by nature. Compare the group before worrying."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Chili rasbora black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my chili rasbora have black spots?",
+     "a": "Markings, cysts or healing skin."
+    },
+    {
+     "q": "Are black spot cysts dangerous?",
+     "a": "Usually not in an aquarium."
+    },
+    {
+     "q": "Can ammonia leave dark marks?",
+     "a": "Yes, as burns heal."
+    },
+    {
+     "q": "Do stressed rasboras darken?",
+     "a": "They often look duller."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Chili rasbora losing colour",
+     "url": "/fish-health/chili-rasbora-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chili-rasbora"
+    }
+   ]
+  }
+ ]
+}

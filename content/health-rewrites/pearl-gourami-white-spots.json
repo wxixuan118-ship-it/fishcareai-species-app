@@ -1,0 +1,170 @@
+{
+ "slug": "pearl-gourami-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Pearl Gourami: Pearls or Ich?",
+ "meta_description": "Pearl gouramis are covered in white dots by nature. How to tell those pearls from ich grains, fungus and white patches, and how to treat safely.",
+ "intro": "Pearl gouramis are named for the hundreds of small, mother-of-pearl dots that cover their body and fins. Those dots are white. So when owners search for white spots on a pearl gourami, the first job is to tell the pearls from a problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The pearls themselves"
+  },
+  {
+   "type": "p",
+   "text": "Natural pearls are flat, part of the pattern, and spread evenly in a lace-like design over the body and fins. They do not change from day to day. Every pearl gourami has them."
+  },
+  {
+   "type": "h2",
+   "text": "How ich looks different"
+  },
+  {
+   "type": "p",
+   "text": "Ich grains are raised, pure white and look like grains of salt sitting on top of the skin. They appear suddenly, multiply over a few days and are often clustered on the fins. Fish with ich may scratch against decor."
+  },
+  {
+   "type": "h2",
+   "text": "Treating ich"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C. Treat the whole tank, following the ich treatment guide. Add aeration, because medication and higher temperatures reduce oxygen, and gouramis rely partly on air from the surface."
+  },
+  {
+   "type": "h2",
+   "text": "White fuzz"
+  },
+  {
+   "type": "p",
+   "text": "Cotton-like tufts, often on an injury, are fungus. Clean water and treatment usually clear them."
+  },
+  {
+   "type": "h2",
+   "text": "White patches"
+  },
+  {
+   "type": "p",
+   "text": "Flat, greyish-white patches on the skin can be a bacterial infection or a damaged slime coat. A fish with patches that spread, ragged fins or lost appetite needs treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–8.5, nitrate under 30 ppm and a 120 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "White marks",
+    "What they are",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Flat, lace-like, always there",
+     "Natural pearls",
+     "Nothing"
+    ],
+    [
+     "Raised grains, multiplying",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Cotton tufts",
+     "Fungus",
+     "Treat"
+    ],
+    [
+     "Grey patches, spreading",
+     "Bacterial infection",
+     "Treat"
+    ],
+    [
+     "Spots plus scratching",
+     "Parasites",
+     "Treat, add air"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with old photos.**",
+    "**Check whether the spots are raised.**",
+    "**Watch for scratching.**",
+    "**Add aeration before treating.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pearl gouramis are covered in white pearls by nature. Ich grains are raised and multiply."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pearl gourami white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my pearl gourami have white spots?",
+     "a": "Usually its natural pearls."
+    },
+    {
+     "q": "How do I spot ich on a pearl gourami?",
+     "a": "Raised grains that multiply."
+    },
+    {
+     "q": "Is fungus the same as ich?",
+     "a": "No, fungus is fluffy."
+    },
+    {
+     "q": "Should I add air when treating?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Pearl gourami gasping",
+     "url": "/fish-health/pearl-gourami-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pearl-gourami"
+    }
+   ]
+  }
+ ]
+}

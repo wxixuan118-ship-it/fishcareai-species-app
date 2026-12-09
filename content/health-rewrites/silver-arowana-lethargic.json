@@ -1,0 +1,170 @@
+{
+ "slug": "silver-arowana-lethargic",
+ "updated": "2026-12-09",
+ "meta_title": "Lethargic Silver Arowana: Where It Sits Tells You a Lot",
+ "meta_description": "Arowanas cruise slowly near the surface, so slow is normal. When resting low, hanging in a corner or sluggish after a jump points to a real problem.",
+ "intro": "Silver arowanas are long, surface-dwelling predators that cruise slowly back and forth just below the water. They rarely rush, so a calm arowana is not a lethargic one. Where the fish spends its time, and how it reacts to food, tells you far more than its speed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Cruising near the surface"
+  },
+  {
+   "type": "p",
+   "text": "A healthy arowana patrols the upper layer of the tank, turning smoothly at each end, and rises eagerly to food. That slow cruising is normal behaviour."
+  },
+  {
+   "type": "h2",
+   "text": "Resting low in the tank"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas are surface fish. One that sinks to the middle or bottom and stays there, with fins clamped, is unwell. Check the water and the temperature."
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–30 °C. A heater that cannot keep up in a very large tank leaves an arowana sluggish. Check the temperature at both ends."
+  },
+  {
+   "type": "h2",
+   "text": "After a jump"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas are powerful jumpers. A fish that has hit the lid may be stunned and slow for a while, and can injure its jaw or eyes. A heavy, secure lid prevents this."
+  },
+  {
+   "type": "h2",
+   "text": "Waste in a giant tank"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 2,000 litre minimum and nitrate under 20 ppm. Big predators produce lots of waste. Test ammonia and nitrate regularly."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "An arowana fed only one food, especially live feeder fish, may lose condition and pick up parasites. Offer a varied diet of good pellets, insects and frozen foods."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where it sits",
+    "What it suggests",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Cruising near the top",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Middle or bottom, clamped",
+     "Unwell",
+     "Test, check heater"
+    ],
+    [
+     "Slow after a crash",
+     "Jump injury",
+     "Secure lid, watch"
+    ],
+    [
+     "Corner, not feeding",
+     "Water or illness",
+     "Test, inspect"
+    ],
+    [
+     "Thin, one food only",
+     "Diet",
+     "Varied diet"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note where it rests.**",
+    "**Check the temperature.**",
+    "**Test the water.**",
+    "**Secure the lid.**",
+    "**Vary the diet.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "An arowana resting low in the tank is unwell. Arowanas are surface fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lethargic silver arowana FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my arowana lethargic?",
+     "a": "Cold, water or injury."
+    },
+    {
+     "q": "Is slow cruising normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do arowanas jump?",
+     "a": "Yes, powerfully."
+    },
+    {
+     "q": "Should I feed live fish?",
+     "a": "A varied diet is safer."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–30 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Silver arowana rapid breathing",
+     "url": "/fish-health/silver-arowana-rapid-breathing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

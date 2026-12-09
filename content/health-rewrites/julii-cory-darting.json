@@ -1,0 +1,170 @@
+{
+ "slug": "julii-cory-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Julii Cory Darting to the Surface: Air Gulp or Distress?",
+ "meta_description": "Corys dash up for a gulp of air, which is normal. When frequent trips, racing along the glass or darting after a water change mean trouble.",
+ "intro": "Julii corys (Corydoras julii) are spotted catfish that forage in groups on the bottom. Every so often, one shoots up to the surface, gulps air and dives back down. Corys can absorb oxygen from air through their gut, so this is normal. Darting becomes a concern when it is frequent, frantic or happens all at once.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Up and back down"
+  },
+  {
+   "type": "p",
+   "text": "A quick dash to the surface and back, now and then, is a cory taking a breath of air. It is a sign of a healthy fish."
+  },
+  {
+   "type": "h2",
+   "text": "Trips that keep coming"
+  },
+  {
+   "type": "p",
+   "text": "If corys rush to the surface again and again, the water may be short of oxygen. Warm water and a still surface are common causes. Add surface movement. The guide on keeping fish without an air pump covers oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "Racing along the glass"
+  },
+  {
+   "type": "p",
+   "text": "Corys that swim up and down the glass for long periods may be stressed by a new tank, bright light or too few companions. Keep a group of six or more."
+  },
+  {
+   "type": "h2",
+   "text": "After a water change"
+  },
+  {
+   "type": "p",
+   "text": "Sudden darting soon after a water change can mean untreated tap water or a big temperature difference. Use a dechlorinator and match the temperature. The guide on preparing water explains how."
+  },
+  {
+   "type": "h2",
+   "text": "With scratching"
+  },
+  {
+   "type": "p",
+   "text": "Darting with scratching against the substrate points to ich or other parasites. Look for white grains."
+  },
+  {
+   "type": "h2",
+   "text": "Spawning bursts"
+  },
+  {
+   "type": "p",
+   "text": "Before spawning, corys can become very active, chasing each other around the tank. Eggs on the glass confirm it."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Darting pattern",
+    "Meaning",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Occasional trip to the top",
+     "Normal air gulp",
+     "Nothing"
+    ],
+    [
+     "Frequent trips",
+     "Low oxygen",
+     "More surface movement"
+    ],
+    [
+     "Racing along the glass",
+     "Stress",
+     "Bigger group, dimmer light"
+    ],
+    [
+     "After a water change",
+     "Water shock",
+     "Dechlorinate, match temperature"
+    ],
+    [
+     "With scratching",
+     "Parasites",
+     "Inspect, treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the trips to the surface.**",
+    "**Check surface movement.**",
+    "**Think about the last water change.**",
+    "**Look for white grains.**",
+    "**Grow the group.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Corys breathe air. A quick trip to the surface is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Julii cory darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my cory dart to the surface?",
+     "a": "To gulp air, which is normal."
+    },
+    {
+     "q": "When is darting a problem?",
+     "a": "When it is frequent or frantic."
+    },
+    {
+     "q": "Can a water change cause it?",
+     "a": "Yes, if untreated or cold."
+    },
+    {
+     "q": "How many julii corys should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to prepare water for a fish tank",
+     "url": "/guides/how-to-prepare-water-for-fish-tank/"
+    },
+    {
+     "label": "Julii cory clamped fins",
+     "url": "/fish-health/julii-cory-clamped-fins"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/julii-cory"
+    }
+   ]
+  }
+ ]
+}

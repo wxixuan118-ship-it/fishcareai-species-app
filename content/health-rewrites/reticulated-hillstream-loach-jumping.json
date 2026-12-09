@@ -1,0 +1,170 @@
+{
+ "slug": "reticulated-hillstream-loach-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Reticulated Hillstream Loach Leaving the Tank: When and Why",
+ "meta_description": "Reticulated hillstream loaches crawl out more than they leap. The moments it happens most, from hot spells to a stopped filter, and how to prevent it.",
+ "intro": "Reticulated hillstream loaches look like tiny stingrays stuck to the rock. Their flattened bodies and wide fins act like suction pads, so they can hold on in a torrent and creep up a pane of wet glass. That grip means a loach that wants to leave does not need to leap: it can simply walk out. Knowing when they try helps you stop it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "In the first week"
+  },
+  {
+   "type": "p",
+   "text": "New loaches explore every surface before they settle on favourite rocks, and that often includes the glass above the waterline. Most losses happen in the first days. Before adding them, stuff every cable hole and cut-out with filter sponge or fine mesh."
+  },
+  {
+   "type": "h2",
+   "text": "During a hot spell"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 18–24 °C and notes these loaches are sensitive to temperature changes. On a hot afternoon a tank can climb several degrees, and warm water carries less oxygen. Loaches pressed against the glass near the surface are a warning. A fan across the water, a cooler room or a chiller helps; the chiller guide explains the choices."
+  },
+  {
+   "type": "h2",
+   "text": "When the filter stops"
+  },
+  {
+   "type": "p",
+   "text": "A power cut, a clogged impeller or a filter switched off for cleaning removes the current these stream fish depend on. Within an hour, oxygen falls and loaches start to rise. Restart the flow quickly, and consider a battery air pump for outages."
+  },
+  {
+   "type": "h2",
+   "text": "After a water change"
+  },
+  {
+   "type": "p",
+   "text": "Water that differs a lot in temperature or chemistry from the tank can make sensitive fish restless for hours. Match the temperature, use a dechlorinator and change smaller amounts more often."
+  },
+  {
+   "type": "h2",
+   "text": "When the rocks are bare"
+  },
+  {
+   "type": "p",
+   "text": "These loaches graze algae and biofilm. In a spotless or newly set-up tank they wander in search of food, sometimes far up the glass. Leave algae on some rocks and offer algae wafers."
+  },
+  {
+   "type": "h2",
+   "text": "Signs of poor water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5, GH 4–12 and nitrate under 20 ppm. Several loaches climbing at once, with fast breathing, call for a test kit."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What drives it upward",
+    "Prevention"
+   ],
+   "rows": [
+    [
+     "First days in the tank",
+     "Exploring",
+     "Seal cable holes first"
+    ],
+    [
+     "Hot afternoon",
+     "Less oxygen",
+     "Fan, cooler room, chiller"
+    ],
+    [
+     "Filter off or blocked",
+     "No current",
+     "Restart, battery air pump"
+    ],
+    [
+     "Just after a water change",
+     "Sudden change",
+     "Smaller, matched changes"
+    ],
+    [
+     "Clean, new tank",
+     "Searching for food",
+     "Algae rocks, wafers"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Seal every opening before adding loaches.**",
+    "**Check the afternoon temperature.**",
+    "**Keep the current running.**",
+    "**Match new water.**",
+    "**Leave some algae to graze.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A reticulated hillstream loach can crawl through a cable hole. Seal openings with sponge or mesh."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Reticulated hillstream loach escaping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Do hillstream loaches jump?",
+     "a": "They mostly crawl out."
+    },
+    {
+     "q": "When do they escape most?",
+     "a": "In the first week and in hot weather."
+    },
+    {
+     "q": "What happens if the filter stops?",
+     "a": "Oxygen falls and they climb."
+    },
+    {
+     "q": "What temperature suits them?",
+     "a": "18–24 °C."
+    },
+    {
+     "q": "What do they eat?",
+     "a": "Algae and biofilm, plus wafers."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium chillers",
+     "url": "/guides/aquarium-chiller/"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Reticulated hillstream loach white spots",
+     "url": "/fish-health/reticulated-hillstream-loach-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/reticulated-hillstream-loach"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "pearl-danio-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Pearl Danio With a Curled Body: Chase, Kink or Wasting?",
+ "meta_description": "Pearl danios flex hard when chasing, so a brief curve is normal. When a lasting bend means a birth defect, a jump injury, poor diet or fish TB.",
+ "intro": "Pearl danios (Danio albolineatus) are slim, fast danios with a soft pearly sheen along the body. They are hardy fish that spend the day racing through the upper half of the tank. A pearl danio with a bent or curled body may simply have caught your eye mid-turn, but a curve that is still there an hour later deserves a closer look.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A curve that comes and goes"
+  },
+  {
+   "type": "p",
+   "text": "Males chase females and spar with each other, flexing their bodies sharply as they turn. Seen in a photo or a quick glance, that flex can look like a bent spine. Watch the fish swimming straight across the tank. If its body is straight then, there is nothing wrong."
+  },
+  {
+   "type": "h2",
+   "text": "A bend it has always had"
+  },
+  {
+   "type": "p",
+   "text": "Danios are bred in huge numbers, and some are born with a curved or shortened spine. If the bend was there when you bought the fish, has not changed and the danio eats and keeps up with the group, it can live a normal life."
+  },
+  {
+   "type": "h2",
+   "text": "A kink after a jump"
+  },
+  {
+   "type": "p",
+   "text": "Pearl danios are quick to leap when startled. A fish that hits the lid hard or lands on the floor and is returned may develop a sudden kink in the spine. Keep the lid closed and the tank calm while it recovers."
+  },
+  {
+   "type": "h2",
+   "text": "A bend that grows as the fish thins"
+  },
+  {
+   "type": "p",
+   "text": "A danio whose spine curves more over weeks while it loses weight and colour may have mycobacteriosis, often called fish tuberculosis, which is well known in danios. There is no reliable cure. Separate the fish to protect the rest. This infection can also enter human skin through cuts, so wear gloves in the tank if you have broken skin on your hands."
+  },
+  {
+   "type": "h2",
+   "text": "Diet for young fish"
+  },
+  {
+   "type": "p",
+   "text": "Young danios raised on a single poor food can grow with weak spines. A varied diet of good flakes plus small frozen foods supports healthy growth."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C, pH 6.5–7.5, GH 5–15 and nitrate under 20 ppm. Keep a lively group so the danios feel secure; they can be shy in small tanks."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Type of bend",
+    "Most likely",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Only while turning",
+     "Normal flexing",
+     "Nothing"
+    ],
+    [
+     "Since purchase, unchanged",
+     "Born with it",
+     "Nothing"
+    ],
+    [
+     "Sudden, after a jump",
+     "Injury",
+     "Lid, calm tank"
+    ],
+    [
+     "Worsening, fish thinning",
+     "Fish TB",
+     "Separate, wear gloves"
+    ],
+    [
+     "Young fish, one food",
+     "Diet",
+     "Varied foods"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it swim straight.**",
+    "**Think about when the bend appeared.**",
+    "**Check for weight loss.**",
+    "**Vary the diet.**",
+    "**Wear gloves if you have cuts.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Fish tuberculosis can infect people through cuts. Wear gloves when working in a tank with a wasting, bent fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pearl danio curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pearl danio bent?",
+     "a": "Birth defect, injury or illness."
+    },
+    {
+     "q": "Do danios curve when chasing?",
+     "a": "Yes, briefly."
+    },
+    {
+     "q": "Can a bent danio live normally?",
+     "a": "Often, if the bend is stable."
+    },
+    {
+     "q": "Is fish TB dangerous to people?",
+     "a": "It can infect cuts."
+    },
+    {
+     "q": "What water do pearl danios need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pearl-danio"
+    }
+   ]
+  }
+ ]
+}

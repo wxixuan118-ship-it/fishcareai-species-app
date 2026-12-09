@@ -1,0 +1,170 @@
+{
+ "slug": "weather-loach-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Weather Loach: Slow Ich in Cool Water",
+ "meta_description": "Weather loaches live in cool water, where ich develops slowly and heat treatment is limited. How to treat spots safely and tell them from sand scrapes.",
+ "intro": "Weather loaches (Misgurnus anguillicaudatus) are long, eel-like loaches from East Asia that dig in sand and mud. They are cool-water fish, which changes how white spots behave. Ich still affects them, but it moves at a different pace, and treatment needs some care.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Ich in cool water runs slowly"
+  },
+  {
+   "type": "p",
+   "text": "Small, raised white grains on the body and fins are ich. The species profile on this site gives 18–24 °C. At these temperatures, the parasite develops more slowly than in tropical tanks, so spots appear gradually and treatment takes longer. Keep treating until well after the last spot has gone."
+  },
+  {
+   "type": "h2",
+   "text": "Why heat is limited"
+  },
+  {
+   "type": "p",
+   "text": "Raising the temperature high, a method often used for tropical fish, is not suitable for weather loaches. Use a medication within their range and follow the ich treatment guide."
+  },
+  {
+   "type": "h2",
+   "text": "Skin and medicine"
+  },
+  {
+   "type": "p",
+   "text": "Weather loaches have very small scales and a lot of slime. Some medications can be harsh on loaches like this. Read the label, use the dose suggested for sensitive fish where given and add aeration."
+  },
+  {
+   "type": "h2",
+   "text": "Scrapes from digging"
+  },
+  {
+   "type": "p",
+   "text": "Weather loaches burrow. Sharp gravel can leave pale scrapes on the belly and around the mouth. These do not multiply. Soft sand prevents them."
+  },
+  {
+   "type": "h2",
+   "text": "Golden forms"
+  },
+  {
+   "type": "p",
+   "text": "Golden and pale varieties of weather loach are sold widely. They are pale all over, not spotted."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5, GH 5–15 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Mark",
+    "Over the next days",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Raised white grains",
+     "Multiply slowly",
+     "Treat, keep going"
+    ],
+    [
+     "Pale scrape on belly",
+     "Stays the same",
+     "Soft sand"
+    ],
+    [
+     "Pale all over",
+     "Unchanged",
+     "Golden form, nothing"
+    ],
+    [
+     "Cotton tufts",
+     "Grow",
+     "Treat fungus"
+    ],
+    [
+     "Spots plus scratching",
+     "Spread",
+     "Treat the tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether spots are raised.**",
+    "**Watch them over several days.**",
+    "**Treat within their temperature range.**",
+    "**Read medication labels.**",
+    "**Use soft sand.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Weather loaches are cool-water fish. Do not use high-heat ich treatment."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Weather loach white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my weather loach have white spots?",
+     "a": "Often ich."
+    },
+    {
+     "q": "Can I treat ich with heat?",
+     "a": "Not with high heat."
+    },
+    {
+     "q": "Are loaches sensitive to medicine?",
+     "a": "Some treatments can be harsh."
+    },
+    {
+     "q": "Can sand scrapes look like spots?",
+     "a": "They can look pale."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "18–24 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Weather loach jumping",
+     "url": "/fish-health/weather-loach-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/weather-loach"
+    }
+   ]
+  }
+ ]
+}

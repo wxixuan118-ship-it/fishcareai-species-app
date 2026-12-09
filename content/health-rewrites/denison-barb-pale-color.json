@@ -1,0 +1,170 @@
+{
+ "slug": "denison-barb-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Denison Barbs: Night, Nerves or Not Enough Oxygen?",
+ "meta_description": "Denison barbs fade their red stripe at night, when new and when water is warm and still. How to read a pale roseline and bring the colour back.",
+ "intro": "Denison barbs (Sahyadria denisonii), also sold as roseline sharks, carry a black line along the body with a bright red stripe above it and yellow and black marks on the tail. They come from fast, clear, oxygen-rich rivers in the Western Ghats of southern India. When that red stripe fades, the cause is usually short-term, and the fish tells you a lot by when it happens.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "At night and first thing"
+  },
+  {
+   "type": "p",
+   "text": "Many Denisons look washed out in the dark and for a while after the lights come on. If the red is back within an hour, this is their resting colour, not a problem."
+  },
+  {
+   "type": "h2",
+   "text": "New and nervous"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that Denisons are shy in new surroundings. Newly bought fish often look pale for days, especially if they have been kept in bare shop tanks. Plants, a darker substrate and a quiet spot help them settle."
+  },
+  {
+   "type": "h2",
+   "text": "Too few together"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends keeping them in groups. A lone Denison, or a pair, stays nervous and dull. In a group of six or more, they swim openly and colour up."
+  },
+  {
+   "type": "h2",
+   "text": "Warm, still water"
+  },
+  {
+   "type": "p",
+   "text": "These are river fish used to strong current and plenty of oxygen. In warm water with little surface movement, they may lose colour and breathe faster. Add flow and aeration. The guide on keeping fish without an air pump covers oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "Young fish"
+  },
+  {
+   "type": "p",
+   "text": "Juvenile Denisons have less red than adults. The stripe deepens as they grow, so a young, pale fish may simply not be mature yet."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–7.5 and GH 5–15. A pale Denison that also hides, clamps its fins or breathes fast may be reacting to ammonia or nitrite. Test straight away."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When you see it",
+    "Why",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "Night or just after lights-on",
+     "Resting colour",
+     "Wait an hour"
+    ],
+    [
+     "First days in the tank",
+     "Settling in",
+     "Plants, quiet"
+    ],
+    [
+     "Lone fish or pair",
+     "Nervous",
+     "Group of six or more"
+    ],
+    [
+     "Warm tank, calm surface",
+     "Low oxygen",
+     "More flow and air"
+    ],
+    [
+     "With fast breathing",
+     "Water quality",
+     "Test ammonia, nitrite"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look again an hour after lights-on.**",
+    "**Count the group.**",
+    "**Add flow and aeration.**",
+    "**Check its age.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Denison barbs are river fish. Strong flow and plenty of oxygen keep them bright."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale Denison barb FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Denison barb pale?",
+     "a": "Night, stress, small group or low oxygen."
+    },
+    {
+     "q": "Do young Denisons have less red?",
+     "a": "Yes."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Do they need strong flow?",
+     "a": "Yes, they are river fish."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "pH 6–7.5, GH 5–15."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Denison barb white spots",
+     "url": "/fish-health/denison-barb-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/denison-barb"
+    }
+   ]
+  }
+ ]
+}

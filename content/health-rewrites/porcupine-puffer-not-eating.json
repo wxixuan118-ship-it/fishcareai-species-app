@@ -1,0 +1,170 @@
+{
+ "slug": "porcupine-puffer-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Porcupine Puffer Not Eating: Check the Teeth First",
+ "meta_description": "Porcupine puffers stop eating when their beak overgrows, after inflating or when new. How hard foods, patience and quarantine get them eating.",
+ "intro": "Porcupine puffers (Diodon holocanthus) are spiny marine pufferfish with large eyes and a beak-like mouth made of fused teeth. They are usually greedy, almost dog-like eaters. When one refuses food, start by looking at the mouth.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Check the teeth"
+  },
+  {
+   "type": "p",
+   "text": "A puffer's teeth grow all the time and are worn down by crunching hard foods. A puffer fed only soft foods can develop an overgrown beak that stops it closing its mouth or biting. If the teeth look long or the fish tries to eat and fails, an experienced aquatic vet may need to trim them. Prevent it with hard-shelled foods."
+  },
+  {
+   "type": "h2",
+   "text": "Hard foods"
+  },
+  {
+   "type": "p",
+   "text": "Offer clams or mussels in the shell, snails, crab legs and whole shrimp. These keep the beak trim and give the puffer something to work at. The puffer care guide covers diet."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "Newly arrived puffers often refuse food for several days. Offer frozen shrimp or other tempting foods, keep the tank quiet and be patient."
+  },
+  {
+   "type": "h2",
+   "text": "After inflating"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that porcupine puffers inflate when threatened. Inflating is stressful, and a puffer may refuse food for a while afterwards. Never lift a puffer out of the water, as it may swallow air."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "A puffer that refuses food, breathes fast or shows white spots may have parasites. Quarantine new puffers. The saltwater quarantine guide covers the steps."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 21–27 °C and pH 8–8.5. Puffers are messy eaters, so keep up with water changes."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Probable cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Tries to eat, fails",
+     "Overgrown beak",
+     "Vet trim, hard foods"
+    ],
+    [
+     "Just arrived",
+     "Settling",
+     "Tempting foods, quiet"
+    ],
+    [
+     "After inflating",
+     "Stress",
+     "Leave it alone"
+    ],
+    [
+     "Spots or fast breathing",
+     "Parasites",
+     "Quarantine, treat"
+    ],
+    [
+     "Ignores one food",
+     "Picky",
+     "Vary the menu"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at the beak.**",
+    "**Offer hard-shelled foods.**",
+    "**Be patient with new fish.**",
+    "**Never lift it from the water.**",
+    "**Check for spots.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Porcupine puffers need hard foods to keep their beak trim. An overgrown beak stops them eating."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Porcupine puffer not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my porcupine puffer not eating?",
+     "a": "Overgrown teeth, stress or parasites."
+    },
+    {
+     "q": "Do puffers need hard food?",
+     "a": "Yes, to keep their beak short."
+    },
+    {
+     "q": "Can a vet trim puffer teeth?",
+     "a": "Yes."
+    },
+    {
+     "q": "Is inflating harmful?",
+     "a": "It is stressful."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "21–27 °C, pH 8–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Puffer fish care",
+     "url": "/guides/puffer-fish-care/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Porcupine puffer white spots",
+     "url": "/fish-health/porcupine-puffer-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/porcupine-puffer"
+    }
+   ]
+  }
+ ]
+}

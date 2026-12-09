@@ -1,0 +1,170 @@
+{
+ "slug": "silver-dollar-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Dollar Not Eating: Wrong Menu, Nerves or Rivals?",
+ "meta_description": "Silver dollars are plant-eaters that ignore some foods and panic easily. How to get them eating with vegetables, a bigger school and calm feeding.",
+ "intro": "Silver dollars are big, round, silvery fish that eat a lot of plant matter. In many tanks they strip soft plants bare. A silver dollar that ignores the food you offer may be on the wrong menu, too nervous to eat in the open or losing out to faster fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A vegetarian menu"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars need plenty of vegetable food. Offer blanched lettuce, spinach, courgette and peas, along with pellets and flakes that contain algae or spirulina. Many will ignore meaty foods but devour vegetables."
+  },
+  {
+   "type": "h2",
+   "text": "Nerves"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars panic easily, especially in small groups or in tanks without cover. A nervous school may hide and only eat when the lights are low. Keep the room quiet at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "A bigger school"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars feel safer in groups of five or more. A lone fish or a pair often stays nervous and eats less."
+  },
+  {
+   "type": "h2",
+   "text": "Faster fish"
+  },
+  {
+   "type": "p",
+   "text": "Fast-feeding tank mates may grab the food first. Drop food in several places at once."
+  },
+  {
+   "type": "h2",
+   "text": "New fish"
+  },
+  {
+   "type": "p",
+   "text": "Newly bought silver dollars may refuse food for a few days. Offer vegetables in the evening, when the tank is calm, and remove anything uneaten the next morning so it does not foul the water."
+  },
+  {
+   "type": "h2",
+   "text": "Illness or water"
+  },
+  {
+   "type": "p",
+   "text": "A silver dollar that refuses food and also hides, breathes fast or shows spots may be unwell. The species profile on this site gives 22–26 °C, pH 6–7, nitrate under 20 ppm and a 200 litre minimum. Test the water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "Reason",
+    "Try"
+   ],
+   "rows": [
+    [
+     "Ignores meaty food",
+     "Plant-eater",
+     "Vegetables"
+    ],
+    [
+     "Eats only in the dark",
+     "Nervous",
+     "Quiet, dim feeding"
+    ],
+    [
+     "One or two fish",
+     "Feels unsafe",
+     "Group of five or more"
+    ],
+    [
+     "Others grab food first",
+     "Competition",
+     "Several feeding spots"
+    ],
+    [
+     "Hiding, fast breathing",
+     "Illness or water",
+     "Test, inspect"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Offer vegetables.**",
+    "**Feed with the room quiet.**",
+    "**Grow the school.**",
+    "**Spread the food.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Silver dollars are plant-eaters. Vegetables often tempt a fish that ignores flakes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver dollar not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my silver dollar not eating?",
+     "a": "Wrong food, nerves or rivals."
+    },
+    {
+     "q": "What do silver dollars eat?",
+     "a": "Mostly plant matter."
+    },
+    {
+     "q": "Do they eat aquarium plants?",
+     "a": "Often."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Five or more."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Silver dollar red streaks",
+     "url": "/fish-health/silver-dollar-red-streaks"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-dollar"
+    }
+   ]
+  }
+ ]
+}

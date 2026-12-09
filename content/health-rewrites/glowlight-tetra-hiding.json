@@ -1,0 +1,170 @@
+{
+ "slug": "glowlight-tetra-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Glowlight Tetras Hiding: Too Bright, Too Few or Too Busy?",
+ "meta_description": "Glowlights are shy schooling tetras that hide in bright, bare or busy tanks. Four changes to the setup bring them out, and when hiding means illness.",
+ "intro": "Glowlight tetras (Hemigrammus erythrozonus) are small, peaceful tetras with a glowing orange-red line along the body. In the right tank they hover in a loose school in the middle of the water. In the wrong one, they spend the day tucked behind plants or decor. Usually, the setup is the problem, and it is easy to change.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Light and background"
+  },
+  {
+   "type": "p",
+   "text": "Glowlights come from shaded, plant-filled waters. Under bright lights over a pale substrate, they feel exposed. Dimmer light, floating plants and a dark substrate or background make them bolder and show off their glow far better."
+  },
+  {
+   "type": "h2",
+   "text": "Size of the school"
+  },
+  {
+   "type": "p",
+   "text": "Four or five glowlights tend to stick together in cover. A group of eight or more feels safer and spends more time in the open."
+  },
+  {
+   "type": "h2",
+   "text": "Busy tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Fast, boisterous fish such as barbs or large danios can keep glowlights hiding all day. Larger fish that could eat them are worse. Calm, small tank mates suit them better."
+  },
+  {
+   "type": "h2",
+   "text": "Places to retreat to"
+  },
+  {
+   "type": "p",
+   "text": "Oddly, more cover often means less hiding. When there are plenty of plants to dart into, glowlights feel safe enough to swim in the open between them. The plant care guide covers planting."
+  },
+  {
+   "type": "h2",
+   "text": "The first week"
+  },
+  {
+   "type": "p",
+   "text": "New glowlights often hide for a few days while they settle. Feed small amounts near their cover."
+  },
+  {
+   "type": "h2",
+   "text": "Hiding with other signs"
+  },
+  {
+   "type": "p",
+   "text": "A glowlight that hides alone, clamps its fins, breathes fast or stops eating may be unwell. The species profile on this site gives 22–26 °C and pH 6–7. Test the water and look for spots."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Setup issue",
+    "Effect",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Bright light, pale gravel",
+     "Feels exposed",
+     "Dim light, dark substrate"
+    ],
+    [
+     "Four or five fish",
+     "Nervous",
+     "Eight or more"
+    ],
+    [
+     "Barbs or large danios",
+     "Chased",
+     "Calmer tank mates"
+    ],
+    [
+     "Few plants",
+     "No retreat",
+     "More plants"
+    ],
+    [
+     "Hiding alone, clamped",
+     "Possible illness",
+     "Test, inspect"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Dim the lights.**",
+    "**Add floating plants.**",
+    "**Grow the school.**",
+    "**Check tank mates.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Glowlight tetras come out more in dim, densely planted tanks."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Glowlight tetra hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my glowlights hiding?",
+     "a": "Bright light, small school or busy tank mates."
+    },
+    {
+     "q": "Do glowlights like dim tanks?",
+     "a": "Yes."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Eight or more."
+    },
+    {
+     "q": "Do plants help?",
+     "a": "Yes, more cover means less hiding."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Glowlight tetra jumping",
+     "url": "/fish-health/glowlight-tetra-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glowlight-tetra"
+    }
+   ]
+  }
+ ]
+}

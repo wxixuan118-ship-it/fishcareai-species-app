@@ -1,0 +1,166 @@
+{
+ "slug": "flame-angelfish-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Flame Angelfish Hiding: Rock Patrol, Settling or Bullied?",
+ "meta_description": "Flame angels dart in and out of rockwork all day, which is normal. When hiding instead points to a new tank, another angel, a bully or parasites.",
+ "intro": "Flame angelfish (Centropyge loricula) are small dwarf angels from Pacific reefs, bright orange-red with dark bars and blue edges on the rear fins. They live among rock and rubble, picking at algae and tiny animals on its surface. A flame angel that keeps vanishing into the rock is often just doing what it does in the wild. Real hiding looks different.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "In and out of the rock"
+  },
+  {
+   "type": "p",
+   "text": "A healthy flame angel weaves through caves and overhangs, popping out every few seconds to pick at the rock or check the tank. It comes out readily at feeding time. If yours does this, the rockwork is its home, not its hiding place."
+  },
+  {
+   "type": "h2",
+   "text": "The first days"
+  },
+  {
+   "type": "p",
+   "text": "A new flame angel may stay deep in the rock for several days, coming out only briefly. Keep the lights low for the first day or two, feed small amounts near its cover and avoid working in the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Another angel or a bully"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site says flame angels prefer to be the only angelfish in the tank. A second dwarf angel, or a larger tang or angel that chases it, can keep it hidden all day. Watch for chasing at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "Sudden light changes"
+  },
+  {
+   "type": "p",
+   "text": "Lights that snap on or off can send a flame angel diving for cover. A gradual lighting schedule helps."
+  },
+  {
+   "type": "h2",
+   "text": "Hiding with fast breathing"
+  },
+  {
+   "type": "p",
+   "text": "A flame angel that hides, breathes fast and shows white specks or a dusty sheen may have marine ich or velvet. Act quickly. The saltwater ich guide covers treatment, and quarantine prevents most cases."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 8–8.3, nitrate under 20 ppm and a 90 litre minimum, and notes sensitivity to changes in water quality. Make changes slowly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What it does",
+    "Read it as",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Pops in and out, eats well",
+     "Normal patrolling",
+     "Nothing"
+    ],
+    [
+     "Stays deep in rock, new",
+     "Settling",
+     "Low light, small meals"
+    ],
+    [
+     "Chased at feeding",
+     "Bullied",
+     "Remove the rival"
+    ],
+    [
+     "Dives at lights-on",
+     "Startled",
+     "Gradual lighting"
+    ],
+    [
+     "Hiding, fast breathing",
+     "Parasites",
+     "Treat, quarantine"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch at feeding time.**",
+    "**Keep lights low for new fish.**",
+    "**Check for another angel.**",
+    "**Use gradual lighting.**",
+    "**Look for white specks.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Flame angels live in the rockwork. Darting in and out is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Flame angelfish hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my flame angel hiding?",
+     "a": "Settling in, a rival or illness."
+    },
+    {
+     "q": "Is darting through rock normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can I keep two flame angels?",
+     "a": "They prefer to be the only angel."
+    },
+    {
+     "q": "Are flame angels prone to parasites?",
+     "a": "Quarantine helps prevent them."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/flame-angelfish"
+    }
+   ]
+  }
+ ]
+}

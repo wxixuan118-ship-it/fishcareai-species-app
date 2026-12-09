@@ -1,0 +1,162 @@
+{
+ "slug": "glowlight-tetra-spots-on-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Spots on Glowlight Tetra Fins: Three Checks Before Treating",
+ "meta_description": "Glowlights carry white tips on several fins by nature. Three quick checks, on position, texture and change, separate them from ich and other marks.",
+ "intro": "Glowlight tetras (Hemigrammus erythrozonus) are almost see-through, with a glowing orange-red line from nose to tail. Their fins are clear too, which makes any mark on them easy to see, including the milky tips every healthy glowlight carries. Before buying medicine, run three checks with a torch held to the side of the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Check one: where on the fin?"
+  },
+  {
+   "type": "p",
+   "text": "Adult glowlights have bright, milk-white tips on the leading edges of the dorsal, anal and pelvic fins. Look at three or four fish. If the white sits in exactly that spot on all of them, you are looking at their colouring. Marks elsewhere on the fin, or on the tail, deserve a closer look."
+  },
+  {
+   "type": "h2",
+   "text": "Check two: raised or flat?"
+  },
+  {
+   "type": "p",
+   "text": "Shine the torch along the fin from the side. Natural colour is flat and part of the fin. Ich grains stand proud of the surface like tiny beads of salt. Black spot cysts are small, hard, black dots set into the skin."
+  },
+  {
+   "type": "h2",
+   "text": "Check three: more tomorrow?"
+  },
+  {
+   "type": "p",
+   "text": "Count the marks on one fish and check again the next day. Colouring never changes. Ich multiplies quickly on small tetras, often spreading to the body within days."
+  },
+  {
+   "type": "h2",
+   "text": "If it is ich"
+  },
+  {
+   "type": "p",
+   "text": "Treat the whole tank, not just the fish with spots, and follow the ich treatment guide. Keep going for the full course, even after the spots drop off."
+  },
+  {
+   "type": "h2",
+   "text": "If it is something else"
+  },
+  {
+   "type": "p",
+   "text": "Black cysts usually need no treatment and do not spread in an aquarium. Red streaks in several fish point to ammonia or nitrite. Fluffy tufts on a torn fin are fungus. The species profile on this site gives 22–26 °C and pH 6–7; clean, soft water helps fins heal."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Check",
+    "Healthy answer",
+    "Worrying answer"
+   ],
+   "rows": [
+    [
+     "Where is the white?",
+     "Front edge of three fins",
+     "Scattered, or on the tail"
+    ],
+    [
+     "Raised or flat?",
+     "Flat",
+     "Raised beads"
+    ],
+    [
+     "More tomorrow?",
+     "Same",
+     "More"
+    ],
+    [
+     "What colour?",
+     "Milky white tips",
+     "Black dots, red streaks"
+    ],
+    [
+     "Texture?",
+     "Smooth",
+     "Fluffy tufts"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Use a torch from the side.**",
+    "**Compare several fish.**",
+    "**Count the marks.**",
+    "**Check again tomorrow.**",
+    "**Treat the whole tank for ich.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "White tips on the dorsal, anal and pelvic fins are normal in glowlight tetras."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Glowlight tetra spots on fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my glowlights have white fin tips?",
+     "a": "That is their natural colour."
+    },
+    {
+     "q": "How do I spot ich on clear fins?",
+     "a": "Look for raised beads from the side."
+    },
+    {
+     "q": "Do ich spots multiply?",
+     "a": "Yes, quickly."
+    },
+    {
+     "q": "Are black dots dangerous?",
+     "a": "Usually not."
+    },
+    {
+     "q": "What water do glowlights need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Black spot disease",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Glowlight tetra hiding",
+     "url": "/fish-health/glowlight-tetra-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glowlight-tetra"
+    }
+   ]
+  }
+ ]
+}

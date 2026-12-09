@@ -1,0 +1,166 @@
+{
+ "slug": "filament-barb-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Filament Barbs: Nipping, Sparring or Too Few?",
+ "meta_description": "Filament barbs are active and can nip slow or long-finned fish. How males spar, why small groups turn pushy and which tank mates to avoid.",
+ "intro": "Filament barbs (Dawkinsia filamentosa) are active, silvery barbs from southern India. Mature males grow long threads from the dorsal fin, which give the species its name. The species profile on this site describes them as generally tolerant of tank mates but nippy with similar-sized fish. Most \"aggression\" is nipping, sparring or a group that is too small.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Nipping, not fighting"
+  },
+  {
+   "type": "p",
+   "text": "Filament barbs are curious and quick. Slow fish with long fins, such as bettas, angelfish and many gouramis, are tempting targets. Ragged fins on those fish, with no obvious chasing, often mean barbs are taking bites when no one is watching."
+  },
+  {
+   "type": "h2",
+   "text": "Males sparring"
+  },
+  {
+   "type": "p",
+   "text": "Males display to each other with fins spread and filaments raised, circling and nudging. These contests are usually brief and rarely cause damage."
+  },
+  {
+   "type": "h2",
+   "text": "A small group turns pushy"
+  },
+  {
+   "type": "p",
+   "text": "In a group of three or four, one or two fish tend to bully the rest and turn on other species. In a group of six or more, the chasing is spread around and stays within the school."
+  },
+  {
+   "type": "h2",
+   "text": "Room to swim"
+  },
+  {
+   "type": "p",
+   "text": "Filament barbs are fast swimmers that grow fairly large. In a short tank, they cannot burn off energy and may harass other fish more. A long tank with open space helps."
+  },
+  {
+   "type": "h2",
+   "text": "Choosing tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Pair them with fish of similar speed and size, such as other active barbs, danios and robust rainbowfish. Avoid slow, long-finned species."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6.5–7.5, GH 5–15 and nitrate under 20 ppm. Stressed fish in poor water are more likely to squabble."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Victim",
+    "Why",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Bettas, angels, gouramis",
+     "Long fins",
+     "Rehome one side"
+    ],
+    [
+     "Other filament barbs",
+     "Male sparring",
+     "Usually nothing"
+    ],
+    [
+     "One barb bullied",
+     "Small group",
+     "Six or more"
+    ],
+    [
+     "Any fish in a short tank",
+     "No room to run",
+     "Longer tank"
+    ],
+    [
+     "Fish of similar size",
+     "Nippy temperament",
+     "Robust tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch who gets nipped.**",
+    "**Count the barbs.**",
+    "**Remove long-finned fish.**",
+    "**Give them a long tank.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Filament barbs nip long-finned fish. Do not keep them with bettas or angelfish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive filament barb FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are filament barbs aggressive?",
+     "a": "Nippy rather than aggressive."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Do males fight?",
+     "a": "They spar briefly."
+    },
+    {
+     "q": "Can they live with bettas?",
+     "a": "No."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/filament-barb"
+    }
+   ]
+  }
+ ]
+}

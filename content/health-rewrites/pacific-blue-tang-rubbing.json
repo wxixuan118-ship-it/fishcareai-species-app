@@ -1,0 +1,170 @@
+{
+ "slug": "pacific-blue-tang-rubbing",
+ "updated": "2026-12-09",
+ "meta_title": "Pacific Blue Tang Rubbing on Rock: Ich, Velvet or Flukes?",
+ "meta_description": "Blue tangs flash against rock and sand when their skin itches, often before spots show. How to tell ich from velvet and flukes, and when to act.",
+ "intro": "Pacific blue tangs (Paracanthurus hepatus) are bright blue reef fish with a black pattern and a yellow tail. The sourced species profile on this site calls them highly susceptible to ich. A blue tang that scrapes its side against rock or sand, often called flashing, is trying to scratch itchy skin or gills. In this species, that is a warning to take seriously.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A flash or a habit?"
+  },
+  {
+   "type": "p",
+   "text": "One quick scrape now and then is not unusual. Repeated flashing, many times an hour, means something is irritating the fish."
+  },
+  {
+   "type": "h2",
+   "text": "Ich comes first"
+  },
+  {
+   "type": "p",
+   "text": "Blue tangs often flash for days before white specks appear. When they do, they look like grains of salt. Specks may come and go as the parasite moves through its life cycle. The saltwater ich guide covers treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Velvet is faster"
+  },
+  {
+   "type": "p",
+   "text": "A fine, dusty sheen, fast breathing and a fish hanging near the filter outlet point to marine velvet. It can kill quickly. Act at once."
+  },
+  {
+   "type": "h2",
+   "text": "Flukes"
+  },
+  {
+   "type": "p",
+   "text": "Flashing with cloudy eyes or fast breathing, but no visible specks, may mean skin or gill flukes. These often arrive with new fish."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–26 °C, pH 8.1–8.4, nitrate under 5 ppm and a 380 litre minimum. Stress from poor water makes outbreaks worse."
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine"
+  },
+  {
+   "type": "p",
+   "text": "Most of these parasites arrive with new fish. Quarantining new tangs for several weeks before they join the display prevents most outbreaks. The saltwater quarantine guide explains how."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Rubbing with",
+    "Suspect",
+    "Act"
+   ],
+   "rows": [
+    [
+     "No other signs, rare",
+     "Normal scratch",
+     "Watch"
+    ],
+    [
+     "White specks",
+     "Marine ich",
+     "Treat"
+    ],
+    [
+     "Dusty sheen, fast breathing",
+     "Velvet",
+     "Treat now"
+    ],
+    [
+     "Cloudy eyes, no specks",
+     "Flukes",
+     "Treat"
+    ],
+    [
+     "New fish added recently",
+     "Imported parasites",
+     "Quarantine next time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count how often it flashes.**",
+    "**Look for specks or dust.**",
+    "**Check breathing rate.**",
+    "**Test the water.**",
+    "**Quarantine new fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Blue tangs are highly susceptible to ich. Repeated flashing is an early warning."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pacific blue tang rubbing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my blue tang rubbing on rock?",
+     "a": "Often ich or other parasites."
+    },
+    {
+     "q": "Do tangs flash before spots show?",
+     "a": "Often."
+    },
+    {
+     "q": "What does velvet look like?",
+     "a": "A fine dusty sheen."
+    },
+    {
+     "q": "Should I quarantine tangs?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–26 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Pacific blue tang hiding",
+     "url": "/fish-health/pacific-blue-tang-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pacific-blue-tang"
+    }
+   ]
+  }
+ ]
+}

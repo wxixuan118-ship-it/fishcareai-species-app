@@ -1,0 +1,170 @@
+{
+ "slug": "peacock-cichlid-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Peacock Cichlid Not Eating: Holding Eggs, Bullied or Bloat?",
+ "meta_description": "A female peacock that refuses food may be holding eggs in her mouth. How to tell that from low rank, bloat, a new tank or poor water.",
+ "intro": "Peacock cichlids (Aulonocara) from Lake Malawi are usually eager feeders. When one stops eating, ask a simple question first: is it a female with a full mouth? Peacocks are mouthbrooders, and a female carrying eggs will not eat for weeks.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is the throat full?"
+  },
+  {
+   "type": "p",
+   "text": "A female holding eggs has a swollen throat and chin, and a squared-off look under the head. She may chew slowly and keep her mouth slightly open. She will refuse food until the fry are released, often around three weeks. This is normal. She needs peace, not medicine."
+  },
+  {
+   "type": "h2",
+   "text": "Is it being pushed away?"
+  },
+  {
+   "type": "p",
+   "text": "In a group, dominant males often take most of the food. A subordinate male or female may hang back and look as if it refuses to eat. Feed in several places at once."
+  },
+  {
+   "type": "h2",
+   "text": "Is the belly swollen?"
+  },
+  {
+   "type": "p",
+   "text": "A peacock that stops eating, with a swollen belly, fast breathing and white, stringy waste, may have what keepers call Malawi bloat. It can progress quickly. Isolate the fish and seek treatment advice straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Is it new?"
+  },
+  {
+   "type": "p",
+   "text": "New peacocks may refuse food for a few days while they settle. Offer small amounts of good pellets."
+  },
+  {
+   "type": "h2",
+   "text": "Is the water right?"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–27 °C, pH 7.5–8.5 and nitrate under 20 ppm. Test, especially if several fish lose appetite."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Peacocks eat small invertebrates in the wild. Good-quality cichlid pellets and frozen foods suit them. Avoid overfeeding rich foods."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Question",
+    "If yes",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Full throat, female?",
+     "Holding eggs",
+     "Leave her be"
+    ],
+    [
+     "Pushed from food?",
+     "Low rank",
+     "Feed in several spots"
+    ],
+    [
+     "Swollen belly, stringy waste?",
+     "Possible bloat",
+     "Isolate, treat quickly"
+    ],
+    [
+     "Newly added?",
+     "Settling",
+     "Wait a few days"
+    ],
+    [
+     "Several fish off food?",
+     "Water",
+     "Test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the throat.**",
+    "**Watch feeding time.**",
+    "**Look at the belly and waste.**",
+    "**Test the water.**",
+    "**Avoid overfeeding rich foods.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A female peacock holding eggs refuses food for weeks. That is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peacock cichlid not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my peacock not eating?",
+     "a": "Holding eggs, low rank or illness."
+    },
+    {
+     "q": "How long do females hold eggs?",
+     "a": "Often around three weeks."
+    },
+    {
+     "q": "What is Malawi bloat?",
+     "a": "A serious swelling illness."
+    },
+    {
+     "q": "Do dominant males take the food?",
+     "a": "Often."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 7.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Peacock cichlid white spots",
+     "url": "/fish-health/peacock-cichlid-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peacock-cichlid"
+    }
+   ]
+  }
+ ]
+}

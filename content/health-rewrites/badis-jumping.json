@@ -1,0 +1,170 @@
+{
+ "slug": "badis-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Badis Jumping: Why a Cave Fish Heads for the Surface",
+ "meta_description": "Badis usually stay near the bottom by their caves. When one jumps, look for a male with no cave, water that is too warm, hunger or a startle.",
+ "intro": "Badis (Badis badis), also called chameleon fish, are small predators from the Ganges system that live close to the bottom among roots, leaves and caves. They change colour within seconds. A badis near the surface is out of place, and one that jumps is usually escaping something.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A male with no cave"
+  },
+  {
+   "type": "p",
+   "text": "The sourced species profile on this site says each male needs a cave and that rival males fight in small tanks. A male without a cave of his own is chased constantly and may leap to escape. Add caves, one per male and a spare."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 15–25 °C. Badis are kept cooler than many tropical fish. In warm water they become restless and oxygen falls. Check the temperature, especially in summer."
+  },
+  {
+   "type": "h2",
+   "text": "Searching for food"
+  },
+  {
+   "type": "p",
+   "text": "Badis are micropredators that usually refuse flakes. A badis offered only dry food may be hungry and roam widely. Feed small live or frozen foods."
+  },
+  {
+   "type": "h2",
+   "text": "A sudden fright"
+  },
+  {
+   "type": "p",
+   "text": "Sudden lights, a hand over the tank or a knock can make a badis bolt. Turn the room light on before the tank light."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.0–7.5 and GH 3–15. Test ammonia and nitrate if several fish are restless."
+  },
+  {
+   "type": "h2",
+   "text": "The lid"
+  },
+  {
+   "type": "p",
+   "text": "Cover the tank. Badis are small and can slip through gaps around equipment. A fish found on the floor should go straight back into the water; keep the lights low afterwards and check it can still reach its cave."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What happened",
+    "Why",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Male chased from caves",
+     "No territory",
+     "One cave per male"
+    ],
+    [
+     "Restless in summer",
+     "Too warm",
+     "Keep under 25 °C"
+    ],
+    [
+     "Roaming, refusing flakes",
+     "Hungry",
+     "Live or frozen foods"
+    ],
+    [
+     "Jumped at lights-on",
+     "Fright",
+     "Room light first"
+    ],
+    [
+     "Several fish restless",
+     "Water",
+     "Test"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count males and caves.**",
+    "**Check the temperature.**",
+    "**Feed live or frozen foods.**",
+    "**Use gentle lighting.**",
+    "**Cover the tank.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Each male badis needs a cave of his own. Without one, he may be chased out of the water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Badis jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my badis jump?",
+     "a": "Chased, too warm or hungry."
+    },
+    {
+     "q": "How many caves do badis need?",
+     "a": "One per male."
+    },
+    {
+     "q": "What temperature do badis like?",
+     "a": "15–25 °C."
+    },
+    {
+     "q": "Do badis eat flakes?",
+     "a": "Usually not."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "pH 6.0–7.5, GH 3–15."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Badis bulging eyes",
+     "url": "/fish-health/badis-bulging-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/badis"
+    }
+   ]
+  }
+ ]
+}

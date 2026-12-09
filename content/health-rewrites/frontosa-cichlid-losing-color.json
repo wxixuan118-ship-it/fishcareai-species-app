@@ -1,0 +1,170 @@
+{
+ "slug": "frontosa-cichlid-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Frontosa Losing Colour: Lighting, Age, Diet or Water?",
+ "meta_description": "Frontosas look washed out under bright light and dull slowly with poor diet or rising nitrate. How to bring back the blue and the bold black bars.",
+ "intro": "Frontosas (Cyphotilapia frontosa) are large, slow-moving cichlids from the rocky shores of Lake Tanganyika, white to blue with broad black bars. They are long-lived fish whose colour changes slowly. When a frontosa looks paler over weeks, the cause usually lies in the light, the food or the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Bright light washes them out"
+  },
+  {
+   "type": "p",
+   "text": "In the lake, frontosas live in deeper water where light is dim and blue. Under strong lighting they often look pale and the bars lose contrast. Softer, bluer lighting brings out their colour."
+  },
+  {
+   "type": "h2",
+   "text": "Blue that comes with age"
+  },
+  {
+   "type": "p",
+   "text": "Young frontosas are less blue than adults. The colour deepens as they mature, and males develop a large hump on the forehead. The species profile on this site notes that males colour up in the breeding season."
+  },
+  {
+   "type": "h2",
+   "text": "Rank and mood"
+  },
+  {
+   "type": "p",
+   "text": "A frontosa that is chased by a dominant fish may stay dull. Watch the group for a fish that keeps to the edges."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Frontosas eat fish, shrimp and other meaty foods in the wild. A frontosa fed only one type of pellet for months may lose colour. Vary the diet with good cichlid pellets and frozen marine foods."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrate creeping up"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives nitrate under 20 ppm. Frontosas are large fish, and nitrate can creep up slowly in a big tank. Test regularly and keep up with water changes."
+  },
+  {
+   "type": "h2",
+   "text": "Hard, alkaline water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 7–8 and 24–28 °C. Tanganyika fish need hard, alkaline water. If the pH has drifted down, colour often suffers."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Over weeks you notice",
+    "Possible cause",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Pale under strong light",
+     "Lighting",
+     "Softer, bluer light"
+    ],
+    [
+     "Young fish, little blue",
+     "Age",
+     "Patience"
+    ],
+    [
+     "Dull, keeps to the edges",
+     "Low rank",
+     "Watch the group"
+    ],
+    [
+     "Dull on one food",
+     "Diet",
+     "Varied meaty foods"
+    ],
+    [
+     "Dull, nitrate high",
+     "Water",
+     "More water changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the lighting.**",
+    "**Think about its age.**",
+    "**Watch the group.**",
+    "**Vary the diet.**",
+    "**Test nitrate and pH.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Frontosas come from deep, dim water. Strong light makes them look washed out."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Frontosa losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my frontosa losing colour?",
+     "a": "Light, diet or water."
+    },
+    {
+     "q": "Do frontosas get bluer with age?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do they like dim light?",
+     "a": "They look best under softer light."
+    },
+    {
+     "q": "What do frontosas eat?",
+     "a": "Meaty foods and good pellets."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 7–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Aggressive frontosa",
+     "url": "/fish-health/frontosa-cichlid-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/frontosa-cichlid"
+    }
+   ]
+  }
+ ]
+}

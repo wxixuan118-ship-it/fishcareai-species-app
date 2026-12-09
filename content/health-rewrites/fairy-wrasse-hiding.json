@@ -1,0 +1,170 @@
+{
+ "slug": "fairy-wrasse-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Fairy Wrasse Hiding: Night Cocoon, New Tank or Hungry?",
+ "meta_description": "Fairy wrasses sleep in rock crevices inside a mucus cocoon and hide for days when new. How to tell normal hiding from bullying, hunger or illness.",
+ "intro": "Fairy wrasses such as Lubbock's fairy wrasse (Cirrhilabrus lubbocki) are slim, colourful reef fish that swim in open water above the rock, picking tiny animals from the current. Males are brighter than females and display with fins raised. Hiding is part of their normal day, but only at certain times.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A cocoon at night"
+  },
+  {
+   "type": "p",
+   "text": "At dusk, fairy wrasses slip into a crevice in the rock and many wrap themselves in a thin layer of mucus before they sleep. If you see a wrasse tucked into the rock in a clear bubble at night, that is normal. Do not disturb it."
+  },
+  {
+   "type": "h2",
+   "text": "New in the tank"
+  },
+  {
+   "type": "p",
+   "text": "A newly added fairy wrasse may hide for several days. The species profile on this site notes they are shy in small tanks. Keep the lights low and feed small amounts near the rock."
+  },
+  {
+   "type": "h2",
+   "text": "Chased by a bully"
+  },
+  {
+   "type": "p",
+   "text": "Dottybacks, larger wrasses and some damselfish can harass fairy wrasses and keep them in the rock. Watch for chasing. A group of three or more, as the profile suggests, often settles better."
+  },
+  {
+   "type": "h2",
+   "text": "Hungry"
+  },
+  {
+   "type": "p",
+   "text": "Fairy wrasses eat copepods and small worms. In the wild they feed all day. A wrasse fed once a day may lose condition and hide more. Offer small frozen foods two or three times daily."
+  },
+  {
+   "type": "h2",
+   "text": "Jump risk"
+  },
+  {
+   "type": "p",
+   "text": "A frightened fairy wrasse may jump rather than hide. Keep a tight-fitting lid or mesh cover."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A wrasse that hides during the day, breathes fast or has white specks needs a closer look. The profile gives 22–28 °C and pH 8–8.5."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Time or situation",
+    "Explanation",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Night, in a mucus bubble",
+     "Sleeping",
+     "Leave it"
+    ],
+    [
+     "First days in the tank",
+     "Settling",
+     "Low light, small meals"
+    ],
+    [
+     "Chased out of open water",
+     "Bullied",
+     "Check tank mates"
+    ],
+    [
+     "Thin, fed once a day",
+     "Hungry",
+     "Feed more often"
+    ],
+    [
+     "Daytime, fast breathing",
+     "Illness",
+     "Inspect, treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the time of day.**",
+    "**Be patient with new fish.**",
+    "**Watch for chasing.**",
+    "**Feed small meals often.**",
+    "**Cover the tank.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Fairy wrasses sleep in the rock, often inside a mucus cocoon. Night-time hiding is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fairy wrasse hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my fairy wrasse hiding?",
+     "a": "Night-time, settling in or bullying."
+    },
+    {
+     "q": "Do fairy wrasses make a cocoon?",
+     "a": "Many do, at night."
+    },
+    {
+     "q": "How often should I feed them?",
+     "a": "Two or three times daily."
+    },
+    {
+     "q": "Do fairy wrasses jump?",
+     "a": "Yes, keep a lid on."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 8–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Fairy wrasse white spots",
+     "url": "/fish-health/fairy-wrasse-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/fairy-wrasse"
+    }
+   ]
+  }
+ ]
+}

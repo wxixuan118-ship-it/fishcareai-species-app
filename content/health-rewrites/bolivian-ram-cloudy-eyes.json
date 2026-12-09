@@ -1,0 +1,170 @@
+{
+ "slug": "bolivian-ram-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Bolivian Ram With Cloudy Eyes: Timing Points to the Cause",
+ "meta_description": "Cloudy eyes in a Bolivian ram can follow a water change, a fight, a net or a slow infection. When it appeared tells you what to fix.",
+ "intro": "Bolivian rams (Mikrogeophagus altispinosus) are calm dwarf cichlids with large, expressive eyes. A milky film over one or both eyes is easy to spot. The timing of the change is one of the best clues to its cause.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Within hours of a change in the tank"
+  },
+  {
+   "type": "p",
+   "text": "Cloudy eyes that appear soon after a big water change, a new decoration or a dose of something new point to the water. Test ammonia, nitrite and pH. The species profile on this site notes that rams are not suited to immature tanks."
+  },
+  {
+   "type": "h2",
+   "text": "A day after a fight"
+  },
+  {
+   "type": "p",
+   "text": "Rams can squabble, especially in trios. The profile suggests one, a pair or six to eight. A single cloudy eye after chasing is often an injury. Look for torn fins."
+  },
+  {
+   "type": "h2",
+   "text": "After a net or a move"
+  },
+  {
+   "type": "p",
+   "text": "A ram that struggled in a net, or was moved between tanks, may have a scratched eye. In clean water it usually clears within a week or two. Use a container when you can."
+  },
+  {
+   "type": "h2",
+   "text": "Slowly over a week"
+  },
+  {
+   "type": "p",
+   "text": "Cloudiness that creeps in over days, spreads to the other eye or comes with fuzz and lost appetite suggests a bacterial infection. Treat in a hospital tank. The cloudy eye treatment guide covers options."
+  },
+  {
+   "type": "h2",
+   "text": "Warmth and water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 6.0–7.5 and GH 1–10. Stable, clean, soft water helps eyes heal."
+  },
+  {
+   "type": "h2",
+   "text": "Recovery"
+  },
+  {
+   "type": "p",
+   "text": "A ram with a healing eye should keep eating and gradually clear. If it stops eating, look again."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Timing",
+    "Likely cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Hours after a change",
+     "Water",
+     "Test, water change"
+    ],
+    [
+     "After chasing",
+     "Fight injury",
+     "Check group size"
+    ],
+    [
+     "After netting",
+     "Scratch",
+     "Clean water, time"
+    ],
+    [
+     "Slowly over days",
+     "Infection",
+     "Hospital tank"
+    ],
+    [
+     "Not eating",
+     "Serious",
+     "Treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think about what changed.**",
+    "**Check for fights.**",
+    "**Test the water.**",
+    "**Move rams in a container.**",
+    "**Treat if it spreads.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A single cloudy eye after a fight or a net usually heals in clean water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bolivian ram cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my ram have cloudy eyes?",
+     "a": "Water, injury or infection."
+    },
+    {
+     "q": "Do rams fight?",
+     "a": "Trios often do."
+    },
+    {
+     "q": "Will a scratched eye heal?",
+     "a": "Usually."
+    },
+    {
+     "q": "When should I treat?",
+     "a": "If it spreads or the fish stops eating."
+    },
+    {
+     "q": "What water do rams need?",
+     "a": "24–28 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "How to cycle a fish tank",
+     "url": "/guides/how-to-cycle-a-fish-tank/"
+    },
+    {
+     "label": "Lethargic Bolivian ram",
+     "url": "/fish-health/bolivian-ram-lethargic"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bolivian-ram"
+    }
+   ]
+  }
+ ]
+}

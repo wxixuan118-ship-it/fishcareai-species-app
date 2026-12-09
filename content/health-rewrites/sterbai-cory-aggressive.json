@@ -1,0 +1,170 @@
+{
+ "slug": "sterbai-cory-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Sterbai Cory? What Corys Do That Looks Like It",
+ "meta_description": "Sterbai corys are peaceful, but nudging at food, spawning chases and pushing past other fish can look like aggression. What is normal and what is not.",
+ "intro": "Sterbai corys (Corydoras sterbai) are spotted catfish with bright orange pectoral fins, kept in groups on soft sand. They are among the most peaceful fish in the hobby. When owners describe a sterbai as aggressive, they are almost always seeing normal cory behaviour, or another fish causing trouble.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Nudging at food"
+  },
+  {
+   "type": "p",
+   "text": "Corys crowd around sinking food and push each other aside with their snouts. It looks rough, but no one gets hurt. Spreading food across the substrate reduces the crowding."
+  },
+  {
+   "type": "h2",
+   "text": "Spawning chases"
+  },
+  {
+   "type": "p",
+   "text": "Before spawning, males follow females closely and nudge them, often in a group. The pair may form a T-shape, with the male across the female's head. Eggs then appear on the glass or plants. This burst of activity is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Pushing past other fish"
+  },
+  {
+   "type": "p",
+   "text": "Corys forage busily across the bottom and may bump into other bottom dwellers. Fish such as dwarf shrimp or very small fish can be disturbed, but they are rarely harmed."
+  },
+  {
+   "type": "h2",
+   "text": "The cory is the victim"
+  },
+  {
+   "type": "p",
+   "text": "If a sterbai has torn fins or hides, look at its tank mates. Barbs and some cichlids pick on corys, and a group that is constantly harassed stops foraging in the open."
+  },
+  {
+   "type": "h2",
+   "text": "Spines"
+  },
+  {
+   "type": "p",
+   "text": "Corys have stiff spines in the pectoral and dorsal fins. These can catch in nets, so move corys with a container."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6–7 and GH 2–10. The corydoras care guide covers group size and substrate."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it really is",
+    "Do"
+   ],
+   "rows": [
+    [
+     "Pushing at food",
+     "Normal crowding",
+     "Spread the food"
+    ],
+    [
+     "Males chasing females",
+     "Spawning",
+     "Nothing"
+    ],
+    [
+     "T-shape, eggs on glass",
+     "Spawning",
+     "Nothing"
+    ],
+    [
+     "Bumping other bottom fish",
+     "Foraging",
+     "Usually nothing"
+    ],
+    [
+     "Torn fins on the cory",
+     "It is the victim",
+     "Check tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch at feeding time.**",
+    "**Look for eggs.**",
+    "**Spread the food.**",
+    "**Check tank mates.**",
+    "**Use a container to move corys.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Sterbai corys are peaceful. Chasing between them is usually spawning."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive sterbai cory FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are sterbai corys aggressive?",
+     "a": "No, they are peaceful."
+    },
+    {
+     "q": "Why are my corys chasing each other?",
+     "a": "Usually spawning."
+    },
+    {
+     "q": "What is the T-position?",
+     "a": "A spawning posture."
+    },
+    {
+     "q": "Do corys have spines?",
+     "a": "Yes, in their fins."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Sterbai cory hiding",
+     "url": "/fish-health/sterbai-cory-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sterbai-cory"
+    }
+   ]
+  }
+ ]
+}
