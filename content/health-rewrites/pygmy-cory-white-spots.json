@@ -1,0 +1,170 @@
+{
+ "slug": "pygmy-cory-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Pygmy Corys: Treating Ich in a Tiny Catfish",
+ "meta_description": "Pygmy corys are tiny and often share tanks with shrimp, which makes ich treatment tricky. How to spot it on a 2 cm fish and treat without harming shrimp.",
+ "intro": "Pygmy corys (Corydoras pygmaeus) are among the smallest catfish in the hobby, and unlike most corys they often hover in mid-water in small groups. They are popular in nano tanks and are often kept with shrimp. When white spots appear, the treatment has to suit a very small, sensitive fish and protect any invertebrates sharing the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spotting ich on a tiny fish"
+  },
+  {
+   "type": "p",
+   "text": "On a fish this small, ich grains look large compared with the body. They show as raised white dots on the fins, body and around the eyes. Affected pygmies may rest on leaves more than usual, flick against surfaces and lose interest in food. A magnifying glass or a phone camera on zoom helps you check."
+  },
+  {
+   "type": "h2",
+   "text": "Shrimp in the tank"
+  },
+  {
+   "type": "p",
+   "text": "Many ich treatments contain ingredients that harm or kill shrimp and snails. If your pygmy corys share a tank with shrimp, move the fish to a separate hospital tank for treatment. The parasite cannot complete its life cycle without fish, so leaving the main tank without fish for a few weeks also helps."
+  },
+  {
+   "type": "h2",
+   "text": "Careful dosing"
+  },
+  {
+   "type": "p",
+   "text": "Small catfish are sensitive to many medications. Many keepers start at half the recommended dose and add extra aeration. In a small hospital tank, measure the water volume carefully so you do not overdose."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. Raising the temperature a little speeds up the ich life cycle, but pygmies are small and stress easily, so raise it slowly and only slightly. The ich treatment guide covers the life cycle and timing."
+  },
+  {
+   "type": "h2",
+   "text": "Keep the group together"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys feel safest in a group. Moving one fish alone to a hospital tank stresses it. If several fish show spots, treat the whole group together."
+  },
+  {
+   "type": "h2",
+   "text": "Prevention"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and nitrate under 20 ppm, and describes pygmies as fish for quiet, well-planted tanks. Most ich arrives with new fish, so quarantine before adding them, and keep the heater stable."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Raised white dots on fins",
+     "Ich",
+     "Treat in a hospital tank"
+    ],
+    [
+     "Shrimp in the same tank",
+     "Risk from medication",
+     "Move the fish"
+    ],
+    [
+     "Fish resting more than usual",
+     "Early illness",
+     "Look closely"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in ich",
+     "Quarantine next time"
+    ],
+    [
+     "Spots after a cold night",
+     "Temperature drop",
+     "Check the heater"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check with a magnifier.**",
+    "**Move the group** to a hospital tank.",
+    "**Start at half dose.**",
+    "**Raise the temperature slightly.**",
+    "**Leave the main tank** without fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Many ich medications kill shrimp. Never treat a shrimp tank directly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pygmy cory white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can I treat ich in a shrimp tank?",
+     "a": "Move the fish out first."
+    },
+    {
+     "q": "Are pygmy corys sensitive to medication?",
+     "a": "Yes. Start at half dose."
+    },
+    {
+     "q": "Do pygmy corys swim in mid-water?",
+     "a": "Yes, unlike most corys."
+    },
+    {
+     "q": "How long does treatment take?",
+     "a": "Usually one to two weeks."
+    },
+    {
+     "q": "Should I treat the whole group?",
+     "a": "Yes, together."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Pygmy cory darting",
+     "url": "/fish-health/pygmy-cory-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

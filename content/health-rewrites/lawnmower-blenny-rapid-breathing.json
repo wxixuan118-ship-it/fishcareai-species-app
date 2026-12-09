@@ -1,0 +1,166 @@
+{
+ "slug": "lawnmower-blenny-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Lawnmower Blenny Breathing Fast: Hunger, Parasites or Water?",
+ "meta_description": "Lawnmower blennies graze algae all day and can starve in a clean tank. When fast breathing means hunger, marine ich or velvet, or a water or oxygen problem.",
+ "intro": "The lawnmower blenny (Salarias fasciatus) is a bottom-dwelling reef fish with a mottled green-brown body and a comical face. It perches on rocks and spends the day scraping algae from surfaces, which is where the name comes from. Because it sits still, its breathing is easy to watch, and owners often notice when it speeds up.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Perched and breathing"
+  },
+  {
+   "type": "p",
+   "text": "A resting blenny sits on its fins with its head raised, and its gill covers move visibly. This steady, gentle breathing is normal. Fast breathing means the gill covers are working hard, the blenny may open its mouth wide, and it often stays in one place without grazing."
+  },
+  {
+   "type": "h2",
+   "text": "A blenny that is starving"
+  },
+  {
+   "type": "p",
+   "text": "Lawnmower blennies need a steady supply of algae. In a new or very clean tank they run out of food, and a hungry blenny becomes weak, thin and listless. Look at the belly: a sunken belly means it is not getting enough. Offer nori clipped to the rock, algae-based frozen foods and pellets, and keep some algae growing."
+  },
+  {
+   "type": "h2",
+   "text": "Marine ich and velvet"
+  },
+  {
+   "type": "p",
+   "text": "Parasites on the gills cause fast breathing. Marine ich shows as white grains; velvet as a fine dust and often comes with very fast breathing. Both spread quickly. Fish need to be moved to a separate treatment tank, as copper and other ich treatments harm corals and invertebrates. The saltwater ich guide explains the process."
+  },
+  {
+   "type": "h2",
+   "text": "Oxygen and temperature"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–27 °C and pH 8.1–8.4. Warm water holds less oxygen. If several fish breathe fast, check the temperature, the return pump and surface movement, especially at night."
+  },
+  {
+   "type": "h2",
+   "text": "Other blennies"
+  },
+  {
+   "type": "p",
+   "text": "Lawnmower blennies defend their grazing areas against other blennies and similar-looking fish. A blenny that is chased from rock to rock may breathe fast and stop eating. Usually only one should be kept per tank."
+  },
+  {
+   "type": "h2",
+   "text": "After adding it"
+  },
+  {
+   "type": "p",
+   "text": "A new blenny may breathe fast for the first day or two. Quarantine lets you check that it eats and is free of parasites before adding it to the display."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Steady gill movement while perched",
+     "Normal breathing",
+     "Nothing"
+    ],
+    [
+     "Fast breathing, sunken belly",
+     "Starving",
+     "Nori, algae foods"
+    ],
+    [
+     "Fast breathing, white grains",
+     "Marine ich",
+     "Treatment tank"
+    ],
+    [
+     "Very fast breathing, dusty sheen",
+     "Velvet",
+     "Act the same day"
+    ],
+    [
+     "Fast breathing, chased around",
+     "Another blenny",
+     "Keep one"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the belly** for thinness.",
+    "**Offer nori** and algae foods.",
+    "**Look for spots** and dust.",
+    "**Check temperature** and flow.",
+    "**Watch for other blennies.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Many lawnmower blennies starve in clean tanks. Check the belly often and feed nori if algae runs low."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lawnmower blenny rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my lawnmower blenny breathing fast?",
+     "a": "Hunger, parasites or water problems."
+    },
+    {
+     "q": "What do lawnmower blennies eat?",
+     "a": "Algae, nori and algae-based foods."
+    },
+    {
+     "q": "Can a blenny starve in a clean tank?",
+     "a": "Yes."
+    },
+    {
+     "q": "Can I keep two lawnmower blennies?",
+     "a": "Usually not."
+    },
+    {
+     "q": "Can I treat ich in a reef tank?",
+     "a": "Not with copper. Move the fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/lawnmower-blenny"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "kribensis-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Kribensis Hiding in a Cave: Eggs, Stress or Illness?",
+ "meta_description": "Kribs are cave spawners, so a hiding krib is often guarding eggs. How to tell breeding from bullying, a new-tank nerves or illness, and when to step in.",
+ "intro": "Kribensis (Pelvicachromis pulcher) are small West African cichlids that spawn in caves. The species profile on this site notes that both parents guard the eggs and fry and defend their territory vigorously. When a krib disappears into a cave, the most likely reason is breeding, not illness.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A female in the cave"
+  },
+  {
+   "type": "p",
+   "text": "Before spawning, the female krib often shows a bright cherry-red belly and displays to the male. Once eggs are laid, usually on the cave ceiling, she spends most of her time inside fanning them. The male guards the entrance. A female that hides for days, comes out briefly to eat and chases fish away from the cave is caring for eggs."
+  },
+  {
+   "type": "h2",
+   "text": "Fry on the way"
+  },
+  {
+   "type": "p",
+   "text": "After about a week or so, the fry leave the cave in a cloud, herded by both parents. The parents then become even more protective. Feed fine foods for the fry, and expect the pair to chase other fish hard."
+  },
+  {
+   "type": "h2",
+   "text": "Other fish hiding from the kribs"
+  },
+  {
+   "type": "p",
+   "text": "A breeding pair may claim a large part of the tank. Other fish, including other kribs, may hide to avoid them. If tank mates are being hurt, add more cover or move the pair to their own tank. The tank size calculator helps check space."
+  },
+  {
+   "type": "h2",
+   "text": "A new krib"
+  },
+  {
+   "type": "p",
+   "text": "Newly added kribs often hide for the first days. Give them caves, plants and dim lighting, and they usually come out within a week."
+  },
+  {
+   "type": "h2",
+   "text": "Bullied by bigger fish"
+  },
+  {
+   "type": "p",
+   "text": "In a tank with larger or more aggressive cichlids, kribs may hide constantly to stay safe. Look for torn fins and a fish that never comes out, even to eat. They may need a different tank."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A krib that hides alone, refuses food and shows signs such as clamped fins, pale colour or fast breathing may be ill. Test the water and look closely. The profile gives 24–28 °C, pH 6–7.5 and a 100 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Female in cave, male guarding",
+     "Eggs",
+     "Leave them alone"
+    ],
+    [
+     "Cloud of fry near the parents",
+     "Fry out",
+     "Fine foods"
+    ],
+    [
+     "Other fish hiding",
+     "Breeding pair",
+     "More cover or move the pair"
+    ],
+    [
+     "New krib hiding",
+     "Settling in",
+     "Caves, dim light"
+    ],
+    [
+     "Krib hiding, not eating",
+     "Illness or bullying",
+     "Test, check tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for a red-bellied female.**",
+    "**Watch the male** at the cave entrance.",
+    "**Look for fry.**",
+    "**Check for bullies.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A krib hiding in a cave is often guarding eggs. Do not disturb the cave."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Kribensis hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my krib hiding?",
+     "a": "Usually breeding; sometimes stress or illness."
+    },
+    {
+     "q": "How long do kribs guard eggs?",
+     "a": "About a week before the fry come out, then longer."
+    },
+    {
+     "q": "Do kribs need caves?",
+     "a": "Yes, to breed and feel secure."
+    },
+    {
+     "q": "Do both parents guard?",
+     "a": "Yes."
+    },
+    {
+     "q": "Are kribs aggressive when breeding?",
+     "a": "Yes, they defend their territory."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Kribensis tank size calculator",
+     "url": "/calculators/kribensis-tank-size/"
+    },
+    {
+     "label": "Kribensis bulging eyes",
+     "url": "/fish-health/kribensis-bulging-eyes"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/kribensis"
+    }
+   ]
+  }
+ ]
+}

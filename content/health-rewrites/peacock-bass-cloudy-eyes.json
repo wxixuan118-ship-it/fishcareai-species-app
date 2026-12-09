@@ -1,0 +1,170 @@
+{
+ "slug": "peacock-bass-cloudy-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Peacock Bass With Cloudy Eyes: Strikes, Feeders or Water?",
+ "meta_description": "Peacock bass strike and leap hard, so eye injuries are common. How a cloudy eye can come from glass, lids, feeder fish or the waste of a big predator.",
+ "intro": "Peacock bass (Cichla ocellaris) are powerful Amazon predators that the species profile on this site lists at 60–70 cm. They hunt by striking suddenly, and the profile notes they leap for prey. In a glass box, that hunting style leads to knocks on the head and eyes. A cloudy eye in a peacock bass often has a physical cause before it has a medical one.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Striking at glass and decor"
+  },
+  {
+   "type": "p",
+   "text": "A peacock bass that lunges at food, a reflection or a person walking past can hit the glass or rockwork at speed. A single eye turning milky after such a strike is usually a bruise or scratch to the surface of the eye. Many heal in one to three weeks in clean water. Rounded decor and a background on the tank reduce strikes at reflections."
+  },
+  {
+   "type": "h2",
+   "text": "Leaping into the lid"
+  },
+  {
+   "type": "p",
+   "text": "When food lands at the surface, a peacock bass may launch upwards and hit the lid. Injuries from this often affect the top of the head and one or both eyes. Leave a gap of several centimetres between the water and the lid, and feed from a feeding ring rather than dropping food from above."
+  },
+  {
+   "type": "h2",
+   "text": "Feeder fish bring infections"
+  },
+  {
+   "type": "p",
+   "text": "Live feeder fish from shops often carry bacteria and parasites. A peacock bass that develops cloudy eyes, along with other signs such as white patches or loss of appetite, after a batch of feeders may have caught an infection. Switching to prepared foods, frozen fish and prawn removes this risk."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: the water"
+  },
+  {
+   "type": "p",
+   "text": "A large predator produces a lot of waste. If both eyes cloud over, test ammonia, nitrite and nitrate. The profile gives 24–28 °C, pH 6.5–7.5 and nitrate under 30 ppm, and a 1,000 litre minimum. Uneaten food and dead feeders rot quickly; remove them."
+  },
+  {
+   "type": "h2",
+   "text": "Moving a big fish"
+  },
+  {
+   "type": "p",
+   "text": "Netting a 60 cm fish can scratch the eyes. Guide it into a large bag or tub instead of chasing it with a net, and keep it covered with water."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment for a large fish"
+  },
+  {
+   "type": "p",
+   "text": "A hospital tank for a fish this size is often impractical, so treatment usually means excellent water in the main tank. If the cloudiness spreads, the eye swells or the fish stops eating, ask a fish vet. The cloudy eye treatment guide explains the options."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "One eye after a lunge",
+     "Strike injury",
+     "Clean water, background"
+    ],
+    [
+     "Marks on the head too",
+     "Hit the lid",
+     "Air gap, feeding ring"
+    ],
+    [
+     "Cloudy eyes after feeders",
+     "Infection",
+     "Stop live feeders"
+    ],
+    [
+     "Both eyes cloudy",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Cloudy after netting",
+     "Handling injury",
+     "Use a bag or tub"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide if it is one eye or both.**",
+    "**Look for head marks.**",
+    "**Stop live feeders.**",
+    "**Test the water.**",
+    "**Move it with a bag**, not a net."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Feeder fish are a common source of infection in predator tanks. Prepared and frozen foods are safer."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peacock bass cloudy eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my peacock bass's eye cloudy?",
+     "a": "Usually a strike injury, a leap into the lid or poor water."
+    },
+    {
+     "q": "Will a cloudy eye heal?",
+     "a": "Often, within one to three weeks."
+    },
+    {
+     "q": "Are feeder fish safe?",
+     "a": "They often carry disease."
+    },
+    {
+     "q": "How big a tank does a peacock bass need?",
+     "a": "At least 1,000 litres."
+    },
+    {
+     "q": "What water does a peacock bass need?",
+     "a": "24–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Cloudy eye treatment guide",
+     "url": "/guides/cloudy-eye-treatment/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Peacock bass hiding",
+     "url": "/fish-health/peacock-bass-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peacock-bass"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "glass-bloodfin-tetra-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Glass Bloodfin Tetras Jumping: Why They Leap, How to Stop It",
+ "meta_description": "Glass bloodfins live near the surface and leap when startled or chased. How to reduce jumping and spot water problems, and why every tank needs a tight lid.",
+ "intro": "Glass bloodfin tetras (Prionobrama filigera) are slender, almost see-through fish with bright red fins. The species profile on this site describes them as social schooling fish, often found in groups of 10–20 in the wild. They spend most of their time near the surface, and that makes them one of the most common tetras to end up on the floor.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Built for the surface"
+  },
+  {
+   "type": "p",
+   "text": "Bloodfins swim fast in the top layer of the water. When frightened, they dart upwards and can clear the surface. In the wild, jumping helps them escape predators. In a tank without a lid, the same reflex is fatal."
+  },
+  {
+   "type": "h2",
+   "text": "Startle jumps"
+  },
+  {
+   "type": "p",
+   "text": "Lights snapping on in a dark room, a hand reaching into the tank or a door slamming can make the whole group bolt. Use a timer that turns on room lights before tank lights, or a light with a gradual sunrise. Approach the tank slowly."
+  },
+  {
+   "type": "h2",
+   "text": "Chased fish"
+  },
+  {
+   "type": "p",
+   "text": "Bloodfins are small and peaceful, and the profile advises against large or aggressive tank mates. A bloodfin chased by a bigger fish may leap to escape. Watch for chasing, especially at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "Water problems"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia, nitrite or a sudden pH change irritate the gills and skin, and fish may dart and jump. If jumping starts suddenly in a settled group, test the water. The profile gives 23–27 °C, pH 6.5–7.5 and GH 3–15. It also notes that the red in the fins fades when conditions are poor, which is a useful early warning."
+  },
+  {
+   "type": "h2",
+   "text": "A small group"
+  },
+  {
+   "type": "p",
+   "text": "A few bloodfins on their own are nervous and more likely to bolt. A group of eight or more feels safer, and the fish school calmly in the upper water."
+  },
+  {
+   "type": "h2",
+   "text": "A tight lid"
+  },
+  {
+   "type": "p",
+   "text": "Bloodfins can squeeze through small gaps. Cover cable holes and filter cut-outs with mesh or sponge. Floating plants give some cover and reduce jumping. If you find a fish on the floor and it is still moving, put it back at once; some recover."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Jumps when lights switch on",
+     "Startle",
+     "Gradual lighting"
+    ],
+    [
+     "Jumps at feeding",
+     "Chased",
+     "Check tank mates"
+    ],
+    [
+     "Sudden jumping, faded fins",
+     "Water problem",
+     "Test, change water"
+    ],
+    [
+     "Small group, nervous",
+     "Too few fish",
+     "Eight or more"
+    ],
+    [
+     "Fish on the floor",
+     "Gaps in the lid",
+     "Cover every gap"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fit a tight lid.**",
+    "**Cover cable holes.**",
+    "**Use gradual lighting.**",
+    "**Test the water.**",
+    "**Keep a bigger group.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Bloodfins jump readily. A tank without a tight lid will lose fish."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Glass bloodfin tetra jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do bloodfin tetras jump?",
+     "a": "They are surface fish that leap when startled."
+    },
+    {
+     "q": "Do bloodfins need a lid?",
+     "a": "Yes, with all gaps covered."
+    },
+    {
+     "q": "Why are my bloodfin's fins pale?",
+     "a": "Poor conditions can fade the red."
+    },
+    {
+     "q": "How many bloodfins should I keep?",
+     "a": "Eight or more."
+    },
+    {
+     "q": "What water do bloodfins need?",
+     "a": "23–27 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glass-bloodfin-tetra"
+    }
+   ]
+  }
+ ]
+}

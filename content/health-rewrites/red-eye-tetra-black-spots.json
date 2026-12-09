@@ -1,0 +1,170 @@
+{
+ "slug": "red-eye-tetra-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Red Eye Tetras: Tail Band, Cysts or Burns?",
+ "meta_description": "Red eye tetras have a natural black band at the tail. When black spots elsewhere mean black spot disease, healing ammonia burns or damaged fins, and what to do.",
+ "intro": "Red eye tetras (Moenkhausia sanctaefilomenae) are hardy silver tetras with a bright red upper eye and a broad black band across the base of the tail, edged in front by a pale band. That black band is the most obvious mark on the fish. Black spots anywhere else are worth a closer look, and where they appear tells you a lot.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "On the tail: normal"
+  },
+  {
+   "type": "p",
+   "text": "The black band at the tail base is part of the species. It may look darker or lighter with mood and lighting, and is often bolder in settled fish. Small differences between fish are normal. Nothing needs doing."
+  },
+  {
+   "type": "h2",
+   "text": "On the body: raised dots"
+  },
+  {
+   "type": "p",
+   "text": "Tiny, raised black dots scattered on the silver body and fins may be black spot disease. Each dot is a cyst around a parasite larva. The parasite needs snails and birds to complete its life cycle, so it rarely spreads in a tank. The black spot disease guide explains treatment."
+  },
+  {
+   "type": "h2",
+   "text": "On the body: flat patches"
+  },
+  {
+   "type": "p",
+   "text": "Flat dark patches that appear after an ammonia spike can be healing burns. The skin darkens as it repairs. If the patches appeared after a water problem and fade slowly over a few weeks, they are healing. Keep the water clean."
+  },
+  {
+   "type": "h2",
+   "text": "On the fin edges"
+  },
+  {
+   "type": "p",
+   "text": "Black edges on the fins can be healing tissue after fin damage, from fin rot, nipping or rough handling. If the fins are regrowing and the edges are not white or ragged, they are healing. Red eye tetras sometimes nip each other, so watch for chasing in small groups."
+  },
+  {
+   "type": "h2",
+   "text": "Everywhere at once"
+  },
+  {
+   "type": "p",
+   "text": "If a red eye tetra turns dark all over, it may be stressed or ill. Test the water and check for bullies. The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "A healthy group"
+  },
+  {
+   "type": "p",
+   "text": "Red eye tetras are schooling fish and do best in groups of six or more. A settled group shows bright eyes, a sharp tail band and a clean silver body. Use this as your guide."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where",
+    "Usually",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Band at the tail base",
+     "Normal marking",
+     "Nothing"
+    ],
+    [
+     "Tiny raised dots on the body",
+     "Black spot disease",
+     "See the guide"
+    ],
+    [
+     "Flat patches after a water problem",
+     "Healing burns",
+     "Clean water"
+    ],
+    [
+     "Dark fin edges, regrowing",
+     "Healing fins",
+     "Clean water"
+    ],
+    [
+     "Dark all over",
+     "Stress or illness",
+     "Test, check for bullies"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check where** the spots are.",
+    "**Look for raised dots.**",
+    "**Think back** to water problems.",
+    "**Check the fins.**",
+    "**Keep a group** of six or more."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "The black band at the tail base is a normal red eye tetra marking."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Red eye tetra black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is the black band on my red eye tetra normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "What are tiny black dots on my tetra?",
+     "a": "Possibly black spot disease."
+    },
+    {
+     "q": "Can ammonia burns turn black?",
+     "a": "Yes, as they heal."
+    },
+    {
+     "q": "Do red eye tetras nip fins?",
+     "a": "Sometimes, in small groups."
+    },
+    {
+     "q": "How many red eye tetras should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Red eye tetra fuzzy growth",
+     "url": "/fish-health/red-eye-tetra-fuzzy-growth"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/red-eye-tetra"
+    }
+   ]
+  }
+ ]
+}

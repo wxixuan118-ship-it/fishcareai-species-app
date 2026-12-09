@@ -1,0 +1,170 @@
+{
+ "slug": "peppered-cory-black-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Black Spots on Peppered Corys: Normal Pattern or Disease?",
+ "meta_description": "Peppered corys are named for their dark blotches, so most black spots are normal. When black spots point to disease, substrate irritation or healing marks.",
+ "intro": "The peppered cory (Corydoras paleatus) gets its name from the dark blotches scattered over its grey-green body. Every fish has its own pattern, and it changes a little as the fish grows. Most black spots on a peppered cory are simply part of that pattern. A few kinds of dark marks are worth checking.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The pepper in the name"
+  },
+  {
+   "type": "p",
+   "text": "Peppered corys have irregular dark blotches along the sides and dark spots on the fins. The pattern differs between fish and may darken as they age. Albino peppered corys have no dark pigment at all. If the spots are flat, part of an even pattern and have always been there, they are normal."
+  },
+  {
+   "type": "h2",
+   "text": "Raised black dots"
+  },
+  {
+   "type": "p",
+   "text": "Tiny raised black dots, like grains of pepper sitting on the skin, may be black spot disease. These are cysts around fluke larvae. The parasite needs snails and birds to complete its life cycle, so it rarely spreads in aquariums. The black spot disease guide explains how to identify and treat it."
+  },
+  {
+   "type": "h2",
+   "text": "Dark patches on the belly"
+  },
+  {
+   "type": "p",
+   "text": "Corys spend their lives on the bottom. Dark or reddish patches on the belly, or worn barbels, often mean the substrate is dirty or sharp. Switch to fine sand and keep the substrate clean."
+  },
+  {
+   "type": "h2",
+   "text": "Healing marks"
+  },
+  {
+   "type": "p",
+   "text": "After an injury or a water problem, some fish develop dark patches as the skin heals. If marks appear after a scrape or an ammonia spike and slowly fade, they are probably healing. Keep the water clean."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6–7 and nitrate under 20 ppm. Vacuum the substrate regularly, because corys are among the first fish to show irritation from dirty substrate."
+  },
+  {
+   "type": "h2",
+   "text": "A healthy group"
+  },
+  {
+   "type": "p",
+   "text": "Peppered corys are social and do best in groups of six or more. Healthy corys forage together, show crisp markings and have intact barbels. Use these signs to judge whether a change in markings matters."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Flat blotches, even pattern",
+     "Normal markings",
+     "Nothing"
+    ],
+    [
+     "Tiny raised black dots",
+     "Black spot disease",
+     "See the guide"
+    ],
+    [
+     "Dark patches on the belly",
+     "Substrate irritation",
+     "Clean sand"
+    ],
+    [
+     "Dark marks after injury",
+     "Healing",
+     "Clean water"
+    ],
+    [
+     "No dark markings at all",
+     "Albino form",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with the normal pattern.**",
+    "**Look for raised dots.**",
+    "**Check the belly** and barbels.",
+    "**Clean the substrate.**",
+    "**Keep a group** of six or more."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Dark blotches are what give peppered corys their name. They are not a disease."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Peppered cory black spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are black spots on peppered corys normal?",
+     "a": "Yes, the blotches are their pattern."
+    },
+    {
+     "q": "What is black spot disease?",
+     "a": "Tiny raised cysts around fluke larvae."
+    },
+    {
+     "q": "Why are my cory's barbels worn?",
+     "a": "Usually dirty or sharp substrate."
+    },
+    {
+     "q": "Do albino peppered corys have spots?",
+     "a": "No dark spots."
+    },
+    {
+     "q": "How many peppered corys should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Black spot disease guide",
+     "url": "/guides/black-spot-disease/"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Peppered cory white spots",
+     "url": "/fish-health/peppered-cory-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "denison-barb-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Denison Barbs: Treating Ich in a Stream Fish",
+ "meta_description": "Denison barbs come from cool, fast, oxygen-rich streams, which shapes how to treat ich. How to spot it and raise heat safely with plenty of aeration.",
+ "intro": "Denison barbs (Sahyadria denisonii), also sold as roseline sharks or red line torpedo barbs, are sleek, active fish with a black line along the body and a bright red stripe above it. They come from fast, clear, oxygen-rich rivers in the Western Ghats of southern India. That background shapes how you treat them when white spots appear.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The spots"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as small raised white grains on the fins and body. On a Denison barb, they are easiest to see on the black stripe and the clear tail. Infected fish may flash against decor, clamp their fins or lose interest in food. The number of spots grows daily if it is not treated."
+  },
+  {
+   "type": "h2",
+   "text": "Raising the heat carefully"
+  },
+  {
+   "type": "p",
+   "text": "A standard ich treatment often includes raising the temperature to speed up the parasite's life cycle. Denison barbs are stream fish that need a lot of oxygen, and warm water holds less. If you raise the temperature, do it slowly and only a little, and add strong aeration at the same time. Watch for fish gasping at the surface."
+  },
+  {
+   "type": "h2",
+   "text": "Medication"
+  },
+  {
+   "type": "p",
+   "text": "Most ich medications are safe for barbs at the labelled dose. Treat the whole tank, as every fish is exposed. Keep treating for several days after the last spot drops off; the ich treatment guide explains why."
+  },
+  {
+   "type": "h2",
+   "text": "Arrival stress"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that Denison barbs can be shy in new surroundings. Newly shipped fish are stressed and often bring ich with them. Quarantine new barbs for a few weeks and watch them closely before adding them to your main tank."
+  },
+  {
+   "type": "h2",
+   "text": "A group of six or more"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends keeping Denison barbs in groups to prevent stress. A single Denison, or a pair, is nervous and more prone to illness. A group of six or more, with open swimming space and strong flow, keeps them active and healthy."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–7.5 and GH 5–15. Denison barbs grow into large, active fish and need clean, well-oxygenated water with good flow. Regular water changes are important, especially after treatment."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What is going on",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "White grains on fins",
+     "Ich",
+     "Treat the whole tank"
+    ],
+    [
+     "Gasping during treatment",
+     "Low oxygen",
+     "More aeration"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in ich",
+     "Quarantine next time"
+    ],
+    [
+     "Nervous, pale single fish",
+     "Too few barbs",
+     "Keep six or more"
+    ],
+    [
+     "Spots after a cold night",
+     "Temperature drop",
+     "Check the heater"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Confirm the spots are ich.**",
+    "**Add strong aeration.**",
+    "**Raise the temperature** slowly and slightly.",
+    "**Treat the whole tank.**",
+    "**Quarantine new barbs.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Denison barbs need a lot of oxygen. Always add aeration when raising the temperature."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Denison barb white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I treat ich on Denison barbs?",
+     "a": "Medication for the whole tank, with strong aeration."
+    },
+    {
+     "q": "Can I raise the temperature?",
+     "a": "Slowly and slightly, with extra aeration."
+    },
+    {
+     "q": "Where are Denison barbs from?",
+     "a": "Rivers in the Western Ghats of southern India."
+    },
+    {
+     "q": "How many Denison barbs should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "What is a roseline shark?",
+     "a": "Another name for the Denison barb."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/denison-barb"
+    }
+   ]
+  }
+ ]
+}

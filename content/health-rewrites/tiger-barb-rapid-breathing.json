@@ -1,0 +1,174 @@
+{
+ "slug": "tiger-barb-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Tiger Barb Breathing Fast: Busy Fish or Low Oxygen?",
+ "meta_description": "Tiger barbs chase all day and use a lot of oxygen. When fast breathing is just a busy barb, and when it means warm water, waste, gill parasites or medication.",
+ "intro": "Tiger barbs (Puntigrus tetrazona) are lively, striped fish that spend the day chasing each other. All that activity uses oxygen, and a tiger barb that has just finished a chase may breathe faster for a minute. Breathing that stays fast, or affects the whole group, has a cause you can find and fix.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "After a chase"
+  },
+  {
+   "type": "p",
+   "text": "Tiger barbs sort out their pecking order with constant chasing. A barb that has been running around may breathe quickly for a short time and then settle. If the fish is still active, colourful and feeding, and the breathing slows within a few minutes, it is just catching its breath."
+  },
+  {
+   "type": "h2",
+   "text": "The whole group"
+  },
+  {
+   "type": "p",
+   "text": "When most of the barbs breathe fast and hang near the surface, the problem is the water, not one fish. Warm water holds less oxygen, and an active school of barbs uses a lot. The species profile on this site gives 20–26 °C, cooler than many keepers run their tanks. Check the thermometer and add surface movement or an air stone."
+  },
+  {
+   "type": "h2",
+   "text": "Waste and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "A large, hungry group produces a lot of waste. Ammonia and nitrite damage the gills, and fish breathe faster to compensate. Test the water if fast breathing starts after adding fish, cleaning the filter or overfeeding. The profile gives pH 6–8 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Gill flukes and ich"
+  },
+  {
+   "type": "p",
+   "text": "A barb that breathes fast and also rubs against decor or clamps its fins may have parasites on the gills. Gill flukes are invisible without a microscope; ich shows as white grains. The tiger barb rubbing page covers how to tell these apart."
+  },
+  {
+   "type": "h2",
+   "text": "During medication"
+  },
+  {
+   "type": "p",
+   "text": "Many medications reduce oxygen in the water or irritate the gills. If breathing speeds up after you start a treatment, add aeration straight away. Follow the dose carefully."
+  },
+  {
+   "type": "h2",
+   "text": "Crowding"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends groups of six or more, ten or more being better, and gives 80 litres as a floor. A large group in a small tank uses oxygen faster than the water can supply it, especially at night. The tank size calculator helps you check stocking."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Most likely",
+    "First move"
+   ],
+   "rows": [
+    [
+     "One barb, after chasing",
+     "Catching its breath",
+     "Nothing"
+    ],
+    [
+     "Whole group at the surface",
+     "Low oxygen",
+     "Aerate, check temperature"
+    ],
+    [
+     "Fast breathing after new fish",
+     "Waste",
+     "Test, change water"
+    ],
+    [
+     "Fast breathing and rubbing",
+     "Gill parasites",
+     "Look closely"
+    ],
+    [
+     "Fast breathing during treatment",
+     "Medication",
+     "Add aeration"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch one fish** for a few minutes.",
+    "**Check the whole group.**",
+    "**Check the temperature.**",
+    "**Test ammonia and nitrite.**",
+    "**Add aeration.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "If the whole group is gasping at the surface, add aeration first and test afterwards."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Tiger barb rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my tiger barbs breathing fast?",
+     "a": "Low oxygen, waste or gill parasites."
+    },
+    {
+     "q": "Is fast breathing after chasing normal?",
+     "a": "Yes, for a short time."
+    },
+    {
+     "q": "What temperature do tiger barbs need?",
+     "a": "20–26 °C."
+    },
+    {
+     "q": "Do tiger barbs need an air stone?",
+     "a": "It helps in warm or crowded tanks."
+    },
+    {
+     "q": "How many tiger barbs should I keep?",
+     "a": "Six or more; ten or more is better."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Tiger barb tank size calculator",
+     "url": "/calculators/tiger-barb-tank-size/"
+    },
+    {
+     "label": "Tiger barb rubbing",
+     "url": "/fish-health/tiger-barb-rubbing"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/tiger-barb"
+    }
+   ]
+  }
+ ]
+}

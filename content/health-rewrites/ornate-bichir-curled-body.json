@@ -1,0 +1,170 @@
+{
+ "slug": "ornate-bichir-curled-body",
+ "updated": "2026-12-09",
+ "meta_title": "Ornate Bichir Lying Curled: Resting Pose or a Bent Spine?",
+ "meta_description": "Bichirs rest on their fins in bent, odd poses, so a curve is often normal. When a curled ornate bichir points to a cramped tank, poisoning or a damaged spine.",
+ "intro": "The ornate bichir (Polypterus ornatipinnis) is a long, prehistoric-looking fish with a speckled body and a row of small fins along its back. It spends much of the day lying on the bottom, propped on its fleshy pectoral fins. Because it rests like this, owners often see it curved around a rock or bent in a U shape and wonder if something is wrong. Usually nothing is.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "How bichirs lie"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs rest in positions that would worry you in most fish: bent around decor, tucked into a corner with the tail curled, or lying with the head raised on the front fins. A bichir that straightens out and swims smoothly when it moves, and holds a different pose each time you look, is simply resting."
+  },
+  {
+   "type": "h2",
+   "text": "A bend that stays"
+  },
+  {
+   "type": "p",
+   "text": "A curve that is there whether the fish is resting or swimming, always in the same place along the body, is different. That points to the spine itself. In fast-growing young bichirs, a poor diet can lead to a bent spine. An older injury, or a slow wasting infection such as fish tuberculosis, can do the same in adults."
+  },
+  {
+   "type": "h2",
+   "text": "Not enough room to straighten"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives an adult size of 30–40 cm and a 200 litre minimum. In a short tank, a large bichir spends its life folded against the glass. Length matters more than height for these fish. A bottom area long enough for the fish to lie straight, with space to turn, is the goal."
+  },
+  {
+   "type": "h2",
+   "text": "Sudden stiffness"
+  },
+  {
+   "type": "p",
+   "text": "A bichir that suddenly goes rigid or twitches in a curved shape may be reacting to the water. Bichirs breathe air and tolerate poor water for a while, so by the time they show it, the problem may be serious. Test ammonia and nitrite at once. The profile gives 23–27 °C, pH 6–8 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "After an escape"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are skilled at escaping through small gaps. A bichir found on the floor may be stiff and curled from drying out. Some survive if returned quickly. Afterwards, check the skin and fins for damage and keep the water very clean while it heals. Seal every gap in the lid, including cable holes."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a growing bichir"
+  },
+  {
+   "type": "p",
+   "text": "Feed young bichirs a varied diet of meaty sinking foods: quality pellets, prawn, mussel and earthworms. A diet of only one food, or only feeder fish, can leave growing fish short of nutrients."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Posture",
+    "Likely reason",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Different bend each time",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Same bend when swimming",
+     "Spine problem",
+     "Watch, review diet"
+    ],
+    [
+     "Folded against the glass",
+     "Tank too short",
+     "Longer tank"
+    ],
+    [
+     "Sudden rigid curl",
+     "Water problem",
+     "Test, change water"
+    ],
+    [
+     "Stiff after being on the floor",
+     "Escape",
+     "Clean water, seal lid"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it swim** to see if the bend straightens.",
+    "**Test ammonia and nitrite.**",
+    "**Measure the tank length** against the fish.",
+    "**Seal gaps** in the lid.",
+    "**Feed a varied diet.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bichirs often rest in bent poses. A fish that straightens when it swims is usually fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ornate bichir curled body FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bichir lying curled?",
+     "a": "Usually just resting."
+    },
+    {
+     "q": "How big do ornate bichirs get?",
+     "a": "About 30–40 cm."
+    },
+    {
+     "q": "Can bichirs escape from tanks?",
+     "a": "Yes, through very small gaps."
+    },
+    {
+     "q": "What causes a bent spine in bichirs?",
+     "a": "Poor diet when young, injury or illness."
+    },
+    {
+     "q": "What do bichirs eat?",
+     "a": "Meaty sinking foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Ornate bichir not eating",
+     "url": "/fish-health/ornate-bichir-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ornate-bichir"
+    }
+   ]
+  }
+ ]
+}

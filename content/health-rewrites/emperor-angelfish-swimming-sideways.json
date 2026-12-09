@@ -1,0 +1,170 @@
+{
+ "slug": "emperor-angelfish-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Emperor Angelfish Swimming Sideways: An Emergency Sign",
+ "meta_description": "A large marine angelfish listing or lying on its side is seriously unwell. The likely causes, from water crashes to end-stage disease, and what to do now.",
+ "intro": "In a large reef fish like the emperor angelfish (Pomacanthus imperator), swimming on its side, tilting or rolling is almost never a minor problem. Unlike goldfish, marine angels rarely have simple swim bladder trouble from food. A tilted emperor is usually reacting to a water emergency, a serious infection or exhaustion. Act quickly.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Check the water first"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–27 °C and pH 8.1–8.4. Test temperature, salinity, ammonia, nitrite and pH straight away. A heater failure, a salinity swing from a broken top-off, or an ammonia spike from a dead animal in the rockwork can make large fish list within hours. If you find a problem, correct it gradually."
+  },
+  {
+   "type": "h2",
+   "text": "Low oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Large angelfish need a lot of oxygen. A power cut, a failed pump or a skimmer that has stopped can leave the tank short, especially at night. A tilting fish that breathes very fast near the surface may be suffocating. Restore water movement and surface agitation immediately."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites at a late stage"
+  },
+  {
+   "type": "p",
+   "text": "Marine velvet and heavy ich infections damage the gills, and a fish in the late stages may tilt, roll and struggle to stay upright. Look closely for white grains or a dusty sheen. A fish this ill needs treatment in a separate tank, and even then it may not recover."
+  },
+  {
+   "type": "h2",
+   "text": "Internal infection"
+  },
+  {
+   "type": "p",
+   "text": "A bloated or very thin emperor that tilts may have an internal bacterial infection. Move it to a hospital tank with matched water and ask a marine fish vet for advice. Do not guess at medication for a large, valuable fish."
+  },
+  {
+   "type": "h2",
+   "text": "Injury"
+  },
+  {
+   "type": "p",
+   "text": "Emperors can be injured in fights with other large angels or by crashing into rock. A fish that was attacked may swim lopsided from pain or damaged fins. The profile notes that emperors are aggressive to similar species. Separate the fish and watch for healing."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "A freshly shipped emperor may tilt from exhaustion. Keep it in a quiet, dim quarantine tank with excellent water. Many recover within a day or two; a fish that does not right itself in that time needs closer examination."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Tilting after equipment failure",
+     "Oxygen or temperature",
+     "Restore flow and heat"
+    ],
+    [
+     "Tilting with fast breathing",
+     "Gill parasites or oxygen",
+     "Check gills, aerate"
+    ],
+    [
+     "Tilting and bloated",
+     "Internal infection",
+     "Hospital tank, vet"
+    ],
+    [
+     "Tilting after a fight",
+     "Injury",
+     "Separate"
+    ],
+    [
+     "New fish tilting",
+     "Exhaustion",
+     "Quiet quarantine tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test temperature, salinity and ammonia.**",
+    "**Check pumps and aeration.**",
+    "**Look for parasites.**",
+    "**Separate the fish** if injured or ill.",
+    "**Get advice** from a marine vet."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A large angelfish on its side is an emergency. Check equipment and water immediately."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emperor angelfish swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my emperor angelfish swimming sideways?",
+     "a": "Usually a water emergency, parasites or infection."
+    },
+    {
+     "q": "Do marine angels get swim bladder problems?",
+     "a": "Rarely from food alone."
+    },
+    {
+     "q": "Can a tilting angelfish recover?",
+     "a": "Sometimes, if the cause is fixed quickly."
+    },
+    {
+     "q": "What should I check first?",
+     "a": "Water, temperature and oxygen."
+    },
+    {
+     "q": "Is it contagious?",
+     "a": "If parasites are the cause, yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "Emperor angelfish losing colour",
+     "url": "/fish-health/emperor-angelfish-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/emperor-angelfish"
+    }
+   ]
+  }
+ ]
+}

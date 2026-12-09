@@ -1,0 +1,170 @@
+{
+ "slug": "rainbow-fish-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Rainbowfish: Ich or a Male's Display Stripe?",
+ "meta_description": "Male rainbowfish flash a bright stripe on the head when displaying, which is not disease. How to spot real ich on a rainbow and treat a fast, active school.",
+ "intro": "Rainbowfish are active, schooling fish from Australia and New Guinea, kept for the shifting colours of the males. The species profile on this site describes the lake rainbowfish (Melanotaenia lacustris). Owners sometimes worry about pale or white marks on their rainbows. One of those, a bright stripe on the forehead, is completely normal. Small white grains scattered over the body are ich.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The display stripe"
+  },
+  {
+   "type": "p",
+   "text": "When male rainbowfish display to females or rivals, many species flash a bright white or yellow stripe running from the nose over the head. It can switch on and off within seconds. This stripe is a sign of a healthy, confident male. It is a single line along the top of the head, not scattered dots."
+  },
+  {
+   "type": "h2",
+   "text": "Ich on a rainbow"
+  },
+  {
+   "type": "p",
+   "text": "Ich shows as raised white grains about the size of salt, scattered over the fins, body and gills. On rainbowfish, the spots are easy to miss on the shimmering body; look at the clear fins and the dark edges of the tail. Infected fish rub against decor, clamp their fins and may stop schooling. The number of spots increases each day."
+  },
+  {
+   "type": "h2",
+   "text": "Treating a school"
+  },
+  {
+   "type": "p",
+   "text": "Ich spreads to every fish in the tank, so treat the whole tank. Raise the temperature slowly, add aeration and use an ich treatment. Rainbowfish generally tolerate aquarium salt better than many soft-water fish, and some keepers use it alongside heat. Continue treatment for several days after the last spot drops off. The rainbowfish diseases guide covers this in more detail."
+  },
+  {
+   "type": "h2",
+   "text": "Fast swimmers need oxygen"
+  },
+  {
+   "type": "p",
+   "text": "Rainbowfish are active and use a lot of oxygen. Warm water during ich treatment holds less. Add an air stone or point the filter outlet at the surface while treating. Fish that hang near the surface and breathe fast need more aeration."
+  },
+  {
+   "type": "h2",
+   "text": "Where ich comes from"
+  },
+  {
+   "type": "p",
+   "text": "Most outbreaks start with new fish, or after a temperature drop such as a heater failure or a cold water change. Quarantine new rainbows for a few weeks before adding them to your main tank."
+  },
+  {
+   "type": "h2",
+   "text": "Water and space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–27 °C, pH 7–8, nitrate under 30 ppm and a 150 litre minimum. Rainbows are long-bodied fast swimmers and do best in long tanks with open space. A stressed, cramped school is more likely to catch ich."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Bright stripe on a male's head",
+     "Display",
+     "Nothing"
+    ],
+    [
+     "Salt-like grains on fins and body",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Fish breathing fast during treatment",
+     "Low oxygen",
+     "Add aeration"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in ich",
+     "Treat; quarantine next time"
+    ],
+    [
+     "Spots after a cold night",
+     "Temperature drop",
+     "Check the heater"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if it is a display stripe** or dots.",
+    "**Raise the temperature slowly.**",
+    "**Add aeration.**",
+    "**Treat the whole tank.**",
+    "**Quarantine new fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A white stripe that flashes on a male's head during display is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbowfish white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the white stripe on my rainbowfish's head?",
+     "a": "A display stripe in males."
+    },
+    {
+     "q": "How do I treat ich on rainbowfish?",
+     "a": "Heat, aeration and an ich treatment for the whole tank."
+    },
+    {
+     "q": "Can rainbowfish tolerate salt?",
+     "a": "Generally better than many soft-water fish."
+    },
+    {
+     "q": "How long does treatment take?",
+     "a": "Usually one to two weeks."
+    },
+    {
+     "q": "Why did my rainbows get ich?",
+     "a": "Usually new fish or a temperature drop."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Rainbowfish diseases",
+     "url": "/guides/rainbow-fish-care/diseases/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Rainbowfish tank size calculator",
+     "url": "/calculators/rainbow-fish-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-fish"
+    }
+   ]
+  }
+ ]
+}

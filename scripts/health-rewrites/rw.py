@@ -121,6 +121,13 @@ SPECIES_NAMES = {
     'lyretail-anthias': ['lyretail anthias', 'lyretails', 'lyretail', 'anthias'],
     'tinfoil-barb': ['tinfoil barbs', 'tinfoil barb', 'tinfoils', 'tinfoil', 'barbs', 'barb'],
     'weather-loach': ['weather loaches', 'weather loach', 'weatherfish', 'dojo loaches', 'dojo loach', 'dojos', 'dojo', 'loaches', 'loach'],
+    'denison-barb': ['denison barbs', 'denison barb', 'roseline sharks', 'roseline shark', 'red line torpedo barbs', 'denisons', 'denison', 'barbs', 'barb'],
+    'endlers-livebearer': ["endler's livebearers", "endler's livebearer", 'endlers livebearers', 'endlers livebearer', "endler's", 'endlers', 'endler', 'livebearers'],
+    'fairy-wrasse': ["lubbock's fairy wrasses", "lubbock's fairy wrasse", 'fairy wrasses', 'fairy wrasse', 'cirrhilabrus', 'wrasses', 'wrasse'],
+    'glass-bloodfin-tetra': ['glass bloodfin tetras', 'glass bloodfin tetra', 'glass bloodfins', 'glass bloodfin', 'bloodfins', 'tetras', 'tetra'],
+    'gold-barb': ['gold barbs', 'gold barb', 'golden barbs', 'golden barb', 'barbs', 'barb'],
+    'lawnmower-blenny': ['lawnmower blennies', 'lawnmower blenny', 'lawnmowers', 'lawnmower', 'blennies', 'blenny'],
+    'lemon-tetra': ['lemon tetras', 'lemon tetra', 'lemons', 'tetras', 'tetra'],
 }
 
 

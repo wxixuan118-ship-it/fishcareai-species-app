@@ -1,0 +1,166 @@
+{
+ "slug": "emperor-angelfish-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Emperor Angelfish Suddenly Pale: Night, Fright or Parasites?",
+ "meta_description": "An emperor angelfish that blanches within hours is reacting to something: lights, a scare, a water swing or parasites. How to read sudden paleness and act.",
+ "intro": "Emperor angelfish (Pomacanthus imperator) can change how bright they look within minutes. This page is about that kind of sudden paleness, a fish that looked normal yesterday and is washed out today. Slow fading over weeks, including the change from juvenile rings to adult stripes, is covered on the [emperor angelfish losing colour page](/fish-health/emperor-angelfish-losing-color). A sudden change usually has a trigger you can find.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Lights on, lights off"
+  },
+  {
+   "type": "p",
+   "text": "Many marine angelfish look duller at night and in the first minutes after the lights come on. If you check the tank in the dark with a torch, an emperor may look blotchy or grey. That is normal. Give it half an hour after the lights come on before judging its colour, and use a timer so the lights change at the same time every day."
+  },
+  {
+   "type": "h2",
+   "text": "A scare"
+  },
+  {
+   "type": "p",
+   "text": "A net in the tank, rockwork being moved, a new fish or a sudden bang near the tank can make an emperor blanch and hide. The colour usually returns within a few hours once things are calm. If the fright came from a new tank mate that keeps chasing it, the paleness will last until that changes. The species profile on this site notes that emperors are aggressive towards similar species, and the reverse is also true: a larger angel will bully an emperor."
+  },
+  {
+   "type": "h2",
+   "text": "Velvet and ich"
+  },
+  {
+   "type": "p",
+   "text": "A pale emperor that also breathes fast, scratches against rock or keeps its fins clamped may have parasites. Marine velvet can turn a fish dull and dusty-looking within a day or two and kills quickly. Marine ich shows as white grains. Both need treatment in a separate tank, not the display. The saltwater ich guide explains the options."
+  },
+  {
+   "type": "h2",
+   "text": "A salinity or temperature swing"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C and pH 8.1–8.4. A failed top-off system, a heater that sticks or a large water change with unmatched salt water can shock the fish. Check salinity and temperature as soon as you notice sudden paleness. Correct salinity slowly over a day or two rather than all at once."
+  },
+  {
+   "type": "h2",
+   "text": "The first week after purchase"
+  },
+  {
+   "type": "p",
+   "text": "A newly bought emperor is often pale for days. It has been through collection, holding tanks and shipping. Keep the lights lower at first, give it caves and overhangs, and do not add other fish for a while. Quarantine before the display tank makes the move easier."
+  },
+  {
+   "type": "h2",
+   "text": "When it does not come back"
+  },
+  {
+   "type": "p",
+   "text": "If the colour does not return within a few days, the cause is probably longer-term: diet, nitrate, a cramped tank or a bully. Move on to those checks, and look for pitting around the face, which points to head and lateral line erosion."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Why",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Only at night or first light",
+     "Night colour",
+     "Wait half an hour"
+    ],
+    [
+     "After netting or rescaping",
+     "Fright",
+     "Keep the tank calm"
+    ],
+    [
+     "With fast breathing or scratching",
+     "Velvet or ich",
+     "Treat in a separate tank"
+    ],
+    [
+     "After a top-off or heater fault",
+     "Water swing",
+     "Test, correct slowly"
+    ],
+    [
+     "First days in your tank",
+     "Settling in",
+     "Low light, cover"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Wait half an hour** after lights on.",
+    "**Think back** to anything that changed.",
+    "**Test salinity and temperature.**",
+    "**Watch breathing** and scratching.",
+    "**Check for a bully.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A pale emperor that breathes fast may have velvet. Act the same day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emperor angelfish pale FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my emperor angelfish turn pale suddenly?",
+     "a": "A fright, a water swing, night colour or parasites."
+    },
+    {
+     "q": "Do angelfish change colour at night?",
+     "a": "Yes, they often look duller."
+    },
+    {
+     "q": "What is marine velvet?",
+     "a": "A parasite that makes fish look dusty and breathe fast."
+    },
+    {
+     "q": "Will the colour come back?",
+     "a": "Usually within hours if the cause was a fright."
+    },
+    {
+     "q": "How do I keep my emperor calm?",
+     "a": "Steady lights, cover and no bullies."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/emperor-angelfish"
+    }
+   ]
+  }
+ ]
+}

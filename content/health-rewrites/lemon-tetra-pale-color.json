@@ -1,0 +1,166 @@
+{
+ "slug": "lemon-tetra-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Lemon Tetras: How to Bring Back the Yellow",
+ "meta_description": "Lemon tetras are often washed out in shops and slowly turn yellow at home. Why they look pale, from diet and bright tanks to stress, and how to restore colour.",
+ "intro": "Lemon tetras (Hyphessobrycon pulchripinnis) are small schooling tetras from the Tapajós river basin in Brazil, according to the species profile on this site. A well-kept group shows a soft lemon-yellow body, a bright red upper eye and a yellow and black anal fin. In a shop tank they often look almost colourless. Paleness in lemon tetras usually has a simple cause and can be reversed.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Shop fish are often pale"
+  },
+  {
+   "type": "p",
+   "text": "Lemon tetras in dealer tanks are usually young, stressed and kept in bare, brightly lit tanks. It is normal for new lemons to look washed out. Their colour develops over several weeks in a settled tank with good food. Do not judge a new group too soon."
+  },
+  {
+   "type": "h2",
+   "text": "Colour comes from food"
+  },
+  {
+   "type": "p",
+   "text": "The yellow in lemon tetras comes partly from pigments in their diet. A diet of plain flake alone gives pale fish. Add colour-enhancing flakes, frozen foods such as daphnia and brine shrimp, and small live foods when possible. The difference often shows within a few weeks."
+  },
+  {
+   "type": "h2",
+   "text": "A bright, bare tank"
+  },
+  {
+   "type": "p",
+   "text": "Small tetras look paler over light substrate in bright, open tanks. Dark substrate, plenty of plants, floating cover and a dark background make lemons feel secure and show their colour. They often look best in the soft light of a planted tank."
+  },
+  {
+   "type": "h2",
+   "text": "A small group"
+  },
+  {
+   "type": "p",
+   "text": "Lemon tetras are schooling fish and feel exposed in small numbers. A group of eight or more, with both sexes, shows much better colour. Males display to each other and to females, and that display is when they look brightest."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and water"
+  },
+  {
+   "type": "p",
+   "text": "Sudden paleness in a settled group points to stress or the water. Test ammonia, nitrite and nitrate, and check for bullying tank mates. The profile gives 22–28 °C and pH 6–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "Night and illness"
+  },
+  {
+   "type": "p",
+   "text": "Like many tetras, lemons look paler at night and just after the lights come on. A single lemon that stays pale while the others colour up, hides and stops eating may be ill. Watch it closely and separate it if it gets worse."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Why",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Newly bought fish",
+     "Shop stress",
+     "Give it weeks"
+    ],
+    [
+     "Pale on flake alone",
+     "Diet",
+     "Varied foods"
+    ],
+    [
+     "Pale in a bright, bare tank",
+     "Insecurity",
+     "Plants, dark substrate"
+    ],
+    [
+     "Pale in a small group",
+     "Too few fish",
+     "Eight or more"
+    ],
+    [
+     "Whole group pales suddenly",
+     "Water or stress",
+     "Test, look for bullies"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Give new fish time.**",
+    "**Vary the diet.**",
+    "**Add plants** and dark substrate.",
+    "**Keep a bigger group.**",
+    "**Test the water** if paleness is sudden."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Lemon tetras often look pale in shops. Their colour develops over a few weeks at home."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Lemon tetra pale colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my lemon tetras pale?",
+     "a": "Usually diet, a bright tank or stress."
+    },
+    {
+     "q": "How do I make lemon tetras more yellow?",
+     "a": "Varied foods, plants and a larger group."
+    },
+    {
+     "q": "How many lemon tetras should I keep?",
+     "a": "Eight or more."
+    },
+    {
+     "q": "Are lemon tetras pale at night?",
+     "a": "Yes, often."
+    },
+    {
+     "q": "Where are lemon tetras from?",
+     "a": "The Tapajós basin in Brazil."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/lemon-tetra"
+    }
+   ]
+  }
+ ]
+}

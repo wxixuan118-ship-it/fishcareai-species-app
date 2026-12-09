@@ -1,0 +1,170 @@
+{
+ "slug": "emperor-angelfish-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Emperor Angelfish Not Eating: Getting a Picky Angel to Feed",
+ "meta_description": "Emperor angels often refuse food after shipping, and adults adapt slower than juveniles. What they graze in the wild, which foods tempt them and when to worry.",
+ "intro": "The emperor angelfish (Pomacanthus imperator) is one of the most admired reef fish, and one of the most frustrating when it will not eat. Most emperors in the trade are collected from the wild and shipped long distances. A new emperor that ignores food for the first days is common. One that has been feeding and then stops is a different problem.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Juveniles and adults"
+  },
+  {
+   "type": "p",
+   "text": "Juvenile emperors, with their blue and white rings, generally settle into aquarium life and new foods more easily than adults. Adults collected from the reef can take weeks to accept prepared food, and some never do. If you are choosing a fish, a small to medium juvenile that is already eating at the shop is the safer choice. Ask to see it fed before you buy."
+  },
+  {
+   "type": "h2",
+   "text": "What they eat on the reef"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, large angelfish like the emperor graze on sponges, along with algae and small invertebrates. Many angel-specific frozen foods include sponge for this reason. Offer a mix: an angel formula with sponge, mysis, chopped seafood and nori clipped to the rock. Grazing on live rock between meals also helps."
+  },
+  {
+   "type": "h2",
+   "text": "Tempting a new fish"
+  },
+  {
+   "type": "p",
+   "text": "Try live or frozen mysis, fresh clam or mussel opened on the half shell, and a sprinkle of garlic-soaked food. Feed in the area where the emperor hides, with the lights dimmed. Small portions several times a day work better than one large meal."
+  },
+  {
+   "type": "h2",
+   "text": "Faster fish take the food"
+  },
+  {
+   "type": "p",
+   "text": "Tangs, wrasses and other active fish often reach food first. A shy new emperor may get nothing. Feed the other fish at one end of the tank and the emperor at the other, or use a feeding clip near its cave. The species profile on this site notes emperors are aggressive to similar species, but a newly added one is usually the one being chased."
+  },
+  {
+   "type": "h2",
+   "text": "When a settled fish stops"
+  },
+  {
+   "type": "p",
+   "text": "An emperor that has eaten for months and then stops needs attention. Check the water; the profile gives 24–27 °C, pH 8.1–8.4 and nitrate under 20 ppm. Look for fast breathing or a dusty sheen, which point to parasites, and white, stringy droppings, which can mean internal parasites."
+  },
+  {
+   "type": "h2",
+   "text": "Quarantine helps"
+  },
+  {
+   "type": "p",
+   "text": "A quiet quarantine tank with no competition and a few hiding places is often where a new emperor first starts eating. It also lets you watch for disease before it reaches the display."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What is going on",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "New adult refusing food",
+     "Shipping stress",
+     "Live mysis, clam, patience"
+    ],
+    [
+     "Eats nori, ignores pellets",
+     "Grazer diet",
+     "Angel formula with sponge"
+    ],
+    [
+     "Never reaches the food",
+     "Faster tank mates",
+     "Feed at two spots"
+    ],
+    [
+     "Settled fish stops eating",
+     "Water or illness",
+     "Test, look for parasites"
+    ],
+    [
+     "White, stringy droppings",
+     "Internal parasites",
+     "Ask a marine vet"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Ask to see it eat** before buying.",
+    "**Offer angel food** with sponge.",
+    "**Try live mysis** or clam.",
+    "**Feed away** from fast fish.",
+    "**Test the water** if a settled fish stops."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Juvenile emperors usually adapt to aquarium foods more easily than wild-caught adults."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Emperor angelfish not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my emperor angelfish eat?",
+     "a": "Often stress after shipping, or faster tank mates."
+    },
+    {
+     "q": "What do emperor angelfish eat?",
+     "a": "Angel formulas with sponge, mysis, seafood and nori."
+    },
+    {
+     "q": "Are juveniles easier to feed?",
+     "a": "Usually, yes."
+    },
+    {
+     "q": "How long can a new angel go without eating?",
+     "a": "A few days is common; seek advice after that."
+    },
+    {
+     "q": "Should I quarantine an emperor?",
+     "a": "Yes. It also helps it start eating."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "Emperor angelfish pale",
+     "url": "/fish-health/emperor-angelfish-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/emperor-angelfish"
+    }
+   ]
+  }
+ ]
+}

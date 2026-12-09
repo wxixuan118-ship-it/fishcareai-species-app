@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "White Cloud Minnow Swimming Sideways: Swim Bladder or Worse?",
+ "meta_description": "A white cloud that tilts or rolls may have swim bladder trouble from overfeeding, but sideways swimming can also mean water problems or illness. What to check.",
+ "intro": "White cloud mountain minnows are small, hardy cool-water fish that swim steadily in the middle and upper part of the tank. A white cloud that tilts to one side, rolls or struggles to stay level has a problem with balance. The cause may be as simple as a full gut, or as serious as poisoning or infection.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A full or blocked gut"
+  },
+  {
+   "type": "p",
+   "text": "The swim bladder sits right next to the gut. If a fish has eaten too much, especially dry flake that swells, the gut can press on the swim bladder and tip the fish over. Fast it for two days, then feed small amounts of thawed frozen daphnia. Many tilted white clouds recover within a few days."
+  },
+  {
+   "type": "h2",
+   "text": "Sudden temperature changes"
+  },
+  {
+   "type": "p",
+   "text": "White clouds are cool-water fish, and the species profile on this site gives 16–22 °C. A large water change with much warmer or colder water, or a heater that suddenly heats a tank, can shock them. Match the temperature of new water and keep the tank cool and stable."
+  },
+  {
+   "type": "h2",
+   "text": "Water problems"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite affect balance and coordination. If more than one fish is struggling, test the water straight away. The profile gives pH 6–8 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "A white cloud that swims sideways, along with bloating, red patches or wasting, may have an internal infection. Move it to a hospital tank and ask a shop or fish vet about treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Injury and old age"
+  },
+  {
+   "type": "p",
+   "text": "A fish that jumped or was caught in decor may swim lopsided. Older white clouds may also lose balance at the end of their life. In both cases, keep the water clean and the fish comfortable."
+  },
+  {
+   "type": "h2",
+   "text": "A hospital tank for tilted fish"
+  },
+  {
+   "type": "p",
+   "text": "A tilting fish can be chased or bullied. Move it to a small, shallow hospital tank with clean water and gentle flow, so it does not have to fight the current."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Tilts after a big meal",
+     "Full gut",
+     "Fast, then light meals"
+    ],
+    [
+     "Several fish tilting",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Tilting after a water change",
+     "Temperature shock",
+     "Match temperatures"
+    ],
+    [
+     "Tilting and bloated",
+     "Infection",
+     "Hospital tank"
+    ],
+    [
+     "Old fish tilting",
+     "Age",
+     "Keep it comfortable"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fast for two days.**",
+    "**Test the water.**",
+    "**Check the temperature.**",
+    "**Move the fish** to a shallow tank.",
+    "**Feed small amounts** when it recovers."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Many white clouds with swim bladder trouble recover after a short fast."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my white cloud swimming sideways?",
+     "a": "Usually a full gut; sometimes water or illness."
+    },
+    {
+     "q": "Do white clouds get swim bladder problems?",
+     "a": "Sometimes, usually from overfeeding."
+    },
+    {
+     "q": "How long should I fast a tilted fish?",
+     "a": "About two days."
+    },
+    {
+     "q": "What temperature do white clouds need?",
+     "a": "16–22 °C."
+    },
+    {
+     "q": "Is it contagious?",
+     "a": "Not usually, unless an infection is the cause."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "White cloud minnow floating",
+     "url": "/fish-health/white-cloud-mountain-minnow-floating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

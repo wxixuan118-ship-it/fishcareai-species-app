@@ -1,0 +1,170 @@
+{
+ "slug": "endlers-livebearer-clamped-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Clamped Fins in Endler's Livebearers: Water, Males or Worms?",
+ "meta_description": "Endlers want hard, alkaline water and calm females. Why clamped fins often mean soft water, harassing males or parasites like camallanus worms, and what to do.",
+ "intro": "Endler's livebearers (Poecilia wingei) are tiny, brightly coloured relatives of the guppy. The species profile on this site describes them as ideal for nano and planted tanks, and notes that males display constantly to females. A healthy Endler swims with its fins spread. When the fins are folded against the body, something is bothering the fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Soft or acidic water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 7–8.5 and medium to hard water. Livebearers kept in soft, acidic water often clamp their fins and sway on the spot, a movement keepers call the shimmies. If your tap water is soft, or the tank has a lot of wood that lowers pH, check the hardness and pH. Raise them gradually with crushed coral or a mineral supplement."
+  },
+  {
+   "type": "h2",
+   "text": "Constant attention from males"
+  },
+  {
+   "type": "p",
+   "text": "Male Endlers chase females almost all day. With too many males, females are worn out, hide and clamp their fins. The profile advises keeping more females than males; two or three females per male spreads the attention. Dense plants give females somewhere to rest."
+  },
+  {
+   "type": "h2",
+   "text": "Camallanus worms"
+  },
+  {
+   "type": "p",
+   "text": "Livebearers often carry camallanus worms, intestinal parasites that show as thin red threads poking from the vent. Affected fish clamp their fins, lose weight and may have a swollen belly. Treat the whole tank with a dewormer suitable for camallanus, and repeat the course to catch new worms."
+  },
+  {
+   "type": "h2",
+   "text": "Temperature"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C. Endlers kept too cold become sluggish and clamp their fins. Check the heater, especially in nano tanks that cool quickly overnight."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "In a small, heavily stocked tank, waste builds up quickly. Test ammonia, nitrite and nitrate. The profile gives nitrate under 20 ppm and a 40 litre minimum. Endlers breed constantly, so a tank can become crowded within months."
+  },
+  {
+   "type": "h2",
+   "text": "Fin damage"
+  },
+  {
+   "type": "p",
+   "text": "If the fins are frayed, split or have white edges, fin rot may be setting in. Clean water is the first step. The fin rot treatment guide covers when to use medication."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Clamped fins and swaying",
+     "Soft water",
+     "Raise pH and hardness"
+    ],
+    [
+     "Females clamped and hiding",
+     "Too many males",
+     "More females, plants"
+    ],
+    [
+     "Red threads from the vent",
+     "Camallanus worms",
+     "Deworm the tank"
+    ],
+    [
+     "Sluggish, clamped fish",
+     "Too cold",
+     "Check the heater"
+    ],
+    [
+     "Frayed fin edges",
+     "Fin rot",
+     "Clean water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test pH and hardness.**",
+    "**Count males and females.**",
+    "**Check the vent** for red threads.",
+    "**Check the heater.**",
+    "**Test for waste.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Endlers prefer hard, alkaline water. Soft water is a common cause of clamped fins in livebearers."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Endler's livebearer clamped fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my Endler's fins clamped?",
+     "a": "Soft water, harassing males or parasites."
+    },
+    {
+     "q": "What pH do Endlers need?",
+     "a": "7–8.5."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "Two or three."
+    },
+    {
+     "q": "What are camallanus worms?",
+     "a": "Red worms that poke from the vent."
+    },
+    {
+     "q": "How big a tank do Endlers need?",
+     "a": "At least 40 litres."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Endler's livebearer tank size calculator",
+     "url": "/calculators/endlers-livebearer-tank-size/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/endlers-livebearer"
+    }
+   ]
+  }
+ ]
+}

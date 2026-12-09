@@ -1,0 +1,170 @@
+{
+ "slug": "weather-loach-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Weather Loach: Air, Overeating or Dropsy?",
+ "meta_description": "Weather loaches gulp air and absorb it through the gut, so a full belly can be air. How to tell that from overeating, eggs, constipation or dropsy.",
+ "intro": "Weather loaches (Misgurnus anguillicaudatus), also called dojo loaches, are long, eel-like fish from East Asia. They have an unusual way of breathing: they swallow air at the surface and absorb oxygen through the gut, letting the leftover gas out from the vent. This makes a round belly in a weather loach harder to read than in most fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Air in the gut"
+  },
+  {
+   "type": "p",
+   "text": "A weather loach that has just come up for air may look fuller around the middle for a short time. You may see small bubbles coming from the vent. This is normal and passes quickly. A belly that stays round for days is something else."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water means more air"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 15–22 °C. These are cool-water fish. In warm water there is less oxygen, and loaches gulp air more often. If your weather loaches are always at the surface, check the temperature and add surface movement."
+  },
+  {
+   "type": "h2",
+   "text": "Greedy scavengers"
+  },
+  {
+   "type": "p",
+   "text": "Weather loaches eat almost anything that reaches the bottom. In a community tank they can gorge on sinking pellets and leftovers. Measure food, and fast the loaches one day a week. Soak dry pellets before feeding."
+  },
+  {
+   "type": "h2",
+   "text": "Females with eggs"
+  },
+  {
+   "type": "p",
+   "text": "Adult females are thicker in the body than males, especially in spring. A full-bodied female that is active and feeding is probably carrying eggs or simply larger."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "If the swelling sits low and you see no droppings, fast the loach for a day or two, then offer blanched peas or frozen daphnia. The profile notes they eat snails; crushed shells pass normally, but a diet of only dry pellets can cause blockages."
+  },
+  {
+   "type": "h2",
+   "text": "Dropsy"
+  },
+  {
+   "type": "p",
+   "text": "Raised scales in a pine-cone pattern, bulging eyes or a loach that lies still and refuses food point to dropsy. Move it to a hospital tank and ask a fish vet. Check the water: the profile gives pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Briefly full after surfacing",
+     "Swallowed air",
+     "Nothing"
+    ],
+    [
+     "Always at the surface",
+     "Warm water",
+     "Cool down, aerate"
+    ],
+    [
+     "Round after feeding",
+     "Overeating",
+     "Measured meals"
+    ],
+    [
+     "Full-bodied, active female",
+     "Eggs or size",
+     "Nothing"
+    ],
+    [
+     "Raised scales",
+     "Dropsy",
+     "Hospital tank, vet"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for a few hours** after it surfaces.",
+    "**Check the temperature.**",
+    "**Measure food.**",
+    "**Look for droppings.**",
+    "**Check the scales.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Weather loaches swallow air to breathe. A briefly round belly after surfacing is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated weather loach FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my weather loach bloated?",
+     "a": "Swallowed air, overeating or illness."
+    },
+    {
+     "q": "Do weather loaches breathe air?",
+     "a": "Yes, through the gut."
+    },
+    {
+     "q": "What temperature do weather loaches need?",
+     "a": "15–22 °C."
+    },
+    {
+     "q": "What do weather loaches eat?",
+     "a": "Almost anything, including snails."
+    },
+    {
+     "q": "Are weather loaches tropical fish?",
+     "a": "No, they prefer cooler water."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Weather loach jumping",
+     "url": "/fish-health/weather-loach-jumping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/weather-loach"
+    }
+   ]
+  }
+ ]
+}

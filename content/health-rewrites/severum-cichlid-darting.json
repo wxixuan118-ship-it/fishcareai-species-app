@@ -1,0 +1,170 @@
+{
+ "slug": "severum-cichlid-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Severum Darting Around: Fright, Rivals or Parasites?",
+ "meta_description": "A severum that suddenly dashes and crashes around the tank is frightened, chased or irritated. How to find the trigger and calm a big, nervous cichlid.",
+ "intro": "Severums (Heros efasciatus) are usually calm, slow-moving cichlids. When one starts darting, dashing from one end of the tank to the other or crashing into decor, something has set it off. The cause is usually a fright, a rival, parasites or the water, and the fish can injure itself if it continues.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sudden frights"
+  },
+  {
+   "type": "p",
+   "text": "A severum can panic when lights switch on suddenly, someone moves quickly near the tank, or a reflection catches its eye. Big fish crashing into glass can injure themselves. Use a timer with a gradual light change, keep the tank away from busy doorways and avoid tapping the glass."
+  },
+  {
+   "type": "h2",
+   "text": "Rivals and breeding pairs"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that severums become territorial when breeding. A pair guarding a spot will chase other fish, and the chased fish may dart around the tank to escape. Watch for one fish chasing another. More cover, a bigger tank or moving one fish solves this."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "Darting that comes with flashing against decor, clamped fins or fast breathing points to parasites such as ich or flukes. Look for white spots and check the gills. Treat once you know what you are dealing with."
+  },
+  {
+   "type": "h2",
+   "text": "Water quality"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia, nitrite or a sudden pH change can irritate the skin and gills and make fish dash around. Test the water if darting starts after a water change, a filter clean or new fish. The profile gives 24–28 °C and pH 6–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "A new tank"
+  },
+  {
+   "type": "p",
+   "text": "Severums moved to a new tank often dart for the first days, especially if the tank is bright and bare. Add wood, plants and some floating cover so the fish has places to retreat. Most settle within a week."
+  },
+  {
+   "type": "h2",
+   "text": "Injuries from darting"
+  },
+  {
+   "type": "p",
+   "text": "Check the fish after a bout of darting. Scrapes on the head or sides can become infected. Keep the water clean and watch for cloudy patches or red marks."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Darting when lights switch on",
+     "Fright",
+     "Gradual lighting"
+    ],
+    [
+     "Darting away from another fish",
+     "Chased",
+     "More cover or separate"
+    ],
+    [
+     "Darting and rubbing",
+     "Parasites",
+     "Look closely, treat"
+    ],
+    [
+     "Darting after a water change",
+     "Water quality",
+     "Test"
+    ],
+    [
+     "Darting in a new bare tank",
+     "Settling in",
+     "Add cover"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch what triggers it.**",
+    "**Look for a chasing fish.**",
+    "**Check for spots** and rubbing.",
+    "**Test the water.**",
+    "**Add cover.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A severum that darts only when the lights switch on is just startled. Gradual lighting fixes it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my severum darting around?",
+     "a": "Fright, rivals, parasites or water."
+    },
+    {
+     "q": "Can darting injure fish?",
+     "a": "Yes, they can hit glass and decor."
+    },
+    {
+     "q": "Do severums get territorial?",
+     "a": "Yes, when breeding."
+    },
+    {
+     "q": "How do I calm a nervous severum?",
+     "a": "Cover, gradual lights and a quiet location."
+    },
+    {
+     "q": "Is darting a sign of ich?",
+     "a": "It can be, along with rubbing."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Severum not eating",
+     "url": "/fish-health/severum-cichlid-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

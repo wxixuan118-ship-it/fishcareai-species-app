@@ -1,0 +1,170 @@
+{
+ "slug": "black-neon-tetra-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Black Neon Tetra Swimming Sideways or Tilted: Causes",
+ "meta_description": "A black neon that tilts or rolls has lost its balance. How to tell a full gut from neon tetra disease, water problems or old age, and what to do for it.",
+ "intro": "Black neon tetras (Hyphessobrycon herbertaxelrodi) are small schooling fish, about 3.5 cm long, with a pale stripe over a black band and a red-topped eye. Healthy black neons hold a level position in the middle of the tank. One that tilts, rolls or swims head-up or head-down has lost its balance, and the reason usually shows in where it sits and how it looks.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where is it in the tank?"
+  },
+  {
+   "type": "p",
+   "text": "A black neon that tilts at the surface and struggles to swim down often has gas in the gut or a swim bladder problem. One that tilts near the bottom and struggles to rise may be weak or ill. One that swims normally with the group but leans to one side may have a body or spine problem. Note where it sits before you decide."
+  },
+  {
+   "type": "h2",
+   "text": "A full gut"
+  },
+  {
+   "type": "p",
+   "text": "Small tetras fed large amounts of dry flake can bloat, and the gut presses on the swim bladder. Fast the group for a day or two, then feed smaller meals of crumbled flake, micro pellets or thawed frozen foods. Many fish recover within days."
+  },
+  {
+   "type": "h2",
+   "text": "Neon tetra disease"
+  },
+  {
+   "type": "p",
+   "text": "Despite its name, neon tetra disease can affect other tetras. It is a parasite that damages the muscles. Signs include restless swimming, loss of colour along the body, a lumpy or bent shape and difficulty staying level. There is no reliable cure, and it can spread when fish eat dead tankmates. Remove affected fish quickly."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "If several fish tilt at once, test the water. Ammonia and nitrite affect balance. The species profile on this site gives 20–28 °C and pH 5–7.5. A water change usually helps if the water is the cause."
+  },
+  {
+   "type": "h2",
+   "text": "Bullied fish"
+  },
+  {
+   "type": "p",
+   "text": "Black neons in small groups are stressed, and a fish chased by fin-nippers can be injured. The profile recommends groups of eight to ten. Watch for chasing and torn fins."
+  },
+  {
+   "type": "h2",
+   "text": "The end of life"
+  },
+  {
+   "type": "p",
+   "text": "Black neons live several years. An old fish may tilt as it weakens. If the fish is old and has no other signs, keep it comfortable in clean water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign alongside the tilt",
+    "Most likely",
+    "First move"
+   ],
+   "rows": [
+    [
+     "Stuck near the surface, round belly",
+     "Full gut",
+     "Fast, then small meals"
+    ],
+    [
+     "Pale patches, lumpy body",
+     "Neon tetra disease",
+     "Remove the fish"
+    ],
+    [
+     "Several fish tilting",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Torn fins, hiding",
+     "Bullying",
+     "Bigger group, check tank mates"
+    ],
+    [
+     "Old fish, no other signs",
+     "Age",
+     "Keep it comfortable"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note where it sits** in the tank.",
+    "**Fast the group** for a day.",
+    "**Look for pale patches.**",
+    "**Test the water.**",
+    "**Remove fish** with signs of neon tetra disease."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Neon tetra disease can spread when fish eat dead tankmates. Remove dead and dying fish promptly."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black neon tetra swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my black neon swimming sideways?",
+     "a": "A full gut, water problems or illness."
+    },
+    {
+     "q": "Can black neons get neon tetra disease?",
+     "a": "Yes, it can affect other tetras."
+    },
+    {
+     "q": "Is neon tetra disease curable?",
+     "a": "There is no reliable cure."
+    },
+    {
+     "q": "How many black neons should I keep?",
+     "a": "Eight to ten or more."
+    },
+    {
+     "q": "Can a tilted tetra recover?",
+     "a": "Often, if the cause is a full gut."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Black neon tetra bloated",
+     "url": "/fish-health/black-neon-tetra-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-neon-tetra"
+    }
+   ]
+  }
+ ]
+}

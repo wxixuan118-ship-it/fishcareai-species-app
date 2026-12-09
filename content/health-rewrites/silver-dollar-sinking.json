@@ -1,0 +1,170 @@
+{
+ "slug": "silver-dollar-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Dollar on the Bottom: Resting, Frightened or Ill?",
+ "meta_description": "Silver dollars school in open water, so one on the bottom stands out. When it is just night rest or a fright, and when diet, water or illness is the cause.",
+ "intro": "Silver dollars are large, disc-shaped schooling fish that usually cruise in the middle of the tank. A silver dollar that sinks to the bottom, rests on the gravel or struggles to rise stands out against the rest of the school. Sometimes it is simply resting or frightened. Sometimes it is a sign that something is wrong.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Night rest"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars swim lower and move less at night. If you switch on the room light in the evening, the school may be resting near the bottom. Once the tank lights have been on for a while, they should rise and school normally."
+  },
+  {
+   "type": "h2",
+   "text": "Fright dives"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars are nervous fish. A sudden movement, a net or a reflection can send the whole group diving for the bottom or into plants. They usually come back up within minutes. If they stay down, look for a tank mate that is chasing them."
+  },
+  {
+   "type": "h2",
+   "text": "Too much protein"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars are mainly plant eaters and will strip soft plants from a tank. On a diet heavy in protein pellets and frozen bloodworm, they can bloat and struggle to stay up. Feed vegetable-based foods: spirulina flakes, blanched lettuce, spinach and peas, with protein foods only occasionally."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder trouble"
+  },
+  {
+   "type": "p",
+   "text": "A silver dollar that sinks when it stops swimming, and has to work to rise, may have a swim bladder problem. Fast it for a day or two, then feed small amounts of blanched peas."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "A whole school sitting low, breathing fast or looking pale points to the water. Test ammonia, nitrite and nitrate. The species profile on this site gives 22–26 °C, pH 6–7, nitrate under 20 ppm and a 200 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A single silver dollar that lies on the bottom, will not rise and shows other signs such as red patches, cloudy eyes or a sunken belly is ill. Move it to a hospital tank if possible and seek advice."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Most likely",
+    "First move"
+   ],
+   "rows": [
+    [
+     "School low at night",
+     "Resting",
+     "Nothing"
+    ],
+    [
+     "Sudden dive, back up in minutes",
+     "Fright",
+     "Calm the room"
+    ],
+    [
+     "Swollen fish sinking",
+     "Rich diet",
+     "Vegetable foods"
+    ],
+    [
+     "Sinks when it stops swimming",
+     "Swim bladder",
+     "Fast, then peas"
+    ],
+    [
+     "Whole school low and pale",
+     "Water quality",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the time** and lighting.",
+    "**Look for a bully.**",
+    "**Switch to vegetable foods.**",
+    "**Test the water.**",
+    "**Separate** a fish that cannot rise."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Silver dollars are plant eaters. A diet heavy in protein can lead to bloating and sinking."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver dollar sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my silver dollar on the bottom?",
+     "a": "Resting, frightened, or ill."
+    },
+    {
+     "q": "What do silver dollars eat?",
+     "a": "Mostly plants and vegetable foods."
+    },
+    {
+     "q": "Do silver dollars eat live plants?",
+     "a": "Yes, soft ones."
+    },
+    {
+     "q": "How big a tank do silver dollars need?",
+     "a": "At least 200 litres."
+    },
+    {
+     "q": "Do silver dollars rest at night?",
+     "a": "Yes, lower in the tank."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Silver dollar bloated",
+     "url": "/fish-health/silver-dollar-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-dollar"
+    }
+   ]
+  }
+ ]
+}

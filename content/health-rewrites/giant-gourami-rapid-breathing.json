@@ -1,0 +1,170 @@
+{
+ "slug": "giant-gourami-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Giant Gourami Breathing Fast: Air, Water or Gills?",
+ "meta_description": "Giant gouramis gulp air and must reach the surface. Fast breathing can mean a blocked surface, cold air, foul water or gill trouble. How to tell which.",
+ "intro": "Giant gouramis are huge, intelligent fish that often recognise their owners. Like all gouramis, they have a labyrinth organ that lets them breathe air from the surface, and the species profile on this site describes them as obligate air-breathers: they need to reach the surface to survive. That changes how you read fast breathing.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Gulping air is normal"
+  },
+  {
+   "type": "p",
+   "text": "A giant gourami rises to the surface, takes a gulp of air and sinks again, many times an hour. This is how it breathes. A fish that does this at a steady pace, and moves its gills gently in between, is healthy. What matters is a sudden change: much faster gulps, constant gill movement or a fish that hangs at the top."
+  },
+  {
+   "type": "h2",
+   "text": "A blocked surface"
+  },
+  {
+   "type": "p",
+   "text": "Thick floating plants, a lid resting on the water or a very high water level can stop a gourami from reaching the air. It may then breathe hard through its gills, which is not enough. Keep a gap between the water and the lid, and an open patch of surface."
+  },
+  {
+   "type": "h2",
+   "text": "Cold air"
+  },
+  {
+   "type": "p",
+   "text": "The air a gourami gulps should be warm and moist. In a cold room with an open tank, the fish breathes chilly air, which many keepers believe harms the labyrinth organ. A lid holds warm, humid air above the water. The profile gives 20–30 °C for the water."
+  },
+  {
+   "type": "h2",
+   "text": "Huge fish, huge waste"
+  },
+  {
+   "type": "p",
+   "text": "An adult giant gourami eats a lot and produces a lot of waste. In a tank that is too small or poorly filtered, ammonia and nitrite build up fast and damage the gills. Test the water, and if anything is off, do a water change. The profile gives pH 6.5–8.0."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "Gill flukes and ich on the gills make fish breathe hard. Look for flashing against decor, clamped fins or white spots. Treat once the cause is known."
+  },
+  {
+   "type": "h2",
+   "text": "After exertion"
+  },
+  {
+   "type": "p",
+   "text": "A gourami that has just been chased, netted or moved may breathe fast for a while. If the breathing settles within an hour, there is nothing to worry about."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Steady trips to the surface",
+     "Normal air breathing",
+     "Nothing"
+    ],
+    [
+     "Breathing hard, surface blocked",
+     "No air access",
+     "Clear the surface"
+    ],
+    [
+     "Fast breathing in a cold room",
+     "Cold air",
+     "Fit a lid"
+    ],
+    [
+     "Fast breathing, cloudy water",
+     "Ammonia or nitrite",
+     "Test, change water"
+    ],
+    [
+     "Fast breathing and flashing",
+     "Gill parasites",
+     "Look closely, treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the surface** is open.",
+    "**Check the air gap** under the lid.",
+    "**Test the water.**",
+    "**Look for parasites.**",
+    "**Give it an hour** after handling."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Giant gouramis must reach the surface to breathe. Never let floating plants or a lid cover it completely."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Giant gourami rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my giant gourami breathing fast?",
+     "a": "A blocked surface, cold air, water problems or gill parasites."
+    },
+    {
+     "q": "Do giant gouramis breathe air?",
+     "a": "Yes. They need the surface."
+    },
+    {
+     "q": "Do gouramis need a lid?",
+     "a": "A lid with an air gap keeps the air warm."
+    },
+    {
+     "q": "What temperature do giant gouramis need?",
+     "a": "20–30 °C."
+    },
+    {
+     "q": "Is it normal for gouramis to gulp air?",
+     "a": "Yes."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Giant gourami not eating",
+     "url": "/fish-health/giant-gourami-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/giant-gourami"
+    }
+   ]
+  }
+ ]
+}

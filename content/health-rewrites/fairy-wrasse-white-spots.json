@@ -1,0 +1,166 @@
+{
+ "slug": "fairy-wrasse-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Fairy Wrasse: Marine Ich in a Fast Fish",
+ "meta_description": "Fairy wrasses rarely sit still, so marine ich is easy to miss until it spreads. How to spot it, why reef tanks need a separate treatment tank, and what follows.",
+ "intro": "Lubbock's fairy wrasse (Cirrhilabrus lubbocki) is a small, colourful reef wrasse that spends the day swimming in open water above the rock. The species profile on this site notes that males are brighter than females and that the species does best in groups. Because fairy wrasses are always moving, white spots from marine ich are often missed until several fish are affected.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "How to look"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich shows as raised white grains on the fins and body. On a fast-moving wrasse, the easiest time to look is at feeding, when fish pause, or just after the lights come on. Check the clear fins and the darker areas of the body. Infected fish may scratch against rock, breathe faster or hide more than usual."
+  },
+  {
+   "type": "h2",
+   "text": "Why the display tank is a problem"
+  },
+  {
+   "type": "p",
+   "text": "Marine ich treatments such as copper kill corals and invertebrates, so they cannot be used in a reef tank. Fish need to be moved to a separate treatment tank. Meanwhile the parasite remains in the display. Many keepers leave the display without fish for several weeks so the parasite dies off without a host. The saltwater ich guide explains this fallow period."
+  },
+  {
+   "type": "h2",
+   "text": "Catching a fast fish"
+  },
+  {
+   "type": "p",
+   "text": "Fairy wrasses are quick and hide in rock when chased. Use two nets, lower the water level or use a fish trap. Chasing a wrasse for hours stresses it badly. Move slowly, and try in the evening when fish are less active."
+  },
+  {
+   "type": "h2",
+   "text": "Wrasses are jumpers"
+  },
+  {
+   "type": "p",
+   "text": "Fairy wrasses are well known for jumping, especially when startled. Treatment tanks and display tanks both need a mesh lid. A stressed wrasse in an open hospital tank is very likely to end up on the floor."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding during treatment"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes that fairy wrasses eat small invertebrates such as copepods and worms. Offer small frozen foods such as mysis and copepods several times a day during treatment to keep their strength up."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C and pH 8–8.5. Stable salinity and temperature reduce stress. Quarantine new fish before they reach the display, as most ich outbreaks arrive with new fish."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "White grains on fins",
+     "Marine ich",
+     "Move to a treatment tank"
+    ],
+    [
+     "Scratching on rock",
+     "Parasites",
+     "Look closely"
+    ],
+    [
+     "Hiding, breathing fast",
+     "Ich on the gills",
+     "Treat promptly"
+    ],
+    [
+     "Several fish with spots",
+     "Ich in the display",
+     "Treat all fish, leave display fallow"
+    ],
+    [
+     "Wrasse on the floor",
+     "Jumped",
+     "Mesh lid"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at feeding time.**",
+    "**Move fish** to a treatment tank.",
+    "**Leave the display fallow.**",
+    "**Use a mesh lid** everywhere.",
+    "**Quarantine new fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never use copper in a reef tank. It kills corals and invertebrates."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Fairy wrasse white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can I treat ich in my reef tank?",
+     "a": "Not with copper. Move the fish out."
+    },
+    {
+     "q": "Do fairy wrasses jump?",
+     "a": "Yes. Use a mesh lid."
+    },
+    {
+     "q": "How do I catch a fairy wrasse?",
+     "a": "With two nets or a trap, slowly."
+    },
+    {
+     "q": "What do fairy wrasses eat?",
+     "a": "Small frozen foods such as mysis and copepods."
+    },
+    {
+     "q": "How long should the display stay fallow?",
+     "a": "Several weeks; see the saltwater ich guide."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/fairy-wrasse"
+    }
+   ]
+  }
+ ]
+}

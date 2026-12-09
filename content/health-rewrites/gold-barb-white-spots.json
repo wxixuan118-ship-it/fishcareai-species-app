@@ -1,0 +1,166 @@
+{
+ "slug": "gold-barb-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Gold Barbs: Spotting Ich on a Yellow Fish",
+ "meta_description": "Ich is hard to see on a gold barb's yellow scales. Where to look, why this subtropical barb needs only a modest heat rise, and how to clear the tank.",
+ "intro": "The gold barb (Barbodes semifasciolatus) is a golden form of the Chinese barb, a hardy subtropical fish. It is often called Schubert's barb after the breeder credited with developing the golden strain. Gold barbs are peaceful and tough, but like any barb they catch ich. On a shiny yellow fish, the first spots are easy to miss.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Where to look"
+  },
+  {
+   "type": "p",
+   "text": "On golden scales, small white grains blend in with the shine. Look at the clear fins, the dark markings along the side and the area around the eyes, where white stands out. Viewing the fish from the side, with the light behind you, helps. Fish that flash against decor or clamp their fins deserve a close look."
+  },
+  {
+   "type": "h2",
+   "text": "Spots or reflections?"
+  },
+  {
+   "type": "p",
+   "text": "Light glinting off scales can look like white specks. Real ich grains stay in place as the fish turns and stand slightly raised. Reflections move with the angle of the light. Check over a few minutes to be sure."
+  },
+  {
+   "type": "h2",
+   "text": "A subtropical barb"
+  },
+  {
+   "type": "p",
+   "text": "Gold barbs come from cooler waters than many tropical fish and are comfortable at lower temperatures. Ich treatment often involves raising the temperature, but with gold barbs a modest rise, made slowly, is enough. Add aeration while the water is warmer."
+  },
+  {
+   "type": "h2",
+   "text": "Treating the tank"
+  },
+  {
+   "type": "p",
+   "text": "Every fish in the tank is exposed. Use an ich medication at the labelled dose and continue for several days after the last spot falls off. The ich treatment guide covers the life cycle and why treatment must continue."
+  },
+  {
+   "type": "h2",
+   "text": "Where ich comes from"
+  },
+  {
+   "type": "p",
+   "text": "Most ich arrives with new fish, or follows a sudden temperature drop from a failed heater or a cold water change. Quarantining new fish for a few weeks prevents most outbreaks."
+  },
+  {
+   "type": "h2",
+   "text": "Keeping gold barbs healthy"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives pH 6–7.5. Gold barbs are active and sociable, and a group of six or more is calmer and less stressed than a pair. Regular water changes and a varied diet keep their colour and their resistance to disease strong."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "Raised white grains on fins",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Specks that move with the light",
+     "Reflections",
+     "Nothing"
+    ],
+    [
+     "Flashing and clamped fins",
+     "Parasites",
+     "Look closely"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in ich",
+     "Quarantine next time"
+    ],
+    [
+     "Spots after a heater fault",
+     "Temperature drop",
+     "Fix the heater"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at the fins** and dark marks.",
+    "**Rule out reflections.**",
+    "**Raise the temperature** modestly.",
+    "**Treat the whole tank.**",
+    "**Quarantine new fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "On gold barbs, ich shows best on the clear fins and dark markings."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gold barb white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How do I see ich on gold barbs?",
+     "a": "Look at the fins and dark markings."
+    },
+    {
+     "q": "What is a Schubert's barb?",
+     "a": "Another name for the gold barb."
+    },
+    {
+     "q": "Can I raise the temperature for gold barbs?",
+     "a": "Modestly, and slowly."
+    },
+    {
+     "q": "How long does ich treatment take?",
+     "a": "Usually one to two weeks."
+    },
+    {
+     "q": "How many gold barbs should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/gold-barb"
+    }
+   ]
+  }
+ ]
+}
