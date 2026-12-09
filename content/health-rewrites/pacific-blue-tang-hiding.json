@@ -1,0 +1,166 @@
+{
+ "slug": "pacific-blue-tang-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Pacific Blue Tang Hiding in the Rocks: Shelter or Stress?",
+ "meta_description": "Pacific blue tangs shelter among coral and rock by instinct, so some hiding is normal. When it means a new fish settling, a rival tang, ich or a cramped tank.",
+ "intro": "The Pacific blue tang (Paracanthurus hepatus), also known as the regal or hippo tang, is a bright blue reef fish with a black pattern and a yellow tail. The species profile on this site describes it as highly active and needing a very large tank. In the wild, young blue tangs stay close to branching coral and dive into it when threatened. That instinct explains a lot of hiding in aquariums.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A shelter instinct"
+  },
+  {
+   "type": "p",
+   "text": "Blue tangs retreat into rock and coral when frightened, and often wedge themselves into a crevice to sleep. A tang that hides for a short time after a disturbance, or at night, is behaving normally. It should swim openly for most of the day."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "A newly added tang often hides for days. It has been shipped, moved and placed in a strange tank. Keep the lights lower, do not move the rockwork, and offer food near its hiding place. Most come out within a week."
+  },
+  {
+   "type": "h2",
+   "text": "A rival tang"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes blue tangs are territorial toward similar species. Another tang, especially one of a similar shape or colour, may chase it into hiding. Watch at feeding time and when the lights come on."
+  },
+  {
+   "type": "h2",
+   "text": "Ich"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes blue tangs are highly susceptible to ich. A tang that hides, breathes fast and shows white grains may be infected. Treatment needs a separate tank in reef setups. The saltwater ich guide explains this."
+  },
+  {
+   "type": "h2",
+   "text": "A cramped tank"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives an adult size of 20–25 cm and a 380 litre minimum. A tang in a small tank has nowhere to swim and may spend more time hiding. Open swimming space is essential."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–26 °C, pH 8.1–8.4, alkalinity 8–12 dKH and nitrate under 5 ppm. A tang that suddenly hides may be reacting to a water swing. Test straight away."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When",
+    "Why",
+    "Do"
+   ],
+   "rows": [
+    [
+     "After a scare or at night",
+     "Shelter instinct",
+     "Nothing"
+    ],
+    [
+     "First days in the tank",
+     "Settling in",
+     "Low light, food nearby"
+    ],
+    [
+     "When another tang is near",
+     "Rival",
+     "Watch, rehome if needed"
+    ],
+    [
+     "With white grains",
+     "Ich",
+     "Separate treatment tank"
+    ],
+    [
+     "Always, in a small tank",
+     "Not enough space",
+     "Larger tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note when it hides.**",
+    "**Watch for rival tangs.**",
+    "**Look for white grains.**",
+    "**Test the water.**",
+    "**Check the tank size.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Blue tangs dive into rock when frightened. Short spells of hiding are normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pacific blue tang hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my blue tang hiding?",
+     "a": "Shelter instinct, a new tank, a rival or ich."
+    },
+    {
+     "q": "Do blue tangs sleep in rocks?",
+     "a": "Yes, often wedged in."
+    },
+    {
+     "q": "Are blue tangs prone to ich?",
+     "a": "Very."
+    },
+    {
+     "q": "How big a tank does a blue tang need?",
+     "a": "At least 380 litres."
+    },
+    {
+     "q": "How big do blue tangs get?",
+     "a": "20–25 cm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Tang fish care",
+     "url": "/guides/tang-fish-care/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pacific-blue-tang"
+    }
+   ]
+  }
+ ]
+}

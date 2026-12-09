@@ -1,0 +1,174 @@
+{
+ "slug": "rummy-nose-tetra-jumping",
+ "updated": "2026-12-09",
+ "meta_title": "Rummy Nose Tetras Jumping Out: What Spooks a Tight School",
+ "meta_description": "A rummy nose school can bolt and leap when lights snap on, something startles it or the water turns harsh. How to find the trigger and keep them in the tank.",
+ "intro": "Rummy nose tetras swim in one of the tightest schools in the hobby, turning together like a single fish. That closeness has a downside: when one fish panics, the whole school bolts, and a fish near the top can clear the surface. Most rummy noses found on the floor were startled rather than ill, but water problems can also make them leap.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Sudden light"
+  },
+  {
+   "type": "p",
+   "text": "Lights that switch from dark to full brightness in an instant are a common trigger, as is a room light turned on at night. A light with a slow ramp, or turning on the room light before the tank light, gives the school time to settle."
+  },
+  {
+   "type": "h2",
+   "text": "A shock outside the tank"
+  },
+  {
+   "type": "p",
+   "text": "A tap on the glass, a door slamming, a child running past or a hand dipping in for maintenance can send the school scattering upwards. Tanks in busy spots, or with no cover, see more jumps."
+  },
+  {
+   "type": "h2",
+   "text": "Harsh water"
+  },
+  {
+   "type": "p",
+   "text": "Rummy noses are sensitive. Ammonia, nitrite or a sudden pH change can make them dart frantically and try to escape. The species profile on this site gives pH 5.5–6.5 and nitrate under 10 ppm. If jumping comes with pale heads or fast breathing, test the water straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Chased by tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Larger or faster fish that chase the school push it upward and into panic. Watch which fish are near the rummy noses when they scatter."
+  },
+  {
+   "type": "h2",
+   "text": "Gaps and covers"
+  },
+  {
+   "type": "p",
+   "text": "Small fish find small gaps. Cover cut-outs for filters and heaters, and close the lid fully. A water level an inch or two below the rim also helps."
+  },
+  {
+   "type": "h2",
+   "text": "Floating plants"
+  },
+  {
+   "type": "p",
+   "text": "A few floating plants give the school shade and a ceiling of cover, which calms it. Leave open water as well, as rummy noses like to swim. The profile gives 24–26 °C and an 80 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "If you find one on the floor"
+  },
+  {
+   "type": "p",
+   "text": "If a fish has only just jumped and is still moist, put it straight back in the tank. Some recover within minutes. Then find the gap it came through."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Trigger",
+    "Sign",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Lights snapping on",
+     "Jumps in the morning",
+     "Slow ramp or room light first"
+    ],
+    [
+     "Noise or movement nearby",
+     "Sudden scatter",
+     "Quieter spot, background"
+    ],
+    [
+     "Poor water",
+     "Pale heads, fast breathing",
+     "Test, change water"
+    ],
+    [
+     "Bully in the tank",
+     "School pushed upward",
+     "Rehome the bully"
+    ],
+    [
+     "Open gaps",
+     "Fish found on the floor",
+     "Cover the gaps"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Note when jumps happen.**",
+    "**Slow down the lights.**",
+    "**Test the water.**",
+    "**Watch for chasers.**",
+    "**Seal the lid.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A tight lid is the most reliable fix. Rummy noses can fit through small gaps."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rummy nose tetras jumping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do rummy noses jump?",
+     "a": "They are startled, chased or the water is poor."
+    },
+    {
+     "q": "Do rummy noses need a lid?",
+     "a": "Yes, a tight one."
+    },
+    {
+     "q": "Can a fish survive jumping out?",
+     "a": "Sometimes, if returned quickly."
+    },
+    {
+     "q": "Do floating plants help?",
+     "a": "Yes, they calm the school."
+    },
+    {
+     "q": "What water do rummy noses need?",
+     "a": "24–26 °C, pH 5.5–6.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Rummy nose tetra red streaks",
+     "url": "/fish-health/rummy-nose-tetra-red-streaks"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rummy-nose-tetra"
+    }
+   ]
+  }
+ ]
+}

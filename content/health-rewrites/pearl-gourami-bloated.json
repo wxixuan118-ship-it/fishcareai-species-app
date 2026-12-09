@@ -1,0 +1,170 @@
+{
+ "slug": "pearl-gourami-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Bloated Pearl Gourami: Eggs, Overfeeding or Dropsy?",
+ "meta_description": "A rounder pearl gourami may be a female full of eggs, a fish that begs too well, or one with constipation or dropsy. How to check from above and what to do.",
+ "intro": "Pearl gouramis are slow, graceful fish that quickly learn to beg at the glass. A pearl gourami with a rounder belly than usual could simply be a female ready to spawn, or one that has been given too much food. Less often, swelling is a sign of illness. A few simple checks narrow it down.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Look from above"
+  },
+  {
+   "type": "p",
+   "text": "Seen from the top, a female full of eggs is evenly wider on both sides, and she still swims and eats normally. A male courting her with a bubble nest and a deep orange throat makes this the likely answer. She will usually slim down after spawning or after reabsorbing the eggs."
+  },
+  {
+   "type": "h2",
+   "text": "A beggar"
+  },
+  {
+   "type": "p",
+   "text": "Gouramis will eat whatever is offered. Several feeds a day, or large pinches of flake, can leave them round and sluggish. Feed a small amount once or twice a day, and skip a day each week."
+  },
+  {
+   "type": "h2",
+   "text": "Constipation"
+  },
+  {
+   "type": "p",
+   "text": "If the belly stays swollen and you see little waste, or long, stringy droppings, stop feeding for two days. Then offer daphnia or a crushed, skinned pea. Vary the diet with frozen and live foods."
+  },
+  {
+   "type": "h2",
+   "text": "Raised scales"
+  },
+  {
+   "type": "p",
+   "text": "Dropsy shows as scales that stick out like a pine cone, often with bulging eyes and a fish that hides and stops eating. It is a sign of serious internal illness. Move the fish to a hospital tank and ask about treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–28 °C, pH 6.5–8.5, nitrate under 30 ppm and a 120 litre minimum. Poor water makes digestive and internal problems more likely."
+  },
+  {
+   "type": "h2",
+   "text": "A week of notes"
+  },
+  {
+   "type": "p",
+   "text": "Keep a simple record for a week: how much you feed, how the belly looks and what the droppings are like. Most cases resolve with less food, and the notes show you which change helped."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Check",
+    "Result",
+    "Do"
+   ],
+   "rows": [
+    [
+     "View from above",
+     "Evenly wide female, nest nearby",
+     "Wait for spawning"
+    ],
+    [
+     "Feeding habits",
+     "Several large feeds",
+     "Feed less"
+    ],
+    [
+     "Droppings",
+     "Little or stringy",
+     "Fast, then daphnia"
+    ],
+    [
+     "Scales",
+     "Raised like a pine cone",
+     "Hospital tank"
+    ],
+    [
+     "Water",
+     "Nitrate high",
+     "Water change"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look from above.**",
+    "**Cut back on food.**",
+    "**Watch the droppings.**",
+    "**Check the scales.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A female pearl gourami full of eggs looks evenly round and behaves normally."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bloated pearl gourami FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pearl gourami fat?",
+     "a": "Eggs, overfeeding or constipation."
+    },
+    {
+     "q": "How can I tell if she has eggs?",
+     "a": "She is evenly wide from above."
+    },
+    {
+     "q": "How often should I feed gouramis?",
+     "a": "Once or twice a day, small amounts."
+    },
+    {
+     "q": "What does dropsy look like?",
+     "a": "Raised scales like a pine cone."
+    },
+    {
+     "q": "What water do pearl gouramis need?",
+     "a": "24–28 °C, pH 6.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Pearl gourami red streaks",
+     "url": "/fish-health/pearl-gourami-red-streaks"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pearl-gourami"
+    }
+   ]
+  }
+ ]
+}

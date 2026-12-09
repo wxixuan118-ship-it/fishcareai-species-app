@@ -1,0 +1,178 @@
+{
+ "slug": "pygmy-cory-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Pygmy Cory Breathing Fast: Normal Air Dash or Stress?",
+ "meta_description": "Pygmy corys dart to the surface for air now and then, and that is normal. Fast gill movement at rest points to warmth, waste, a recent move or gill parasites.",
+ "intro": "Pygmy corys (Corydoras pygmaeus) are among the smallest corys, and unlike most of their relatives, they often hover in small groups in mid-water. The species profile on this site recommends quiet, well-planted tanks. Like all corys, they can breathe air, which can make fast breathing hard to judge.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Air dashes"
+  },
+  {
+   "type": "p",
+   "text": "Corys swim to the surface, gulp air and dart back down. Pygmy corys do this now and then throughout the day. It is normal, and it is not the same as fast breathing."
+  },
+  {
+   "type": "h2",
+   "text": "Fast gills at rest"
+  },
+  {
+   "type": "p",
+   "text": "Watch a pygmy cory resting on a leaf or the substrate. Rapid gill movement while still, or frequent trips to the surface, suggests it is short of oxygen or its gills are irritated."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C. Warmer water holds less oxygen, and small tanks heat up quickly on warm days. Check the thermometer, and add gentle aeration."
+  },
+  {
+   "type": "h2",
+   "text": "Waste in small tanks"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys are often kept in small tanks, where ammonia and nitrite can build quickly. Test the water. The profile gives pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "After a move"
+  },
+  {
+   "type": "p",
+   "text": "Corys are stressed by bags and transport and may breathe fast for a day or two after arriving. Keep the lights low and the tank quiet."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "If the water is fine and breathing stays fast, especially with flashing or a gill held open, gill flukes may be the cause. Ask about a treatment that is safe for catfish."
+  },
+  {
+   "type": "h2",
+   "text": "Group and cover"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys feel safe in groups of six or more, with plants for cover. Stressed fish breathe faster."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Breathing looks",
+    "Cause",
+    "Step"
+   ],
+   "rows": [
+    [
+     "Occasional dash to the surface",
+     "Normal air gulp",
+     "Nothing"
+    ],
+    [
+     "Fast gills, warm tank",
+     "Low oxygen",
+     "Cool, aerate"
+    ],
+    [
+     "Fast gills, small tank",
+     "Waste",
+     "Test, change water"
+    ],
+    [
+     "Fast after arriving",
+     "Transport stress",
+     "Low light, quiet"
+    ],
+    [
+     "Fast with flashing",
+     "Gill flukes",
+     "Ask about treatment"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch it at rest.**",
+    "**Check the temperature.**",
+    "**Test the water.**",
+    "**Add gentle aeration.**",
+    "**Keep six or more.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "An occasional dash to the surface is a cory breathing air. It is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pygmy cory rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my pygmy cory go to the surface?",
+     "a": "To gulp air, which is normal."
+    },
+    {
+     "q": "Why is my cory breathing fast?",
+     "a": "Low oxygen, waste or parasites."
+    },
+    {
+     "q": "Do pygmy corys swim in mid-water?",
+     "a": "Yes, often."
+    },
+    {
+     "q": "What temperature do they need?",
+     "a": "22–26 °C."
+    },
+    {
+     "q": "How many pygmy corys should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Pygmy cory darting",
+     "url": "/fish-health/pygmy-cory-darting"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

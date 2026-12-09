@@ -1,0 +1,170 @@
+{
+ "slug": "white-cloud-mountain-minnow-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on White Cloud Minnows: Ich in Cool Water",
+ "meta_description": "White clouds live in cool water, where ich moves slowly and the usual heat treatment does not suit. How to spot it, treat it gently and wait it out.",
+ "intro": "White cloud mountain minnows are small, hardy fish from cool hill streams, with a red tail and a gold and blue line along the side. Their fins have pale edges, which are normal. Small raised white grains scattered over the body and fins are something else: ich, the most common parasite in aquariums. In a cool-water fish, it behaves a little differently.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Pale fin edges are normal"
+  },
+  {
+   "type": "p",
+   "text": "White clouds, especially males, have pale or white edges on the dorsal and anal fins, which they flare during display. These are smooth lines along the fin edge, not grains. Ich shows as separate, raised dots about the size of a grain of salt, scattered over the body and fins."
+  },
+  {
+   "type": "h2",
+   "text": "Ich is slower in cool water"
+  },
+  {
+   "type": "p",
+   "text": "The ich parasite develops faster in warm water and more slowly in cool water. The species profile on this site gives 16–22 °C for white clouds. At these temperatures, each stage of the parasite takes longer, so treatment needs to run longer too. Plan on two to three weeks rather than one."
+  },
+  {
+   "type": "h2",
+   "text": "Heat is not the answer here"
+  },
+  {
+   "type": "p",
+   "text": "A common treatment for tropical fish is to raise the temperature. White clouds are cool-water fish, and pushing them much above their range stresses them. A small rise of a degree or two is fine, but rely mainly on medication and time. Add aeration if you raise it at all."
+  },
+  {
+   "type": "h2",
+   "text": "Medication"
+  },
+  {
+   "type": "p",
+   "text": "Most ich medications are safe for white clouds at the labelled dose. Treat the whole tank, as all fish are exposed. Keep going for several days after the last spot falls off. The ich treatment guide explains why."
+  },
+  {
+   "type": "h2",
+   "text": "Where it came from"
+  },
+  {
+   "type": "p",
+   "text": "Ich usually arrives with new fish, or after a sudden temperature drop. White clouds are often kept unheated, so a cold night or a cold water change can trigger an outbreak. Quarantine new fish, and match water temperature during changes."
+  },
+  {
+   "type": "h2",
+   "text": "Clean water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–8, nitrate under 20 ppm and a 40 litre minimum. Vacuum the substrate during treatment to remove some of the parasites before they hatch."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "What it means",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Pale edges on the fins",
+     "Normal markings",
+     "Nothing"
+    ],
+    [
+     "Raised white grains",
+     "Ich",
+     "Treat the tank"
+    ],
+    [
+     "Spots after a cold night",
+     "Temperature drop",
+     "Keep temperature steady"
+    ],
+    [
+     "Spots after new fish",
+     "Brought-in ich",
+     "Quarantine next time"
+    ],
+    [
+     "Spots still there after a week",
+     "Slow cool-water cycle",
+     "Keep treating"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for raised grains.**",
+    "**Treat the whole tank.**",
+    "**Raise the temperature** only slightly.",
+    "**Treat for two to three weeks.**",
+    "**Vacuum the substrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "In cool water, ich takes longer to clear. Do not stop treatment too early."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "White cloud white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can I raise the temperature for white clouds?",
+     "a": "Only a degree or two."
+    },
+    {
+     "q": "Why does ich take longer in cool water?",
+     "a": "The parasite develops more slowly."
+    },
+    {
+     "q": "Are pale fin edges normal?",
+     "a": "Yes."
+    },
+    {
+     "q": "How long should I treat?",
+     "a": "Often two to three weeks."
+    },
+    {
+     "q": "What temperature do white clouds need?",
+     "a": "16–22 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "White cloud fin rot",
+     "url": "/fish-health/white-cloud-mountain-minnow-fin-rot"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/white-cloud-mountain-minnow"
+    }
+   ]
+  }
+ ]
+}

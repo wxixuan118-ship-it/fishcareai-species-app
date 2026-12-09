@@ -1,0 +1,174 @@
+{
+ "slug": "pacu-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Pacu Not Eating: Stress, Space or Water in a Giant Fish",
+ "meta_description": "Pacu are sold small but grow huge. A pacu that stops eating is often cramped, freshly moved, injured or in water that cannot keep up with its waste.",
+ "intro": "Pacu (Colossoma macropomum, often sold as the black pacu) are South American relatives of piranhas. They are usually sold at a few centimetres long, but the species profile on this site lists an adult size of 60–70 cm and a minimum tank of 1,000 litres. Their flat, square teeth are built for cracking nuts and seeds that fall into rivers. Normally a pacu eats eagerly, so one that refuses food is telling you something.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Just moved"
+  },
+  {
+   "type": "p",
+   "text": "A pacu that has just been bought or moved to a new tank may not eat for several days. Keep the lights low, avoid crowding around the tank and offer a small amount of food once a day, removing what is left."
+  },
+  {
+   "type": "h2",
+   "text": "Outgrowing the tank"
+  },
+  {
+   "type": "p",
+   "text": "Pacu grow fast. A fish that can barely turn around is stressed, and stressed fish stop eating. If your pacu has outgrown its tank, the long-term answer is a much larger tank or a public aquarium or specialist keeper who can take it. Releasing it into the wild is harmful and illegal in many places."
+  },
+  {
+   "type": "h2",
+   "text": "Waste outpacing the filter"
+  },
+  {
+   "type": "p",
+   "text": "A large, hungry fish produces a lot of waste. Ammonia and nitrite rise quickly when the filter is too small. Test the water. The profile gives nitrate under 20 ppm, pH 6–7 and GH 3–10."
+  },
+  {
+   "type": "h2",
+   "text": "Cold water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C. A pacu kept too cool slows down and eats less. Check the heaters, as large tanks often need more than one."
+  },
+  {
+   "type": "h2",
+   "text": "A knock to the mouth"
+  },
+  {
+   "type": "p",
+   "text": "Pacu are skittish and can bolt into the glass when startled. A damaged mouth or jaw makes eating painful. Look for swelling, a mouth that does not close or scraped lips."
+  },
+  {
+   "type": "h2",
+   "text": "A dull menu"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, pacu eat fruit, nuts, seeds and some animal food. In aquariums they do well on large pellets made for omnivores, with vegetables and fruit such as peas, courgette and banana. A pacu that ignores one food may take another."
+  },
+  {
+   "type": "h2",
+   "text": "Signs of illness"
+  },
+  {
+   "type": "p",
+   "text": "If a pacu stops eating along with cloudy eyes, white patches, clamped fins or fast breathing, look closely and test the water before treating anything."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Check",
+    "If you find",
+    "Then"
+   ],
+   "rows": [
+    [
+     "When it was moved",
+     "Recent transfer",
+     "Wait, offer small meals"
+    ],
+    [
+     "How it fits the tank",
+     "Cramped",
+     "Bigger tank or rehome"
+    ],
+    [
+     "Ammonia and nitrite",
+     "Above zero",
+     "Large water change"
+    ],
+    [
+     "Temperature",
+     "Below 22 °C",
+     "More heating"
+    ],
+    [
+     "The mouth",
+     "Swelling or damage",
+     "Soft foods, clean water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think about recent changes.**",
+    "**Measure the fish** against the tank.",
+    "**Test the water.**",
+    "**Check the heaters.**",
+    "**Try a different food.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Never release a pacu into the wild. Find a specialist or public aquarium that can take it."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pacu not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why won't my pacu eat?",
+     "a": "Stress, a small tank, poor water or cold."
+    },
+    {
+     "q": "How big do pacu get?",
+     "a": "The profile lists 60–70 cm."
+    },
+    {
+     "q": "What do pacu eat?",
+     "a": "Pellets, vegetables, fruit and nuts."
+    },
+    {
+     "q": "How big a tank does a pacu need?",
+     "a": "At least 1,000 litres."
+    },
+    {
+     "q": "Can I release my pacu?",
+     "a": "No. It is harmful and often illegal."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pacu"
+    }
+   ]
+  }
+ ]
+}

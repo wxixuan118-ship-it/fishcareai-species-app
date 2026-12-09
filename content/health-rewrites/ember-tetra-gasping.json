@@ -1,0 +1,170 @@
+{
+ "slug": "ember-tetra-gasping",
+ "updated": "2026-12-09",
+ "meta_title": "Ember Tetras Gasping at the Surface in a Nano Tank",
+ "meta_description": "Embers often live in small planted tanks, where heat, waste and blocked surfaces change fast. Why a school gasps and how to fix it without blasting tiny fish.",
+ "intro": "Ember tetras are tiny orange fish, about 2 cm long, often kept in small planted tanks. The species profile on this site gives a 38 litre minimum and groups of eight to ten. Small tanks are lovely, but they change fast. When a school of embers hangs at the surface with mouths working, the cause is usually somewhere in that small volume of water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Small water changes fast"
+  },
+  {
+   "type": "p",
+   "text": "A few litres of water can heat up, lose oxygen or build up waste in hours. Problems that would take days in a big tank can appear overnight in a nano."
+  },
+  {
+   "type": "h2",
+   "text": "A heater stuck on"
+  },
+  {
+   "type": "p",
+   "text": "A heater that sticks on can overheat a small tank quickly. The profile gives 22–28 °C. Warm water holds less oxygen. Check the thermometer, unplug a faulty heater and cool the tank gradually."
+  },
+  {
+   "type": "h2",
+   "text": "A blanket of plants"
+  },
+  {
+   "type": "p",
+   "text": "Floating plants and dense leaves at the surface can block gas exchange. Thin them out to leave open water, especially in a tank with a gentle filter."
+  },
+  {
+   "type": "h2",
+   "text": "A filter with no ripple"
+  },
+  {
+   "type": "p",
+   "text": "Embers are weak swimmers, so many nano tanks use gentle sponge filters. If the surface is perfectly still, oxygen exchange can be poor. A small air stone adds surface movement without strong current."
+  },
+  {
+   "type": "h2",
+   "text": "Waste in a small volume"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite build quickly in small tanks. Test the water and do a partial water change with matched, dechlorinated water. The profile gives nitrate under 20 ppm and pH 5.5–7."
+  },
+  {
+   "type": "h2",
+   "text": "Fixes that suit tiny fish"
+  },
+  {
+   "type": "p",
+   "text": "Embers do not cope well with strong flow, so add oxygen gently: a small air stone, a slightly lowered water level so the filter return splashes, or a sponge filter with a little more air. The guide to keeping fish alive without oxygen covers emergency steps."
+  },
+  {
+   "type": "table",
+   "head": [
+    "In a nano tank",
+    "Effect",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Heater stuck on",
+     "Warm, low oxygen",
+     "Unplug, cool slowly"
+    ],
+    [
+     "Surface covered by plants",
+     "Poor gas exchange",
+     "Thin the plants"
+    ],
+    [
+     "Still surface",
+     "Low oxygen",
+     "Small air stone"
+    ],
+    [
+     "Ammonia or nitrite",
+     "Gill damage",
+     "Partial water change"
+    ],
+    [
+     "Strong flow added",
+     "Tired fish",
+     "Gentle aeration instead"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the thermometer.**",
+    "**Thin floating plants.**",
+    "**Add a small air stone.**",
+    "**Test the water.**",
+    "**Keep the flow gentle.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "In a small tank, a stuck heater can overheat the water within hours. Check it first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ember tetra gasping FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my embers gasping?",
+     "a": "Heat, still water, plants or waste."
+    },
+    {
+     "q": "Do embers need an air stone?",
+     "a": "A small one helps in a still tank."
+    },
+    {
+     "q": "Do embers like strong flow?",
+     "a": "No, they are weak swimmers."
+    },
+    {
+     "q": "How big a tank do embers need?",
+     "a": "At least 38 litres."
+    },
+    {
+     "q": "What temperature do embers need?",
+     "a": "22–28 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish alive without power or oxygen",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "Ember tetra sinking",
+     "url": "/fish-health/ember-tetra-sinking"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "german-blue-ram-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "German Blue Ram Swimming Sideways: Display or Lost Balance?",
+ "meta_description": "A ram showing its flank to a rival is displaying. A ram that tips over and cannot recover is in trouble from cold, ammonia, its swim bladder or an infection.",
+ "intro": "German blue rams are delicate dwarf cichlids. The species profile on this site warns that ammonia spikes and temperature drops can be fatal. A ram that tilts or swims on its side might be showing off, or it might be losing control of its balance. The difference is whether it can right itself.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Showing its side"
+  },
+  {
+   "type": "p",
+   "text": "Rams display to each other by turning side-on, spreading every fin and holding still. This lasts seconds, it is aimed at another ram, and the fish swims off normally afterwards. That is display, not illness."
+  },
+  {
+   "type": "h2",
+   "text": "A cold night"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 26–30 °C, warmer than most fish. If a heater fails overnight, a ram may be found tilted, sluggish and struggling in the morning. Check the thermometer first, then raise the temperature slowly back into range."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia and nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Rams react to small readings that hardier fish ignore. Poisoning can cause loss of balance, gasping and dark colour. Test straight away and change water with matched, dechlorinated water. The profile gives nitrate under 10 ppm."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder after meals"
+  },
+  {
+   "type": "p",
+   "text": "A ram that tips sideways after eating, especially after dry food, may have a swim bladder problem. Fast it for two days, then feed small portions of soaked or frozen food."
+  },
+  {
+   "type": "h2",
+   "text": "Infection"
+  },
+  {
+   "type": "p",
+   "text": "Many rams are bred in large numbers, and some carry internal infections. A ram that loses balance over days, grows thin and stops eating may be very ill. Separate it and ask for advice."
+  },
+  {
+   "type": "h2",
+   "text": "A hospital tank for a struggling ram"
+  },
+  {
+   "type": "p",
+   "text": "Use a small tank with shallow water, so a weak fish does not have to swim far to breathe, and keep it at the warm end of the range. The profile gives pH 5.5–7."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Moment",
+    "Reading",
+    "Move"
+   ],
+   "rows": [
+    [
+     "Side-on to another ram, fins up",
+     "Display",
+     "Nothing"
+    ],
+    [
+     "Morning, tank cooler than usual",
+     "Heater failure",
+     "Warm the tank slowly"
+    ],
+    [
+     "With gasping and dark colour",
+     "Ammonia or nitrite",
+     "Water change"
+    ],
+    [
+     "After meals",
+     "Swim bladder",
+     "Fast, then small meals"
+    ],
+    [
+     "Over days, thin",
+     "Internal infection",
+     "Separate, get advice"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**See if it can right itself.**",
+    "**Check the heater.**",
+    "**Test the water.**",
+    "**Fast for two days.**",
+    "**Move it to shallow water** if weak."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A ram that cannot stay upright needs help today. Check the heater and the water first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "German blue ram swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my ram swimming sideways?",
+     "a": "Display, cold, poor water or swim bladder."
+    },
+    {
+     "q": "How do rams display?",
+     "a": "They turn side-on with fins spread."
+    },
+    {
+     "q": "Can cold water kill rams?",
+     "a": "Yes, temperature drops can be fatal."
+    },
+    {
+     "q": "What temperature do rams need?",
+     "a": "26–30 °C."
+    },
+    {
+     "q": "Should a sick ram be in shallow water?",
+     "a": "Yes, it helps a weak fish."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "German blue ram tank size calculator",
+     "url": "/calculators/german-blue-ram-tank-size/"
+    },
+    {
+     "label": "German blue ram gasping",
+     "url": "/fish-health/german-blue-ram-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/german-blue-ram"
+    }
+   ]
+  }
+ ]
+}

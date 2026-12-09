@@ -1,0 +1,178 @@
+{
+ "slug": "endlers-livebearer-sinking",
+ "updated": "2026-12-09",
+ "meta_title": "Endler's Livebearer Sinking or Resting Low: What It Means",
+ "meta_description": "A heavily pregnant Endler female or newborn fry often rest low, and that is normal. When sinking points to soft water, worms, swim bladder trouble or age.",
+ "intro": "Endler's livebearers (Poecilia wingei) are tiny, bright fish, about 3 cm long, with males that display almost nonstop. The species profile on this site gives a lifespan of about three years and notes they prefer medium to hard water. An Endler sitting low or sinking may be normal, especially in a breeding tank, but some causes need action.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A female close to giving birth"
+  },
+  {
+   "type": "p",
+   "text": "A heavily pregnant female often rests near the bottom or among plants, breathing a little faster. She will usually give birth within a day or two. Give her dense plants for cover, and keep males from harassing her."
+  },
+  {
+   "type": "h2",
+   "text": "Newborn fry"
+  },
+  {
+   "type": "p",
+   "text": "Newborn fry often rest on the bottom or on leaves for their first hours, then start swimming. This is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Soft water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 7–8.5 and medium to hard water. Endlers kept in soft, acidic water may become listless and sink. Test pH and hardness, and add minerals if needed."
+  },
+  {
+   "type": "h2",
+   "text": "Worms"
+  },
+  {
+   "type": "p",
+   "text": "Livebearers often carry camallanus worms, red threads that stick out from the vent. An infected fish may sink, grow thin and lose energy. Ask about a treatment for the whole tank."
+  },
+  {
+   "type": "h2",
+   "text": "Swim bladder"
+  },
+  {
+   "type": "p",
+   "text": "An Endler that sinks after meals may have eaten too much. Fast it for a day or two, then feed small amounts."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "An older Endler may slow down and spend more time low in the tank. If it eats and has no other signs, it may simply be ageing."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, nitrate under 20 ppm and a 40 litre minimum. Small, crowded breeding tanks can build up waste quickly. Test regularly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Who",
+    "Likely reason",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Heavily pregnant female",
+     "Close to birth",
+     "Cover, keep males away"
+    ],
+    [
+     "Newborn fry",
+     "Normal resting",
+     "Nothing"
+    ],
+    [
+     "Fish in soft water",
+     "Wrong water",
+     "Raise hardness"
+    ],
+    [
+     "Thin fish, red threads at vent",
+     "Camallanus worms",
+     "Treat the tank"
+    ],
+    [
+     "Old fish",
+     "Age",
+     "Keep comfortable"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check for a pregnant female.**",
+    "**Test pH and hardness.**",
+    "**Look at the vent.**",
+    "**Feed smaller meals.**",
+    "**Test for waste.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Red threads from the vent are camallanus worms. Treat the whole tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Endler's livebearer sinking FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Endler at the bottom?",
+     "a": "Pregnancy, soft water, worms or age."
+    },
+    {
+     "q": "Do pregnant Endlers rest low?",
+     "a": "Yes, often near birth."
+    },
+    {
+     "q": "What are camallanus worms?",
+     "a": "Red worms that stick out from the vent."
+    },
+    {
+     "q": "What water do Endlers need?",
+     "a": "Medium to hard, pH 7–8.5."
+    },
+    {
+     "q": "How long do Endlers live?",
+     "a": "About three years."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Endler's livebearer tank size calculator",
+     "url": "/calculators/endlers-livebearer-tank-size/"
+    },
+    {
+     "label": "Endler's livebearer clamped fins",
+     "url": "/fish-health/endlers-livebearer-clamped-fins"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/endlers-livebearer"
+    }
+   ]
+  }
+ ]
+}

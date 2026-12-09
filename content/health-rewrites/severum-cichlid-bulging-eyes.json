@@ -1,0 +1,166 @@
+{
+ "slug": "severum-cichlid-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Severum With a Bulging Eye: Knock, Fight or Dirty Water?",
+ "meta_description": "A swollen eye on a severum usually follows a knock or a fight, while two swollen eyes point to the water. How popeye differs from cloudy eye and how it heals.",
+ "intro": "Severums (Heros efasciatus) are large, round-bodied cichlids with a calm temperament, at least until they pair up. The species profile on this site notes they become territorial when breeding. A severum with an eye pushed out from its socket has popeye. It looks frightening but often heals, and the first clue to the cause is whether one eye or both are affected.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Bulging is not clouding"
+  },
+  {
+   "type": "p",
+   "text": "A cloudy eye looks milky or grey on the surface but stays in place. Popeye pushes the eye outward, sometimes with a ring of redness or a clear swelling behind it. The two can appear together. The [severum cloudy eyes page](/fish-health/severum-cichlid-cloudy-eyes) covers clouding on its own."
+  },
+  {
+   "type": "h2",
+   "text": "A big fish in hard decor"
+  },
+  {
+   "type": "p",
+   "text": "Severums are large and can bolt when startled, hitting rock, wood or the glass. A single bulging eye that appears overnight, in an otherwise healthy fish, often comes from a knock. Look for sharp edges and give the fish open swimming room."
+  },
+  {
+   "type": "h2",
+   "text": "Fights between pairs"
+  },
+  {
+   "type": "p",
+   "text": "When severums pair up, they defend their territory against tank mates, and the pair may also fight each other. A blow to the head can damage an eye. Watch for chasing and jaw-locking."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes swollen"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes bulge, the water is the likely cause. Test ammonia, nitrite and nitrate, and do a water change. The profile gives 24–28 °C and pH 6–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "Behind the eye"
+  },
+  {
+   "type": "p",
+   "text": "Swelling caused by infection or fluid behind the eye may come with a fish that hides, stops eating or develops a swollen belly. If the eye keeps growing or the fish declines, ask a vet about treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers use Epsom salt in a hospital tank to help reduce swelling; the pop-eye treatment guide explains dosing. Most injury-related cases settle over two to four weeks. Some leave a slightly larger eye or a cloudy patch, which the fish copes with."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Sign",
+    "Suggests",
+    "Do"
+   ],
+   "rows": [
+    [
+     "One eye, appeared overnight",
+     "A knock",
+     "Check decor"
+    ],
+    [
+     "After chasing or jaw-locking",
+     "A fight",
+     "Separate if needed"
+    ],
+    [
+     "Both eyes swollen",
+     "Water quality",
+     "Test, water change"
+    ],
+    [
+     "Swelling with a swollen belly",
+     "Infection",
+     "Vet advice"
+    ],
+    [
+     "Milky eye, not bulging",
+     "Cloudy eye",
+     "See the cloudy eye page"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the swollen eyes.**",
+    "**Check the decor.**",
+    "**Watch for fights.**",
+    "**Test the water.**",
+    "**Use Epsom salt** if advised."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Popeye from a knock usually heals in a few weeks in clean water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Severum bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my severum have a bulging eye?",
+     "a": "Usually a knock or a fight."
+    },
+    {
+     "q": "What if both eyes bulge?",
+     "a": "Check the water."
+    },
+    {
+     "q": "Is popeye the same as cloudy eye?",
+     "a": "No, but they can happen together."
+    },
+    {
+     "q": "How long does popeye take to heal?",
+     "a": "Often two to four weeks."
+    },
+    {
+     "q": "Are severums aggressive?",
+     "a": "Mostly when breeding."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/severum-cichlid"
+    }
+   ]
+  }
+ ]
+}

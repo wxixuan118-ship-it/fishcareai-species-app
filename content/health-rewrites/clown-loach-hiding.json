@@ -1,0 +1,170 @@
+{
+ "slug": "clown-loach-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Clown Loach Always Hiding: Loach Habit or a Warning?",
+ "meta_description": "Clown loaches pile into caves and tubes to rest, so some hiding is normal. When it means a group too small, ich, cold or poor water, and what to change.",
+ "intro": "Clown loaches are orange fish with three black bands. They live in groups, grow large and love tight spaces. Many owners only see their loaches at feeding time, then catch them crammed together in a cave or a length of pipe. Some of that is just how clown loaches behave, but hiding can also be the first sign that something is off.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Loach piles"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches rest packed together in caves, under wood or inside tubes, sometimes lying on their sides. A group that hides together during the day but comes out to eat and explore is behaving normally. Give them enough caves for the whole group."
+  },
+  {
+   "type": "h2",
+   "text": "Busiest at dusk"
+  },
+  {
+   "type": "p",
+   "text": "Clowns are often most active in the evening and after the lights dim. If yours hide all day but swarm the tank at dusk, that is their rhythm, not a problem."
+  },
+  {
+   "type": "h2",
+   "text": "Too few loaches"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site recommends groups of six or more. One or two clown loaches feel exposed and hide much more. A larger group comes out with more confidence."
+  },
+  {
+   "type": "h2",
+   "text": "Ich hits clowns early"
+  },
+  {
+   "type": "p",
+   "text": "Clown loaches are among the first fish to show ich. A loach that suddenly hides, scratches on decor and breathes fast may have it. Look closely for white grains on the fins. They are sensitive to some medications, so check labels and consider a reduced dose."
+  },
+  {
+   "type": "h2",
+   "text": "Water and warmth"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 25–30 °C, pH 6–7.5 and nitrate under 15 ppm. Clowns like warmer water than many community fish. A cool tank or poor water makes them withdrawn."
+  },
+  {
+   "type": "h2",
+   "text": "Room to grow"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes they typically reach 15–20 cm in aquariums and lists a 400 litre minimum. Large loaches in a small tank are more stressed."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hiding pattern",
+    "Usually means",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Piled in a cave by day, out at dusk",
+     "Normal rest",
+     "Nothing"
+    ],
+    [
+     "One or two fish always hidden",
+     "Group too small",
+     "Six or more"
+    ],
+    [
+     "Sudden hiding with scratching",
+     "Ich",
+     "Treat carefully"
+    ],
+    [
+     "Hiding in a cool tank",
+     "Too cold",
+     "Raise to 25–30 °C"
+    ],
+    [
+     "Hiding in a crowded tank",
+     "Not enough room",
+     "Larger tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the caves.**",
+    "**Count the loaches.**",
+    "**Check for white grains.**",
+    "**Check the temperature.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Clown loaches resting in a pile, even on their sides, is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Clown loach hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my clown loaches always hiding?",
+     "a": "They like tight spaces, especially by day."
+    },
+    {
+     "q": "How many clown loaches should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "Are clown loaches prone to ich?",
+     "a": "Yes, very."
+    },
+    {
+     "q": "Is it normal for loaches to lie on their side?",
+     "a": "Yes, when resting."
+    },
+    {
+     "q": "What temperature do clowns need?",
+     "a": "25–30 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Clown loach white spots",
+     "url": "/fish-health/clown-loach-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/clown-loach"
+    }
+   ]
+  }
+ ]
+}

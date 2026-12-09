@@ -142,6 +142,10 @@ SPECIES_NAMES = {
     'foxface-rabbitfish': ['foxface rabbitfishes', 'foxface rabbitfish', 'foxfaces', 'foxface', 'rabbitfishes', 'rabbitfish'],
     'jack-dempsey': ['jack dempsey cichlids', 'jack dempsey cichlid', 'jack dempseys', 'jack dempsey', 'dempseys', 'dempsey', 'cichlids', 'cichlid'],
     'reticulated-hillstream-loach': ['reticulated hillstream loaches', 'reticulated hillstream loach', 'hillstream loaches', 'hillstream loach', 'hillstreams', 'loaches', 'loach'],
+    'black-phantom-tetra': ['black phantom tetras', 'black phantom tetra', 'black phantoms', 'black phantom', 'phantom tetras', 'phantoms', 'tetras', 'tetra'],
+    'pacific-blue-tang': ['pacific blue tangs', 'pacific blue tang', 'regal blue tangs', 'regal blue tang', 'regal tangs', 'regal tang', 'hippo tangs', 'hippo tang', 'blue tangs', 'blue tang', 'tangs', 'tang'],
+    'pacu': ['black pacus', 'black pacu', 'tambaquis', 'tambaqui', 'pacus', 'pacu'],
+    'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 
 

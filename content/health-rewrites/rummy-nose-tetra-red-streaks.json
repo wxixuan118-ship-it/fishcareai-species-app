@@ -1,0 +1,170 @@
+{
+ "slug": "rummy-nose-tetra-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Rummy Nose Tetra Red Streaks: A Warning From the Water",
+ "meta_description": "Rummy noses react to bad water before most fish. What red lines in their fins and sides say about ammonia, soft-water pH swings and infection, and what to do.",
+ "intro": "Many keepers treat a school of rummy nose tetras (Hemigrammus rhodostomus) as a living water test. The species profile on this site notes that their red heads fade under stress, and they tend to react before hardier tank mates do. Red streaks running through the fins or along the silver body are a louder version of the same warning.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Head colour is not the problem"
+  },
+  {
+   "type": "p",
+   "text": "The red on the snout and head is the fish's normal colour, strongest when it is settled. Streaks are different: thin red lines along the fin rays, a flush at the fin bases or blotches on the sides."
+  },
+  {
+   "type": "h2",
+   "text": "What to test, in order"
+  },
+  {
+   "type": "p",
+   "text": "Start with ammonia and nitrite, which irritate skin and gills and cause streaking within hours. Then nitrate: the profile gives a limit under 10 ppm, far stricter than for most tetras. Rummy noses added to a tank that has not finished cycling are especially at risk."
+  },
+  {
+   "type": "h2",
+   "text": "Soft water can swing"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 5.5–6.5. Soft, acidic water holds little buffer, so pH can drop sharply between water changes or jump when a lot of harder tap water goes in at once. Change smaller amounts more often, and check tap water pH before it reaches the tank."
+  },
+  {
+   "type": "h2",
+   "text": "Too many fish, too little filter"
+  },
+  {
+   "type": "p",
+   "text": "A crowded tank or a filter that was cleaned too hard produces short waste spikes that tests taken later may miss. If streaks come and go, test right after feeding and look at stocking. The profile gives a minimum of 80 litres."
+  },
+  {
+   "type": "h2",
+   "text": "When streaks turn into sores"
+  },
+  {
+   "type": "p",
+   "text": "Streaks that widen into open red patches, with a fish that hangs alone or stops eating, suggest a bacterial infection on top of the water problem. Move that fish to a hospital tank and ask about treatment."
+  },
+  {
+   "type": "h2",
+   "text": "A settled school"
+  },
+  {
+   "type": "p",
+   "text": "Rummy noses school tightly and are calmer in groups of eight or more, kept at a steady 24–26 °C. Once the water is right, streaks from irritation usually fade within a few days."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Look at",
+    "Reading",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Red snout, clear fins",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Ammonia or nitrite above zero",
+     "Gill and skin irritation",
+     "Water change today"
+    ],
+    [
+     "Nitrate over 10 ppm",
+     "Slow build-up",
+     "More frequent changes"
+    ],
+    [
+     "pH jumps after water changes",
+     "Soft water swing",
+     "Smaller, matched changes"
+    ],
+    [
+     "Open red sores",
+     "Infection",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Test ammonia and nitrite first.**",
+    "**Then nitrate.**",
+    "**Compare tap water pH** with the tank.",
+    "**Change water in smaller steps.**",
+    "**Move fish with sores.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Rummy noses often show water trouble first. Use them as an early warning for the whole tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rummy nose tetra red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Is the red head normal?",
+     "a": "Yes. Streaks in the fins are not."
+    },
+    {
+     "q": "What nitrate do rummy noses need?",
+     "a": "Under 10 ppm."
+    },
+    {
+     "q": "Can a pH swing cause streaks?",
+     "a": "Yes, especially in soft water."
+    },
+    {
+     "q": "Will the streaks go away?",
+     "a": "Usually within days of fixing the water."
+    },
+    {
+     "q": "How many should I keep together?",
+     "a": "Eight or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Pale rummy nose tetra",
+     "url": "/fish-health/rummy-nose-tetra-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rummy-nose-tetra"
+    }
+   ]
+  }
+ ]
+}

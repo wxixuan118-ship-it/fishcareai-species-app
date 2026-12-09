@@ -1,0 +1,170 @@
+{
+ "slug": "siamese-algae-eater-not-eating",
+ "updated": "2026-12-09",
+ "meta_title": "Siamese Algae Eater Not Eating: Food, Algae or a Look-Alike?",
+ "meta_description": "A Siamese algae eater that ignores algae is often too well fed, while one that ignores all food may be new, stressed or ill. Also check it is a true SAE.",
+ "intro": "Siamese algae eaters are slim, silver-grey fish with a black stripe along the side, kept for their appetite for algae, including the stubborn black beard algae that few other fish touch. \"Not eating\" can mean two things: the fish has stopped grazing algae, or it has stopped eating altogether. The causes are quite different.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Stopped eating algae"
+  },
+  {
+   "type": "p",
+   "text": "Young Siamese algae eaters graze constantly. As they grow, many prefer fish food, which is easier to get. If you feed generously, an adult may ignore algae. Cut back on other food for a while, and it will often return to grazing."
+  },
+  {
+   "type": "h2",
+   "text": "Is it a true SAE?"
+  },
+  {
+   "type": "p",
+   "text": "Several similar fish are sold under the same name. A true Siamese algae eater has a black stripe that runs right through into the tail fin, and clear fins. Look-alikes such as the flying fox or the Chinese algae eater eat less algae as adults and behave differently. The Siamese algae eater guide explains the differences."
+  },
+  {
+   "type": "h2",
+   "text": "Stopped eating altogether"
+  },
+  {
+   "type": "p",
+   "text": "A newly added fish may not eat for a few days. Keep the tank calm, and offer sinking wafers and blanched vegetables. If an established fish stops eating, look for stress, bullying or illness."
+  },
+  {
+   "type": "h2",
+   "text": "Competition"
+  },
+  {
+   "type": "p",
+   "text": "Siamese algae eaters are fast, but larger or more aggressive fish may chase them from food. They can also be pushy with their own kind as they grow. Watch at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 24–26 °C, pH 6.5–7, nitrate under 20 ppm and a 110 litre minimum. Adults reach 12–15 cm. Poor water causes loss of appetite. Test it."
+  },
+  {
+   "type": "h2",
+   "text": "Signs of illness"
+  },
+  {
+   "type": "p",
+   "text": "A Siamese algae eater that stops eating and also has clamped fins, a hollow belly, white spots or fast breathing may be ill. Separate it if possible."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you notice",
+    "Probably",
+    "Try"
+   ],
+   "rows": [
+    [
+     "Ignores algae, eats flakes",
+     "Too well fed",
+     "Feed less"
+    ],
+    [
+     "Stripe stops before the tail",
+     "Look-alike species",
+     "Check the identification"
+    ],
+    [
+     "New fish not eating",
+     "Settling in",
+     "Wait, offer wafers"
+    ],
+    [
+     "Chased from food",
+     "Competition",
+     "Feed in several spots"
+    ],
+    [
+     "Not eating, clamped fins",
+     "Illness",
+     "Separate, test water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide which kind of not eating** it is.",
+    "**Feed less** if it ignores algae.",
+    "**Check the stripe.**",
+    "**Watch at feeding time.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Well-fed adult SAEs often lose interest in algae. Feeding less usually brings it back."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Siamese algae eater not eating FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why has my SAE stopped eating algae?",
+     "a": "It is getting enough other food."
+    },
+    {
+     "q": "How do I tell a true SAE?",
+     "a": "The black stripe runs into the tail."
+    },
+    {
+     "q": "Do SAEs eat black beard algae?",
+     "a": "Yes, especially when young."
+    },
+    {
+     "q": "How big do SAEs get?",
+     "a": "12–15 cm."
+    },
+    {
+     "q": "What water do SAEs need?",
+     "a": "24–26 °C, pH 6.5–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Siamese algae eaters",
+     "url": "/guides/algae-eater-fish/siamese-algae-eaters/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Siamese algae eater hiding",
+     "url": "/fish-health/siamese-algae-eater-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/siamese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

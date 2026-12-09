@@ -1,0 +1,170 @@
+{
+ "slug": "otocinclus-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Otocinclus Darting Around: Air Gulps, Hunger or Water?",
+ "meta_description": "Otos dash to the surface now and then to gulp air, which is normal. Frantic darting can mean hunger, poor water or parasites. How to read your otos.",
+ "intro": "Otocinclus are tiny catfish that spend most of the day stuck to glass, leaves and wood, grazing biofilm and soft algae. Because they are usually so still, a sudden burst of speed catches the eye. Some of it is perfectly normal. Frantic, repeated darting is not.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A quick trip for air"
+  },
+  {
+   "type": "p",
+   "text": "Otos can take a gulp of air from the surface, then shoot back down. An occasional dash like this, followed by calm grazing, is normal. Many owners see it a few times a day."
+  },
+  {
+   "type": "h2",
+   "text": "Hunger"
+  },
+  {
+   "type": "p",
+   "text": "Otos starve easily. Many arrive from shops already thin, and a clean, new tank has little for them to eat. A hungry oto may dart around searching. Offer algae wafers, blanched courgette and spinach, and let some algae grow on the glass and decor."
+  },
+  {
+   "type": "h2",
+   "text": "A new tank"
+  },
+  {
+   "type": "p",
+   "text": "Otos do best in mature, planted tanks with established biofilm. In a new tank, they may struggle with both food and water. The new tank syndrome guide explains the cycling period."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 21–26 °C, warns against spikes above 28 °C and gives pH 6.0–7.5. Otos are sensitive to ammonia and nitrite. If darting comes with fast breathing or pale colour, test the water."
+  },
+  {
+   "type": "h2",
+   "text": "Flukes and itching"
+  },
+  {
+   "type": "p",
+   "text": "Darting combined with flashing against surfaces may point to skin or gill parasites. Many otos are wild-caught and may carry them. Ask about a gentle treatment."
+  },
+  {
+   "type": "h2",
+   "text": "A group of six"
+  },
+  {
+   "type": "p",
+   "text": "The profile recommends groups of six. A lone oto is often nervous and more likely to dart."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Reason",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Quick dash up and back",
+     "Gulping air",
+     "Nothing"
+    ],
+    [
+     "Darting with a thin belly",
+     "Hunger",
+     "Wafers and vegetables"
+    ],
+    [
+     "Darting in a new tank",
+     "Little food, unstable water",
+     "Test, feed"
+    ],
+    [
+     "Darting with fast breathing",
+     "Poor water",
+     "Test, change water"
+    ],
+    [
+     "Darting and flashing",
+     "Parasites",
+     "Ask about treatment"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch how often** it darts.",
+    "**Check the belly.**",
+    "**Feed algae wafers.**",
+    "**Test the water.**",
+    "**Keep six or more.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "An occasional dash to the surface is an oto gulping air. It is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Otocinclus darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my oto dart to the surface?",
+     "a": "It is gulping air."
+    },
+    {
+     "q": "Are otos prone to starving?",
+     "a": "Yes, especially in new tanks."
+    },
+    {
+     "q": "What do otos eat?",
+     "a": "Biofilm, algae, wafers and vegetables."
+    },
+    {
+     "q": "How many otos should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "What temperature do otos need?",
+     "a": "21–26 °C."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "New tank syndrome",
+     "url": "/guides/new-tank-syndrome/"
+    },
+    {
+     "label": "Otocinclus tank size calculator",
+     "url": "/calculators/otocinclus-tank-size/"
+    },
+    {
+     "label": "Otocinclus hiding",
+     "url": "/fish-health/otocinclus-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/otocinclus"
+    }
+   ]
+  }
+ ]
+}

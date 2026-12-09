@@ -1,0 +1,170 @@
+{
+ "slug": "glowlight-tetra-bloated",
+ "updated": "2026-12-09",
+ "meta_title": "Swollen Glowlight Tetra: What a Light Behind the Tank Shows",
+ "meta_description": "Glowlights are partly see-through, so a torch behind the tank often shows whether a swollen belly holds eggs, food or something worse. How to read it and help.",
+ "intro": "Glowlight tetras (Hemigrammus erythrozonus) are slim fish from the Essequibo River in Guyana, with a glowing orange-red line along a body that is partly see-through. That makes them easier to check than most fish. When one looks swollen, a little light from behind often tells you what is going on inside before you change anything.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Hold a light behind the tank"
+  },
+  {
+   "type": "p",
+   "text": "Turn off the room light and shine a torch through the tank from the back or side. In many glowlights you can make out a pale, grainy mass low in the belly of a female carrying eggs, or a dark, full gut after a big meal. A swelling you cannot see into, with a cloudy or puffy look, is more worrying."
+  },
+  {
+   "type": "h2",
+   "text": "A school getting ready to spawn"
+  },
+  {
+   "type": "p",
+   "text": "Females are naturally fuller than males, and they fill out further as eggs develop. Glowlights scatter their eggs among fine-leaved plants, and the adults usually eat many of them. A plump female that eats, swims with the school and slims down again over a week or two is simply part of that cycle."
+  },
+  {
+   "type": "h2",
+   "text": "Swelling that keeps growing"
+  },
+  {
+   "type": "p",
+   "text": "Now and then a female does not release her eggs and keeps getting rounder until she struggles to swim. Clean water and fine plants to spawn among sometimes help her shed them. If she lists, stops eating or the swelling hardens, ask a shop or vet for advice."
+  },
+  {
+   "type": "h2",
+   "text": "Dry food that expands"
+  },
+  {
+   "type": "p",
+   "text": "Flakes and small pellets soak up water and swell in the gut. A glowlight that gorges on dry food may look bloated an hour later. Soak dry food for a minute before feeding, give a pinch these tiny fish can finish in under a minute, and add frozen daphnia once or twice a week to keep things moving."
+  },
+  {
+   "type": "h2",
+   "text": "When the scales lift"
+  },
+  {
+   "type": "p",
+   "text": "If the swelling spreads evenly, the scales start to stand out from the body when seen from above and the eyes bulge, the fish has dropsy. Fluid is building up because of a serious internal problem. Separate the fish into a hospital tank and get advice; it is often hard to save."
+  },
+  {
+   "type": "h2",
+   "text": "Several fish at once"
+  },
+  {
+   "type": "p",
+   "text": "If several glowlights look bloated together, look at feeding and water rather than at one fish. The species profile on this site gives 22–26 °C and pH 6–7. Test ammonia, nitrite and nitrate, and cut back on food for a few days."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Through the side you see",
+    "Meaning",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Pale, grainy mass in a female",
+     "Eggs",
+     "Plants to spawn in"
+    ],
+    [
+     "Dark, full gut after feeding",
+     "A big meal",
+     "Smaller, soaked portions"
+    ],
+    [
+     "Female still growing, listing",
+     "Eggs not released",
+     "Clean water, ask for advice"
+    ],
+    [
+     "Puffy body, scales lifting",
+     "Dropsy",
+     "Hospital tank"
+    ],
+    [
+     "Many fish swollen",
+     "Overfeeding or water",
+     "Test, feed less"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Shine a torch** through the tank.",
+    "**Soak dry food** before feeding.",
+    "**Feed a one-minute pinch.**",
+    "**Look down on the fish** for lifted scales.",
+    "**Test the water** if several are swollen."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A glowlight is partly see-through. A torch from behind is the quickest way to tell eggs from a full gut."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Swollen glowlight tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "How can I tell if my glowlight has eggs?",
+     "a": "Shine a light through it and look for a pale mass."
+    },
+    {
+     "q": "Do flakes cause bloating?",
+     "a": "They can swell in the gut. Soak them first."
+    },
+    {
+     "q": "Can a female fail to release eggs?",
+     "a": "Occasionally, and she keeps swelling."
+    },
+    {
+     "q": "What does dropsy look like from above?",
+     "a": "Scales standing out from the body."
+    },
+    {
+     "q": "What water do glowlights need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Glowlight tetra white spots",
+     "url": "/fish-health/glowlight-tetra-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/glowlight-tetra"
+    }
+   ]
+  }
+ ]
+}

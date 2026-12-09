@@ -1,0 +1,170 @@
+{
+ "slug": "pearl-gourami-red-streaks",
+ "updated": "2026-12-09",
+ "meta_title": "Red Streaks on a Pearl Gourami: Breeding Colour or Illness?",
+ "meta_description": "Male pearl gouramis grow an orange-red throat when breeding, and that is normal. Red lines in the fins or sores on the body are not. How to tell them apart.",
+ "intro": "Pearl gouramis (Trichopodus leerii) are calm, lace-patterned labyrinth fish covered in pearly white dots. The species profile on this site notes that males build bubble nests. When a male is ready to breed, his throat and chest turn a deep orange-red, which can look alarming the first time you see it. Red streaks are a different thing, and telling the two apart is the first step.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The red breast of a male"
+  },
+  {
+   "type": "p",
+   "text": "A breeding male's colour is a solid, even wash of orange-red from the chin down the belly, often with longer, more pointed dorsal and anal fins. It comes on over days, usually alongside nest building, and fades again later. Females stay silvery with pale bellies. None of this needs treatment."
+  },
+  {
+   "type": "h2",
+   "text": "What streaks look like"
+  },
+  {
+   "type": "p",
+   "text": "Streaks are thin red lines running along the fin rays, blood-red blotches on the sides, or redness around the gills or vent. They appear on males and females alike, and on parts of the body that are not normally red."
+  },
+  {
+   "type": "h2",
+   "text": "Check the water first"
+  },
+  {
+   "type": "p",
+   "text": "Ammonia and nitrite irritate the skin and fins and are the most common reason for red streaks. Test both, then nitrate. The profile gives 24–28 °C, pH 6.5–8.5, nitrate under 30 ppm and a 120 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Rival males and the nest"
+  },
+  {
+   "type": "p",
+   "text": "Males defend their bubble nest and the area around it. Two males in a small tank may fight, leaving torn fins with red edges and scrapes on the body. One male per tank, or a much larger tank with plenty of plants, usually solves it."
+  },
+  {
+   "type": "h2",
+   "text": "Nipped feelers"
+  },
+  {
+   "type": "p",
+   "text": "Pearl gouramis have long, thread-like pelvic fins that they use to touch and explore. Fin-nipping tank mates such as some barbs target these, and the damaged tips may look red while they heal. Watch the tank at feeding time to see who is biting."
+  },
+  {
+   "type": "h2",
+   "text": "When it is an infection"
+  },
+  {
+   "type": "p",
+   "text": "Redness that spreads, turns into open sores or comes with a fish that hangs listlessly and stops eating may be a bacterial infection. Move the fish to a hospital tank with clean, warm water and ask about treatment."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where the red is",
+    "Meaning",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Even orange-red throat on a male",
+     "Breeding colour",
+     "Nothing"
+    ],
+    [
+     "Thin lines in the fins",
+     "Water irritation",
+     "Test, change water"
+    ],
+    [
+     "Torn, red-edged fins",
+     "Fights between males",
+     "One male per tank"
+    ],
+    [
+     "Red tips on the feelers",
+     "Nipping",
+     "Change tank mates"
+    ],
+    [
+     "Open red sores",
+     "Infection",
+     "Hospital tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide if it is a breeding male.**",
+    "**Test ammonia and nitrite.**",
+    "**Count the males.**",
+    "**Watch for nippers.**",
+    "**Move a fish with sores.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A male pearl gourami with an orange-red chest is in breeding colour, not ill."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pearl gourami red streaks FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pearl gourami's chest red?",
+     "a": "Males turn orange-red when breeding."
+    },
+    {
+     "q": "What causes red lines in the fins?",
+     "a": "Usually ammonia or nitrite."
+    },
+    {
+     "q": "Can two male pearl gouramis live together?",
+     "a": "Only in a large, planted tank."
+    },
+    {
+     "q": "Do barbs nip gourami feelers?",
+     "a": "Some do."
+    },
+    {
+     "q": "What water do pearl gouramis need?",
+     "a": "24–28 °C, pH 6.5–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Pearl gourami hiding",
+     "url": "/fish-health/pearl-gourami-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pearl-gourami"
+    }
+   ]
+  }
+ ]
+}

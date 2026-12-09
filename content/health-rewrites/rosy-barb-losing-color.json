@@ -1,0 +1,170 @@
+{
+ "slug": "rosy-barb-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Rosy Barb Losing Its Red: Season, Sex or Stress?",
+ "meta_description": "Male rosy barbs turn deep red in breeding condition and fade afterwards, and females are gold all year. How to tell normal colour changes from stress.",
+ "intro": "Rosy barbs (Pethia conchonius) are lively barbs from the rivers of India. Males turn a rich rose-red when in breeding condition, while females are gold or olive with a dark spot near the tail. When a rosy barb looks pale, the first question is whether it is a male out of season or a female.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Females are gold"
+  },
+  {
+   "type": "p",
+   "text": "Female rosy barbs never turn red. They are golden with a dark spot and clear fins. A group with some gold fish and some red ones is normal."
+  },
+  {
+   "type": "h2",
+   "text": "Males and the season"
+  },
+  {
+   "type": "p",
+   "text": "Males are brightest when ready to breed, often with dark-tipped fins. Outside breeding condition, they fade to pink or coppery. A male that fades after a spawning period is behaving normally."
+  },
+  {
+   "type": "h2",
+   "text": "Small groups"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes rosy barbs can be nippy to their own kind in small groups. A small, stressed group shows less colour. A group of six or more is calmer and brighter."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Colour depends partly on diet. Offer colour-enhancing flakes, frozen bloodworm, brine shrimp and some vegetable matter."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. Rosy barbs are hardy but fade in poor water. Test nitrate if colour fades across the group."
+  },
+  {
+   "type": "h2",
+   "text": "Stress and illness"
+  },
+  {
+   "type": "p",
+   "text": "A barb that fades suddenly, hides, clamps its fins or stops eating may be stressed or ill. Look for bullying, spots or fast breathing."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Why",
+    "Do this"
+   ],
+   "rows": [
+    [
+     "Gold fish with dark spot",
+     "Female",
+     "Nothing"
+    ],
+    [
+     "Male fades after spawning",
+     "Season",
+     "Nothing"
+    ],
+    [
+     "Pale in a small group",
+     "Stress",
+     "Six or more"
+    ],
+    [
+     "Dull on plain flake",
+     "Diet",
+     "Varied foods"
+    ],
+    [
+     "Whole group fading",
+     "Water",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check if it is a female.**",
+    "**Think about breeding season.**",
+    "**Keep a bigger group.**",
+    "**Vary the diet.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Female rosy barbs are gold. Only males turn red."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rosy barb losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my rosy barb pale?",
+     "a": "It may be a female, or a male out of season."
+    },
+    {
+     "q": "Do female rosy barbs turn red?",
+     "a": "No."
+    },
+    {
+     "q": "When are rosy barbs brightest?",
+     "a": "When males are ready to breed."
+    },
+    {
+     "q": "How many rosy barbs should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "What water do rosy barbs need?",
+     "a": "22–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aggressive rosy barbs",
+     "url": "/fish-health/rosy-barb-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rosy-barb"
+    }
+   ]
+  }
+ ]
+}

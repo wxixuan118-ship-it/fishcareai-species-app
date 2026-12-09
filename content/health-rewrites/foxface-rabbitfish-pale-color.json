@@ -1,0 +1,174 @@
+{
+ "slug": "foxface-rabbitfish-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Foxface Rabbitfish Pale or Washed Out: Mood, Food or Water?",
+ "meta_description": "Foxfaces fade and mottle at night and when scared, then recover. A foxface that stays pale by day may be hungry for greens, bullied or reacting to the water.",
+ "intro": "The foxface rabbitfish (Siganus vulpinus) is a bright yellow reef grazer with a black and white face. The species profile on this site notes that it changes colour with mood. Short spells of pale, blotchy colour are normal. A foxface that stays washed out through the day is a different matter, and the cause is usually something you can change.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Short-term changes"
+  },
+  {
+   "type": "p",
+   "text": "At night, and when something frightens it, a foxface turns mottled brown and white and often raises its spines. Its normal yellow should be back within minutes of the scare passing, or soon after the lights come on. The [foxface white spots page](/fish-health/foxface-rabbitfish-white-spots) explains how to tell these blotches from ich."
+  },
+  {
+   "type": "h2",
+   "text": "Pale all day"
+  },
+  {
+   "type": "p",
+   "text": "If the yellow stays faded for days, look at diet, tank mates and water in turn. Each one has a clear fix."
+  },
+  {
+   "type": "h2",
+   "text": "A grazer needs greens"
+  },
+  {
+   "type": "p",
+   "text": "Foxfaces graze algae for much of the day. A diet of meaty frozen foods alone leaves them pale and thin. Offer dried seaweed (nori) clipped to the glass daily, along with marine algae pellets and spirulina-based foods. Many keepers see colour return within a couple of weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Bullied by tangs"
+  },
+  {
+   "type": "p",
+   "text": "Tangs and other algae grazers may compete with a foxface and chase it from food. A bullied fish fades and hides. Watch at feeding time, and offer greens in more than one place."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 23–27 °C, pH 8–8.3 and nitrate under 20 ppm. High nitrate or a pH that drifts down slowly dulls colour. Test both, and check salinity."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A foxface that stays pale and also breathes fast, scratches, refuses food or shows spots or a dusty film may be ill. Marine parasites need treatment in a separate tank. Quarantine new fish so they do not bring them in."
+  },
+  {
+   "type": "h2",
+   "text": "Handle with care"
+  },
+  {
+   "type": "p",
+   "text": "Foxface fin spines are venomous and can give a painful sting. Use a container rather than your hands when moving one, and wear gloves when working in the tank."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Points to",
+    "Next"
+   ],
+   "rows": [
+    [
+     "Mottled at night, yellow by day",
+     "Normal mood colour",
+     "Nothing"
+    ],
+    [
+     "Pale on a meaty diet",
+     "Not enough greens",
+     "Nori and algae foods"
+    ],
+    [
+     "Pale, chased at feeding",
+     "Bullying",
+     "Feed in more places"
+    ],
+    [
+     "Pale as nitrate rises",
+     "Water",
+     "Test, change water"
+    ],
+    [
+     "Pale and breathing fast",
+     "Illness",
+     "Look closely, separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check it in daylight.**",
+    "**Add nori daily.**",
+    "**Watch the tangs.**",
+    "**Test nitrate and pH.**",
+    "**Use a container** to move it."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Foxface spines are venomous. Never handle one with bare hands."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Foxface pale colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my foxface pale?",
+     "a": "Fear, night colour, diet or water."
+    },
+    {
+     "q": "Do foxfaces change colour at night?",
+     "a": "Yes, they turn mottled."
+    },
+    {
+     "q": "What do foxfaces eat?",
+     "a": "Algae, nori and algae-based foods."
+    },
+    {
+     "q": "Are foxface spines venomous?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do foxfaces need?",
+     "a": "23–27 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/foxface-rabbitfish"
+    }
+   ]
+  }
+ ]
+}

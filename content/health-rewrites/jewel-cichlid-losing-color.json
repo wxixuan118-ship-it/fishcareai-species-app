@@ -1,0 +1,170 @@
+{
+ "slug": "jewel-cichlid-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Jewel Cichlid Losing Its Red: Off-Season, Rank or Water?",
+ "meta_description": "Jewel cichlids glow red mainly when breeding, then fade to a duller colour. How to tell normal off-season colour from stress, low rank or poor water.",
+ "intro": "Jewel cichlids (Hemichromis bimaculatus) are small West African cichlids famous for their deep red bodies and blue spangles. The species profile on this site notes that their colour peaks when breeding. Outside breeding, many jewels are a duller orange or brownish with dark spots. Losing colour is often just a change of season.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Breeding colours come and go"
+  },
+  {
+   "type": "p",
+   "text": "When a pair is ready to spawn, both fish turn deep red with bright blue spots. After the fry grow, the colour softens. A jewel that has faded after raising a brood is not ill. Its colour will return the next time it breeds."
+  },
+  {
+   "type": "h2",
+   "text": "Rank"
+  },
+  {
+   "type": "p",
+   "text": "The profile notes males are territorial and aggressive to each other. In a group, the dominant fish keeps its colour, while those lower down fade and hide. If a jewel loses colour after a new fish is added, rank is the likely cause."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Red colour depends partly on diet. Offer quality cichlid pellets with carotenoids, frozen brine shrimp, krill and bloodworm. A diet of cheap flake can leave the fish dull."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 7–8 and nitrate under 20 ppm. Nitrate that builds up over weeks dulls colour. Test regularly."
+  },
+  {
+   "type": "h2",
+   "text": "Stress"
+  },
+  {
+   "type": "p",
+   "text": "A jewel that fades suddenly and hides may be stressed by a bully, a bright, bare tank or a recent move. Add rocks, caves and plants."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A jewel that fades along with clamped fins, fast breathing or a swollen belly may be ill. Look closely and test the water."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Over weeks you notice",
+    "Likely cause",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Faded after raising fry",
+     "Off-season colour",
+     "Nothing"
+    ],
+    [
+     "One fish faded, hiding",
+     "Low rank",
+     "More cover"
+    ],
+    [
+     "Dull on cheap flake",
+     "Diet",
+     "Carotenoid-rich foods"
+    ],
+    [
+     "Fading as nitrate rises",
+     "Water",
+     "More water changes"
+    ],
+    [
+     "Fading with clamped fins",
+     "Illness",
+     "Look closely"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Think about breeding.**",
+    "**Watch the pecking order.**",
+    "**Upgrade the diet.**",
+    "**Test nitrate.**",
+    "**Add cover.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Jewel cichlids are brightest when breeding. Duller colour at other times is normal."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Jewel cichlid losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my jewel cichlid fading?",
+     "a": "Off-season colour, rank, diet or water."
+    },
+    {
+     "q": "When are jewels brightest?",
+     "a": "When breeding."
+    },
+    {
+     "q": "What do jewel cichlids eat?",
+     "a": "Cichlid pellets and frozen foods."
+    },
+    {
+     "q": "Are jewel cichlids aggressive?",
+     "a": "Males are, especially to each other."
+    },
+    {
+     "q": "What pH do jewels need?",
+     "a": "7–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Bloated jewel cichlid",
+     "url": "/fish-health/jewel-cichlid-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/jewel-cichlid"
+    }
+   ]
+  }
+ ]
+}

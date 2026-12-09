@@ -1,0 +1,170 @@
+{
+ "slug": "blue-tang-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Blue Tang With a Bulging Eye: Night Crashes or Water?",
+ "meta_description": "Blue tangs bolt into rock when lights snap off or something startles them, and eye injuries often follow. How to tell injury popeye from water problems.",
+ "intro": "Blue tangs (Paracanthurus hepatus) are fast, active swimmers that dart into the rockwork when frightened. At night they wedge themselves into crevices to sleep. That habit protects them in the wild but can injure them in an aquarium, and a bulging eye in a blue tang is often the result of a crash.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Lights out, crash"
+  },
+  {
+   "type": "p",
+   "text": "If tank lights switch off suddenly, a tang may bolt for cover in the dark and hit the rock. A single swollen eye seen in the morning often points to this. A light that dims gradually, or a low moonlight, helps tangs find their sleeping spots safely."
+  },
+  {
+   "type": "h2",
+   "text": "Tight crevices"
+  },
+  {
+   "type": "p",
+   "text": "Tangs push into gaps to sleep. Rough or sharp rock can scrape the eye. If the same tang keeps getting injured, look at where it sleeps."
+  },
+  {
+   "type": "h2",
+   "text": "Fights with other tangs"
+  },
+  {
+   "type": "p",
+   "text": "Tangs have a sharp spine at the base of the tail that they use in fights. A slash near the head can injure an eye. Watch for chasing, especially when a new tang is added."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes: the water"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes swell, check the water. The species profile on this site gives 24–27 °C and pH 8.1–8.4. Test ammonia, nitrite, nitrate and salinity."
+  },
+  {
+   "type": "h2",
+   "text": "Treatment"
+  },
+  {
+   "type": "p",
+   "text": "Most injury-related popeye clears in two to four weeks in clean, stable water. Many keepers use Epsom salt in a hospital tank to reduce swelling; the pop-eye treatment guide explains dosing. If the eye clouds or the fish stops eating, ask a vet."
+  },
+  {
+   "type": "h2",
+   "text": "Feeding a healing tang"
+  },
+  {
+   "type": "p",
+   "text": "Blue tangs are grazers. Offer nori and algae-based foods daily, with some frozen foods, to help healing."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What is going on",
+    "Next step"
+   ],
+   "rows": [
+    [
+     "One eye swollen in the morning",
+     "Night crash",
+     "Gradual lighting"
+    ],
+    [
+     "Same tang keeps getting hurt",
+     "Sharp sleeping spot",
+     "Check the rock"
+    ],
+    [
+     "Swelling after fights",
+     "Tail spine injury",
+     "Separate"
+    ],
+    [
+     "Both eyes swollen",
+     "Water quality",
+     "Test, change water"
+    ],
+    [
+     "Eye cloudy, not eating",
+     "Infection",
+     "Vet advice"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Fit gradual lighting.**",
+    "**Check sleeping spots.**",
+    "**Watch for fights.**",
+    "**Test the water.**",
+    "**Feed nori.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Lights that dim slowly help tangs find their sleeping spots without crashing."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Blue tang popeye FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my blue tang have a bulging eye?",
+     "a": "Usually a crash into rock."
+    },
+    {
+     "q": "Will popeye heal?",
+     "a": "Usually, in two to four weeks."
+    },
+    {
+     "q": "Do tangs fight?",
+     "a": "Yes, with the spine at the tail base."
+    },
+    {
+     "q": "Do blue tangs need moonlights?",
+     "a": "Gradual lighting helps."
+    },
+    {
+     "q": "What do blue tangs eat?",
+     "a": "Nori and algae foods."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Tang diseases",
+     "url": "/guides/tang-fish-care/diseases/"
+    },
+    {
+     "label": "Lethargic blue tang",
+     "url": "/fish-health/blue-tang-lethargic"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/blue-tang"
+    }
+   ]
+  }
+ ]
+}

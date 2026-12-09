@@ -1,0 +1,170 @@
+{
+ "slug": "jack-dempsey-darting",
+ "updated": "2026-12-09",
+ "meta_title": "Jack Dempsey Darting Around the Tank: What Sets It Off",
+ "meta_description": "A jack dempsey that bolts and dashes may be chasing, being chased, startled, itchy or reacting to the water. How to read it and calm a big cichlid.",
+ "intro": "Jack dempseys are large, dark cichlids with blue-green spangles. The species profile on this site describes them as aggressive and territorial, and notes that both parents guard their eggs and fry. Darting is part of that personality. Working out who the fish is darting toward, or away from, tells you most of what you need to know.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Darting at others"
+  },
+  {
+   "type": "p",
+   "text": "A jack dempsey that rushes at tank mates is claiming space. This is common in tanks that are too small or have too few territories. The profile lists a 200 litre minimum. Rockwork and wood that break up sight lines reduce chasing."
+  },
+  {
+   "type": "h2",
+   "text": "Darting away"
+  },
+  {
+   "type": "p",
+   "text": "A jack dempsey that keeps fleeing may be bullied by a larger cichlid or a mate. Watch the tank for a while to see which fish is doing the chasing."
+  },
+  {
+   "type": "h2",
+   "text": "A breeding pair"
+  },
+  {
+   "type": "p",
+   "text": "Pairs guarding eggs or fry dash at anything that comes near, including the glass when people walk past. This calms down once the fry are older."
+  },
+  {
+   "type": "h2",
+   "text": "Startled"
+  },
+  {
+   "type": "p",
+   "text": "Lights snapping on, people moving suddenly or a tank by a busy door can make a big fish bolt and crash into decor. A gradual light change and a quieter spot help."
+  },
+  {
+   "type": "h2",
+   "text": "Flashing and itching"
+  },
+  {
+   "type": "p",
+   "text": "Darting combined with scraping against rock or gravel may point to skin parasites or ich. Look for white grains, a dull coat or fast breathing."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Large cichlids produce a lot of waste. Ammonia, nitrite or a sudden pH change can make fish dart and breathe hard. The profile gives 22–28 °C, pH 6.5–8 and nitrate under 30 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Darting toward",
+    "Likely reason",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "Other fish",
+     "Territory",
+     "More rockwork, bigger tank"
+    ],
+    [
+     "Away from a fish",
+     "Bullied",
+     "Separate"
+    ],
+    [
+     "The glass near eggs",
+     "Guarding",
+     "Give it time"
+    ],
+    [
+     "Anything, after lights on",
+     "Startled",
+     "Gradual lighting"
+    ],
+    [
+     "Rock and gravel",
+     "Itching",
+     "Look for parasites"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch who it darts at.**",
+    "**Count territories.**",
+    "**Check for eggs or fry.**",
+    "**Look for flashing.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Jack dempseys guarding fry dash at anything nearby. This settles as the fry grow."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Jack dempsey darting FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my jack dempsey darting?",
+     "a": "Territory, fear, breeding or itching."
+    },
+    {
+     "q": "Are jack dempseys aggressive?",
+     "a": "Yes, and territorial."
+    },
+    {
+     "q": "Do both parents guard fry?",
+     "a": "Yes."
+    },
+    {
+     "q": "How big a tank do they need?",
+     "a": "At least 200 litres."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 6.5–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Jack dempsey gasping",
+     "url": "/fish-health/jack-dempsey-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/jack-dempsey"
+    }
+   ]
+  }
+ ]
+}

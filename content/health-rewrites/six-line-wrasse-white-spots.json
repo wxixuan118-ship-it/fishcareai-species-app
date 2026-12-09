@@ -1,0 +1,166 @@
+{
+ "slug": "six-line-wrasse-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "Six Line Wrasse White Spots: Ich, Velvet or a Night Cocoon?",
+ "meta_description": "A six line wrasse can show salt-grain ich, a fine dusty velvet film or a mucus sleeping bubble. How to tell the three apart and treat a fish that lives in rock.",
+ "intro": "The six line wrasse (Pseudocheilinus hexataenia) is a small reef fish, purple-blue with thin orange lines along its length, that threads through the rockwork all day picking off tiny invertebrates. Three different white things can show up on it, and only two of them are disease. Sorting them out first saves a lot of needless catching.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Three kinds of white"
+  },
+  {
+   "type": "p",
+   "text": "Ich (Cryptocaryon) shows as separate raised grains, like salt, on the fins and body. Velvet (Amyloodinium) is a fine, dusty film that can look white or faintly gold, often easiest to see with a torch from the side. The third is a clear or milky bubble around the whole fish at night, which is not a disease at all."
+  },
+  {
+   "type": "h2",
+   "text": "The night bubble"
+  },
+  {
+   "type": "p",
+   "text": "Like a number of wrasses, six lines often sleep tucked into the rock inside a mucus cocoon they produce themselves. If you shine a light at night and see a fish wrapped in a pale film, then find it swimming normally in the morning with clean skin, that was its bed. Leave it be."
+  },
+  {
+   "type": "h2",
+   "text": "Velvet moves faster"
+  },
+  {
+   "type": "p",
+   "text": "Velvet can kill within days, much faster than ich. A six line with a dusty sheen, very fast breathing and clamped fins needs action the same day. Ich is slower, but it spreads through the whole tank if ignored."
+  },
+  {
+   "type": "h2",
+   "text": "Treating away from the reef"
+  },
+  {
+   "type": "p",
+   "text": "Copper and most marine parasite medicines harm corals and invertebrates, so the fish must be treated in a separate tank. For ich, some keepers use the tank transfer method, moving the fish to a clean, matched tank every few days so the parasite cannot complete its cycle. Velvet usually needs medication such as copper at a measured dose. The saltwater ich guide covers both."
+  },
+  {
+   "type": "h2",
+   "text": "Getting it out of the rock"
+  },
+  {
+   "type": "p",
+   "text": "Six lines are quick and stay close to cover. A baited trap left in at feeding time usually works better than a net. Because they often sleep in the same crevice each night, some keepers lift that piece of rock out with the fish still inside."
+  },
+  {
+   "type": "h2",
+   "text": "Leaving the display empty"
+  },
+  {
+   "type": "p",
+   "text": "Parasites left in the display need a host to survive, so the tank must run without fish for several weeks after the last one is removed, usually longer than people expect. Feed the hospital tank small frozen foods such as mysis several times a day while you wait. The species profile on this site gives 24–27 °C, pH 8.1–8.4 and nitrate under 20 ppm for the hospital tank."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Could be",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Separate salt-like grains",
+     "Ich",
+     "Hospital tank, tank transfer or medicine"
+    ],
+    [
+     "Fine dusty sheen, fast breathing",
+     "Velvet",
+     "Medicate the same day"
+    ],
+    [
+     "Pale bubble around it at night",
+     "Mucus cocoon",
+     "Nothing"
+    ],
+    [
+     "Several fish affected",
+     "Parasite in the display",
+     "Treat all fish, run the tank empty"
+    ],
+    [
+     "Chasing other wrasses",
+     "Territory",
+     "Watch, rehome if needed"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check at night and again in the morning.**",
+    "**Use a torch from the side** to look for velvet.",
+    "**Trap the fish** at feeding time.",
+    "**Treat in a hospital tank.**",
+    "**Run the display without fish.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A dusty film with fast breathing may be velvet, which kills faster than ich. Do not wait."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Six line wrasse white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the bubble around my wrasse at night?",
+     "a": "A mucus cocoon it sleeps in."
+    },
+    {
+     "q": "How is velvet different from ich?",
+     "a": "Velvet is a fine dust and kills faster."
+    },
+    {
+     "q": "Can I use copper in a reef?",
+     "a": "No. Treat the fish in a separate tank."
+    },
+    {
+     "q": "What is the tank transfer method?",
+     "a": "Moving the fish to a clean tank every few days."
+    },
+    {
+     "q": "Are six line wrasses territorial?",
+     "a": "Yes, toward other wrasses."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/six-line-wrasse"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "slug": "black-phantom-tetra-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Black Phantom Tetras Fighting: Display or Real Bullying?",
+ "meta_description": "Male black phantoms square off with fins spread in mock duels that rarely cause harm. When the sparring turns into real bullying, and how group size helps.",
+ "intro": "Black phantom tetras (Hyphessobrycon megalopterus) are peaceful, grey-silver tetras from South America with a black patch behind the gills. Males have tall, dark fins, while females show red in their lower fins. Owners often worry when two males face off and circle each other. Most of the time, this is a harmless show.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The phantom duel"
+  },
+  {
+   "type": "p",
+   "text": "Male black phantoms claim small patches of the tank and defend them with displays. Two males face each other with dorsal and anal fins spread wide, circling and darting in, but rarely making contact. This sparring is normal, and it shows off their best colours."
+  },
+  {
+   "type": "h2",
+   "text": "When it becomes bullying"
+  },
+  {
+   "type": "p",
+   "text": "Real trouble looks different: one fish repeatedly chasing another, torn fins, missing scales or a fish that hides and stops eating. If you see damage, the group or the tank needs to change."
+  },
+  {
+   "type": "h2",
+   "text": "Too few fish"
+  },
+  {
+   "type": "p",
+   "text": "Black phantoms are shoaling fish and are calmer in a group of six or more. In a pair or a trio, one fish often bears all the attention. A larger group spreads it out."
+  },
+  {
+   "type": "h2",
+   "text": "Too many males"
+  },
+  {
+   "type": "p",
+   "text": "Several males with few females means more sparring. Aim for more females than males where you can tell them apart."
+  },
+  {
+   "type": "h2",
+   "text": "Space and plants"
+  },
+  {
+   "type": "p",
+   "text": "Each male needs a small territory. Plants and wood that break up the tank give each one a patch and somewhere to retreat. A cramped, bare tank leads to more chasing."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Black phantoms are generally gentle with other fish. Nipping long-finned tank mates is uncommon but can happen in small, stressed groups. Larger, boisterous fish may bully them instead."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C, pH 6–7, GH 5–15 and nitrate under 20 ppm. Stressed fish in poor water are more irritable."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Means",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Males circling, fins spread",
+     "Display duel",
+     "Nothing"
+    ],
+    [
+     "One fish chased all day",
+     "Bullying",
+     "Bigger group, more cover"
+    ],
+    [
+     "Torn fins, missing scales",
+     "Real fighting",
+     "Separate the aggressor"
+    ],
+    [
+     "Constant sparring",
+     "Too many males",
+     "More females"
+    ],
+    [
+     "Chasing in a bare tank",
+     "No territories",
+     "Add plants and wood"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch for contact.**",
+    "**Count the group.**",
+    "**Count males and females.**",
+    "**Add plants.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Black phantom males spar constantly. Without injuries, it is a display, not a fight."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Black phantom tetra aggression FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do my black phantoms fight?",
+     "a": "Males display to each other."
+    },
+    {
+     "q": "Is it harmful?",
+     "a": "Usually not, unless fins are torn."
+    },
+    {
+     "q": "How many should I keep?",
+     "a": "Six or more."
+    },
+    {
+     "q": "How do I tell males from females?",
+     "a": "Males have tall black fins; females have red in the lower fins."
+    },
+    {
+     "q": "Are black phantoms community fish?",
+     "a": "Yes, generally peaceful."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-phantom-tetra"
+    }
+   ]
+  }
+ ]
+}

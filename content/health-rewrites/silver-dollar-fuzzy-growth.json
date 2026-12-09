@@ -1,0 +1,170 @@
+{
+ "slug": "silver-dollar-fuzzy-growth",
+ "updated": "2026-12-09",
+ "meta_title": "Fuzzy Growth on Silver Dollars: Fungus After a Knock?",
+ "meta_description": "Silver dollars are skittish and often scrape themselves when startled. How cotton-like growth follows injuries, and how to tell fungus from columnaris.",
+ "intro": "Silver dollars are large, disc-shaped schooling fish that swim in open water. They are nervous and often bolt when startled, crashing into glass, decor and each other. A white or grey fuzzy patch on a silver dollar usually sits on a spot that was injured, and the type of fuzz tells you how serious it is.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Injuries first"
+  },
+  {
+   "type": "p",
+   "text": "Water moulds that cause fungus mostly attack damaged skin. A silver dollar that scraped its side on rock or lost a few scales in a panic is a likely target. Look for a scrape, missing scales or a split fin under the fuzz."
+  },
+  {
+   "type": "h2",
+   "text": "Cotton tufts"
+  },
+  {
+   "type": "p",
+   "text": "Fungus looks like fluffy white or grey cotton, sometimes with long threads. It often grows on wounds, eyes or fin edges. Clean water and an antifungal treatment usually clear it."
+  },
+  {
+   "type": "h2",
+   "text": "Flat, spreading patches"
+  },
+  {
+   "type": "p",
+   "text": "A flatter, greyish-white patch that spreads quickly, often on the back or mouth, may be columnaris, a bacterial infection. It can kill within days. Move the fish to a hospital tank and use an antibacterial treatment."
+  },
+  {
+   "type": "h2",
+   "text": "Calming a nervous school"
+  },
+  {
+   "type": "p",
+   "text": "Silver dollars feel safer in groups and in tanks with cover around the edges. A gradual light change, a background on the tank and plenty of open swimming space reduce panic and injuries."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "Fungus and bacteria thrive in dirty water. Test ammonia, nitrite and nitrate. The species profile on this site gives 22–26 °C, pH 6–7, nitrate under 20 ppm and a 200 litre minimum."
+  },
+  {
+   "type": "h2",
+   "text": "Dead fish and food"
+  },
+  {
+   "type": "p",
+   "text": "Uneaten food and dead fish grow fungus quickly and raise the spore load. Remove leftovers and any dead fish promptly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "Fuzz on a fresh scrape",
+     "Fungus on an injury",
+     "Clean water, antifungal"
+    ],
+    [
+     "Cotton tufts with threads",
+     "Fungus",
+     "Antifungal"
+    ],
+    [
+     "Flat grey patch, spreading",
+     "Possible columnaris",
+     "Hospital tank, antibacterial"
+    ],
+    [
+     "Repeated injuries",
+     "Panicking school",
+     "Cover, gradual lighting"
+    ],
+    [
+     "Fuzz in dirty water",
+     "Water quality",
+     "Test, change water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for an injury.**",
+    "**Check the type** of fuzz.",
+    "**Test the water.**",
+    "**Remove leftovers.**",
+    "**Calm the tank.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A flat, grey patch that spreads fast may be columnaris. Act the same day."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver dollar fuzzy growth FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "What is the fuzz on my silver dollar?",
+     "a": "Usually fungus on an injury."
+    },
+    {
+     "q": "What is columnaris?",
+     "a": "A fast-spreading bacterial infection."
+    },
+    {
+     "q": "Why do silver dollars get injured?",
+     "a": "They panic and hit decor."
+    },
+    {
+     "q": "How big a tank do silver dollars need?",
+     "a": "At least 200 litres."
+    },
+    {
+     "q": "What water do silver dollars need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Silver dollar sinking",
+     "url": "/fish-health/silver-dollar-sinking"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-dollar"
+    }
+   ]
+  }
+ ]
+}
