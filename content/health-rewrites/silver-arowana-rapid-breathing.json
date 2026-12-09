@@ -1,0 +1,170 @@
+{
+ "slug": "silver-arowana-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Arowana Breathing Fast: Heat, Waste or Gill Curl?",
+ "meta_description": "A big arowana uses a lot of oxygen, and fast gills can point to warm water, waste from big meals or gill curl. How to check and what to change.",
+ "intro": "Silver arowanas are large, active fish that need plenty of oxygen. They breathe with their gills like other fish, and the gill covers move steadily. When the gills pump fast while the fish is calm, the cause is usually in the water around it.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "After a burst of action"
+  },
+  {
+   "type": "p",
+   "text": "An arowana that has just chased food, jumped or panicked will breathe hard for a few minutes. This settles quickly. Fast breathing that lasts while the fish is calm is a different matter."
+  },
+  {
+   "type": "h2",
+   "text": "Warm water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–30 °C. At the warm end of this range, water holds less oxygen, and a big fish may breathe faster. In summer, check that the tank is not running above the range."
+  },
+  {
+   "type": "h2",
+   "text": "Waste from big meals"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas eat large meals, and leftover food rots quickly. Ammonia and nitrite make fish breathe hard even in well-aerated water. Remove leftovers, and test after heavy feeding."
+  },
+  {
+   "type": "h2",
+   "text": "Gill curl"
+  },
+  {
+   "type": "p",
+   "text": "Gill curl is a condition seen in arowanas in which the edges of the gill covers curl outward. Keepers often link it to poor water, low oxygen and high nitrate, especially in young fish. Fast breathing can come with it. Caught early, better water may stop it getting worse."
+  },
+  {
+   "type": "h2",
+   "text": "Surface movement"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas cruise at the surface, and a still surface exchanges less oxygen. Add surface movement with the filter outlet, a spray bar or an air stone."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6–7.5, nitrate under 20 ppm and a 2,000 litre minimum. Large, regular water changes keep waste down."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Points to",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Fast after chasing or jumping",
+     "Exertion",
+     "Wait"
+    ],
+    [
+     "Fast in a hot room",
+     "Warm water",
+     "Cool the tank"
+    ],
+    [
+     "Fast after a big meal",
+     "Waste",
+     "Remove leftovers, test"
+    ],
+    [
+     "Gill covers curling out",
+     "Gill curl",
+     "Better water"
+    ],
+    [
+     "Still surface",
+     "Low oxygen",
+     "More surface movement"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the fish at rest.**",
+    "**Check the temperature.**",
+    "**Test ammonia and nitrite.**",
+    "**Look at the gill covers.**",
+    "**Add surface movement.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Ammonia and nitrite make fish breathe hard even in well-aerated water. Test after heavy feeding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver arowana rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my arowana breathing fast?",
+     "a": "Warm water, waste or low oxygen."
+    },
+    {
+     "q": "What is gill curl?",
+     "a": "Gill covers curling outward."
+    },
+    {
+     "q": "Does warm water hold less oxygen?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do arowanas need surface movement?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do arowanas need?",
+     "a": "22–30 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Keeping fish without an air pump",
+     "url": "/guides/how-to-take-care-of-fish-without-oxygen/"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Silver arowana missing scales",
+     "url": "/fish-health/silver-arowana-missing-scales"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

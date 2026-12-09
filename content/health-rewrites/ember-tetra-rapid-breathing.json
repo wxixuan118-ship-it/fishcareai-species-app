@@ -1,0 +1,170 @@
+{
+ "slug": "ember-tetra-rapid-breathing",
+ "updated": "2026-12-09",
+ "meta_title": "Ember Tetra Breathing Fast: CO2, Chlorine or Nitrite?",
+ "meta_description": "In planted nano tanks, fast-breathing embers often point to CO2, a water change with untreated tap water, nitrite or gill parasites. How to work out which.",
+ "intro": "Ember tetras are tiny orange fish often kept in planted nano tanks. In these tanks, the water can change fast. When embers breathe hard, with gill covers pumping while they hover, the cause is usually something recently added to or changed in the water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "CO2 injection"
+  },
+  {
+   "type": "p",
+   "text": "Many planted tanks inject CO2 to help plants grow. Too much CO2 makes it hard for fish to breathe. Embers hanging near the surface with fast gills, especially late in the lighting period, may be reacting to it. Turn the CO2 down and add surface movement."
+  },
+  {
+   "type": "h2",
+   "text": "Untreated tap water"
+  },
+  {
+   "type": "p",
+   "text": "Chlorine and chloramine in tap water damage gills. Embers breathing hard soon after a water change may have been exposed. Always add dechlorinator for the full tank volume. The guide to preparing water covers this."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrite"
+  },
+  {
+   "type": "p",
+   "text": "Nitrite stops blood carrying oxygen. A young tank, a newly cleaned filter or a sudden increase in fish can cause a spike. Test for it."
+  },
+  {
+   "type": "h2",
+   "text": "Gill parasites"
+  },
+  {
+   "type": "p",
+   "text": "A few embers breathing fast, scratching against plants or holding their gills open, while the water tests fine, may have gill parasites."
+  },
+  {
+   "type": "h2",
+   "text": "Warm nano tanks"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–28 °C. Small tanks heat up fast under strong lights or in warm rooms. Check the temperature in the evening."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 5.5–7, nitrate under 20 ppm and groups of eight to ten. Small, regular water changes keep things stable."
+  },
+  {
+   "type": "table",
+   "head": [
+    "When it happens",
+    "Likely cause",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Late in the lighting period",
+     "Too much CO2",
+     "Reduce CO2, add surface movement"
+    ],
+    [
+     "Soon after a water change",
+     "Chlorine",
+     "Dechlorinate every time"
+    ],
+    [
+     "In a new tank",
+     "Nitrite",
+     "Test, water change"
+    ],
+    [
+     "A few fish, scratching",
+     "Gill parasites",
+     "Treat"
+    ],
+    [
+     "In the evening, warm room",
+     "Heat",
+     "Check temperature"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the CO2.**",
+    "**Think about the last water change.**",
+    "**Test nitrite.**",
+    "**Watch for scratching.**",
+    "**Check the temperature.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Too much CO2 makes fish breathe hard. If embers struggle late in the day, turn the CO2 down."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ember tetra rapid breathing FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my embers breathing fast?",
+     "a": "CO2, chlorine or nitrite."
+    },
+    {
+     "q": "Can CO2 harm fish?",
+     "a": "Too much can."
+    },
+    {
+     "q": "Does chlorine affect gills?",
+     "a": "Yes, always dechlorinate."
+    },
+    {
+     "q": "Do nano tanks heat up fast?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do embers need?",
+     "a": "22–28 °C, pH 5.5–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to prepare water for a fish tank",
+     "url": "/guides/how-to-prepare-water-for-fish-tank/"
+    },
+    {
+     "label": "Ember tetra tank size calculator",
+     "url": "/calculators/ember-tetra-tank-size/"
+    },
+    {
+     "label": "Ember tetra gasping",
+     "url": "/fish-health/ember-tetra-gasping"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ember-tetra"
+    }
+   ]
+  }
+ ]
+}

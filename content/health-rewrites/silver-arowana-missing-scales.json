@@ -1,0 +1,170 @@
+{
+ "slug": "silver-arowana-missing-scales",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Arowana Missing Scales: Jumps, Nets and Regrowth",
+ "meta_description": "A silver arowana that crashes into the lid or a net can lose big scales at once. Why it happens, how scales grow back, and how to keep the bare patch clean.",
+ "intro": "Silver arowanas are covered in large, shiny scales, each one easy to see. When one or two fall out, the gap is obvious. Missing scales on an arowana are almost always caused by an impact, and most grow back in clean water.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The lid"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas are surface hunters and powerful jumpers. A frightened fish may leap straight into the lid, knocking scales off its back. Missing scales along the top of the body point to this. A heavy, secure lid prevents escape, and dimming the room before switching on tank lights reduces the panic."
+  },
+  {
+   "type": "h2",
+   "text": "Nets and hands"
+  },
+  {
+   "type": "p",
+   "text": "A large arowana thrashing in a net can lose several scales. Move arowanas with a large bag, a tub or a sock-style net, and do it calmly."
+  },
+  {
+   "type": "h2",
+   "text": "Tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Other large fish may bite or ram an arowana. Missing scales on the sides, with bite marks or torn fins, point to a tank mate."
+  },
+  {
+   "type": "h2",
+   "text": "A tank that is too small"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives a 2,000 litre minimum. A cramped arowana turns sharply and crashes into the glass more often."
+  },
+  {
+   "type": "h2",
+   "text": "Regrowth"
+  },
+  {
+   "type": "p",
+   "text": "Lost scales usually regrow over several weeks. The new scale may look slightly different from the old one at first. Keep the water clean while the skin underneath heals, as an open patch can become infected. Watch for redness, fuzz or swelling."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–30 °C, pH 6–7.5 and nitrate under 20 ppm. Arowanas produce a lot of waste. Regular, large water changes help healing."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Where scales are missing",
+    "Likely cause",
+    "Prevention"
+   ],
+   "rows": [
+    [
+     "Along the back",
+     "Hit the lid",
+     "Heavy lid, dim room first"
+    ],
+    [
+     "After a move",
+     "Netting",
+     "Bag or tub instead"
+    ],
+    [
+     "Sides, with bite marks",
+     "Tank mate",
+     "Separate"
+    ],
+    [
+     "Repeated, anywhere",
+     "Cramped tank",
+     "More space"
+    ],
+    [
+     "Patch turns red or fuzzy",
+     "Infection",
+     "Clean water, treat"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check where the scales are missing.**",
+    "**Secure the lid.**",
+    "**Watch the tank mates.**",
+    "**Keep the water clean.**",
+    "**Watch the patch** as it heals."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Arowana scales usually grow back. Clean water keeps the bare patch from becoming infected."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver arowana missing scales FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my arowana missing scales?",
+     "a": "Usually an impact, often with the lid."
+    },
+    {
+     "q": "Do arowana scales grow back?",
+     "a": "Usually, over several weeks."
+    },
+    {
+     "q": "How should I move an arowana?",
+     "a": "In a bag or tub, calmly."
+    },
+    {
+     "q": "Can a bare patch get infected?",
+     "a": "Yes, keep the water clean."
+    },
+    {
+     "q": "What water do arowanas need?",
+     "a": "22–30 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower nitrates",
+     "url": "/guides/how-to-lower-nitrates-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Silver arowana torn fins",
+     "url": "/fish-health/silver-arowana-torn-fins"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

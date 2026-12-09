@@ -1,0 +1,166 @@
+{
+ "slug": "yoyo-loach-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Yoyo Loaches: Clicking, Chasing and Pecking Order",
+ "meta_description": "Yoyo loaches chase each other and even click while they sort out rank. When loach squabbles spill over onto tank mates, and how group size and caves help.",
+ "intro": "Yoyo loaches (Botia almorhae) are lively, social loaches that live in a constant jostle for rank. They chase, nudge and wrestle each other, and many owners are surprised to hear them make clicking sounds while they do it. Most of this is normal loach life. Problems start when the energy is turned on other fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Clicking and chasing"
+  },
+  {
+   "type": "p",
+   "text": "Yoyos often make small clicking sounds when they squabble or feed. Short chases, circling and head-to-tail wrestling within the group sort out the pecking order and rarely cause injuries."
+  },
+  {
+   "type": "h2",
+   "text": "Too few loaches"
+  },
+  {
+   "type": "p",
+   "text": "A single yoyo or a pair has no group to sort rank with, and may turn on tank mates instead. A group of five or more usually keeps the squabbling inside the loach group."
+  },
+  {
+   "type": "h2",
+   "text": "Caves worth fighting over"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that yoyos are shy and need hiding places. Loaches claim caves and gaps and chase others out of them. Provide more hiding places than loaches."
+  },
+  {
+   "type": "h2",
+   "text": "Slow or long-finned tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Yoyos can nip slow fish with long fins, such as angelfish and bettas, especially at feeding time. Fast, robust tank mates suit them better."
+  },
+  {
+   "type": "h2",
+   "text": "Snail hunters"
+  },
+  {
+   "type": "p",
+   "text": "Yoyos eat snails, often sucking them out of their shells. Empty snail shells are a sign of loaches feeding, not aggression."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "What you see",
+    "Explanation",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Clicking, short chases",
+     "Pecking order",
+     "Nothing"
+    ],
+    [
+     "One or two yoyos harassing others",
+     "Group too small",
+     "Five or more"
+    ],
+    [
+     "Fights over caves",
+     "Not enough hiding places",
+     "More caves"
+    ],
+    [
+     "Nipped long fins",
+     "Slow tank mates",
+     "Change tank mates"
+    ],
+    [
+     "Empty snail shells",
+     "Snail eating",
+     "Nothing"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the loaches.**",
+    "**Count the caves.**",
+    "**Check long-finned tank mates.**",
+    "**Watch feeding time.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Yoyo loaches click and chase each other while sorting out rank. It is normal in a good-sized group."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive yoyo loach FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why do yoyo loaches click?",
+     "a": "They make sounds while squabbling or feeding."
+    },
+    {
+     "q": "Are yoyo loaches aggressive?",
+     "a": "Mostly to each other."
+    },
+    {
+     "q": "How many yoyos should I keep?",
+     "a": "Five or more."
+    },
+    {
+     "q": "Do yoyos eat snails?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Yoyo loach losing colour",
+     "url": "/fish-health/yoyo-loach-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/yoyo-loach"
+    }
+   ]
+  }
+ ]
+}

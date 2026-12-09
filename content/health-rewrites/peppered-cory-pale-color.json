@@ -1,0 +1,170 @@
+{
+ "slug": "peppered-cory-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Peppered Cory: Albino, Light Sand or a Bad Day?",
+ "meta_description": "Peppered corys come in an albino form and lighten over pale sand, so pale is not always sick. When sudden paleness points to stress, nitrite or illness.",
+ "intro": "Peppered corys (Corydoras paleatus) are normally grey-green with dark, irregular blotches and a metallic sheen. They can lighten and darken to match their surroundings and mood. A pale peppered cory may be perfectly healthy, or it may be having a hard day.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The albino form"
+  },
+  {
+   "type": "p",
+   "text": "Albino peppered corys are common in shops. They are pinkish-white with red eyes and no dark blotches. They are healthy fish, just a different colour form."
+  },
+  {
+   "type": "h2",
+   "text": "Light sand"
+  },
+  {
+   "type": "p",
+   "text": "Corys adjust their colour to the substrate. On pale sand, they look lighter. On dark sand, darker. If all the corys look pale on a new, light substrate, this is the likely reason."
+  },
+  {
+   "type": "h2",
+   "text": "A fright"
+  },
+  {
+   "type": "p",
+   "text": "A cory that has just been chased, netted or moved may turn pale for a while. Colour returns once it settles back into the group, usually within an hour or so."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrite and ammonia"
+  },
+  {
+   "type": "p",
+   "text": "A group of corys turning pale suddenly, with fast breathing, may be reacting to ammonia or nitrite. This often follows a filter clean, a new tank or overfeeding. Test straight away."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C. In a warm tank, peppered corys may look pale and breathe faster."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "A pale cory that stops eating, clamps its fins or has red patches on the belly or fins is unwell. The corydoras care guide covers common illnesses."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale cory",
+    "Explanation",
+    "Response"
+   ],
+   "rows": [
+    [
+     "Pinkish-white, red eyes",
+     "Albino form",
+     "Nothing"
+    ],
+    [
+     "All corys, light sand",
+     "Matching the substrate",
+     "Nothing"
+    ],
+    [
+     "After a fright",
+     "Stress",
+     "Give it time"
+    ],
+    [
+     "Group pale, fast breathing",
+     "Ammonia or nitrite",
+     "Test now"
+    ],
+    [
+     "Pale, not eating",
+     "Illness",
+     "Watch closely"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check whether it is albino.**",
+    "**Look at the substrate colour.**",
+    "**Test ammonia and nitrite.**",
+    "**Check the temperature.**",
+    "**Watch it at feeding time.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Peppered corys lighten over pale sand. A sudden change in the whole group is what to watch for."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale peppered cory FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my peppered cory pale?",
+     "a": "Albino form, light sand or stress."
+    },
+    {
+     "q": "Are albino corys healthy?",
+     "a": "Yes."
+    },
+    {
+     "q": "Do corys change colour?",
+     "a": "Yes, with substrate and mood."
+    },
+    {
+     "q": "Can nitrite make corys pale?",
+     "a": "Yes, often with fast breathing."
+    },
+    {
+     "q": "What water do peppered corys need?",
+     "a": "22–26 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Lethargic peppered cory",
+     "url": "/fish-health/peppered-cory-lethargic"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/peppered-cory"
+    }
+   ]
+  }
+ ]
+}

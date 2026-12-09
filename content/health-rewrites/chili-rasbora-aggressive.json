@@ -1,0 +1,170 @@
+{
+ "slug": "chili-rasbora-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Chili Rasboras Sparring: Tiny Males Defending Tiny Patches",
+ "meta_description": "Male chili rasboras flare and chase each other over a few leaves, but they are far too small to hurt anything. When it is display and when a fish needs help.",
+ "intro": "Chili rasboras (Boraras brigittae) are among the smallest fish in the hobby, about 2 cm long. Males are deep red with a dark stripe; females are paler. In a planted tank, males claim small patches of plants and chase rivals away. It looks fierce, but it is on a very small scale.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Male displays"
+  },
+  {
+   "type": "p",
+   "text": "A male chili rasbora flares his fins and darts at another male that comes too close to his chosen spot, often a gap between plant leaves. The species profile on this site notes that males are redder, and the reddest males usually display the most. The chases last seconds."
+  },
+  {
+   "type": "h2",
+   "text": "No real damage"
+  },
+  {
+   "type": "p",
+   "text": "Chili rasboras have tiny mouths and rarely injure each other. Torn fins or wounds point to another cause, often a larger tank mate."
+  },
+  {
+   "type": "h2",
+   "text": "Too few to spread out"
+  },
+  {
+   "type": "p",
+   "text": "In a small group, one dominant male may chase the others all the time. A larger group, with more females, spreads the displays."
+  },
+  {
+   "type": "h2",
+   "text": "Plants and sight lines"
+  },
+  {
+   "type": "p",
+   "text": "Dense planting gives each male his own patch and lets others stay out of sight. In a bare tank, they see each other constantly."
+  },
+  {
+   "type": "h2",
+   "text": "Chili rasboras as victims"
+  },
+  {
+   "type": "p",
+   "text": "Chili rasboras are tiny enough to be bullied, or eaten, by many common community fish. A chili that hides all the time, or a group that shrinks, points to tank mates."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Explanation",
+    "What helps"
+   ],
+   "rows": [
+    [
+     "Red male darting at another",
+     "Display",
+     "Nothing"
+    ],
+    [
+     "One male chasing all day",
+     "Group too small",
+     "More fish, more females"
+    ],
+    [
+     "Constant sparring",
+     "Bare tank",
+     "Dense plants"
+    ],
+    [
+     "Torn fins",
+     "Larger tank mate",
+     "Check tank mates"
+    ],
+    [
+     "Group shrinking",
+     "Predation",
+     "Species tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch which fish chase.**",
+    "**Count males and females.**",
+    "**Add plants.**",
+    "**Check tank mates.**",
+    "**Count the group.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Male chili rasboras spar over plant patches. They are too small to do real harm to each other."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive chili rasbora FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are chili rasboras aggressive?",
+     "a": "Only in small, harmless displays."
+    },
+    {
+     "q": "Why do males chase each other?",
+     "a": "To defend a small patch."
+    },
+    {
+     "q": "Do they need plants?",
+     "a": "Dense plants help."
+    },
+    {
+     "q": "Can chili rasboras get bullied?",
+     "a": "Yes, by larger fish."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Pale chili rasbora",
+     "url": "/fish-health/chili-rasbora-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chili-rasbora"
+    }
+   ]
+  }
+ ]
+}

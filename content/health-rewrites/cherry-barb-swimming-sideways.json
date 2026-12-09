@@ -1,0 +1,170 @@
+{
+ "slug": "cherry-barb-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Cherry Barb Swimming Sideways: Courting Male or Trouble?",
+ "meta_description": "Red male cherry barbs curve and tilt as they court females and face off with rivals. How to tell that dance from a barb that has lost its balance.",
+ "intro": "Cherry barbs are small, peaceful barbs. Females are tan with a dark stripe, and males turn deep cherry red when they are in breeding condition. Much of the tilting and side-on swimming owners notice comes from red males showing off. A fish that cannot stay upright is a different matter.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Red and showing off"
+  },
+  {
+   "type": "p",
+   "text": "A male in full colour swims alongside a female or a rival male, body curved, fins spread, sometimes tilting so his red flank faces the other fish. He swims normally a moment later. The species profile on this site notes that males turn cherry red in breeding condition, and this is when the displays are most frequent."
+  },
+  {
+   "type": "h2",
+   "text": "A female full of eggs"
+  },
+  {
+   "type": "p",
+   "text": "A female carrying eggs is plump and may swim a little awkwardly. Her balance is fine; she is just heavier. After spawning, her shape returns."
+  },
+  {
+   "type": "h2",
+   "text": "A female worn out by males"
+  },
+  {
+   "type": "p",
+   "text": "With several males and only one or two females, the females are courted almost constantly. A tired female may lean against plants or rest on the bottom at an angle. More females, or fewer males, gives them a break."
+  },
+  {
+   "type": "h2",
+   "text": "Is it the water?"
+  },
+  {
+   "type": "p",
+   "text": "Test before anything else if more than one barb is affected. The profile gives 23–27 °C, pH 6–8 and nitrate under 30 ppm. A heater that has failed or overheated, or an ammonia spike after a filter clean, can leave several fish disoriented at once."
+  },
+  {
+   "type": "h2",
+   "text": "A gut problem"
+  },
+  {
+   "type": "p",
+   "text": "A cherry barb that floats tail-up or noses down for a few hours after eating has probably swallowed too much dry food, which swells inside. Pre-soaked food and smaller portions stop it happening again."
+  },
+  {
+   "type": "h2",
+   "text": "A barb that wastes away"
+  },
+  {
+   "type": "p",
+   "text": "A barb that tilts more each week, loses weight and colour, or develops a hump in its back has a chronic problem rather than a passing one. Move it to a separate tank. Many of these fish do not recover, but separating it protects the rest of the group."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Most likely",
+    "Your move"
+   ],
+   "rows": [
+    [
+     "Red male curving near a female",
+     "Courtship",
+     "Leave it"
+    ],
+    [
+     "Heavy female, swims normally",
+     "Eggs",
+     "Leave it"
+    ],
+    [
+     "Female leaning on plants",
+     "Over-courted",
+     "More females"
+    ],
+    [
+     "Several fish off balance",
+     "Water or heater",
+     "Test, check heater"
+    ],
+    [
+     "Thin, worse each week",
+     "Chronic illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the fish's colour and sex.**",
+    "**Count males and females.**",
+    "**Test the water.**",
+    "**Pre-soak dry food.**",
+    "**Separate** a fish that keeps declining."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Red male cherry barbs tilt and curve while courting. If it swims normally between displays, it is healthy."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Cherry barb swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my cherry barb swimming sideways?",
+     "a": "Often a courting male."
+    },
+    {
+     "q": "Why are some cherry barbs red?",
+     "a": "Males turn red in breeding condition."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "More females than males."
+    },
+    {
+     "q": "What if several barbs tilt?",
+     "a": "Test the water and check the heater."
+    },
+    {
+     "q": "What water do cherry barbs need?",
+     "a": "23–27 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Cherry barb torn fins",
+     "url": "/fish-health/cherry-barb-torn-fins"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/cherry-barb"
+    }
+   ]
+  }
+ ]
+}

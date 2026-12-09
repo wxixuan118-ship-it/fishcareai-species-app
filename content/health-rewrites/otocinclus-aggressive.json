@@ -1,0 +1,170 @@
+{
+ "slug": "otocinclus-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Otocinclus Latching Onto Other Fish: Hunger, Not Hate",
+ "meta_description": "Otos are gentle, but hungry ones sometimes cling to slow fish to graze their slime coat. Why it happens, why oto chases are harmless, and how to feed them.",
+ "intro": "Otocinclus are tiny, peaceful catfish that graze algae and biofilm. They have no teeth for fighting. When otos are called aggressive, it is usually because one has been seen stuck to the side of another fish. That habit has a clear cause: hunger.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Clinging to tank mates"
+  },
+  {
+   "type": "p",
+   "text": "A hungry oto may latch onto a slow, flat-sided fish such as an angelfish or discus and rasp at its slime coat. The other fish may dash around trying to shake it off, and can be left with sore patches. This happens most often in tanks with little algae."
+  },
+  {
+   "type": "h2",
+   "text": "Not enough to graze"
+  },
+  {
+   "type": "p",
+   "text": "Otos need a steady supply of algae and biofilm. In a new or very clean tank, they quickly run out. Offer algae wafers, blanched courgette and spinach, and leave some algae on the glass. The algae eater guide covers feeding."
+  },
+  {
+   "type": "h2",
+   "text": "Chasing each other"
+  },
+  {
+   "type": "p",
+   "text": "Otos sometimes dart after each other along the glass or across leaves. This is play, competition over a good grazing spot or spawning. It is harmless."
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site recommends groups of six. Otos in a group are calmer and graze more efficiently."
+  },
+  {
+   "type": "h2",
+   "text": "Otos as victims"
+  },
+  {
+   "type": "p",
+   "text": "Otos are small and easily bullied. A thin oto hiding behind the filter may be losing out to other fish."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 21–26 °C, warns against spikes above 28 °C and gives pH 6.0–7.5."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Cause",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Oto stuck to a slow fish",
+     "Hunger",
+     "Feed wafers, vegetables"
+    ],
+    [
+     "Sore patches on tank mates",
+     "Slime-coat grazing",
+     "Feed more, separate"
+    ],
+    [
+     "Otos darting after each other",
+     "Play or spawning",
+     "Nothing"
+    ],
+    [
+     "Thin otos",
+     "Not enough food",
+     "More food"
+    ],
+    [
+     "Oto hiding",
+     "Bullied",
+     "Check tank mates"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the algae supply.**",
+    "**Feed wafers and vegetables.**",
+    "**Watch slow tank mates.**",
+    "**Count the otos.**",
+    "**Check for thin bellies.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "An oto that clings to other fish is hungry. Feed it more before it damages a tank mate's skin."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Otocinclus aggression FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are otos aggressive?",
+     "a": "No, but hungry ones may cling to fish."
+    },
+    {
+     "q": "Why is my oto stuck to my angelfish?",
+     "a": "It is grazing the slime coat."
+    },
+    {
+     "q": "What do otos eat?",
+     "a": "Algae, wafers and vegetables."
+    },
+    {
+     "q": "Do otos chase each other?",
+     "a": "Yes, harmlessly."
+    },
+    {
+     "q": "How many otos should I keep?",
+     "a": "Six or more."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Algae eater fish",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Otocinclus tank size calculator",
+     "url": "/calculators/otocinclus-tank-size/"
+    },
+    {
+     "label": "Otocinclus losing colour",
+     "url": "/fish-health/otocinclus-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/otocinclus"
+    }
+   ]
+  }
+ ]
+}

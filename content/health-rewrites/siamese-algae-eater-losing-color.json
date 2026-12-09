@@ -1,0 +1,170 @@
+{
+ "slug": "siamese-algae-eater-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Siamese Algae Eater Stripe Fading: Rest, Rivals or Water?",
+ "meta_description": "An SAE's black stripe blurs into blotches at rest and under stress. When a stripe that stays faded points to rivals, a cramped tank or water quality.",
+ "intro": "Siamese algae eaters are slim, silver-gold fish with a bold black stripe that runs from the nose right through to the end of the tail. That stripe is not fixed. It fades, breaks up into blotches and returns many times a day. A faded stripe only matters if it stays that way.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Resting colours"
+  },
+  {
+   "type": "p",
+   "text": "An SAE resting on a leaf or the substrate, or one at night, often shows a broken, blotchy stripe with a pale body. Once it starts grazing and swimming, the stripe usually comes back."
+  },
+  {
+   "type": "h2",
+   "text": "Rivals"
+  },
+  {
+   "type": "p",
+   "text": "SAEs squabble with each other as they grow, and rainbow sharks and similar fish often chase them. A fish that loses these contests may stay faded. Watch for chasing at feeding time."
+  },
+  {
+   "type": "h2",
+   "text": "A tank that has become too small"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives an adult size of 12–15 cm and a 110 litre minimum. SAEs bought small grow fast. A cramped adult may stay stressed and faded."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–26 °C, pH 6.5–7 and nitrate under 20 ppm. A whole group of SAEs fading for days, especially with fast breathing, points to the water."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "SAEs graze algae, including black beard algae, but adults also need pellets, wafers and vegetables. A thin, faded SAE may not be getting enough. The algae eater guide covers feeding."
+  },
+  {
+   "type": "h2",
+   "text": "Illness"
+  },
+  {
+   "type": "p",
+   "text": "An SAE that fades, stops eating and hides may be ill. Separate it and watch for other signs."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Stripe",
+    "When",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Blotchy, comes back",
+     "At rest or night",
+     "Normal"
+    ],
+    [
+     "Faded on one fish",
+     "After chasing",
+     "Losing rivalries"
+    ],
+    [
+     "Faded, large adult",
+     "Small tank",
+     "Cramped"
+    ],
+    [
+     "Faded on all SAEs",
+     "For days",
+     "Water"
+    ],
+    [
+     "Faded and thin",
+     "Ongoing",
+     "Underfed or ill"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check it when active.**",
+    "**Watch for chasing.**",
+    "**Measure the fish and tank.**",
+    "**Test the water.**",
+    "**Feed beyond algae.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "An SAE's stripe fades and returns many times a day. Only a stripe that stays faded is a concern."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Siamese algae eater losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my SAE's stripe fading?",
+     "a": "Often rest or stress."
+    },
+    {
+     "q": "Does the stripe come back?",
+     "a": "Usually, when it is active."
+    },
+    {
+     "q": "Do SAEs fight?",
+     "a": "They squabble as they grow."
+    },
+    {
+     "q": "How big do SAEs get?",
+     "a": "12–15 cm."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–26 °C, pH 6.5–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Algae eater fish",
+     "url": "/guides/algae-eater-fish/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Siamese algae eater hiding",
+     "url": "/fish-health/siamese-algae-eater-hiding"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/siamese-algae-eater"
+    }
+   ]
+  }
+ ]
+}

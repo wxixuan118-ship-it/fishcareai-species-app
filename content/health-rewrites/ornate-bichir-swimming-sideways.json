@@ -1,0 +1,166 @@
+{
+ "slug": "ornate-bichir-swimming-sideways",
+ "updated": "2026-12-09",
+ "meta_title": "Ornate Bichir Lying on Its Side: Bichir Habits or a Problem?",
+ "meta_description": "Bichirs rest at odd angles, lean on decor and wobble on their way up for air. How to tell normal bichir clumsiness from a fish that has lost its balance.",
+ "intro": "Ornate bichirs (Polypterus ornatipinnis) are long, patterned, primitive fish that grow to 30–40 cm. They are built differently from most aquarium fish, with lungs for breathing air and fleshy front fins they use like elbows. Their movements look clumsy, and their resting positions can look alarming, so it helps to know what a normal bichir looks like.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Built for the bottom"
+  },
+  {
+   "type": "p",
+   "text": "A bichir spends most of its life on the substrate, propped on its front fins or lying along a rock. It is not built to hover in mid-water like a tetra. Stillness on the bottom, even at an angle, is its normal state."
+  },
+  {
+   "type": "h2",
+   "text": "Leaning and lying"
+  },
+  {
+   "type": "p",
+   "text": "Many bichirs lie partly on one side, lean on wood or the glass, or rest with the tail higher than the head. They can stay like this for hours. Tap the tank gently: a bichir that crawls or swims off in a normal way was simply resting."
+  },
+  {
+   "type": "h2",
+   "text": "Up for air and back down"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs swim to the surface to gulp air, then glide or tumble back down. The way down often looks like a roll. This is normal. Very frequent trips can mean the water is short of oxygen."
+  },
+  {
+   "type": "h2",
+   "text": "Heavy after feeding"
+  },
+  {
+   "type": "p",
+   "text": "After a large meal, a bichir may be sluggish and rest at odd angles. Adults do not need large meals every day."
+  },
+  {
+   "type": "h2",
+   "text": "Out of the tank and back"
+  },
+  {
+   "type": "p",
+   "text": "Bichirs are skilled escapers. One found on the floor and returned may swim unevenly for a day or two. Look it over for scrapes and dry patches, and seal the gap it used."
+  },
+  {
+   "type": "h2",
+   "text": "Warning signs"
+  },
+  {
+   "type": "p",
+   "text": "Worry if the bichir cannot get down from the surface, lies belly-up, or rolls every time it tries to swim, especially with a swollen belly, red streaks or no interest in food. The species profile on this site gives 23–27 °C, pH 6–8, nitrate under 20 ppm and a 200 litre minimum. Test the water first."
+  },
+  {
+   "type": "table",
+   "head": [
+    "How it looks",
+    "Usual reason",
+    "Response"
+   ],
+   "rows": [
+    [
+     "On its side, crawls off when tapped",
+     "Resting",
+     "Leave it"
+    ],
+    [
+     "Rolls on the way down from air",
+     "Normal breathing trip",
+     "Leave it"
+    ],
+    [
+     "Sluggish after a big meal",
+     "Full",
+     "Smaller meals"
+    ],
+    [
+     "Uneven after being out of the tank",
+     "Shaken or scraped",
+     "Check skin, seal gaps"
+    ],
+    [
+     "Stuck at the surface or belly-up",
+     "Real problem",
+     "Test water, check belly"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Tap the tank gently.**",
+    "**Watch the air trips.**",
+    "**Think back to the last meal.**",
+    "**Seal escape gaps.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bichirs often rest at odd angles. If it crawls off normally when disturbed, it is fine."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Ornate bichir swimming sideways FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my bichir lying on its side?",
+     "a": "Usually resting."
+    },
+    {
+     "q": "Do bichirs breathe air?",
+     "a": "Yes, at the surface."
+    },
+    {
+     "q": "Can bichirs escape?",
+     "a": "Yes, through small gaps."
+    },
+    {
+     "q": "How big do ornate bichirs get?",
+     "a": "30–40 cm."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–27 °C, pH 6–8."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Ornate bichir not eating",
+     "url": "/fish-health/ornate-bichir-not-eating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/ornate-bichir"
+    }
+   ]
+  }
+ ]
+}

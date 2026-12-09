@@ -1,0 +1,170 @@
+{
+ "slug": "chili-rasbora-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on Chili Rasboras: Treating Ich Around Shrimp",
+ "meta_description": "Chili rasboras are tiny and often share tanks with shrimp, which many ich medicines harm. How to spot ich early and treat the fish without losing the shrimp.",
+ "intro": "Chili rasboras (Boraras brigittae) are about 2 cm long, and they are often kept in planted nano tanks with shrimp and snails. That combination makes ich harder to handle. The fish are small enough that a heavy infection weakens them quickly, and many treatments are dangerous to the shrimp.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spotting it early"
+  },
+  {
+   "type": "p",
+   "text": "On a 2 cm fish, each grain of ich is large. Look for raised white dots on the fins and on the red body, especially along the dark side stripe. Flicking against leaves and clamped fins often come first. Act the same day."
+  },
+  {
+   "type": "h2",
+   "text": "Shrimp and medication"
+  },
+  {
+   "type": "p",
+   "text": "Many ich medicines contain copper or other ingredients that can kill shrimp and snails. Read the label before dosing a tank that holds invertebrates. If in doubt, treat the fish elsewhere."
+  },
+  {
+   "type": "h2",
+   "text": "A hospital tank"
+  },
+  {
+   "type": "p",
+   "text": "Many keepers move chili rasboras to a small, separate tank for treatment. Catch them with a cup rather than a net, as they are tiny and delicate. Use water from the main tank, a heater and a sponge filter. Dose for the real volume of water."
+  },
+  {
+   "type": "h2",
+   "text": "The main tank"
+  },
+  {
+   "type": "p",
+   "text": "Ich cysts in the main tank need fish to survive. Without fish, the parasites die off over a few weeks. Keep the fish in the hospital tank for long enough to break the cycle; the ich treatment guide explains timing."
+  },
+  {
+   "type": "h2",
+   "text": "Where it came from"
+  },
+  {
+   "type": "p",
+   "text": "Ich often arrives with new fish or plants. Quarantine new fish, even tiny ones."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 22–26 °C, pH 6.5–7.5 and nitrate under 20 ppm."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Step",
+    "Why",
+    "How"
+   ],
+   "rows": [
+    [
+     "Spot grains early",
+     "Tiny fish weaken fast",
+     "Check fins daily"
+    ],
+    [
+     "Read the label",
+     "Shrimp are sensitive",
+     "Avoid copper with shrimp"
+    ],
+    [
+     "Move the fish",
+     "Protect invertebrates",
+     "Cup, not net"
+    ],
+    [
+     "Treat for long enough",
+     "Break the cycle",
+     "Follow the ich guide"
+    ],
+    [
+     "Quarantine next time",
+     "Prevention",
+     "Separate tank"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the fins.**",
+    "**Read the medication label.**",
+    "**Move fish with a cup.**",
+    "**Treat in a hospital tank.**",
+    "**Leave the main tank fishless.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "Many ich medicines harm shrimp. Read the label or treat the fish in a separate tank."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Chili rasbora white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can chili rasboras get ich?",
+     "a": "Yes."
+    },
+    {
+     "q": "Is ich medication safe for shrimp?",
+     "a": "Many are not."
+    },
+    {
+     "q": "How do I move tiny fish?",
+     "a": "With a cup."
+    },
+    {
+     "q": "Will ich die without fish?",
+     "a": "Yes, over a few weeks."
+    },
+    {
+     "q": "What water do chili rasboras need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Aggressive chili rasboras",
+     "url": "/fish-health/chili-rasbora-aggressive"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/chili-rasbora"
+    }
+   ]
+  }
+ ]
+}

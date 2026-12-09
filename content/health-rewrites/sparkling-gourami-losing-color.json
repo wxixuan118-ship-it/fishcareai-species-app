@@ -1,0 +1,166 @@
+{
+ "slug": "sparkling-gourami-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Sparkling Gourami Losing Its Sparkle: Light, Diet or Age?",
+ "meta_description": "Sparkling gouramis shine only in the right light, and females are duller. When a slow loss of sparkle points to lighting, diet, stress or age.",
+ "intro": "Sparkling gouramis are named for the glittering blue-green dots on their bodies and fins. That sparkle depends a lot on light and condition. A sparkling gourami that seems to have lost its shine over weeks may be fine, or may be telling you something about its tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "It depends on the light"
+  },
+  {
+   "type": "p",
+   "text": "The sparkle shows best when light hits the fish from the side, over a dark background. Under strong top-down light in a bright, bare tank, they can look plain brown. Floating plants and a darker substrate often bring the colour back."
+  },
+  {
+   "type": "h2",
+   "text": "Males and females"
+  },
+  {
+   "type": "p",
+   "text": "Males usually show more colour and longer fins than females. A tank of mostly females may never look as bright as photos of males."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Sparkling gouramis eat small live and frozen foods as well as flakes. Fish fed only dry food may slowly lose colour. Offer frozen daphnia, brine shrimp or cyclops a few times a week."
+  },
+  {
+   "type": "h2",
+   "text": "Stress"
+  },
+  {
+   "type": "p",
+   "text": "Bullying by larger tank mates, too much flow or a busy tank can keep them dull. They prefer calm, planted tanks with gentle flow, and they show their best colours when they feel safe enough to hover in the open. A sparkling gourami that spends all day tucked behind the filter is rarely a bright one."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 23–28 °C, pH 6.5–7.5 and nitrate under 20 ppm. Slowly rising nitrate can dull colour over weeks."
+  },
+  {
+   "type": "h2",
+   "text": "Age"
+  },
+  {
+   "type": "p",
+   "text": "Older sparkling gouramis may become slightly duller while still feeding. Compare the oldest fish with younger ones in the same tank before assuming something is wrong."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Clue",
+    "Likely",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Brown under bright top light",
+     "Lighting",
+     "Floating plants, dark substrate"
+    ],
+    [
+     "Mostly females",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Dry food only",
+     "Diet",
+     "Frozen foods"
+    ],
+    [
+     "Chased by tank mates",
+     "Stress",
+     "Calmer tank"
+    ],
+    [
+     "Nitrate rising",
+     "Water",
+     "Regular changes"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at it from the side.**",
+    "**Check males and females.**",
+    "**Add frozen food.**",
+    "**Calm the tank.**",
+    "**Test nitrate.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Sparkling gouramis shine best with side light over a dark background."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Sparkling gourami losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why has my sparkling gourami lost its sparkle?",
+     "a": "Often lighting or diet."
+    },
+    {
+     "q": "Are females duller?",
+     "a": "Usually."
+    },
+    {
+     "q": "What do they eat?",
+     "a": "Small frozen foods and flakes."
+    },
+    {
+     "q": "Does nitrate affect colour?",
+     "a": "Yes, over time."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "23–28 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Sparkling gourami floating",
+     "url": "/fish-health/sparkling-gourami-floating"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/sparkling-gourami"
+    }
+   ]
+  }
+ ]
+}

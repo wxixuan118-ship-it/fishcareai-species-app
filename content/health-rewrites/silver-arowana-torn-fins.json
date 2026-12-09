@@ -1,0 +1,170 @@
+{
+ "slug": "silver-arowana-torn-fins",
+ "updated": "2026-12-09",
+ "meta_title": "Silver Arowana Torn Fins: What Tore Them and How They Heal",
+ "meta_description": "Arowana fins are long and soft and tear easily on tank mates, equipment and the lid. How to find the culprit, and how long a torn arowana fin takes to heal.",
+ "intro": "Silver arowanas have long, ribbon-like dorsal and anal fins that run back to the tail. These fins are soft and easily torn. When an arowana's fins look ragged, the useful question is what tore them, as the cause is usually still in the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Nippy or pushy tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Arowanas are often kept with other large fish. Some of them bite fins, especially at feeding time. Watch the tank for several minutes around feeding. Torn fins with crescent-shaped bites point to a tank mate."
+  },
+  {
+   "type": "h2",
+   "text": "Equipment and decor"
+  },
+  {
+   "type": "p",
+   "text": "Heaters, filter intakes and sharp decor can catch a fin as an arowana turns. Look along the arowana's usual swimming path. Heater guards and smooth decor help."
+  },
+  {
+   "type": "h2",
+   "text": "The lid and the glass"
+  },
+  {
+   "type": "p",
+   "text": "Startled arowanas dash into the lid and glass. Fins can split along the rays. A tear that appears after a fright, such as a sudden light, points to this."
+  },
+  {
+   "type": "h2",
+   "text": "Clean tears and rot"
+  },
+  {
+   "type": "p",
+   "text": "A clean tear has sharp edges and does not spread. If the edges turn white or red and creep back towards the body, fin rot has set in. The fin rot treatment guide covers it."
+  },
+  {
+   "type": "h2",
+   "text": "Healing"
+  },
+  {
+   "type": "p",
+   "text": "Torn arowana fins usually regrow over several weeks in clean water. The new growth may be clear at first. Keep nitrate low: the species profile on this site gives under 20 ppm, with 22–30 °C and pH 6–7.5."
+  },
+  {
+   "type": "h2",
+   "text": "Space"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 2,000 litre minimum. In a cramped tank, arowanas brush against everything and tear fins more often."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Damage",
+    "Culprit",
+    "Fix"
+   ],
+   "rows": [
+    [
+     "Bite marks after feeding",
+     "Tank mate",
+     "Feed apart, rehome"
+    ],
+    [
+     "Tear near equipment",
+     "Heater or intake",
+     "Guards, smooth decor"
+    ],
+    [
+     "Split after a fright",
+     "Lid or glass",
+     "Dim room, secure lid"
+    ],
+    [
+     "Edges whitening, spreading",
+     "Fin rot",
+     "Treat"
+    ],
+    [
+     "Fins always worn",
+     "Cramped tank",
+     "More space"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch feeding time.**",
+    "**Check the equipment.**",
+    "**Think about recent frights.**",
+    "**Check the fin edges.**",
+    "**Keep nitrate low.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Find what tore the fins first. Most torn arowana fins regrow in clean water."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Silver arowana torn fins FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my arowana's fins torn?",
+     "a": "Tank mates, equipment or crashes."
+    },
+    {
+     "q": "Will the fins grow back?",
+     "a": "Usually, over several weeks."
+    },
+    {
+     "q": "How do I tell a tear from fin rot?",
+     "a": "Fin rot spreads and has white or red edges."
+    },
+    {
+     "q": "Do heater guards help?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do arowanas need?",
+     "a": "22–30 °C, pH 6–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Fin rot treatment guide",
+     "url": "/guides/fin-rot-treatment/"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "Silver arowana missing scales",
+     "url": "/fish-health/silver-arowana-missing-scales"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/silver-arowana"
+    }
+   ]
+  }
+ ]
+}

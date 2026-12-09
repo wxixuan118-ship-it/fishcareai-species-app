@@ -1,0 +1,170 @@
+{
+ "slug": "pygmy-cory-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pygmy Cory Losing Colour Over Weeks: Diet, Water or Age?",
+ "meta_description": "A pygmy cory whose stripe and sheen have faded over weeks has a slow problem. How diet, creeping nitrate, a shrinking group and age wear down their colour.",
+ "intro": "Pygmy corys (Corydoras pygmaeus) are tiny, silvery catfish with a dark line along each side and a small spot at the base of the tail. Short spells of paleness come and go with mood and lighting. This page is about the slower kind of fade: a group whose stripe and sheen have dulled over weeks.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "What a healthy pygmy looks like"
+  },
+  {
+   "type": "p",
+   "text": "A pygmy in good condition has a crisp black side stripe, a silvery sheen and a gently rounded belly. Compare your fish with photos taken when they were first added, if you have any. A gradual loss of contrast across the whole group is easier to spot this way."
+  },
+  {
+   "type": "h2",
+   "text": "Food that is too big"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys feed in mid-water as well as on the bottom, and their mouths are tiny. Large pellets and wafers are hard for them to eat, and bigger tank mates may take most of the food. Underfed pygmies grow thin and dull. Offer crushed flake, micro pellets and frozen baby brine shrimp or daphnia."
+  },
+  {
+   "type": "h2",
+   "text": "Nitrate creeping up"
+  },
+  {
+   "type": "p",
+   "text": "In a tank where water changes have slipped, nitrate can rise slowly for weeks before anyone notices. The species profile on this site gives under 20 ppm, with 22–26 °C and pH 6.5–7.5. Test nitrate, not only ammonia."
+  },
+  {
+   "type": "h2",
+   "text": "A shrinking group"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys are most settled in a group. If a few have died over time, the remaining fish may be stressed and duller. Topping the group back up often helps."
+  },
+  {
+   "type": "h2",
+   "text": "Old age"
+  },
+  {
+   "type": "p",
+   "text": "Pygmy corys are small, short-lived fish. Older fish lose some colour and sheen while still feeding."
+  },
+  {
+   "type": "h2",
+   "text": "A slow illness"
+  },
+  {
+   "type": "p",
+   "text": "A pygmy that fades, grows thin and stops shoaling with the group may be ill. Separate it so you can watch it more closely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Over the weeks",
+    "Likely driver",
+    "What to try"
+   ],
+   "rows": [
+    [
+     "Group thin and dull",
+     "Food too big or stolen",
+     "Tiny foods, target feeding"
+    ],
+    [
+     "Dull, nitrate rising",
+     "Water changes slipped",
+     "Regular changes"
+    ],
+    [
+     "Fewer fish than before",
+     "Small group",
+     "Top the group up"
+    ],
+    [
+     "Oldest fish fading",
+     "Age",
+     "Keep comfortable"
+    ],
+    [
+     "One fish fading and thin",
+     "Illness",
+     "Separate"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Compare with old photos.**",
+    "**Watch who gets the food.**",
+    "**Test nitrate.**",
+    "**Count the group.**",
+    "**Separate** a thin fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pygmy corys need tiny food. A slow fade in the whole group often means they are not getting enough to eat."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pygmy cory losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why are my pygmy corys fading?",
+     "a": "Often diet, water or a small group."
+    },
+    {
+     "q": "What do pygmy corys eat?",
+     "a": "Tiny foods such as micro pellets and baby brine shrimp."
+    },
+    {
+     "q": "Does nitrate affect colour?",
+     "a": "Yes, over time."
+    },
+    {
+     "q": "How many pygmy corys should I keep?",
+     "a": "A good-sized group."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–26 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Corydoras care guide",
+     "url": "/guides/corydoras-care-guide/"
+    },
+    {
+     "label": "Pygmy corydoras tank size calculator",
+     "url": "/calculators/pygmy-corydoras-tank-size/"
+    },
+    {
+     "label": "Pale pygmy cory",
+     "url": "/fish-health/pygmy-cory-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pygmy-cory"
+    }
+   ]
+  }
+ ]
+}

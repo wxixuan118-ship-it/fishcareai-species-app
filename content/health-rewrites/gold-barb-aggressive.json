@@ -1,0 +1,170 @@
+{
+ "slug": "gold-barb-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Gold Barbs Chasing and Nipping: How Rough Are They?",
+ "meta_description": "Gold barbs are among the gentlest barbs, but spawning chases, greedy feeding and small groups still cause trouble. What to expect and what to change.",
+ "intro": "Gold barbs (Barbodes semifasciolatus) are bright yellow-gold barbs of about 5–7 cm. Compared with tiger barbs and other notorious nippers, they are gentle. But they are still barbs: lively, greedy and busy, and in the wrong setup they can make life hard for calmer fish.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Spawning chases"
+  },
+  {
+   "type": "p",
+   "text": "Males chase females through plants when they are ready to spawn. Gold barbs scatter their eggs and then often eat them. Short, energetic chases between barbs are breeding behaviour."
+  },
+  {
+   "type": "h2",
+   "text": "Mealtime scramble"
+  },
+  {
+   "type": "p",
+   "text": "Gold barbs rush to food and may nip at fins in the scramble. Slower fish lose out. Feed in two places and include vegetable matter, which they enjoy, such as blanched peas, spinach or algae-based flakes."
+  },
+  {
+   "type": "h2",
+   "text": "Group size"
+  },
+  {
+   "type": "p",
+   "text": "Kept in threes or fours, gold barbs are more likely to bother other fish. A larger group spends its energy on each other."
+  },
+  {
+   "type": "h2",
+   "text": "Long fins"
+  },
+  {
+   "type": "p",
+   "text": "Bettas, fancy guppies and angelfish are tempting. Gold barbs nip less than many barbs, but long, slow fins can still suffer."
+  },
+  {
+   "type": "h2",
+   "text": "Bored barbs"
+  },
+  {
+   "type": "p",
+   "text": "In a small, bare tank, active barbs chase more. Open swimming space with plants around the edges gives them room to burn energy. Gold barbs are fast, constant swimmers, and a tank that is long rather than tall suits them best."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives pH 6–7.5. Stressed fish in poor water are more irritable. Test it if chasing increases suddenly."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "Cause",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Males chasing females",
+     "Spawning",
+     "Nothing"
+    ],
+    [
+     "Nips at feeding time",
+     "Greed",
+     "Feed in two places"
+    ],
+    [
+     "Chasing other species",
+     "Small group",
+     "A larger group"
+    ],
+    [
+     "Ragged long fins",
+     "Slow tank mates",
+     "Faster tank mates"
+    ],
+    [
+     "Constant chasing",
+     "Bare, small tank",
+     "More space, plants"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch who chases whom.**",
+    "**Spread the food.**",
+    "**Count the group.**",
+    "**Check long-finned tank mates.**",
+    "**Add plants around the edges.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Gold barbs are among the gentlest barbs. Most chasing is spawning or feeding."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Gold barb aggression FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are gold barbs aggressive?",
+     "a": "Mildly, for barbs."
+    },
+    {
+     "q": "Do gold barbs nip fins?",
+     "a": "Sometimes, at feeding time."
+    },
+    {
+     "q": "Why do gold barbs chase each other?",
+     "a": "Often spawning."
+    },
+    {
+     "q": "Can gold barbs live with bettas?",
+     "a": "Not ideal."
+    },
+    {
+     "q": "How big do gold barbs get?",
+     "a": "About 5–7 cm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium plant care",
+     "url": "/guides/aquarium-plant-care/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "White spots on gold barbs",
+     "url": "/fish-health/gold-barb-white-spots"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/gold-barb"
+    }
+   ]
+  }
+ ]
+}

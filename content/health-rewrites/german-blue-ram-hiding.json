@@ -1,0 +1,170 @@
+{
+ "slug": "german-blue-ram-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "German Blue Ram Hiding: Eggs, Cold Water or Bullies?",
+ "meta_description": "Rams hide when guarding eggs, when the tank is too cool for them and when faster fish steal their food. How to tell which, and when hiding is serious.",
+ "intro": "German blue rams are small, colourful South American cichlids that usually stay in view, picking at the sand. They are also delicate. The species profile on this site notes that ammonia spikes and temperature drops can be fatal. A ram that starts hiding is worth watching closely.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Guarding eggs"
+  },
+  {
+   "type": "p",
+   "text": "A pair may dig a pit or clean a flat stone, lay eggs and then spend much of the time close by, often behind plants or decor. One fish usually stays with the eggs while the other guards the area. Pairs often hide more until the eggs hatch or are eaten."
+  },
+  {
+   "type": "h2",
+   "text": "Too cool"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 26–30 °C, warmer than many community tanks. A ram kept at 24 °C may hide, lose colour and stop eating. Check the heater and thermometer. The heater guide covers sizing."
+  },
+  {
+   "type": "h2",
+   "text": "Losing out to faster fish"
+  },
+  {
+   "type": "p",
+   "text": "Rams are slow, careful eaters. Fast tetras and barbs can take all the food, and a hungry, bullied ram may hide. Watch whether the ram gets food, and feed sinking food near it."
+  },
+  {
+   "type": "h2",
+   "text": "Pair problems"
+  },
+  {
+   "type": "p",
+   "text": "Not every male and female get along. A ram that is chased by its partner may hide all the time. Separate them if one fish is injured."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 5.5–7 and nitrate under 10 ppm, a stricter limit than for many fish. A ram that hides and breathes fast may be reacting to ammonia or nitrite. Test straight away."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "New rams often hide for a few days. Keep the tank calm and the lights lower while they settle."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Hiding with",
+    "Likely cause",
+    "What to do"
+   ],
+   "rows": [
+    [
+     "A partner near a pit or stone",
+     "Eggs",
+     "Leave them be"
+    ],
+    [
+     "A cool tank",
+     "Too cold",
+     "Raise to 26–30 °C"
+    ],
+    [
+     "Faster tank mates",
+     "Outcompeted",
+     "Feed near it"
+    ],
+    [
+     "Torn fins from its partner",
+     "Pair conflict",
+     "Separate"
+    ],
+    [
+     "Fast breathing",
+     "Water",
+     "Test now"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look for eggs.**",
+    "**Check the temperature.**",
+    "**Watch feeding time.**",
+    "**Test ammonia and nitrite.**",
+    "**Keep nitrate below 10 ppm.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "German blue rams are sensitive to ammonia spikes and temperature drops. Test the water and check the heater first."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "German blue ram hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my German blue ram hiding?",
+     "a": "Eggs, cold water or bullying."
+    },
+    {
+     "q": "What temperature do rams need?",
+     "a": "26–30 °C."
+    },
+    {
+     "q": "Do rams hide when guarding eggs?",
+     "a": "Often."
+    },
+    {
+     "q": "Can fast fish starve rams?",
+     "a": "Yes, rams eat slowly."
+    },
+    {
+     "q": "What nitrate do rams need?",
+     "a": "Under 10 ppm."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium heaters",
+     "url": "/guides/aquarium-heater/"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "German blue ram pale colour",
+     "url": "/fish-health/german-blue-ram-pale-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/german-blue-ram"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "slug": "endlers-livebearer-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Endler's Livebearers: Constant Chasing Explained",
+ "meta_description": "Male Endler's chase females almost non-stop, and that is courtship rather than aggression. When the chasing becomes a problem and how the ratio fixes it.",
+ "intro": "Endler's livebearers (Poecilia wingei) are tiny, brilliantly coloured livebearers from Venezuela. The species profile on this site describes the males as displaying constantly to females. To a new owner, a tank of Endler's can look like one long chase. Most of it is courtship.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "The display"
+  },
+  {
+   "type": "p",
+   "text": "A male Endler's swims in front of a female, curves his body into an S-shape and flutters his fins. Then he follows her, and tries again. This can go on all day. It is normal behaviour."
+  },
+  {
+   "type": "h2",
+   "text": "When it becomes harassment"
+  },
+  {
+   "type": "p",
+   "text": "With too many males, a female may be chased by several at once all the time. She may hide, stop eating and lose condition. The profile advises keeping more females than males. Two or three females per male spreads the attention."
+  },
+  {
+   "type": "h2",
+   "text": "Males sparring"
+  },
+  {
+   "type": "p",
+   "text": "Males also flare at each other briefly, fins spread and colours at their brightest. These contests rarely cause harm, as Endler's are too small and gentle to do real damage, and the loser simply swims off to try his luck with a female instead."
+  },
+  {
+   "type": "h2",
+   "text": "Plants as cover"
+  },
+  {
+   "type": "p",
+   "text": "Dense plants, especially floating plants and fine-leaved stems, give females a break from males and give fry places to hide."
+  },
+  {
+   "type": "h2",
+   "text": "Endler's and guppies"
+  },
+  {
+   "type": "p",
+   "text": "Endler's cross readily with guppies. Male guppies can harass female Endler's. If you want pure Endler's, keep them apart."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 7–8.5, medium to hard water and nitrate under 20 ppm, with a 40 litre minimum."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Behaviour",
+    "Meaning",
+    "Response"
+   ],
+   "rows": [
+    [
+     "S-shaped display to a female",
+     "Courtship",
+     "Nothing"
+    ],
+    [
+     "Female chased by many males",
+     "Too many males",
+     "Two or three females per male"
+    ],
+    [
+     "Males flaring briefly",
+     "Sparring",
+     "Nothing"
+    ],
+    [
+     "Female hiding, thin",
+     "Exhausted",
+     "More females, plants"
+    ],
+    [
+     "Guppies chasing Endler's",
+     "Mixed tank",
+     "Separate species"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count males and females.**",
+    "**Watch the females.**",
+    "**Add plants.**",
+    "**Separate guppies.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Male Endler's chase females almost constantly. More females per male keeps it under control."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive Endler's livebearer FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are Endler's aggressive?",
+     "a": "No, the chasing is courtship."
+    },
+    {
+     "q": "How many females per male?",
+     "a": "Two or three."
+    },
+    {
+     "q": "Do male Endler's fight?",
+     "a": "They spar briefly."
+    },
+    {
+     "q": "Can Endler's live with guppies?",
+     "a": "They will crossbreed."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 7–8.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Endler's livebearer sinking",
+     "url": "/fish-health/endlers-livebearer-sinking"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/endlers-livebearer"
+    }
+   ]
+  }
+ ]
+}

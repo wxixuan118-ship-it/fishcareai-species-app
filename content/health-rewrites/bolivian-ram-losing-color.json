@@ -1,0 +1,178 @@
+{
+ "slug": "bolivian-ram-losing-color",
+ "updated": "2026-12-09",
+ "meta_title": "Bolivian Ram Losing Colour Over Weeks: What to Check",
+ "meta_description": "Bolivian rams shift between bold and muted patterns, but a slow fade over weeks has a cause. How tank age, water changes, rank, diet and age dull their colour.",
+ "intro": "Bolivian rams (Mikrogeophagus altispinosus) are peaceful dwarf cichlids from Bolivia and western Brazil, with a golden chest, a dark spot in the middle of the body and red edges to the fins. Their colours change from minute to minute with mood. A ram that looks dull for a moment is normal. One that has slowly lost its colour over weeks is telling you something about its tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Moods versus a real fade"
+  },
+  {
+   "type": "p",
+   "text": "A frightened or resting ram turns pale with faint bars. A ram guarding eggs may show dark bars and a bold spot. These shifts come and go. A real fade is different: the gold and red stay muted day after day, even when the fish is active and feeding."
+  },
+  {
+   "type": "h2",
+   "text": "A tank that is too new"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that Bolivian rams are not for immature tanks. In a tank that has not settled, small swings in ammonia and nitrite keep them stressed, and colour is often the first thing to go. The guide to cycling a tank explains what a settled tank looks like."
+  },
+  {
+   "type": "h2",
+   "text": "Big water changes"
+  },
+  {
+   "type": "p",
+   "text": "The profile also warns against very large water changes. Big swings in temperature, pH or hardness each week can keep a ram dull. Smaller, regular changes with matched water are gentler."
+  },
+  {
+   "type": "h2",
+   "text": "Losing the rank battle"
+  },
+  {
+   "type": "p",
+   "text": "The profile suggests keeping one ram, a pair or a group of six to eight, as three or four often ends with one fish being chased. A ram at the bottom of the pecking order keeps pale colours to avoid attention. Watch which fish gets chased."
+  },
+  {
+   "type": "h2",
+   "text": "Diet and sand"
+  },
+  {
+   "type": "p",
+   "text": "Bolivian rams sift fine sand for food. On coarse gravel, or fed only flakes, they may lose condition and colour. Offer sinking pellets and frozen foods, and give them sand to sift."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–28 °C, pH 6.0–7.5 and GH 1–10. Hard or alkaline water can mute their colours."
+  },
+  {
+   "type": "h2",
+   "text": "Age"
+  },
+  {
+   "type": "p",
+   "text": "An older ram may become slightly duller, while still eating and behaving normally."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Look at",
+    "Finding",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Colour over the day",
+     "Shifts with mood",
+     "Nothing"
+    ],
+    [
+     "Tank age",
+     "Only weeks old",
+     "Patience, small changes"
+    ],
+    [
+     "Water change size",
+     "Large and sudden",
+     "Smaller, matched changes"
+    ],
+    [
+     "Group size",
+     "Three or four",
+     "One, a pair or six to eight"
+    ],
+    [
+     "Diet and substrate",
+     "Flakes, coarse gravel",
+     "Frozen food, fine sand"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Watch the colour over a day.**",
+    "**Think about tank age.**",
+    "**Shrink the water changes.**",
+    "**Watch the pecking order.**",
+    "**Add sand and frozen food.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Bolivian rams change colour with mood. Only a fade that lasts for weeks needs action."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Bolivian ram losing colour FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my Bolivian ram pale?",
+     "a": "Mood, a new tank or rank stress."
+    },
+    {
+     "q": "Do Bolivian rams change colour?",
+     "a": "Yes, often within minutes."
+    },
+    {
+     "q": "Are big water changes bad for them?",
+     "a": "Very large ones can stress them."
+    },
+    {
+     "q": "How many Bolivian rams should I keep?",
+     "a": "One, a pair or six to eight."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–28 °C, pH 6.0–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to cycle a fish tank",
+     "url": "/guides/how-to-cycle-a-fish-tank/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Bolivian ram swimming sideways",
+     "url": "/fish-health/bolivian-ram-swimming-sideways"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/bolivian-ram"
+    }
+   ]
+  }
+ ]
+}

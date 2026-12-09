@@ -1,0 +1,166 @@
+{
+ "slug": "badis-bulging-eyes",
+ "updated": "2026-12-09",
+ "meta_title": "Badis With a Bulging Eye: Rival Males, Caves or Water?",
+ "meta_description": "Badis males fight over caves and lock jaws when courting, and rough cave entrances can scrape an eye. How to tell injury from water or diet problems.",
+ "intro": "The badis (Badis badis), sold as the chameleon fish, is a small, slow predator from the Ganges river system. It can change colour within seconds, from pale with faint bars to almost black. Badis spend much of their time in and around caves, and most bulging eyes in this fish have a cause you can find in the tank.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Rival males"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that rival males can be aggressive to each other in a small tank, and that each male needs his own cave. Fights over caves can damage an eye. Spread the caves out so rivals rarely meet."
+  },
+  {
+   "type": "h2",
+   "text": "Courtship"
+  },
+  {
+   "type": "p",
+   "text": "Courting males often lock jaws with a female and pull her towards the cave. This rough courtship can injure either fish. A female with a swollen eye after spawning may have been hurt this way."
+  },
+  {
+   "type": "h2",
+   "text": "Rough cave entrances"
+  },
+  {
+   "type": "p",
+   "text": "Coconut shells and clay pots with cut entrances are popular caves. Sharp edges can scrape an eye as the fish darts in and out. Smooth the edges."
+  },
+  {
+   "type": "h2",
+   "text": "Too warm"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 15–25 °C, cooler than most tropical tanks. Badis kept in warm community tanks may be stressed and more prone to illness."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "The profile warns that badids tend to become obese and more disease-prone when fed bloodworm or tubifex. Offer brine shrimp, daphnia and glassworm instead."
+  },
+  {
+   "type": "h2",
+   "text": "Both eyes"
+  },
+  {
+   "type": "p",
+   "text": "When both eyes swell, test the water. The profile gives pH 6.0–7.5 and GH 3–15. Clean, stable water helps an injured eye settle; the pop-eye treatment guide covers hospital-tank options."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Cause",
+    "Clue",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Male fight",
+     "Two males, few caves",
+     "Spread caves apart"
+    ],
+    [
+     "Courtship",
+     "Female after spawning",
+     "Watch, separate if needed"
+    ],
+    [
+     "Cave edge",
+     "One eye, after darting",
+     "Smooth the entrance"
+    ],
+    [
+     "Warm tank",
+     "Above 25 °C",
+     "Cooler water"
+    ],
+    [
+     "Water",
+     "Both eyes swollen",
+     "Test, water change"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Count the males and caves.**",
+    "**Check cave edges.**",
+    "**Check the temperature.**",
+    "**Drop bloodworm.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Badis prefer cooler water than most tropical fish. Keeping them warm adds stress."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Badis bulging eyes FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why does my badis have a bulging eye?",
+     "a": "Often a fight or a scrape."
+    },
+    {
+     "q": "Do badis males fight?",
+     "a": "Yes, over caves."
+    },
+    {
+     "q": "What temperature do badis need?",
+     "a": "15–25 °C."
+    },
+    {
+     "q": "Should I feed bloodworm?",
+     "a": "No, it can make badids obese."
+    },
+    {
+     "q": "Why is it called the chameleon fish?",
+     "a": "It changes colour quickly."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Pop-eye treatment guide",
+     "url": "/guides/pop-eye-treatment/"
+    },
+    {
+     "label": "Aquarium chillers",
+     "url": "/guides/aquarium-chiller/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/badis"
+    }
+   ]
+  }
+ ]
+}

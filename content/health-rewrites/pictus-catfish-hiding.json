@@ -1,0 +1,166 @@
+{
+ "slug": "pictus-catfish-hiding",
+ "updated": "2026-12-09",
+ "meta_title": "Pictus Catfish Hiding All Day: Night Swimmer or Stressed?",
+ "meta_description": "Pictus catfish hide by day and race around the tank at night. When daytime hiding is normal, and when it points to bright light, a lone fish or poor water.",
+ "intro": "Pictus catfish (Pimelodus pictus) are silver, black-spotted catfish with very long whiskers. They are fast, restless swimmers, but mostly after dark. By day, many pictus wedge themselves into caves or behind decor. Owners who only look in daylight may think their pictus is always hiding.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A night swimmer"
+  },
+  {
+   "type": "p",
+   "text": "Pictus come out at dusk and swim laps of the tank through the night. Look with a dim light an hour after the lights go out. A pictus that is racing around then is behaving normally."
+  },
+  {
+   "type": "h2",
+   "text": "Bright, open tanks"
+  },
+  {
+   "type": "p",
+   "text": "Pictus dislike bright light. In a brightly lit tank with little shade, they stay hidden longer. Floating plants, wood and dimmer lighting help."
+  },
+  {
+   "type": "h2",
+   "text": "Alone or in a group"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site recommends groups of three or more. A single pictus is often more nervous. A small group usually comes out more often."
+  },
+  {
+   "type": "h2",
+   "text": "Room to swim"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives a 200 litre minimum. Pictus need open swimming space as well as caves. In a cramped tank, they may stay hidden."
+  },
+  {
+   "type": "h2",
+   "text": "New arrivals"
+  },
+  {
+   "type": "p",
+   "text": "New pictus may hide for several days. Their spines tangle easily in nets, so catch them with a container."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C and pH 6–7. A pictus that hides and also breathes fast or shows red patches may be reacting to the water. Test it."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pattern",
+    "What it means",
+    "Change"
+   ],
+   "rows": [
+    [
+     "Hidden by day, laps at night",
+     "Normal",
+     "Nothing"
+    ],
+    [
+     "Hidden in a bright tank",
+     "Too much light",
+     "Shade, dimmer light"
+    ],
+    [
+     "Single pictus hiding",
+     "Nervous",
+     "A group of three or more"
+    ],
+    [
+     "Hiding in a small tank",
+     "Cramped",
+     "More space"
+    ],
+    [
+     "Hiding with fast breathing",
+     "Water",
+     "Test the water"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Look at night.**",
+    "**Dim the lights.**",
+    "**Count the pictus.**",
+    "**Check the tank size.**",
+    "**Test the water.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Pictus catfish swim at night and hide by day. Check on them after the lights go out."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pictus catfish hiding FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my pictus always hiding?",
+     "a": "It is a night swimmer."
+    },
+    {
+     "q": "Should pictus be kept in groups?",
+     "a": "Yes, three or more."
+    },
+    {
+     "q": "Do pictus like bright light?",
+     "a": "No."
+    },
+    {
+     "q": "How do I catch a pictus?",
+     "a": "With a container, not a net."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 6–7."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Bloated pictus catfish",
+     "url": "/fish-health/pictus-catfish-bloated"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/pictus-catfish"
+    }
+   ]
+  }
+ ]
+}

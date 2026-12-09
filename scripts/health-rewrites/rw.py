@@ -157,6 +157,9 @@ SPECIES_NAMES = {
     'frontosa-cichlid': ['frontosa cichlids', 'frontosa cichlid', 'frontosas', 'frontosa', 'fronts', 'cichlids', 'cichlid'],
     'kissing-gourami': ['kissing gouramis', 'kissing gourami', 'kissers', 'kisser', 'gouramis', 'gourami'],
     'weather-fish': ['weather fish', 'weatherfish', 'weather loaches', 'weather loach', 'dojo loaches', 'dojo loach', 'dojos', 'dojo', 'loaches', 'loach'],
+    'badis': ['badis badis', 'chameleon fishes', 'chameleon fish', 'chameleons', 'badids', 'badis'],
+    'orchid-dottyback': ['orchid dottybacks', 'orchid dottyback', 'orchid dottys', 'orchid dotty', 'dottybacks', 'dottyback', 'dottys', 'dotty'],
+    'watchman-goby': ['yellow watchman gobies', 'yellow watchman goby', 'watchman gobies', 'watchman goby', 'watchmen', 'watchman', 'gobies', 'goby'],
     'six-line-wrasse': ['six line wrasses', 'six line wrasse', 'six-line wrasses', 'six-line wrasse', 'sixline wrasses', 'sixline wrasse', 'six lines', 'six-lines', 'wrasses', 'wrasse'],
 }
 

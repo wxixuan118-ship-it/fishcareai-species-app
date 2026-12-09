@@ -1,0 +1,166 @@
+{
+ "slug": "watchman-goby-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Pale Watchman Goby: Burrow Nerves, Diet or Disease?",
+ "meta_description": "A yellow watchman goby fades when frightened, new or underfed. How the burrow, a pistol shrimp partner, diet and marine parasites affect its colour.",
+ "intro": "Yellow watchman gobies (Cryptocentrus cinctus) are bright yellow burrowing gobies with small, pale blue spots around the head and fins. They spend their days perched at the mouth of a burrow, watching the tank. A goby that has turned pale or washed out is usually telling you how safe it feels.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Life at the burrow"
+  },
+  {
+   "type": "p",
+   "text": "In the wild, watchman gobies share a burrow with a pistol shrimp. The shrimp digs and keeps the burrow open, and the goby watches for danger. A goby without a burrow of its own, or without a sandy bed deep enough to dig in, feels exposed and often stays pale."
+  },
+  {
+   "type": "h2",
+   "text": "New and nervous"
+  },
+  {
+   "type": "p",
+   "text": "A new watchman goby may hide for days and look washed out when it appears. Colour returns as it settles and claims a spot. Lights switching on suddenly can also send it into hiding, pale."
+  },
+  {
+   "type": "h2",
+   "text": "Rivals"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site describes watchman gobies as territorial. Other gobies, and other bottom-dwelling fish, may dispute its burrow. A goby that keeps losing these disputes may stay pale."
+  },
+  {
+   "type": "h2",
+   "text": "Diet"
+  },
+  {
+   "type": "p",
+   "text": "Watchman gobies eat small meaty foods. Offer a mix of frozen mysis, brine shrimp and quality pellets. A varied diet helps keep the yellow bright."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 22–28 °C, pH 8–8.3 and nitrate under 20 ppm. Check salinity too, as a swing after top-ups can stress reef fish."
+  },
+  {
+   "type": "h2",
+   "text": "Parasites"
+  },
+  {
+   "type": "p",
+   "text": "A goby that turns pale and also breathes fast, scratches against the sand or shows a dusty coating or white grains may have a marine parasite such as marine ich or velvet. The saltwater ich treatment guide covers the options."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Situation",
+    "What is behind it",
+    "Response"
+   ],
+   "rows": [
+    [
+     "No burrow, bare sand",
+     "Feels exposed",
+     "Deeper sand, a rock to dig under"
+    ],
+    [
+     "Recently added",
+     "Settling in",
+     "Give it time"
+    ],
+    [
+     "Chased from its burrow",
+     "Rivals",
+     "Rehome the rival"
+    ],
+    [
+     "Pale over weeks",
+     "Diet",
+     "Varied frozen food"
+    ],
+    [
+     "Pale with fast breathing",
+     "Parasites",
+     "Treat promptly"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check its burrow.**",
+    "**Give a new goby time.**",
+    "**Watch for rivals.**",
+    "**Vary the diet.**",
+    "**Check salinity and breathing.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "A watchman goby with a safe burrow is usually a bright one. Paleness often means it does not feel secure."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale watchman goby FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why is my watchman goby pale?",
+     "a": "Often stress, a new tank or no burrow."
+    },
+    {
+     "q": "Do watchman gobies need sand?",
+     "a": "Yes, to dig a burrow."
+    },
+    {
+     "q": "Do they live with pistol shrimp?",
+     "a": "In the wild, often."
+    },
+    {
+     "q": "Are watchman gobies territorial?",
+     "a": "Yes, with other bottom fish."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "22–28 °C, pH 8–8.3."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Saltwater ich treatment",
+     "url": "/guides/saltwater-ich-treatment/"
+    },
+    {
+     "label": "Reef tank salinity",
+     "url": "/guides/reef-tank-salinity/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/watchman-goby"
+    }
+   ]
+  }
+ ]
+}

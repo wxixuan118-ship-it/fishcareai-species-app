@@ -1,0 +1,170 @@
+{
+ "slug": "black-skirt-tetra-pale-color",
+ "updated": "2026-12-09",
+ "meta_title": "Black Skirt Tetra Suddenly Pale: What Happened Today?",
+ "meta_description": "A black skirt that was black yesterday and grey today has had a shock. How lights-on, a fright, ammonia, a temperature swing or illness cause sudden paleness.",
+ "intro": "Black skirt tetras slowly turn grey as they age, and that gradual change is normal. A fish that loses its black within hours or a day is different. Sudden paleness is a stress signal, and the cause is usually something that changed recently.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "Is it really sudden?"
+  },
+  {
+   "type": "p",
+   "text": "If the black has faded slowly over months, the fish is most likely just getting older. This page is about a quick change. Compare the pale fish with the rest of the group: one pale fish points to something happening to that fish, while a whole pale group points to the tank."
+  },
+  {
+   "type": "h2",
+   "text": "The lights just came on"
+  },
+  {
+   "type": "p",
+   "text": "Tetras rest at night in paler colours. For the first half hour after the lights come on, black skirts can look grey. Check again once they are swimming and feeding."
+  },
+  {
+   "type": "h2",
+   "text": "A fright or a move"
+  },
+  {
+   "type": "p",
+   "text": "Netting, a new tank, a sudden noise or a new, boisterous tank mate can make black skirts fade within minutes. Colour usually returns within a day once things are calm."
+  },
+  {
+   "type": "h2",
+   "text": "Ammonia or nitrite"
+  },
+  {
+   "type": "p",
+   "text": "A whole group turning pale at once, often with clamped fins or fast breathing, may be reacting to ammonia or nitrite. This often follows a filter clean, overfeeding or a dead fish hidden in the tank. Test straight away."
+  },
+  {
+   "type": "h2",
+   "text": "A temperature swing"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site gives 20–26 °C and pH 5.8–7.5. A heater that has failed overnight, or a large water change at a very different temperature, can leave the group pale and sluggish."
+  },
+  {
+   "type": "h2",
+   "text": "Pale and unwell"
+  },
+  {
+   "type": "p",
+   "text": "A black skirt that stays pale, hides, clamps its fins and stops eating is unwell. Look for white spots, frayed fins or red patches."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Pale fish",
+    "What changed",
+    "First check"
+   ],
+   "rows": [
+    [
+     "Whole group, at lights-on",
+     "Night colours",
+     "Look again later"
+    ],
+    [
+     "One fish, after netting",
+     "A fright",
+     "Give it a day"
+    ],
+    [
+     "Whole group, fins clamped",
+     "Ammonia or nitrite",
+     "Test now"
+    ],
+    [
+     "Whole group, sluggish",
+     "Temperature",
+     "Check the heater"
+    ],
+    [
+     "One fish, hiding, not eating",
+     "Illness",
+     "Look for spots or sores"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Decide how fast it happened.**",
+    "**Compare with the group.**",
+    "**Test ammonia and nitrite.**",
+    "**Check the thermometer.**",
+    "**Look for spots or sores.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "warn",
+   "text": [
+    "A whole group of black skirts turning pale at once points to the water. Test it straight away."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Pale black skirt tetra FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Why did my black skirt suddenly turn pale?",
+     "a": "Stress, water or temperature."
+    },
+    {
+     "q": "Do black skirts look pale in the morning?",
+     "a": "Yes, briefly."
+    },
+    {
+     "q": "What if the whole group is pale?",
+     "a": "Test the water."
+    },
+    {
+     "q": "Do black skirts fade with age?",
+     "a": "Yes, slowly."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "20–26 °C, pH 5.8–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "How to lower ammonia in an aquarium",
+     "url": "/guides/how-to-lower-ammonia-in-aquarium/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Black skirt tetra losing colour",
+     "url": "/fish-health/black-skirt-tetra-losing-color"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/black-skirt-tetra"
+    }
+   ]
+  }
+ ]
+}

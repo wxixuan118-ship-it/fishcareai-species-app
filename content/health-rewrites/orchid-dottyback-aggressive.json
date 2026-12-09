@@ -1,0 +1,166 @@
+{
+ "slug": "orchid-dottyback-aggressive",
+ "updated": "2026-12-09",
+ "meta_title": "Aggressive Orchid Dottyback: Mild Fish, Feisty Family",
+ "meta_description": "Orchid dottybacks are among the calmer dottybacks, but they still guard a cave and bully lookalikes. Who they target and how to add one to a reef tank.",
+ "intro": "The orchid dottyback (Pseudochromis fridmani) is a small, bright purple fish from the Red Sea, with a dark line running through the eye. Dottybacks as a family have a reputation for being feisty, and the orchid is known as one of the milder members. Milder does not mean harmless, so it helps to know where its temper comes from.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "A cave of its own"
+  },
+  {
+   "type": "p",
+   "text": "An orchid dottyback picks a cave or crevice and treats the area around it as its own. Fish that swim too close may be chased off. The species profile on this site notes it can be shy and hide during the day, which often means staying near that cave."
+  },
+  {
+   "type": "h2",
+   "text": "Other dottybacks and lookalikes"
+  },
+  {
+   "type": "p",
+   "text": "Orchid dottybacks are least tolerant of other dottybacks and of fish with a similar slim shape and lifestyle, such as small basslets. Keep one dottyback per tank unless the tank is large and full of rockwork."
+  },
+  {
+   "type": "h2",
+   "text": "Who arrived first"
+  },
+  {
+   "type": "p",
+   "text": "A dottyback that has had the tank to itself for months may attack any newcomer. Adding the dottyback last, after more timid fish have settled, usually works better."
+  },
+  {
+   "type": "h2",
+   "text": "Small and timid tank mates"
+  },
+  {
+   "type": "p",
+   "text": "Very small, shy fish such as firefish and small gobies may be bullied. Watch closely for the first weeks after adding any new fish."
+  },
+  {
+   "type": "h2",
+   "text": "Rearranging the rockwork"
+  },
+  {
+   "type": "p",
+   "text": "Moving the rocks breaks up claimed territories. Some keepers do this when adding new fish, so the dottyback has to find a new spot at the same time as everyone else."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives 24–27 °C, pH 8.1–8.4, nitrate under 20 ppm and a 100 litre minimum. The saltwater quarantine guide covers adding new fish safely."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Target",
+    "Reason",
+    "Approach"
+   ],
+   "rows": [
+    [
+     "Fish near its cave",
+     "Territory",
+     "More rockwork"
+    ],
+    [
+     "Another dottyback",
+     "Rival",
+     "One per tank"
+    ],
+    [
+     "A slim lookalike",
+     "Seen as a rival",
+     "Choose different shapes"
+    ],
+    [
+     "A new arrival",
+     "Resident advantage",
+     "Add the dottyback last"
+    ],
+    [
+     "Tiny, shy fish",
+     "Easy target",
+     "Watch closely"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Find its cave.**",
+    "**Check for lookalikes.**",
+    "**Add it last.**",
+    "**Rearrange rocks** when adding fish.",
+    "**Watch new tank mates.**"
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "The orchid dottyback is one of the calmer dottybacks, but it still guards a cave and dislikes lookalikes."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Aggressive orchid dottyback FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Are orchid dottybacks aggressive?",
+     "a": "Mildly, for a dottyback."
+    },
+    {
+     "q": "Can two dottybacks live together?",
+     "a": "Usually not."
+    },
+    {
+     "q": "When should I add a dottyback?",
+     "a": "Last, after other fish settle."
+    },
+    {
+     "q": "What colour is an orchid dottyback?",
+     "a": "Bright purple with a dark eye line."
+    },
+    {
+     "q": "What water do they need?",
+     "a": "24–27 °C, pH 8.1–8.4."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Quarantining saltwater fish",
+     "url": "/guides/saltwater-fish-quarantine/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/orchid-dottyback"
+    }
+   ]
+  }
+ ]
+}

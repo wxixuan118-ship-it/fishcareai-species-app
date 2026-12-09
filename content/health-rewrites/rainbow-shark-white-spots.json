@@ -1,0 +1,170 @@
+{
+ "slug": "rainbow-shark-white-spots",
+ "updated": "2026-12-09",
+ "meta_title": "White Spots on a Rainbow Shark: Ich on Dark or Albino Fish",
+ "meta_description": "Ich grains stand out on a dark rainbow shark but hide on the white albino form. How to spot them, tell them from fight scrapes and treat the whole tank.",
+ "intro": "Rainbow sharks (Epalzeorhynchos frenatum) come in two common forms: the wild-type, with a dark grey-black body and red fins, and the albino, with a white or pinkish body and red fins. The form you have changes how easy white spots are to see.",
+ "sections": [
+  {
+   "type": "h2",
+   "text": "On a dark shark"
+  },
+  {
+   "type": "p",
+   "text": "On the wild-type, ich grains stand out clearly as raised white dots on the body and fins, like salt sprinkled on black. Several grains appearing within a day or two point to ich."
+  },
+  {
+   "type": "h2",
+   "text": "On an albino"
+  },
+  {
+   "type": "p",
+   "text": "On an albino rainbow shark, white grains blend into the pale body. Look at the red fins instead, where grains show more clearly, and at the edges of the body against a dark background. Watch for flicking and rubbing against decor."
+  },
+  {
+   "type": "h2",
+   "text": "Fight scrapes"
+  },
+  {
+   "type": "p",
+   "text": "The species profile on this site notes that rainbow sharks are aggressive to their own kind and to lookalikes. Chasing and ramming can leave pale scrapes. These are flat and patchy, not raised grains, and they fade."
+  },
+  {
+   "type": "h2",
+   "text": "Treating the tank"
+  },
+  {
+   "type": "p",
+   "text": "Ich spreads to every fish in the tank, so treat them all. Keep going for several days after the last spot is gone. The profile gives 24–27 °C, so there is room to raise the temperature slightly to speed up the ich cycle. Add aeration while the tank is warm. The ich treatment guide covers timing."
+  },
+  {
+   "type": "h2",
+   "text": "Where it came from"
+  },
+  {
+   "type": "p",
+   "text": "Ich usually arrives with new fish. A rainbow shark is often added to an established community, and the new fish may bring ich with it. Quarantine new arrivals in future."
+  },
+  {
+   "type": "h2",
+   "text": "Water"
+  },
+  {
+   "type": "p",
+   "text": "The profile gives pH 6.5–7.5 and a 200 litre minimum. Clean, stable water helps fish fight off ich."
+  },
+  {
+   "type": "table",
+   "head": [
+    "Form",
+    "How ich looks",
+    "Where to check"
+   ],
+   "rows": [
+    [
+     "Wild-type, dark body",
+     "Bright white grains",
+     "Body and fins"
+    ],
+    [
+     "Albino, pale body",
+     "Hard to see",
+     "Red fins, outline"
+    ],
+    [
+     "Either",
+     "Flicking and rubbing",
+     "Behaviour"
+    ],
+    [
+     "Either, after fights",
+     "Flat pale scrapes",
+     "Not ich"
+    ],
+    [
+     "New fish added",
+     "Spots soon after",
+     "Quarantine next time"
+    ]
+   ]
+  },
+  {
+   "type": "ol",
+   "items": [
+    "**Check the red fins.**",
+    "**Look for raised grains.**",
+    "**Rule out fight scrapes.**",
+    "**Treat the whole tank.**",
+    "**Quarantine** new fish."
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "On an albino rainbow shark, ich shows best on the red fins."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Rainbow shark white spots FAQ"
+  },
+  {
+   "type": "faq",
+   "items": [
+    {
+     "q": "Can rainbow sharks get ich?",
+     "a": "Yes."
+    },
+    {
+     "q": "How do I see ich on an albino?",
+     "a": "Check the red fins."
+    },
+    {
+     "q": "Could white marks be scrapes?",
+     "a": "Yes, from fights."
+    },
+    {
+     "q": "Should I treat the whole tank?",
+     "a": "Yes."
+    },
+    {
+     "q": "What water do rainbow sharks need?",
+     "a": "24–27 °C, pH 6.5–7.5."
+    }
+   ]
+  },
+  {
+   "type": "note",
+   "variant": "info",
+   "text": [
+    "Written and reviewed by the [FishCare AI Editorial Team](/editorial-policy/). This page is general husbandry guidance, not a veterinary diagnosis: if a fish is getting worse despite clean, correct water, an aquatic vet can take a skin scrape or gill sample and prescribe treatment. Spot an error? [Send a correction](/contact/)."
+   ]
+  },
+  {
+   "type": "refs",
+   "items": [
+    {
+     "label": "Merck Veterinary Manual — Aquarium Fishes",
+     "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
+    },
+    {
+     "label": "Ich treatment guide",
+     "url": "/guides/ich-treatment/"
+    },
+    {
+     "label": "Aquarium water parameters",
+     "url": "/guides/aquarium-water-parameters/"
+    },
+    {
+     "label": "Rainbow shark swimming sideways",
+     "url": "/fish-health/rainbow-shark-swimming-sideways"
+    },
+    {
+     "label": "FishCare AI species profile and water ranges",
+     "url": "/species/rainbow-shark"
+    }
+   ]
+  }
+ ]
+}
