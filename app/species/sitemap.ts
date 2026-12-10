@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import sql from '@/lib/db'
+import { ALIAS_SPECIES_SLUGS } from '@/lib/consolidated'
 import { STATIC_SPECIES_LASTMOD, STATIC_SPECIES_SLUGS } from '@/lib/static-species'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.fishcareai.com'
@@ -12,7 +13,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // list redirects.
   const speciesRows = await sql<{ slug: string; updated_at: Date | null }[]>`
     SELECT slug, updated_at
-    FROM species WHERE published = true ORDER BY common_name
+    FROM species WHERE published = true AND slug <> ALL(${ALIAS_SPECIES_SLUGS as string[]}) ORDER BY common_name
   `
 
   const encyclopediaUrls: MetadataRoute.Sitemap = speciesRows.map((r) => ({

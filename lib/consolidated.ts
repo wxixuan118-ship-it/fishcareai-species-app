@@ -42,6 +42,52 @@ const MERGED_CARE_GUIDES: Record<string, string> = {
   'betta-fish': '/guides/betta-fish-care/',
 }
 
+// 2026-12-10: three species sit in the DB twice under two spellings of the same
+// fish (same scientific name, two full sets of profile + health pages). The
+// content scan found each pair to be the other's closest page on every symptom.
+// The spelling the compatibility hubs, /wiki/ redirects and search clicks
+// already use is kept; the other one 301s to it (middleware.ts) and drops out
+// of sitemaps, listings and internal links.
+export const SPECIES_ALIASES: Record<string, string> = {
+  'boesemans-rainbowfish': 'bosemans-rainbowfish', // Melanotaenia boesemani
+  'sterbas-cory': 'sterbai-cory', // Corydoras sterbai
+  'pacific-blue-tang': 'blue-tang', // Paracanthurus hepatus
+}
+const ALIAS_SLUGS = Object.keys(SPECIES_ALIASES)
+export const ALIAS_SPECIES_SLUGS: readonly string[] = ALIAS_SLUGS
+
+/** The kept slug for a duplicate species row, or null. */
+export const speciesAlias = (slug: string): string | null => SPECIES_ALIASES[slug] ?? null
+
+/** /species/<kept> for a duplicate species profile, or null. */
+export const aliasSpeciesUrl = (slug: string): string | null =>
+  SPECIES_ALIASES[slug] ? `/species/${SPECIES_ALIASES[slug]}` : null
+
+/** /fish-health/fish/<kept> for a duplicate species health hub, or null. */
+export const aliasFishUrl = (fishSlug: string): string | null =>
+  SPECIES_ALIASES[fishSlug] ? `/fish-health/fish/${SPECIES_ALIASES[fishSlug]}` : null
+
+// Symptom pages that exist only under the dropped spelling: the kept species
+// has no page of its own for them, so they go to its hub.
+const ALIAS_NO_COUNTERPART = new Set(['blue-tang-floating'])
+
+/**
+ * New URL for /fish-health/<dropped-species>-<symptom>: the same symptom page
+ * of the kept species, or its hub when that page is merged, retired or missing.
+ * Resolved in one hop so no alias URL ever redirects to another redirect.
+ */
+export function aliasHealthUrl(slug: string): string | null {
+  for (const alias of ALIAS_SLUGS) {
+    if (!slug.startsWith(alias + '-')) continue
+    const kept = SPECIES_ALIASES[alias]
+    const target = `${kept}-${slug.slice(alias.length + 1)}`
+    const hub = `/fish-health/fish/${kept}`
+    if (ALIAS_NO_COUNTERPART.has(target) || RETIRED_HEALTH.has(target)) return hub
+    return MERGED_HEALTH[target] ?? mergedSymptomHub(target) ?? `/fish-health/${target}`
+  }
+  return null
+}
+
 /** Main-site URL that replaced /species/<slug>/care-guide, or null if the guide still lives here. */
 export const consolidatedCareGuideUrl = (slug: string): string | null => MERGED_CARE_GUIDES[slug] ?? null
 // 2026-11-30: care-guide content renders inside the species profile and
@@ -51,6 +97,9 @@ export const careGuideHref = (slug: string) => consolidatedCareGuideUrl(slug) ??
 /** New URL for a merged /fish-health/<slug> page, or null if it still lives here. */
 export function consolidatedHealthUrl(slug: string): string | null {
   if (MERGED_HEALTH[slug]) return MERGED_HEALTH[slug]
+  // Before the generic merge: a merged alias slug must not go to the alias hub.
+  const alias = aliasHealthUrl(slug)
+  if (alias) return alias
   // 2026-11-30: generic symptom pages fold into the species hub (flag-gated).
   const genericHub = mergedSymptomHub(slug)
   if (genericHub) return genericHub
@@ -62,6 +111,8 @@ export function consolidatedHealthUrl(slug: string): string | null {
 
 /** New URL for a merged /fish-health/fish/<slug> listing, or null if it still lives here. */
 export function consolidatedFishUrl(fishSlug: string): string | null {
+  const alias = aliasFishUrl(fishSlug)
+  if (alias) return alias
   const m = CLOWNFISH_FISH.exec(fishSlug)
   return m ? clownfishGuide(m[1]) : null
 }

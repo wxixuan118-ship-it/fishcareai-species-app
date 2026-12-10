@@ -1,6 +1,6 @@
 import sql from './db'
 import { applySpeciesCorrections } from './species-corrections'
-import { RETIRED_HEALTH_SLUGS, isRetiredHealth, consolidatedFishUrl } from './consolidated'
+import { RETIRED_HEALTH_SLUGS, isRetiredHealth, consolidatedFishUrl, speciesAlias } from './consolidated'
 import type {
   FishHealthPage,
   FishHealthContent,
@@ -175,6 +175,8 @@ export async function getHealthSpeciesList(): Promise<HealthSpeciesSummary[]> {
   // only the first entry alphabetically instead of listing the same page twice.
   const seen = new Set<string>()
   return rows.filter((row) => {
+    // A duplicate species row is listed once, under the slug that is kept.
+    if (speciesAlias(row.slug)) return false
     const target = consolidatedFishUrl(row.slug) ?? row.slug
     if (seen.has(target)) return false
     seen.add(target)

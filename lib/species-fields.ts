@@ -14,6 +14,7 @@ const NATIVE_RANGE: Record<string, string> = {
   'badis': 'South Asia (India, Bangladesh, Nepal)',
   'black-skirt-tetra': 'Paraguay and Guaporé river basins, South America',
   'boesemans-rainbowfish': 'Ajamaru Lakes, West Papua (New Guinea)',
+  'bosemans-rainbowfish': 'Ajamaru Lakes, West Papua (New Guinea)', // kept slug for the same species (consolidated.ts SPECIES_ALIASES)
   'bristlenose-pleco': 'Amazon basin, South America',
   'bronze-cory': 'South America east of the Andes',
   'cardinal-tetra': 'Upper Orinoco and Rio Negro, South America',
@@ -44,12 +45,14 @@ const NATIVE_RANGE: Record<string, string> = {
   'ocellaris-clownfish': 'Eastern Indian Ocean and western Pacific',
   'oscar': 'Amazon basin, South America',
   'pacific-blue-tang': 'Indo-Pacific reefs (East Africa to the central Pacific)',
+  'blue-tang': 'Indo-Pacific reefs (East Africa to the central Pacific)', // kept slug for the same species (consolidated.ts SPECIES_ALIASES)
   'paradise-fish': 'East Asia (southern China, Taiwan, Vietnam)',
   'platy': 'Atlantic slope of Mexico and Central America',
   'pristella-tetra': 'Coastal rivers of Guyana, Venezuela and northern Brazil',
   'rachows-notho': 'Mozambique (seasonal pools)',
   'serpae-tetra': 'Amazon, Guaporé and Paraguay basins, South America',
   'sterbas-cory': 'Guaporé basin (Brazil, Bolivia)',
+  'sterbai-cory': 'Guaporé basin (Brazil, Bolivia)', // kept slug for the same species (consolidated.ts SPECIES_ALIASES)
   'swordtail': 'Atlantic slope of Mexico to Honduras',
   'three-spot-gourami': 'Southeast Asia (Mekong basin to Indonesia)',
   'true-percula-clownfish': 'Western Pacific (northern Australia to Melanesia)',

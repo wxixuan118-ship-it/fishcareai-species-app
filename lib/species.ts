@@ -1,5 +1,10 @@
 import sql from './db'
 import { applySpeciesCorrections } from './species-corrections'
+import { ALIAS_SPECIES_SLUGS } from './consolidated'
+
+// Duplicate species rows that 301 to another slug (consolidated.ts): never
+// listed or linked, so they are excluded in SQL.
+const ALIASES = ALIAS_SPECIES_SLUGS as string[]
 import type { Species, SpeciesGuide } from '@/types/species'
 
 export async function getSpeciesBySlug(slug: string): Promise<Species | null> {
@@ -24,6 +29,7 @@ export async function getRelatedSpeciesByTaxonomy(
     SELECT slug FROM species
     WHERE published = true
       AND slug <> ${species.slug}
+      AND slug <> ALL(${ALIASES})
       AND (genus = ${species.genus} OR family = ${species.family})
     ORDER BY (genus = ${species.genus}) DESC NULLS LAST, common_name
     LIMIT ${limit}
@@ -54,14 +60,14 @@ type SpeciesSummary = Pick<
 export async function getAllSpecies(): Promise<SpeciesSummary[]> {
   const rows = await sql<SpeciesSummary[]>`
     SELECT slug, common_name, scientific_name, water_type, difficulty_level, family
-    FROM species WHERE published = true ORDER BY common_name
+    FROM species WHERE published = true AND slug <> ALL(${ALIASES}) ORDER BY common_name
   `
   return rows.map(applySpeciesCorrections)
 }
 
 export async function getAllSpeciesSlugs(): Promise<string[]> {
   const rows = await sql<{ slug: string }[]>`
-    SELECT slug FROM species WHERE published = true ORDER BY common_name
+    SELECT slug FROM species WHERE published = true AND slug <> ALL(${ALIASES}) ORDER BY common_name
   `
   return rows.map(r => r.slug)
 }
