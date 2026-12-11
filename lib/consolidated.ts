@@ -34,6 +34,8 @@ const MERGED_HEALTH: Record<string, string> = {
   'oscar-swimming-sideways': '/guides/oscar-fish-care/swimming-problems/',
   // nginx 301s these too; listed here so the app stops linking and listing them.
   'oscar-not-eating': '/guides/oscar-fish-care/not-eating/',
+  // 2026-12-11: split "oscar white spots" with the hand-written guide.
+  'oscar-white-spots': '/guides/oscar-fish-care/white-spots/',
   'weather-fish-floating': '/fish-health/fish/weather-loach',
 }
 
