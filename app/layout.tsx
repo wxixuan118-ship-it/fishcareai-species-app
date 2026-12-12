@@ -21,6 +21,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" data-global-chrome="false" data-adsense-content="true">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        {/* Same two families as every static page. */}
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link
+          rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        />
         {/* Shared navbar look, served by the www site (same file as every static page). */}
         {/* eslint-disable-next-line @next/next/no-css-tags */}
         <link id="fishcare-nav-styles" rel="stylesheet" href="/assets/site-navigation.css?v=20261122b" />

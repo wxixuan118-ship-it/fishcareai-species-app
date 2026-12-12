@@ -389,7 +389,7 @@ export default async function FishHealthDiagnosisPage(
             )}
 
             {/* Plain HTML is the free-tool version; /assets/app-cta.js swaps it on iPhone. */}
-            <div className="cta-box" data-app-cta="fish-health" style={{ background: 'linear-gradient(135deg, #0F3D5E, #2E9E7D)', margin: '22px 0' }}>
+            <div className="cta-box" data-app-cta="fish-health" style={{ background: 'linear-gradient(135deg, #0B2E4F, #0B6B63)', margin: '22px 0' }}>
               <h3>🧪 Test your water first</h3>
               <p>
                 Ammonia, nitrite and temperature problems can cause or worsen many fish symptoms. Enter

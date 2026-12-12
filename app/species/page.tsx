@@ -64,36 +64,26 @@ export default async function SpeciesIndexPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionSchema) }} />
       {/* Hero */}
-      <div style={{
-        background: 'linear-gradient(135deg,#0B3250 0%,#1B5E8B 65%,#2E84C0 100%)',
-        padding: '60px 24px 40px',
-        minHeight: 220,
-      }}>
-        <div style={{ maxWidth: 1180, margin: '0 auto' }}>
-          <nav style={{ fontSize: '.78rem', color: 'rgba(255,255,255,.6)', marginBottom: 14, display: 'flex', gap: 6, alignItems: 'center' }}>
-            <a href="/" style={{ color: 'rgba(255,255,255,.6)', textDecoration: 'none' }}>Home</a>
-            <span style={{ color: 'rgba(255,255,255,.35)' }}>›</span>
+      <section className="sp-hero" style={{ minHeight: 220 }}>
+        <div className="sp-hero-inner">
+          <nav className="breadcrumb" aria-label="Breadcrumb">
+            <a href="/">Home</a>
+            <span>/</span>
             <span style={{ color: 'rgba(255,255,255,.9)' }}>Encyclopedia</span>
           </nav>
-          <div style={{
-            display: 'inline-block', padding: '3px 11px', borderRadius: 20,
-            fontSize: '.7rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.05em',
-            background: 'rgba(255,255,255,.18)', color: 'rgba(255,255,255,.92)', marginBottom: 10,
-          }}>Fish Encyclopedia</div>
-          <h1 style={{ color: '#fff', fontSize: 'clamp(1.8rem,4vw,2.8rem)', fontWeight: 800, marginBottom: 10 }}>
-            Aquarium Species A–Z
-          </h1>
-          <p style={{ color: 'rgba(255,255,255,.75)', maxWidth: 560, fontSize: '1rem', margin: 0 }}>
+          <div className="sp-tag">Fish Encyclopedia</div>
+          <h1>Aquarium Species A–Z</h1>
+          <p style={{ color: 'rgba(255,255,255,.84)', maxWidth: 600, fontSize: '1.05rem', margin: 0 }}>
             {species.length + staticCards.length} freshwater and saltwater species profiles — water parameters, tank size, diet, compatibility, and care difficulty.
           </p>
         </div>
-      </div>
+      </section>
 
       {/* A-Z Grid (client component) */}
       {species.length > 0 ? (
         <SpeciesGrid species={species} />
       ) : (
-        <div style={{ textAlign: 'center', padding: '80px 24px', color: '#5A7A94' }}>
+        <div style={{ textAlign: 'center', padding: '80px 24px', color: 'var(--mu)' }}>
           <p>No species profiles available yet. Check back soon.</p>
         </div>
       )}
@@ -101,10 +91,10 @@ export default async function SpeciesIndexPage() {
       {/* Profiles that live outside the table */}
       {staticCards.length > 0 && (
         <section className="con" style={{ paddingBottom: 72 }}>
-          <h2 style={{ fontSize: '1.15rem', color: '#0F3D5E', margin: '0 0 6px' }}>
+          <h2 style={{ margin: '0 0 6px' }}>
             Also in the encyclopedia
           </h2>
-          <p style={{ color: '#5A7A94', fontSize: '.9rem', margin: '0 0 18px' }}>
+          <p style={{ fontSize: '.95rem', margin: '0 0 18px' }}>
             These profiles are maintained as standalone pages rather than database rows.
           </p>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(240px,1fr))', gap: 12 }}>
@@ -112,15 +102,11 @@ export default async function SpeciesIndexPage() {
               <a
                 key={card.slug}
                 href={`/species/${card.slug}`}
-                style={{
-                  display: 'block', padding: '14px 16px', borderRadius: 10,
-                  border: '1px solid #D0E4F0', background: '#fff',
-                  textDecoration: 'none', color: 'inherit',
-                }}
+                className="sp-card-flat"
               >
-                <strong style={{ display: 'block', color: '#0F3D5E', fontSize: '.95rem' }}>{card.name}</strong>
-                <em style={{ display: 'block', color: '#1B5E8B', fontSize: '.82rem', marginTop: 2 }}>{card.scientific}</em>
-                <span style={{ display: 'block', color: '#5A7A94', fontSize: '.78rem', marginTop: 4 }}>{card.family}</span>
+                <strong style={{ display: 'block', color: 'var(--tx)', fontSize: '.95rem' }}>{card.name}</strong>
+                <em style={{ display: 'block', color: 'var(--mu)', fontSize: '.84rem', marginTop: 2 }}>{card.scientific}</em>
+                <span style={{ display: 'block', color: 'var(--tx2)', fontSize: '.78rem', marginTop: 4 }}>{card.family}</span>
               </a>
             ))}
           </div>

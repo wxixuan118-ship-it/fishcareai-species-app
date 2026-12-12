@@ -36,8 +36,8 @@ function inline(text: string): ReactNode[] {
 
 const NOTE_STYLE: Record<string, { border: string; bg: string }> = {
   info: { border: '1px solid var(--bd)', bg: 'var(--card-bg)' },
-  warn: { border: '1px solid #e0b4b4', bg: '#fff8f8' },
-  ok:   { border: '1px solid #b8dcc8', bg: '#f4fbf7' },
+  warn: { border: '1px solid #EBC4BE', bg: '#FDF4F2' },
+  ok:   { border: '1px solid #B8DCC8', bg: '#F1FAF5' },
 }
 
 export default function HealthSections({ blocks, idPrefix = 's' }: { blocks: SectionBlock[]; idPrefix?: string }) {
