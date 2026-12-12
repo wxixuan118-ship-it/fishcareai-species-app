@@ -234,6 +234,9 @@ p:last-child { margin-bottom: 0; }
   max-width: 1180px;
   margin: 0 auto;
 }
+/* Let the column shrink: Auto ads insert viewport-wide slots into the article,
+   and a grid item's default min-width would stretch the text with them. */
+.sp-layout > * { min-width: 0; }
 @media (max-width: 900px) {
   .sp-layout { grid-template-columns: 1fr; }
   .sp-sidebar { display: none; }
