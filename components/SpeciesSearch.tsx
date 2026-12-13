@@ -39,10 +39,10 @@ export default function SpeciesSearch({ speciesList }: Props) {
           style={{
             width: '100%',
             padding: '10px 14px 10px 38px',
-            border: '1px solid var(--bd)',
+            border: '1px solid var(--bd2)',
             borderRadius: 8,
             fontSize: '0.9rem',
-            background: 'var(--bg)',
+            background: 'var(--field)',
             color: 'var(--tx)',
             outline: 'none',
             boxSizing: 'border-box',

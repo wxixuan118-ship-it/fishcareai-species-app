@@ -2,9 +2,9 @@ import type { SpeciesBrief } from '@/types/fish-health'
 import { medicationSafetyFor, type SafetyRule } from '@/lib/medication-safety'
 
 const LEVEL_BADGE: Record<SafetyRule['level'], { label: string; bg: string; color: string }> = {
-  avoid:   { label: 'Avoid',   bg: 'rgba(231, 76, 60, .14)',  color: '#A93226' },
-  caution: { label: 'Caution', bg: 'rgba(243, 156, 18, .16)', color: '#8A4B08' },
-  safe:    { label: 'Safer',   bg: 'rgba(39, 174, 96, .14)',  color: '#17683E' },
+  avoid:   { label: 'Avoid',   bg: 'rgba(255, 155, 143, .16)',  color: '#FF9B8F' },
+  caution: { label: 'Caution', bg: 'rgba(255, 196, 107, .16)', color: '#FFC46B' },
+  safe:    { label: 'Safer',   bg: 'rgba(95, 219, 152, .16)',  color: '#5FDB98' },
 }
 
 export default function MedicationSafetyBox({
@@ -25,7 +25,7 @@ export default function MedicationSafetyBox({
         padding: '20px 22px',
         borderRadius: 12,
         border: '1px solid var(--bd)',
-        borderLeft: '4px solid #D9822B',
+        borderLeft: '4px solid #FFC46B',
         background: 'var(--card-bg)',
       }}
     >
@@ -35,7 +35,7 @@ export default function MedicationSafetyBox({
           fontWeight: 700,
           letterSpacing: '0.07em',
           textTransform: 'uppercase',
-          color: '#8A4B08',
+          color: '#FFC46B',
           marginBottom: 4,
         }}
       >

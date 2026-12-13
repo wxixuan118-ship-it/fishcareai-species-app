@@ -11,8 +11,8 @@ export default function NotFound() {
         href={`${SITE_URL}/species`}
         style={{
           display: 'inline-block',
-          background: 'var(--p)',
-          color: '#fff',
+          background: 'var(--s)',
+          color: 'var(--on-s)',
           padding: '10px 24px',
           borderRadius: '8px',
           fontWeight: 600,

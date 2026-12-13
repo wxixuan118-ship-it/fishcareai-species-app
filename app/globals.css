@@ -1,29 +1,33 @@
 /* ================================================================
    FishCare AI — Design Tokens & Global Styles
-   "Clearwater" theme (2026-12): navy nav, hero and footer, light reading
-   surface. Same values as www assets/fc-clearwater.css — keep in sync.
+   Dark theme (2026-12-13): navy nav, hero and footer, dark reading surface.
+   Same values as the --ft-* tokens in www assets/fc-dark.css — keep in sync.
    ================================================================ */
 
 :root {
-  --p:  #0F6FA8;  /* primary blue: links, accents (AA on white) */
-  --pl: #1687C7;  /* primary light */
-  --pd: #0B2238;  /* headings */
-  --s:  #0E8077;  /* secondary teal */
-  --a:  #B4540F;  /* accent amber */
-  --ad: #8A4B08;  /* accent dark */
-  --bg: #F4F9FB;  /* page background */
-  --tx: #0B2238;  /* strong text */
-  --tx2: #56708A; /* quiet text */
-  --mu: #2E4A63;  /* body text */
-  --bd: #DCE8EF;  /* border */
-  --bd2: #C7DDE9; /* stronger border */
-  --sky: #E7F4FB; /* tinted surface */
-  --ok: #1B7F4B;  /* success */
-  --wn: #A34A0C;  /* warning */
-  --er: #C0392B;  /* error */
+  color-scheme: dark;
+  --p:  #7FD0F7;  /* links and accents on dark (never a fill under white text) */
+  --pl: #A5DFFA;  /* link hover */
+  --pd: #F3F9FC;  /* headings */
+  --s:  #1FB8A6;  /* teal fill; label on it is --on-s */
+  --on-s: #04212B;
+  --a:  #FFC46B;  /* accent amber */
+  --ad: #FFD79A;  /* accent light */
+  --bg: #061A2C;  /* page background */
+  --bg2: #08223A; /* alternate band */
+  --tx: #F3F9FC;  /* strong text */
+  --tx2: #93ABBD; /* quiet text */
+  --mu: #C5D6E2;  /* body text */
+  --bd: rgba(160,205,235,.16);  /* border */
+  --bd2: rgba(160,205,235,.3);  /* stronger border */
+  --sky: #103352; /* raised / tinted surface */
+  --field: #051523; /* form fields */
+  --ok: #5FDB98;  /* success */
+  --wn: #FFC46B;  /* warning */
+  --er: #FF9B8F;  /* error */
   --white: #ffffff;
-  --card-bg: #FFFFFF;
-  --shadow: 0 1px 2px rgba(11,34,56,.05), 0 8px 24px rgba(11,34,56,.06);
+  --card-bg: #0C2A45;
+  --shadow: 0 1px 2px rgba(0,0,0,.25), 0 10px 30px rgba(0,0,0,.22);
   --hero: radial-gradient(900px 380px at 88% -10%, rgba(24,169,153,.22), transparent 60%),
           linear-gradient(165deg, #051A2C 0%, #0B2E4F 78%, #0D3D63 100%);
   --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
@@ -42,7 +46,10 @@ body {
 a { color: var(--p); text-decoration: none; }
 button { cursor: pointer; font-family: inherit; }
 input, select { font-family: inherit; }
-:focus-visible { outline: 3px solid #18A999; outline-offset: 2px; border-radius: 4px; }
+html { background: var(--bg); }
+::selection { background: rgba(31,184,166,.45); color: #fff; }
+input::placeholder { color: rgba(197,214,226,.55); }
+:focus-visible { outline: 3px solid #4FD6C5; outline-offset: 2px; border-radius: 4px; }
 
 /* ── Typography ───────────────────────────────────────────── */
 h1 { font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 600; line-height: 1.12; }
@@ -301,7 +308,7 @@ p:last-child { margin-bottom: 0; }
   border-left: 2px solid transparent;
   transition: all 0.15s;
 }
-.toc-card a:hover { color: var(--p); border-left-color: #18A999; }
+.toc-card a:hover { color: #fff; border-left-color: #4FD6C5; }
 
 /* ── Parameter table ──────────────────────────────────────── */
 .ptbl {
@@ -332,9 +339,9 @@ p:last-child { margin-bottom: 0; }
 
 /* ── Badges ───────────────────────────────────────────────── */
 .bdg { display: inline-block; padding: 3px 9px; border-radius: 20px; font-size: 0.74rem; font-weight: 600; }
-.bgood { background: rgba(39,174,96,.12); color: var(--ok); }
-.bwarn { background: rgba(243,156,18,.12); color: var(--wn); }
-.bdng  { background: rgba(231,76,60,.12);  color: var(--er); }
+.bgood { background: rgba(95,219,152,.14); color: var(--ok); }
+.bwarn { background: rgba(255,196,107,.14); color: var(--wn); }
+.bdng  { background: rgba(255,155,143,.14);  color: var(--er); }
 
 /* ── Callout boxes ────────────────────────────────────────── */
 .callout {
@@ -347,8 +354,8 @@ p:last-child { margin-bottom: 0; }
   font-size: 0.9rem; color: var(--mu);
 }
 .callout strong { color: var(--tx); }
-.callout-warn { border-left-color: var(--wn); background: #FFF8EE; }
-.callout-ok   { border-left-color: var(--ok); background: #F1FAF5; }
+.callout-warn { border-left-color: var(--wn); background: rgba(255,196,107,.1); }
+.callout-ok   { border-left-color: var(--ok); background: rgba(95,219,152,.1); }
 
 /* ── CTA box ──────────────────────────────────────────────── */
 .cta-box {
@@ -359,7 +366,7 @@ p:last-child { margin-bottom: 0; }
 .cta-box h3, .cta-box h4 { color: #fff; margin-bottom: 7px; font-size: 0.97rem; }
 .cta-box p  { color: rgba(255,255,255,.92); font-size: 0.86rem; margin-bottom: 14px; }
 .cta-box .btn {
-  background: #fff; color: var(--p);
+  background: #fff; color: #0B2E4F;
   font-weight: 700; display: inline-block;
   padding: 9px 20px; border-radius: 8px; font-size: 0.87rem;
   border: none; cursor: pointer; text-decoration: none;
@@ -418,8 +425,8 @@ p:last-child { margin-bottom: 0; }
 .mates-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 14px 0; }
 @media (max-width: 600px) { .mates-grid { grid-template-columns: 1fr; } }
 .mates-card { border-radius: 10px; padding: 14px 16px; border: 1px solid; }
-.mates-card.good { background: rgba(39,174,96,.05); border-color: rgba(39,174,96,.25); }
-.mates-card.bad  { background: rgba(231,76,60,.05);  border-color: rgba(231,76,60,.25); }
+.mates-card.good { background: rgba(95,219,152,.07); border-color: rgba(95,219,152,.32); }
+.mates-card.bad  { background: rgba(255,155,143,.07);  border-color: rgba(255,155,143,.32); }
 .mates-card h4 { font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 8px; }
 .mates-card.good h4 { color: var(--ok); }
 .mates-card.bad  h4 { color: var(--er); }
@@ -485,7 +492,7 @@ p:last-child { margin-bottom: 0; }
 /* Urgency override for emergency callout */
 .urgency-emergency {
   border-left-color: var(--er) !important;
-  background: #FDF1EF !important;
+  background: rgba(255,155,143,.12) !important;
 }
 
 /* Causes grid */
@@ -521,9 +528,9 @@ p:last-child { margin-bottom: 0; }
   white-space: nowrap;
   flex-shrink: 0;
 }
-.likelihood-high   { background: rgba(231,76,60,.12);  color: var(--er); }
-.likelihood-medium { background: rgba(243,156,18,.12); color: var(--wn); }
-.likelihood-low    { background: rgba(39,174,96,.12);  color: var(--ok); }
+.likelihood-high   { background: rgba(255,155,143,.14);  color: var(--er); }
+.likelihood-medium { background: rgba(255,196,107,.14); color: var(--wn); }
+.likelihood-low    { background: rgba(95,219,152,.14);  color: var(--ok); }
 
 /* Numbered steps */
 .steps-list { list-style: none; margin: 0; padding: 0; }
@@ -538,8 +545,8 @@ p:last-child { margin-bottom: 0; }
 .step-num {
   width: 30px; height: 30px;
   border-radius: 50%;
-  background: var(--p);
-  color: #fff;
+  background: var(--s);
+  color: var(--on-s);
   font-size: 0.84rem;
   font-weight: 800;
   display: flex;
@@ -583,16 +590,16 @@ p:last-child { margin-bottom: 0; }
   border-radius: 9px; padding: 6px 12px; min-width: 36px;
   font-size: 0.8rem; font-weight: 700; transition: background 0.15s, border-color 0.15s;
 }
-.az-btn:hover { border-color: #18A999; }
-.az-btn[aria-pressed="true"] { background: var(--s); border-color: var(--s); color: #fff; }
+.az-btn:hover { border-color: #4FD6C5; }
+.az-btn[aria-pressed="true"] { background: var(--s); border-color: var(--s); color: var(--on-s); }
 .sp-card {
   display: flex; flex-direction: column; overflow: hidden;
   background: var(--card-bg); border: 1px solid var(--bd); border-radius: 16px;
   box-shadow: var(--shadow); transition: box-shadow 0.2s, border-color 0.2s;
 }
-.sp-card:hover { border-color: #18A999; box-shadow: 0 2px 4px rgba(11,34,56,.06), 0 14px 32px rgba(11,34,56,.12); }
+.sp-card:hover { border-color: #4FD6C5; box-shadow: 0 2px 4px rgba(0,0,0,.3), 0 14px 32px rgba(0,0,0,.3); }
 .sp-card-name { font-size: 1rem; font-weight: 700; color: var(--tx); }
 .sp-card-sci { font-size: 0.84rem; color: var(--mu); }
 .sp-card-fam { font-size: 0.78rem; color: var(--tx2); }
 .sp-card-flat { display: block; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--bd); background: var(--card-bg); }
-.sp-card-flat:hover { border-color: #18A999; }
+.sp-card-flat:hover { border-color: #4FD6C5; }

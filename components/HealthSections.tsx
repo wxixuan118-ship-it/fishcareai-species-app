@@ -34,10 +34,10 @@ function inline(text: string): ReactNode[] {
   return out
 }
 
-const NOTE_STYLE: Record<string, { border: string; bg: string }> = {
-  info: { border: '1px solid var(--bd)', bg: 'var(--card-bg)' },
-  warn: { border: '1px solid #EBC4BE', bg: '#FDF4F2' },
-  ok:   { border: '1px solid #B8DCC8', bg: '#F1FAF5' },
+const NOTE_STYLE: Record<string, { border: string; background: string }> = {
+  info: { border: '1px solid var(--bd)', background: 'var(--card-bg)' },
+  warn: { border: '1px solid rgba(255,155,143,.4)', background: 'rgba(255,155,143,.1)' },
+  ok:   { border: '1px solid rgba(95,219,152,.4)', background: 'rgba(95,219,152,.1)' },
 }
 
 export default function HealthSections({ blocks, idPrefix = 's' }: { blocks: SectionBlock[]; idPrefix?: string }) {
