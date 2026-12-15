@@ -26,6 +26,43 @@ interface SpeciesCorrection {
 }
 
 const CORRECTIONS: Record<string, SpeciesCorrection> = {
+  'chili-rasbora': {
+    difficulty_level: 'intermediate',
+    physical: {
+      size_cm: '2 cm (0.8 in) standard length',
+      color: 'bright red; dominant males show the most intense colour',
+    },
+    behavior: {
+      temperament: 'very peaceful, timid schooling fish',
+      aggression_level: 'low',
+      schooling: true,
+      notes: 'Keep at least 8–10 together. Best kept alone or with other very small, peaceful species.',
+    },
+    environment: { temp_min_c: 20, temp_max_c: 28, ph_min: 4, ph_max: 7, hardness_dgh: '1–10 dGH' },
+    sections: {
+      overview:
+        'The chili rasbora (Boraras brigittae), also called the mosquito rasbora, is a tiny red cyprinid from southwestern Borneo. Adults reach about 2 cm (0.8 in) in standard length, which excludes the tail fin. It is very peaceful but timid, and should be kept in a group of at least 8–10. It does best in a mature, densely planted tank with soft, acidic water and gentle filtration.',
+      habitat:
+        'The chili rasbora appears to be endemic to southwestern Borneo, in the Indonesian province of Kalimantan. It lives in blackwater streams and pools linked to forest peat swamps. Tannins from fallen leaves stain the water brown, and the water is very soft and acidic, with a pH as low as 4.0. Dense vegetation and the forest canopy keep these habitats dimly lit.',
+      appearance:
+        'Chili rasboras are slender fish that reach about 2 cm (0.8 in) in standard length. They are brighter and more uniformly red than the similar Boraras urophthalmoides, and lack its distinct dark blotch at the base of the tail. Males are usually more colourful, and dominant males show the most intense red. Mature females are rounder-bellied and often a little larger than males.',
+      behavior_detail:
+        'Chili rasboras are peaceful schooling fish. In a group of at least 8–10 they are less nervous, and males show their best colours as they compete for females. Because they are so small and timid, they do best alone or with other tiny, peaceful species such as pygmy corydoras, Otocinclus and dwarf shrimp. In the wild they eat zooplankton and tiny insects. In the aquarium, offer small live or frozen foods such as Daphnia and Artemia, plus flakes and granules small enough for their mouths.',
+      interesting_facts: [
+        'The genus name Boraras is an anagram of Rasbora. It refers to the reversed ratio of abdominal to tail vertebrae in these fish.',
+        'Boraras urophthalmoides is often sold under the chili rasbora name.',
+        'Chili rasboras scatter their eggs continuously and do not care for their young.',
+      ],
+    },
+    tankNote:
+      'Our stocking calculator gives 5 gallons (about 20 L) as the minimum for a small group. Seriously Fish recommends a base of at least 45 × 30 cm (18 × 12 in), about 41 L (11 gal), because dominant males hold small territories when spawning. A 10 gallon tank gives a group of 8–10 more room. Add them only to a mature tank, because they react badly to swings in water chemistry.',
+    sources: [
+      { label: 'Seriously Fish: Boraras brigittae', href: 'https://www.seriouslyfish.com/species/boraras-brigittae/' },
+      { label: 'FishBase: Boraras brigittae', href: 'https://www.fishbase.se/summary/Boraras-brigittae.html' },
+    ],
+    updated_at: '2026-12-15T00:00:00.000Z',
+  },
+
   'ember-tetra': {
     physical: {
       size_cm: 'Up to 2 cm (0.8 in) standard length',
