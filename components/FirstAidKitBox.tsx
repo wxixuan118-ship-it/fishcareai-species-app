@@ -3,7 +3,7 @@ import Script from 'next/script'
 // Gumroad product: the printable Fish First-Aid Kit (our own product, not an affiliate link).
 // Pilot: only the 30 fish-health pages with the most Search clicks (GSC 2026-11-18..12-15).
 // Leave GUMROAD_URL empty to hide the box everywhere.
-export const GUMROAD_URL = ''
+export const GUMROAD_URL = 'https://vikiwu.gumroad.com/l/fish-first-aid-kit'
 
 const PILOT_SLUGS = new Set([
   'betta-fish-black-spots', 'cardinal-tetra-white-spots', 'betta-fish-floating',
