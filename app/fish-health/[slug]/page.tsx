@@ -22,6 +22,7 @@ import CalloutBox        from '@/components/CalloutBox'
 import HealthSections    from '@/components/HealthSections'
 import SpeciesFacts      from '@/components/SpeciesFacts'
 import MedicationSafetyBox from '@/components/MedicationSafetyBox'
+import FirstAidKitBox, { showFirstAidKit } from '@/components/FirstAidKitBox'
 import FormattedText     from '@/components/FormattedText'
 import { playbookFor }   from '@/lib/health-playbooks'
 import { speciesRiskSection } from '@/lib/species-risk'
@@ -422,6 +423,9 @@ export default async function FishHealthDiagnosisPage(
                 <a href={`${SITE_URL}/tools/aquarium-log/`}>aquarium log</a>.
               </CalloutBox>
             )}
+
+            {/* Own product (Gumroad), pilot pages only */}
+            {showFirstAidKit(params.slug, species.water_type) && <FirstAidKitBox slug={params.slug} />}
 
             {/* Prevention */}
             {!hasSections && !playbook && content.prevention && (
