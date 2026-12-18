@@ -1,5 +1,6 @@
 import sql from './db'
 import { applySpeciesCorrections } from './species-corrections'
+import { cleanRow } from './stray-cjk'
 import { RETIRED_HEALTH_SLUGS, isRetiredHealth, consolidatedFishUrl, speciesAlias } from './consolidated'
 import type {
   FishHealthPage,
@@ -34,9 +35,9 @@ export async function getFishHealthPage(slug: string): Promise<FishHealthPage | 
   if (!problem) return null
 
   return {
-    content: content as FishHealthContent,
+    content: cleanRow(content as FishHealthContent),
     species: applySpeciesCorrections(species as SpeciesBrief),
-    problem: problem as HealthProblem,
+    problem: cleanRow(problem as HealthProblem),
   }
 }
 
@@ -129,8 +130,8 @@ export async function getMergedSymptomGuides(fishSlug: string): Promise<MergedSy
     slug:              r.slug as string,
     problem_name:      r.problem_name as string,
     urgency:           r.urgency as 'monitor' | 'urgent' | 'emergency',
-    intro:             (r.intro as string | null) ?? null,
-    when_to_seek_help: (r.when_to_seek_help as string | null) ?? null,
+    intro:             cleanRow((r.intro as string | null) ?? null),
+    when_to_seek_help: cleanRow((r.when_to_seek_help as string | null) ?? null),
   }))
 }
 
