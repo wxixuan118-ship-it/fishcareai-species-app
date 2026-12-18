@@ -12,14 +12,11 @@ export const metadata: Metadata = {
   },
   description: 'Comprehensive fish species profiles and care guides for freshwater and saltwater aquarium fish.',
   robots: { index: true, follow: true },
-  other: {
-    'google-adsense-account': 'ca-pub-6697313643773879',
-  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" data-global-chrome="false" data-adsense-content="true">
+    <html lang="en" data-global-chrome="false" data-content-page="true">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -40,7 +37,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* GA4 + Clarity + cookie consent, shared with the static site.
             data-global-chrome="false" keeps this app's own NavBar/Footer. */}
         <Script
-          src="/assets/site-compliance.js?v=20261207c"
+          src="/assets/site-compliance.js?v=20261219"
           strategy="afterInteractive"
         />
         <Script src="/assets/app-cta.js?v=20261207c" strategy="afterInteractive" />
