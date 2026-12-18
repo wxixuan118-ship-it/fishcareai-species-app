@@ -1,6 +1,7 @@
 import sql from './db'
 import { applySpeciesCorrections } from './species-corrections'
 import { ALIAS_SPECIES_SLUGS } from './consolidated'
+import { cleanRow } from './stray-cjk'
 
 // Duplicate species rows that 301 to another slug (consolidated.ts): never
 // listed or linked, so they are excluded in SQL.
@@ -11,7 +12,7 @@ export async function getSpeciesBySlug(slug: string): Promise<Species | null> {
   const rows = await sql<Species[]>`
     SELECT * FROM species WHERE slug = ${slug} AND published = true LIMIT 1
   `
-  return rows[0] ? applySpeciesCorrections(rows[0]) : null
+  return rows[0] ? applySpeciesCorrections(cleanRow(rows[0])) : null
 }
 
 /**
@@ -42,7 +43,7 @@ export async function getPublishedGuide(speciesId: Species['id']): Promise<Speci
   const rows = await sql<SpeciesGuide[]>`
     SELECT * FROM species_guides WHERE species_id = ${speciesId} AND published = true LIMIT 1
   `
-  return rows[0] ?? null
+  return rows[0] ? cleanRow(rows[0]) : null
 }
 
 export async function hasPublishedGuide(speciesId: Species['id']): Promise<boolean> {
