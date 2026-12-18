@@ -10,6 +10,7 @@ import QuickFactsCard from '@/components/QuickFactsCard'
 import TableOfContents from '@/components/TableOfContents'
 import WaterParamsTable from '@/components/WaterParamsTable'
 import CalloutBox from '@/components/CalloutBox'
+import ImperialTropicalsBox from '@/components/ImperialTropicalsBox'
 import RelatedSpeciesLinks from '@/components/RelatedSpeciesLinks'
 import SpeciesGuideSections from '@/components/guide/SpeciesGuideSections'
 import { correctionFor } from '@/lib/species-corrections'
@@ -240,6 +241,8 @@ export default async function SpeciesEncyclopediaPage(
                 )}
               </CalloutBox>
             )}
+
+            <ImperialTropicalsBox slug={species.slug} name={species.common_name} />
 
             {/* Classification */}
             <h2 id="classification">{species.common_name} Scientific Classification</h2>

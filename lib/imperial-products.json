@@ -1,0 +1,161 @@
+{
+  "stockChecked": "2026-12-17",
+  "species": {
+    "cherry-barb": [
+      {
+        "name": "Cherry Barb",
+        "handle": "cherry-barb"
+      },
+      {
+        "name": "Albino Cherry Barb",
+        "handle": "albino-cherry-barb-puntius-titteya"
+      },
+      {
+        "name": "Longfin Cherry Barb",
+        "handle": "long-fin-cherry-barb-puntius-titteya"
+      }
+    ],
+    "tiger-barb": [
+      {
+        "name": "Tiger Barb",
+        "handle": "tiger-barb"
+      },
+      {
+        "name": "Albino Tiger Barb",
+        "handle": "albino-tiger-barbs"
+      }
+    ],
+    "glowlight-tetra": [
+      {
+        "name": "Glowlight Tetra",
+        "handle": "glo-light-tetra"
+      },
+      {
+        "name": "Albino Glowlight Tetra",
+        "handle": "albino-glowlight-tetra-hemigrammus-erythrozonus"
+      }
+    ],
+    "black-phantom-tetra": [
+      {
+        "name": "Black Phantom Tetra",
+        "handle": "black-phantom-tetra"
+      }
+    ],
+    "black-ruby-barb": [
+      {
+        "name": "Black Ruby Barb",
+        "handle": "black-ruby-barb-pethia-nigrofasciata"
+      }
+    ],
+    "black-skirt-tetra": [
+      {
+        "name": "Black Skirt Tetra",
+        "handle": "black-skirt-tetra-gymnocorymbus-ternetzi"
+      }
+    ],
+    "blue-dolphin-cichlid": [
+      {
+        "name": "Blue Dolphin",
+        "handle": "cyrtocara-moorii"
+      }
+    ],
+    "clown-loach": [
+      {
+        "name": "Clown Loach",
+        "handle": "clown-loach"
+      }
+    ],
+    "convict-cichlid": [
+      {
+        "name": "Convict Cichlid",
+        "handle": "black-convict-archocentrus-nigrofasciatus"
+      },
+      {
+        "name": "Pink Convict Cichlid",
+        "handle": "pink-convict-cichlid-amatitlania-nigrofasciata"
+      }
+    ],
+    "daffodil-cichlid": [
+      {
+        "name": "Daffodil Cichlid",
+        "handle": "daffodil"
+      }
+    ],
+    "jack-dempsey": [
+      {
+        "name": "Jack Dempsey Cichlid",
+        "handle": "jack-dempsey-cichlid-rocio-octofasciata"
+      },
+      {
+        "name": "Electric Blue Jack Dempsey",
+        "handle": "electric-blue-jack-dempsey"
+      }
+    ],
+    "ember-tetra": [
+      {
+        "name": "Ember Tetra",
+        "handle": "ember-tetra-hyphessobrycon-amandae"
+      }
+    ],
+    "firemouth-cichlid": [
+      {
+        "name": "Firemouth Cichlid",
+        "handle": "firemouth"
+      }
+    ],
+    "green-terror-cichlid": [
+      {
+        "name": "Green Terror",
+        "handle": "green-terror-andinoacara-rivulatus"
+      }
+    ],
+    "lemon-tetra": [
+      {
+        "name": "Lemon Tetra",
+        "handle": "lemon-tetra"
+      }
+    ],
+    "odessa-barb": [
+      {
+        "name": "Odessa Barb",
+        "handle": "odessa-barb-pethia-padamya"
+      }
+    ],
+    "serpae-tetra": [
+      {
+        "name": "Red Serpae Tetra",
+        "handle": "red-fin-serpae-tetra-hyphessobrycon-eques"
+      },
+      {
+        "name": "Longfin Serpae Tetra",
+        "handle": "longfin-serpae-tetra-hyphessobrycon-eques"
+      }
+    ],
+    "swordtail": [
+      {
+        "name": "Neon Swordtail",
+        "handle": "neon-swordtail"
+      },
+      {
+        "name": "Brick Swordtail",
+        "handle": "brick-swordtail"
+      },
+      {
+        "name": "Green Swordtail",
+        "handle": "green-swordtail"
+      }
+    ],
+    "turquoise-rainbowfish": [
+      {
+        "name": "Turquoise Rainbowfish",
+        "handle": "turquoise-rainbowfish"
+      }
+    ],
+    "rainbow-cichlid": [
+      {
+        "name": "Rainbow Cichlid",
+        "handle": "rainbow-cichlid-herotilapia-multispinosus"
+      }
+    ]
+  }
+}
