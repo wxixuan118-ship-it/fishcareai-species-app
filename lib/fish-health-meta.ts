@@ -17,6 +17,20 @@ const BRAND_SUFFIX = /\s*[|\-–—:]\s*fishcare\s*ai\s*$/i
 const LEGACY_DB_TITLE = /\bin\s+.+\?\s*Causes\s*&\s*(?:Fast\s+)?Fixes$/i
 const LEGACY_DB_DESC = /^.+\s+in\s+.+\s+is usually caused by\s+/i
 
+// Stored titles of the form "Why Is My <Fish> <Symptom>? Causes & Solutions" only
+// read as English when the symptom is a verb or adjective ("Not Eating", "Missing
+// Scales"). These are the noun symptoms, where the question is broken ("Why Is My
+// Guppy Fin Rot?"); they are shown as "<Fish> <Symptom>: Causes & Treatment".
+const NOUN_SYMPTOMS = [
+  'Fin Rot', 'Cloudy Eyes', 'Black Spots', 'White Spots \\(Ich\\)', 'Spots on Fins',
+  'Sunken Belly', 'Rapid Breathing', 'Fuzzy White Growth', 'Clamped Fins',
+  'Torn or Ragged Fins', 'Pale or Faded Color', 'Red Streaks on Body',
+  'Excess Mucus Coating', 'Bulging Eyes \\(Popeye\\)',
+]
+const BROKEN_QUESTION_TITLE = new RegExp(
+  `^Why Is My (.+ (?:${NOUN_SYMPTOMS.join('|')}))\\? Causes & Solutions$`, 'i',
+)
+
 function clean(value: string): string {
   return value.replace(/\s+/g, ' ').trim()
 }
@@ -122,6 +136,13 @@ export function buildFishHealthDescription({
   return `${lead}${cause}.${suffix}`
 }
 
+/** The DB title when it fits the SERP limit and isn't legacy text, grammar-fixed; else undefined. */
+function usableStoredTitle(metaTitle: string | null | undefined): string | undefined {
+  const stored = metaTitle ? stripBrand(metaTitle) : ''
+  if (!stored || stored.length > MAX_TITLE_LENGTH || LEGACY_DB_TITLE.test(stored)) return undefined
+  return stored.replace(BROKEN_QUESTION_TITLE, '$1: Causes & Treatment')
+}
+
 export function resolveFishHealthTitle(
   slug: string,
   metaTitle: string | null | undefined,
@@ -131,10 +152,8 @@ export function resolveFishHealthTitle(
   const override = HEALTH_META_OVERRIDES[slug]
   if (override?.title) return override.title
 
-  const stored = metaTitle ? stripBrand(metaTitle) : ''
-  if (stored && stored.length <= MAX_TITLE_LENGTH && !LEGACY_DB_TITLE.test(stored)) {
-    return stored
-  }
+  const stored = usableStoredTitle(metaTitle)
+  if (stored) return stored
 
   return buildFishHealthTitle(subject, searchPhrase)
 }
@@ -147,10 +166,8 @@ export function resolveFishHealthHeading(
   if (override?.heading) return override.heading
   if (override?.title) return override.title
 
-  const stored = metaTitle ? stripBrand(metaTitle) : ''
-  if (stored && stored.length <= MAX_TITLE_LENGTH && !LEGACY_DB_TITLE.test(stored)) {
-    return stored
-  }
+  const stored = usableStoredTitle(metaTitle)
+  if (stored) return stored
 
   return undefined
 }
