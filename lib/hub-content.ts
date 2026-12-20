@@ -1,4 +1,5 @@
 
+import { withArticle } from '@/lib/article'
 import type { SectionBlock } from '@/lib/health-sections'
 import type { SpeciesBrief } from '@/types/fish-health'
 import type { HealthPageSummary } from '@/types/fish-health'
@@ -39,7 +40,7 @@ export function hubSections(species: SpeciesBrief, fish: string, pages: HealthPa
   const critical = byUrgency.slice(0, 5)
   const blocks: SectionBlock[] = []
 
-  blocks.push({ type: 'h2', text: 'What to check before you treat a ' + c.fish })
+  blocks.push({ type: 'h2', text: 'What to check before you treat ' + withArticle(c.fish) })
   blocks.push({
     type: 'p',
     text: 'Most ' + c.fish + ' symptoms are water before they are disease. Test in this order, and correct anything that is out of range before you open a medication:',
@@ -90,7 +91,7 @@ export function hubSections(species: SpeciesBrief, fish: string, pages: HealthPa
     ],
   })
 
-  blocks.push({ type: 'h2', text: 'When a ' + c.fish + ' needs a vet, not a water change' })
+  blocks.push({ type: 'h2', text: 'When ' + withArticle(c.fish) + ' needs a vet, not a water change' })
   blocks.push({
     type: 'ul',
     items: [

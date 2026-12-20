@@ -1,3 +1,5 @@
+import { articleFor } from '@/lib/article'
+
 const MAX_TITLE_LENGTH = 60
 
 /**
@@ -84,7 +86,6 @@ const num = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : n
 const str = (v: unknown) =>
   typeof v === 'string' ? clean(v).replace(/\.$/, '').replace(/(\d)\s*-\s*(\d)/g, '$1–$2') : ''
 /** "a" or "an" before a name. */
-const an = (name: string) => (/^[aeiou]/i.test(name) ? 'an' : 'a')
 const list = (xs: string[]) => (xs.length < 2 ? xs.join('') : xs.slice(0, -1).join(', ') + ' and ' + xs[xs.length - 1])
 
 /** The DB stores some sizes as bare numbers ("4-6"); those are centimetres. */
@@ -158,11 +159,11 @@ export function speciesDataFaq(sp: Row): { q: string; a: string }[] {
   const name = clean(sp.common_name)
   const out: { q: string; a: string }[] = []
   if (x.size) {
-    out.push({ q: `How big does ${an(name)} ${name} get?`,
+    out.push({ q: `How big does ${articleFor(name)} ${name} get?`,
       a: `Adults usually reach about ${x.size}. Plan the tank and tank mates for that adult size, not the size sold in shops.` })
   }
   if (x.tank) {
-    out.push({ q: `What size tank does ${an(name)} ${name} need?`,
+    out.push({ q: `What size tank does ${articleFor(name)} ${name} need?`,
       a: `The minimum usually quoted is ${x.tank.l} litres (about ${x.tank.gal} US gallons) for one adult. ${x.schooling ? 'It is a schooling fish, so plan well above that for the group it should live in.' : 'Treat that as a floor, not a target.'}` })
   }
   if (x.temp || x.ph) {
@@ -171,12 +172,12 @@ export function speciesDataFaq(sp: Row): { q: string; a: string }[] {
       x.ph ? `a pH of ${x.ph.min}–${x.ph.max}` : '',
       x.hardness ? `hardness around ${x.hardness}` : '',
     ].filter(Boolean)
-    out.push({ q: `What water conditions does ${an(name)} ${name} need?`,
+    out.push({ q: `What water conditions does ${articleFor(name)} ${name} need?`,
       a: `Keep it at ${list(bits)}. Ammonia and nitrite should always read zero, and stability matters more than hitting an exact number.` })
   }
   if (x.lifespan) {
-    out.push({ q: `How long does ${an(name)} ${name} live?`,
-      a: `With good care, ${an(name)} ${name} typically lives ${x.lifespan}. Stable water and the right tank size are the biggest factors.` })
+    out.push({ q: `How long does ${articleFor(name)} ${name} live?`,
+      a: `With good care, ${articleFor(name)} ${name} typically lives ${x.lifespan}. Stable water and the right tank size are the biggest factors.` })
   }
   if (x.temperament) {
     const t = x.temperament.length <= 40 ? `It is generally described as ${x.temperament.toLowerCase()}.` : `${x.temperament}.`

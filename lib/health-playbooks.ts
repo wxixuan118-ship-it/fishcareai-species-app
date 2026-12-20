@@ -1,3 +1,4 @@
+import { withArticle, withArticleCap } from '@/lib/article'
 import type { SectionBlock } from '@/lib/health-sections'
 import type { SpeciesBrief } from '@/types/fish-health'
 
@@ -44,7 +45,7 @@ function bloated(c: Ctx): SectionBlock[] {
   const clear = c.small ? '2–3' : '3–4'
   return [
     { type: 'h2', text: 'Why a bloated ' + c.fish + ' is usually not a disease' },
-    { type: 'p', text: 'A swollen belly on a ' + c.fish + ' is food, eggs, an obstruction or fluid — in that order of likelihood. Only the last one is an infection, and only the last one needs medication. Work through the checks below before you open a bottle: each one either explains the belly or sends you to the next.' },
+    { type: 'p', text: 'A swollen belly on ' + withArticle(c.fish) + ' is food, eggs, an obstruction or fluid — in that order of likelihood. Only the last one is an infection, and only the last one needs medication. Work through the checks below before you open a bottle: each one either explains the belly or sends you to the next.' },
     { type: 'h2', text: 'How to tell which kind of bloat you have' },
     { type: 'ul', items: [
       '**Ate in the last few hours, scales flat, behaving normally** — a food belly. It should be visibly smaller by the next morning.',
@@ -87,8 +88,8 @@ function bloated(c: Ctx): SectionBlock[] {
 function whiteSpots(c: Ctx): SectionBlock[] {
   const heatSafe = c.tempMax !== null && c.tempMax >= 28 && !c.marine
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' shows white spots' },
-    { type: 'p', text: 'White spots are a shape, not a diagnosis. On a ' + c.fish + ' they are almost always one of four things, and only the first one responds to raising the temperature. Decide which you are looking at before treating, because the treatments are not interchangeable.' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' shows white spots' },
+    { type: 'p', text: 'White spots are a shape, not a diagnosis. On ' + withArticle(c.fish) + ' they are almost always one of four things, and only the first one responds to raising the temperature. Decide which you are looking at before treating, because the treatments are not interchangeable.' },
     { type: 'h2', text: 'How to tell which kind of spot you have' },
     { type: 'ul', items: [
       '**Countable grains, like salt, scattered over body and fins; the fish flashes** — ' + (c.marine ? 'marine ich (Cryptocaryon) or velvet' : 'freshwater ich (Ichthyophthirius)') + '.',
@@ -126,7 +127,7 @@ function whiteSpots(c: Ctx): SectionBlock[] {
       'Epistylis: about a week after nitrate comes down.',
       'Lymphocystis: weeks to months.',
     ] },
-    { type: 'h2', text: 'When a ' + c.fish + ' with spots needs help' },
+    { type: 'h2', text: 'When ' + withArticle(c.fish) + ' with spots needs help' },
     { type: 'ul', items: [
       'Spots on the gills with laboured breathing — treat today.',
       'No improvement after a week at the correct temperature — the diagnosis is wrong.',
@@ -140,7 +141,7 @@ function whiteSpots(c: Ctx): SectionBlock[] {
 
 function losingColor(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' loses colour' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' loses colour' },
     { type: 'p', text: 'Colour is the cheapest thing for a fish to give up: pigment sits behind the skin and is the first system to shut down when the fish is stressed. That is why fading is rarely a disease on its own — it is a signal that something upstream is wrong, usually the water.' },
     { type: 'h2', text: 'How to tell which cause it is' },
     { type: 'ul', items: [
@@ -182,8 +183,8 @@ function losingColor(c: Ctx): SectionBlock[] {
 function notEating(c: Ctx): SectionBlock[] {
   const tolerance = c.small ? 'several days to a week' : 'one to two weeks'
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' stops eating' },
-    { type: 'p', text: 'Refusing food is normal far more often than it is illness. A ' + c.fish + ' that has been moved, chilled, or is guarding eggs will fast for days and come back to food as if nothing happened. The cases that matter are the ones with a second sign.' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' stops eating' },
+    { type: 'p', text: 'Refusing food is normal far more often than it is illness. ' + withArticleCap(c.fish) + ' that has been moved, chilled, or is guarding eggs will fast for days and come back to food as if nothing happened. The cases that matter are the ones with a second sign.' },
     { type: 'h2', text: 'How to tell which one it is' },
     { type: 'ul', items: [
       '**Recent move, new tank, new tank mate** — stress. This is the most common reason and it resolves on its own.',
@@ -213,7 +214,7 @@ function notEating(c: Ctx): SectionBlock[] {
       'Water quality: **a few days** after readings are stable.',
       'Parasites or mouth injury: **1–2 weeks** with correct treatment.',
     ] },
-    { type: 'h2', text: 'When a ' + c.fish + ' not eating needs help' },
+    { type: 'h2', text: 'When ' + withArticle(c.fish) + ' not eating needs help' },
     { type: 'ul', items: [
       'No food for more than two weeks, or visible weight loss behind the head.',
       'Eating and spitting repeatedly for several days.',
@@ -224,7 +225,7 @@ function notEating(c: Ctx): SectionBlock[] {
 
 function rapidBreathing(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' breathes fast' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' breathes fast' },
     { type: 'p', text: 'Breathing rate is the earliest visible sign of a water problem, because gills have to work against whatever is in the water. Before treating anything, decide between too little oxygen, an irritant, and damaged gills — they look identical from the outside and need different answers.' },
     { type: 'h2', text: 'How to tell which one it is' },
     { type: 'ul', items: [
@@ -254,7 +255,7 @@ function rapidBreathing(c: Ctx): SectionBlock[] {
       'Gill parasites: **1–2 weeks** after correct treatment.',
       'Chronic gill damage: weeks, and some scarring is permanent.',
     ] },
-    { type: 'h2', text: 'When a ' + c.fish + ' breathing fast needs help' },
+    { type: 'h2', text: 'When ' + withArticle(c.fish) + ' breathing fast needs help' },
     { type: 'ul', items: [
       'Lying on its side, losing colour, or gasping with an airstone running — emergency.',
       'Ammonia still above zero after two water changes — the filter is not cycled; stop feeding and fix the cycle.',
@@ -265,7 +266,7 @@ function rapidBreathing(c: Ctx): SectionBlock[] {
 function lethargic(c: Ctx): SectionBlock[] {
   const shortLived = /(^|\D)(2|3|4)(–|-)?(\d+)?\s*year/i.test(c.lifespan)
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' is lethargic' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' is lethargic' },
     { type: 'p', text: 'Lethargy is the least specific symptom there is: almost every cause of illness looks like a fish that stops doing things. That is why the first three checks are all water — they are cheap, they rule out the most common causes, and they rule them out in minutes.' },
     { type: 'h2', text: 'How to tell which cause it is' },
     { type: 'ul', items: [
@@ -309,7 +310,7 @@ function lethargic(c: Ctx): SectionBlock[] {
 
 function darting(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' darts' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' darts' },
     { type: 'p', text: 'Darting and rubbing is scratching. A fish that shoots across the tank and scrapes against a plant is trying to get something off its skin — that is an irritation, not a mood. The order to check is water, temperature, parasites, and only then anything exotic.' },
     { type: 'h2', text: 'How to tell which one it is' },
     { type: 'ul', items: [
@@ -350,7 +351,7 @@ function darting(c: Ctx): SectionBlock[] {
 
 function hiding(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' hides' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' hides' },
     { type: 'p', text: 'Hiding is a stress response with a short list of causes. The useful question is not "why is it hiding" but "what changed" — new tank, new tank mate, a bully, a temperature drop, or a fish that is simply nocturnal by nature.' },
     { type: 'h2', text: 'How to tell which one it is' },
     { type: 'ul', items: [
@@ -394,7 +395,7 @@ function hiding(c: Ctx): SectionBlock[] {
 }
 function paleColor(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' goes pale' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' goes pale' },
     { type: 'p', text: 'Pallor is a stress response before it is a disease: fish pale when blood flow to the skin drops, and that happens with bad water, cold, parasites, or simply being at the bottom of the tank hierarchy. Treat it as a question — pale compared with what? — and check the water before the fish.' },
     { type: 'h2', text: 'How to tell which cause it is' },
     { type: 'ul', items: [
@@ -436,7 +437,7 @@ function paleColor(c: Ctx): SectionBlock[] {
 
 function aggressive(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' is being aggressive' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' is being aggressive' },
     { type: 'p', text: 'Aggression is behaviour before it is pathology. Almost every case comes down to space, territory, sex ratio, or a tank mate that cannot take the pressure — and the fix is a stocking change, not a treatment. Medication does nothing for a fish defending a territory.' },
     { type: 'h2', text: 'How to tell which situation it is' },
     { type: 'ul', items: [
@@ -478,7 +479,7 @@ function aggressive(c: Ctx): SectionBlock[] {
 
 function blackSpots(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' shows black spots' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' shows black spots' },
     { type: 'p', text: 'Black is the least alarming colour change in fish. Most black spots are pigment, a healing scar, or a bruise; the one genuine parasite (black spot disease) needs snails and a fish-eating bird to complete its cycle, which is why it is common in ponds and rare indoors.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -518,7 +519,7 @@ function blackSpots(c: Ctx): SectionBlock[] {
 
 function curledBody(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' has a curved body' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' has a curved body' },
     { type: 'p', text: 'A bent spine is either structural or temporary. Structural curvature — breeding, a developmental defect, an old injury — never straightens. Temporary curvature comes from cold, bad water or a shock, and does reverse. The first job is deciding which one you are looking at.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -558,7 +559,7 @@ function curledBody(c: Ctx): SectionBlock[] {
 }
 function fuzzyGrowth(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' has a fuzzy growth' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' has a fuzzy growth' },
     { type: 'p', text: 'Anything fuzzy is a growth on tissue that was already damaged — fungus colonises dead skin and dead fin edges, it does not break healthy skin. So the useful question is not "what is the fuzz" but "what caused the wound underneath".' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -597,7 +598,7 @@ function fuzzyGrowth(c: Ctx): SectionBlock[] {
 
 function jumping(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' jumps' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' jumps' },
     { type: 'p', text: 'Jumping is an escape behaviour. In a covered tank it is almost always water or chemistry driving the fish to leave; in an open tank it is a lid problem waiting to happen. Work out which before assuming the fish is playing.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -637,7 +638,7 @@ function jumping(c: Ctx): SectionBlock[] {
 
 function cloudyEyes(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' has cloudy eyes' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' has cloudy eyes' },
     { type: 'p', text: 'Cloudiness is a change in the cornea, and it has three common causes: bacteria (often after a water-quality slide), physical damage, and age. One eye or two is the first thing to establish, because it changes the answer.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -678,7 +679,7 @@ function cloudyEyes(c: Ctx): SectionBlock[] {
 
 function bulgingEyes(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' has a bulging eye' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' has a bulging eye' },
     { type: 'p', text: 'Pop-eye is fluid or tissue swelling behind the eye. One eye usually means injury or a local infection; both eyes usually means something systemic — bacteria, fluid retention, or long-term water quality. The distinction decides whether you treat the fish or the tank.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -718,7 +719,7 @@ function bulgingEyes(c: Ctx): SectionBlock[] {
 }
 function redStreaks(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' shows red streaks' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' shows red streaks' },
     { type: 'p', text: 'Red lines under the skin are blood where it should not be visible. That means one of three things: an infection in the bloodstream, a chemical burn that damaged the capillaries, or a normal colour change. The first needs action the same day; the second needs clean water; the third needs nothing.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -756,7 +757,7 @@ function redStreaks(c: Ctx): SectionBlock[] {
 
 function sunkenBelly(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' has a sunken belly' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' has a sunken belly' },
     { type: 'p', text: 'A hollow belly means the fish has been losing weight for longer than you noticed — usually weeks. The question is not what to feed it but why the food is not becoming body mass: competition, parasites, or a chronic infection.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -795,7 +796,7 @@ function sunkenBelly(c: Ctx): SectionBlock[] {
 
 function swimmingSideways(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' swims sideways or lists' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' swims sideways or lists' },
     { type: 'p', text: 'A fish that cannot hold itself level has a buoyancy problem, and buoyancy problems split into two groups: the gut pressing on the swim bladder (fixable) and damage to the bladder or nerves (often not). Which group you are in depends on how the fish behaves the rest of the time.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -835,7 +836,7 @@ function swimmingSideways(c: Ctx): SectionBlock[] {
 
 function tornFins(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' has torn fins' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' has torn fins' },
     { type: 'p', text: 'Torn fins are mechanical damage first and an infection second. Fins tear on decor, in fights, in nets, and from nipping tank mates; bacteria move in afterwards. If the edges are clean, treat the cause. If they are white, ragged and spreading, treat the infection.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -874,7 +875,7 @@ function tornFins(c: Ctx): SectionBlock[] {
 
 function floating(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' floats' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' floats' },
     { type: 'p', text: 'Floating means positive buoyancy: too much gas in the swim bladder, or pressure from the gut. In most cases the fish ate too much or is constipated, and a fast resolves it. The exception is a fish that also has lifted scales — that is fluid, not gas.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -913,7 +914,7 @@ function floating(c: Ctx): SectionBlock[] {
 
 function gasping(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' gasps at the surface' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' gasps at the surface' },
     { type: 'p', text: 'Gasping is a fish trying to get oxygen where the water has least of it — at the surface. That points at the water long before it points at the fish: low oxygen, an irritant in the water, or damaged gills.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -952,7 +953,7 @@ function gasping(c: Ctx): SectionBlock[] {
 }
 function missingScales(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' is missing scales' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' is missing scales' },
     { type: 'p', text: 'Scales do not fall off for no reason. Either something took them — a fight, a net, decor, a parasite — or the skin underneath failed and they lifted. The pattern on the body tells you which.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -991,7 +992,7 @@ function missingScales(c: Ctx): SectionBlock[] {
 
 function spotsOnFins(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' has spots on its fins' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' has spots on its fins' },
     { type: 'p', text: 'Spots confined to fins are a narrower list than spots on the body: ich still starts there, but so do lymphocystis, fin-ray thickening, and the breeding tubercles that appear on some males and are not a disease at all.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -1031,7 +1032,7 @@ function spotsOnFins(c: Ctx): SectionBlock[] {
 
 function rubbing(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' rubs against things' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' rubs against things' },
     { type: 'p', text: 'Rubbing — flashing — is scratching: the fish is trying to dislodge an irritation on its skin or gills. Unlike darting, which is a burst of speed, rubbing is deliberate contact with a surface, and it almost always starts with the water.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -1070,7 +1071,7 @@ function rubbing(c: Ctx): SectionBlock[] {
 
 function finRot(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' has fin rot' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' has fin rot' },
     { type: 'p', text: 'Fin rot is bacterial tissue loss, and it is almost always a water-quality story with an injury on top. Healthy fish in clean water do not get it; damaged fins in dirty water do. That is why the water is the treatment and the antibiotic is the backup.' },
     { type: 'h2', text: 'How to tell which stage it is' },
     { type: 'ul', items: [
@@ -1109,7 +1110,7 @@ function finRot(c: Ctx): SectionBlock[] {
 
 function clampedFins(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' clamps its fins' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' clamps its fins' },
     { type: 'p', text: 'Clamped fins are the most reliable early warning a fish gives: it holds its fins tight against the body when it is cold, sick, or being bullied. The fin is not the problem — it is the indicator.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -1149,7 +1150,7 @@ function clampedFins(c: Ctx): SectionBlock[] {
 
 function coughing(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' coughs' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' coughs' },
     { type: 'p', text: 'Coughing is a gill flush: the fish forces water out to clear something from the gills. Anything in the water that reaches the gills can cause it, which is why coughing is a water test before it is a diagnosis.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -1188,7 +1189,7 @@ function coughing(c: Ctx): SectionBlock[] {
 
 function mucusCoating(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' has a heavy slime coat' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' has a heavy slime coat' },
     { type: 'p', text: 'The slime coat is the fish\'s skin barrier. When it thickens or peels, the fish is reacting to something attacking the barrier — a chemical irritant, a parasite, or a pH or salinity shock. The coat is the response, not the disease.' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [
@@ -1227,7 +1228,7 @@ function mucusCoating(c: Ctx): SectionBlock[] {
 
 function sinking(c: Ctx): SectionBlock[] {
   return [
-    { type: 'h2', text: 'Why a ' + c.fish + ' sinks' },
+    { type: 'h2', text: 'Why ' + withArticle(c.fish) + ' sinks' },
     { type: 'p', text: 'Sinking is negative buoyancy: the fish cannot stay up. In small species it is usually constipation or overfeeding pressing on the bladder; in bigger fish it is more often impaction or a damaged bladder. It is the mirror image of floating, with the same underlying question — is this mechanical or damaged?' },
     { type: 'h2', text: 'How to tell which it is' },
     { type: 'ul', items: [

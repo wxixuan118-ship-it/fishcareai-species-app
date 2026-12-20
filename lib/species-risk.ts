@@ -1,3 +1,4 @@
+import { withArticle, withArticleCap } from '@/lib/article'
 import type { SectionBlock } from '@/lib/health-sections'
 import type { SpeciesBrief } from '@/types/fish-health'
 import { medicationSafetyFor } from '@/lib/medication-safety'
@@ -130,7 +131,6 @@ function ctxOf(species: SpeciesBrief, fish: string, problemSlug: string): Ctx {
 }
 
 /** "a" or "an" before a name or number word. */
-const an = (w: string) => (/^(?:[aeiou]|8|11|18)/i.test(w.trim()) ? 'an ' : 'a ') + w
 const dash = (t: string) => t.replace(/(\d)\s*-\s*(\d)/g, '$1–$2')
 
 const gal = (l: number) => Math.round(l / 3.785)
@@ -175,7 +175,7 @@ const FACTORS: Factor[] = [
     return {
       weight: has(g, 'gills') ? 3 : 1,
       factor: `Warm water at the top of its range (${c.tMax} °C)`,
-      why: `At ${c.tMax} °C fully aerated ${c.marine ? 'seawater' : 'water'} holds only about ${o2} mg/L of oxygen, against ${o2ref} mg/L at 22 °C. ${an(c.fish).replace(/^a/, 'A')} kept near its upper limit has less margin when the filter slows or the tank is heavily stocked.`,
+      why: `At ${c.tMax} °C fully aerated ${c.marine ? 'seawater' : 'water'} holds only about ${o2} mg/L of oxygen, against ${o2ref} mg/L at 22 °C. ${withArticleCap(c.fish)} kept near its upper limit has less margin when the filter slows or the tank is heavily stocked.`,
       check: 'Make sure the surface is rippling and the filter outflow is strong; add an airstone before changing anything else.',
     }
   },
@@ -194,7 +194,7 @@ const FACTORS: Factor[] = [
     return {
       weight: has(g, 'skin') ? 2 : 1,
       factor: `Soft, slightly acidic water (pH ${range(c.phMin, c.phMax)})`,
-      why: `Hard, alkaline tap water above pH ${c.phMax} irritates the skin and gills of ${an(c.fish)} over weeks, and the slime coat thickens or thins in response. Soft water also has little buffering, so pH can crash between water changes.`,
+      why: `Hard, alkaline tap water above pH ${c.phMax} irritates the skin and gills of ${withArticle(c.fish)} over weeks, and the slime coat thickens or thins in response. Soft water also has little buffering, so pH can crash between water changes.`,
       check: `Test pH and KH; if KH is near zero, pH swings are likely. Bring new water to the tank's pH before a large change.`,
     }
   },
@@ -212,7 +212,7 @@ const FACTORS: Factor[] = [
     return {
       weight: 2,
       factor: 'Marine fish: salinity and top-off',
-      why: `Evaporation leaves the salt behind, so a reef or marine tank without an auto top-off drifts saltier every day, and a large top-up swings it back. ${an(c.fish).replace(/^a/, 'A')} reacts to that swing with stress, and ${has(g, 'skin') ? 'marine ich and velvet' : 'infections'} follow stress.`,
+      why: `Evaporation leaves the salt behind, so a reef or marine tank without an auto top-off drifts saltier every day, and a large top-up swings it back. ${withArticleCap(c.fish)} reacts to that swing with stress, and ${has(g, 'skin') ? 'marine ich and velvet' : 'infections'} follow stress.`,
       check: `Measure salinity with a calibrated refractometer${c.nitrate !== null ? ` and keep nitrate under ${c.nitrate} ppm` : ''}.`,
     }
   },
@@ -221,7 +221,7 @@ const FACTORS: Factor[] = [
     return {
       weight: 2,
       factor: 'Brackish-water fish',
-      why: `${an(c.fish).replace(/^a/, 'A')} kept in plain fresh water for months is chronically stressed and prone to skin and fin infections. Many problems in this species trace back to missing or inconsistent salt.`,
+      why: `${withArticleCap(c.fish)} kept in plain fresh water for months is chronically stressed and prone to skin and fin infections. Many problems in this species trace back to missing or inconsistent salt.`,
       check: 'Measure specific gravity and keep it steady between water changes.',
     }
   },
@@ -253,8 +253,8 @@ const FACTORS: Factor[] = [
       weight: has(g, 'gut') ? 3 : 1,
       factor: `Small fish (about ${c.sizeMax} cm as an adult)`,
       why: has(g, 'gut')
-        ? `A ${c.sizeMax}-cm fish has very little reserve. ${an(c.fish).replace(/^a/, 'A')} that misses food for more than a few days loses condition quickly, and larger tank mates can take the food before it gets any.`
-        : `Small fish have small gills and little reserve, so a parasite load or a water problem that a large fish tolerates can overwhelm ${an(c.fish)} within days.`,
+        ? `A ${c.sizeMax}-cm fish has very little reserve. ${withArticleCap(c.fish)} that misses food for more than a few days loses condition quickly, and larger tank mates can take the food before it gets any.`
+        : `Small fish have small gills and little reserve, so a parasite load or a water problem that a large fish tolerates can overwhelm ${withArticle(c.fish)} within days.`,
       check: has(g, 'gut')
         ? 'Watch this fish at feeding time to confirm it actually gets food.'
         : 'Act on day one rather than waiting to see whether it improves.',
@@ -266,7 +266,7 @@ const FACTORS: Factor[] = [
     return {
       weight: has(g, 'stress') ? 3 : 1,
       factor: 'Schooling fish',
-      why: `${an(c.fish).replace(/^a/, 'A')} kept alone or in a group of two or three lives in constant alarm: it hides, loses color and eats poorly, and a stressed fish picks up infections more easily.`,
+      why: `${withArticleCap(c.fish)} kept alone or in a group of two or three lives in constant alarm: it hides, loses color and eats poorly, and a stressed fish picks up infections more easily.`,
       check: 'Count the group; six or more of the same species is the usual minimum.',
     }
   },
@@ -277,8 +277,8 @@ const FACTORS: Factor[] = [
       weight: has(g, 'injury') ? 3 : 2,
       factor: `Territorial temperament${c.temperament ? ` (“${c.temperament}”)` : ''}`,
       why: has(g, 'injury', 'bacterial')
-        ? `Torn fins and lost scales on ${an(c.fish)} are often fight damage, and infection follows the wound. Check for injuries from a rival before treating for disease.`
-        : `${an(c.fish).replace(/^a/, 'A')} defends space. In a tank without enough room or cover, the weaker fish hides and stops eating, and the dominant one stays on edge.`,
+        ? `Torn fins and lost scales on ${withArticle(c.fish)} are often fight damage, and infection follows the wound. Check for injuries from a rival before treating for disease.`
+        : `${withArticleCap(c.fish)} defends space. In a tank without enough room or cover, the weaker fish hides and stops eating, and the dominant one stays on edge.`,
       check: 'Watch the tank for ten minutes with the lights on: who chases whom, and where each fish retreats.',
     }
   },
@@ -309,7 +309,7 @@ const FACTORS: Factor[] = [
       weight: has(g, 'gut', 'bacterial') ? 2 : 1,
       factor: 'Bottom dweller',
       why: has(g, 'gut')
-        ? `A ${c.fish} feeds on the bottom, so food eaten by midwater fish never reaches it; a thin belly is often hunger, not disease.`
+        ? `${withArticleCap(c.fish)} feeds on the bottom, so food eaten by midwater fish never reaches it; a thin belly is often hunger, not disease.`
         : `The ${c.fish} spends its time on the substrate, so dirty or sharp gravel is in constant contact with its belly, fins${/eel/.test(c.slug) ? ' and skin' : ' and barbels'}. Waste that settles there is what it rests in.`,
       check: has(g, 'gut')
         ? 'Drop sinking food after lights-out and check that it is eaten.'
@@ -339,7 +339,7 @@ const FACTORS: Factor[] = [
     return {
       weight: 3,
       factor: 'Round-bodied fancy goldfish',
-      why: `The compressed body of ${an('fancy ' + c.fish)} leaves little room for the gut and swim bladder, so floating, sinking and listing after meals are far more common than in slim-bodied fish.`,
+      why: `The compressed body of ${withArticle('fancy ' + c.fish)} leaves little room for the gut and swim bladder, so floating, sinking and listing after meals are far more common than in slim-bodied fish.`,
       check: 'Soak dry food before feeding and offer blanched peas or gel food for a few days.',
     }
   },
@@ -392,7 +392,7 @@ function profileSentence(c: Ctx): string {
     c.marine ? 'marine' : c.brackish ? 'brackish-water' : 'freshwater',
     'fish',
   ].filter(Boolean).join(' ')
-  parts.push(`The ${c.fish} is ${an(what)}${c.familyLabel ? ` from the ${c.familyLabel} family` : ''}`)
+  parts.push(`The ${c.fish} is ${withArticle(what)}${c.familyLabel ? ` from the ${c.familyLabel} family` : ''}`)
   const t = range(c.tMin, c.tMax, ' °C')
   const ph = range(c.phMin, c.phMax)
   if (t || ph) parts.push(`kept at ${[t, ph ? `pH ${ph}` : null].filter(Boolean).join(' and ')}`)
@@ -441,8 +441,8 @@ export function speciesRiskSection(
   if (t && rows.length) {
     const top = rows[0]
     faq = {
-      q: `What should I check first for ${symptom} in ${an(fish)}?`,
-      a: `For ${an(fish)}, rule this out first: ${top.factor.charAt(0).toLowerCase() + top.factor.slice(1)}. ${top.check} Then keep the water at ${t}${c.phMin !== null && c.phMax !== null ? `, pH ${c.phMin}–${c.phMax}` : ''}${c.nitrate !== null ? `, nitrate under ${c.nitrate} ppm` : ''}, with ammonia and nitrite at zero.`,
+      q: `What should I check first for ${symptom} in ${withArticle(fish)}?`,
+      a: `For ${withArticle(fish)}, rule this out first: ${top.factor.charAt(0).toLowerCase() + top.factor.slice(1)}. ${top.check} Then keep the water at ${t}${c.phMin !== null && c.phMax !== null ? `, pH ${c.phMin}–${c.phMax}` : ''}${c.nitrate !== null ? `, nitrate under ${c.nitrate} ppm` : ''}, with ammonia and nitrite at zero.`,
     }
   }
   return { blocks, faq }

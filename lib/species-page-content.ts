@@ -1,4 +1,5 @@
 
+import { withArticle } from '@/lib/article'
 import type { SectionBlock } from '@/lib/health-sections'
 import { correctionFor } from '@/lib/species-corrections'
 import type { Species } from '@/types/species'
@@ -31,7 +32,7 @@ export function speciesSections(species: Species, problems: SpeciesHealthProblem
   const nitrate = num(e.nitrate_ppm_max)
   const blocks: SectionBlock[] = []
 
-  blocks.push({ type: 'h2', text: 'How to keep a ' + name + ' healthy' })
+  blocks.push({ type: 'h2', text: 'How to keep ' + withArticle(name) + ' healthy' })
   blocks.push({
     type: 'p',
     text: 'Most ' + name + ' problems in captivity come from water, not from disease. Test in this order before treating anything, and correct what is out of range first:',
@@ -70,7 +71,7 @@ export function speciesSections(species: Species, problems: SpeciesHealthProblem
   }
 
   if (tank !== null) {
-    blocks.push({ type: 'h2', text: 'Tank size for a ' + name })
+    blocks.push({ type: 'h2', text: 'Tank size for ' + withArticle(name) })
     blocks.push({
       type: 'p',
       text: correctionFor(species.slug)?.tankNote ?? 'The minimum usually quoted for this species is ' + tank + ' L, and that figure is for one adult with normal filtration and weekly water changes. It is a floor, not a target: a pair needs meaningfully more volume, and a tank at the minimum leaves no room for a hospital tank or for the fish\'s adult size.',

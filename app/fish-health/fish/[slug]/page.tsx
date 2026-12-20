@@ -1,3 +1,4 @@
+import { withArticle } from '@/lib/article'
 import { applySpeciesCorrections } from '@/lib/species-corrections'
 import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
@@ -14,7 +15,6 @@ import { mainSiteGuide } from '@/lib/main-site-guides'
 const HUB_NAMES: Record<string, string> = { oscar: 'Oscar Fish' }
 const hubName = (slug: string, commonName: string) => HUB_NAMES[slug] ?? commonName
 
-const withArticle = (name: string) => `${/^[aeiou]/i.test(name) ? 'an' : 'a'} ${name}`
 
 // Rendered on first request, then served from the ISR cache (see ../../[slug]/page.tsx
 // for why generateStaticParams must exist and return nothing).

@@ -1,3 +1,4 @@
+import { withArticle } from '@/lib/article'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { getSpeciesBySlug, getPublishedGuide, getRelatedSpeciesByTaxonomy } from '@/lib/species'
@@ -388,7 +389,7 @@ export default async function SpeciesEncyclopediaPage(
               <>
                 <h2 id="tank-mates">Tank Mates for {species.common_name}</h2>
                 <p>
-                  Which fish actually work with a {species.common_name} — scored pairs, tank-size notes
+                  Which fish actually work with {withArticle(species.common_name)} — scored pairs, tank-size notes
                   and the combinations to avoid.
                 </p>
                 <p>
