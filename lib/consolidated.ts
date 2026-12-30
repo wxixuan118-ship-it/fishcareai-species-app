@@ -6,27 +6,18 @@ import { mergedSymptomHub } from './health-merge'
 // and the page routes redirect too in case a request arrives directly.
 //
 // 2026-10-08: clownfish — 150 symptom pages + 5 species health hubs merged into
-// /aquarium-fish-diseases/<species>-clownfish-diseases/ (true percula → percula).
+// /aquarium-fish-diseases/<species>-clownfish-diseases/ (true percula → percula);
+// since 2026-12-30 into /aquarium-fish-diseases/clownfish/.
 
 const CLOWNFISH_SPECIES = '(?:true-)?(percula|ocellaris|tomato|maroon)-clownfish'
 const CLOWNFISH_FISH = new RegExp(`^${CLOWNFISH_SPECIES}$`)
 const CLOWNFISH_PAGE = new RegExp(`^${CLOWNFISH_SPECIES}-([a-z-]+)$`)
 
-// Symptom slug → section anchor on the merged species page.
-const CLOWNFISH_SECTION: Record<string, string> = {
-  'gasping': 'breathing', 'rapid-breathing': 'breathing', 'coughing': 'breathing',
-  'white-spots': 'skin', 'black-spots': 'skin', 'spots-on-fins': 'skin', 'fuzzy-growth': 'skin',
-  'mucus-coating': 'skin', 'missing-scales': 'skin', 'red-streaks': 'skin',
-  'not-eating': 'appetite', 'sunken-belly': 'appetite', 'bloated': 'appetite',
-  'swimming-sideways': 'swimming', 'floating': 'swimming', 'sinking': 'swimming',
-  'curled-body': 'swimming', 'darting': 'swimming', 'jumping': 'swimming',
-  'bulging-eyes': 'eyes', 'cloudy-eyes': 'eyes',
-  'fin-rot': 'fins', 'torn-fins': 'fins', 'clamped-fins': 'fins',
-  'hiding': 'behavior', 'lethargic': 'behavior', 'aggressive': 'behavior', 'rubbing': 'behavior',
-  'losing-color': 'color', 'pale-color': 'color',
-}
-
-const clownfishGuide = (species: string) => `/aquarium-fish-diseases/${species}-clownfish-diseases/`
+// 2026-12-30: the four species guides were merged into the one clownfish
+// disease guide, so every clownfish health URL now points there. Breathing
+// symptoms go to its gill section, the rest to the symptom list.
+const CLOWNFISH_GUIDE = '/aquarium-fish-diseases/clownfish/'
+const CLOWNFISH_BREATHING = new Set(['gasping', 'rapid-breathing', 'coughing'])
 
 // 2026-10-30: single symptom pages merged into main-site cluster guides (nginx 301s them).
 const MERGED_HEALTH: Record<string, string> = {
@@ -54,6 +45,11 @@ export const SPECIES_ALIASES: Record<string, string> = {
   'boesemans-rainbowfish': 'bosemans-rainbowfish', // Melanotaenia boesemani
   'sterbas-cory': 'sterbai-cory', // Corydoras sterbai
   'pacific-blue-tang': 'blue-tang', // Paracanthurus hepatus
+  // 2026-12-30 content pruning, tier B: four more pairs of the same kind.
+  'x-ray-tetra': 'pristella-tetra', // Pristella maxillaris
+  'forktail-blue-eye': 'forktail-rainbowfish', // Pseudomugil furcatus
+  'rachows-notho': 'rachov-notho', // Nothobranchius rachovii
+  'true-percula-clownfish': 'percula-clownfish', // Amphiprion percula
 }
 const ALIAS_SLUGS = Object.keys(SPECIES_ALIASES)
 export const ALIAS_SPECIES_SLUGS: readonly string[] = ALIAS_SLUGS
@@ -67,11 +63,23 @@ export const aliasSpeciesUrl = (slug: string): string | null =>
 
 /** /fish-health/fish/<kept> for a duplicate species health hub, or null. */
 export const aliasFishUrl = (fishSlug: string): string | null =>
-  SPECIES_ALIASES[fishSlug] ? `/fish-health/fish/${SPECIES_ALIASES[fishSlug]}` : null
+  SPECIES_ALIASES[fishSlug] && !CLOWNFISH_FISH.test(fishSlug)
+    ? `/fish-health/fish/${SPECIES_ALIASES[fishSlug]}`
+    : null
 
 // Symptom pages that exist only under the dropped spelling: the kept species
 // has no page of its own for them, so they go to its hub.
 const ALIAS_NO_COUNTERPART = new Set(['blue-tang-floating'])
+
+// Symptom pages of a dropped spelling that stay live at their own URL: the kept
+// species' page for the symptom was already merged away, and these were not on
+// the approved 2026-12-30 merge list.
+const ALIAS_KEPT_PAGES = new Set([
+  'x-ray-tetra-coughing',
+  'x-ray-tetra-jumping',
+  'x-ray-tetra-white-spots',
+  'forktail-blue-eye-floating',
+])
 
 /**
  * New URL for /fish-health/<dropped-species>-<symptom>: the same symptom page
@@ -79,6 +87,9 @@ const ALIAS_NO_COUNTERPART = new Set(['blue-tang-floating'])
  * Resolved in one hop so no alias URL ever redirects to another redirect.
  */
 export function aliasHealthUrl(slug: string): string | null {
+  if (ALIAS_KEPT_PAGES.has(slug)) return null
+  // Clownfish pages, "true percula" included, live in the main-site guide.
+  if (CLOWNFISH_PAGE.test(slug)) return null
   for (const alias of ALIAS_SLUGS) {
     if (!slug.startsWith(alias + '-')) continue
     const kept = SPECIES_ALIASES[alias]
@@ -107,16 +118,14 @@ export function consolidatedHealthUrl(slug: string): string | null {
   if (genericHub) return genericHub
   const m = CLOWNFISH_PAGE.exec(slug)
   if (!m) return null
-  const section = CLOWNFISH_SECTION[m[2]]
-  return clownfishGuide(m[1]) + (section ? `#${section}` : '')
+  return CLOWNFISH_GUIDE + (CLOWNFISH_BREATHING.has(m[2]) ? '#gills' : '#symptoms')
 }
 
 /** New URL for a merged /fish-health/fish/<slug> listing, or null if it still lives here. */
 export function consolidatedFishUrl(fishSlug: string): string | null {
   const alias = aliasFishUrl(fishSlug)
   if (alias) return alias
-  const m = CLOWNFISH_FISH.exec(fishSlug)
-  return m ? clownfishGuide(m[1]) : null
+  return CLOWNFISH_FISH.test(fishSlug) ? CLOWNFISH_GUIDE : null
 }
 
 // 2026-10-30: 60 template symptom pages Google crawled and declined to index

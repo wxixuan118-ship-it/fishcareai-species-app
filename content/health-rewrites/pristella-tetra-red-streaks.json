@@ -1,6 +1,6 @@
 {
- "slug": "x-ray-tetra-red-streaks",
- "updated": "2026-12-09",
+ "slug": "pristella-tetra-red-streaks",
+ "updated": "2026-12-30",
  "meta_title": "Red Streaks on X-Ray Tetras: Seeing Through or Real Trouble?",
  "meta_description": "You can see an X-ray tetra's red gills and organs through its body, which is normal. When red lines in the fins or skin point to water, chlorine or infection.",
  "intro": "X-ray tetras are the same fish as the pristella tetra (Pristella maxillaris), a small, hardy schooling fish from northern South America. Their bodies are see-through, which is how they got their name. That transparency means you can see red inside the fish that would be hidden in any other species.",
@@ -149,8 +149,8 @@
      "url": "https://www.merckvetmanual.com/exotic-and-laboratory-animals/aquarium-fish"
     },
     {
-     "label": "How to prepare water for a fish tank",
-     "url": "/guides/how-to-prepare-water-for-fish-tank/"
+     "label": "What kind of water a fish tank needs",
+     "url": "/guides/what-kind-of-water-for-fish-tank/"
     },
     {
      "label": "How to lower ammonia in an aquarium",
@@ -162,7 +162,7 @@
     },
     {
      "label": "FishCare AI species profile and water ranges",
-     "url": "/species/x-ray-tetra"
+     "url": "/species/pristella-tetra"
     }
    ]
   }

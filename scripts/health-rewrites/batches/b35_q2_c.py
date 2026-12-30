@@ -51,7 +51,7 @@ SW_ICH = ('Saltwater ich treatment', '/guides/saltwater-ich-treatment/')
 SW_QUARANTINE = ('Quarantining saltwater fish', '/guides/saltwater-fish-quarantine/')
 FINROT = ('Fin rot treatment guide', '/guides/fin-rot-treatment/')
 PUFFER = ('Puffer fish care', '/guides/puffer-fish-care/')
-PREP_WATER = ('How to prepare water for a fish tank', '/guides/how-to-prepare-water-for-fish-tank/')
+PREP_WATER = ('How to prepare water for a fish tank', '/guides/what-kind-of-water-for-fish-tank/')
 
 PAGES = [
     page(

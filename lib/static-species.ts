@@ -25,7 +25,7 @@ export const STATIC_SPECIES_SLUGS: readonly string[] = [
   'emerald-catfish',
   'fairy-cichlid',
   'flying-fox',
-  'forktail-blue-eye',
+  'forktail-rainbowfish',
   'four-eyed-fish',
   'giant-gourami',
   'golden-orfe',
