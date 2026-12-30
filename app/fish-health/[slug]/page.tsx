@@ -31,6 +31,7 @@ import FaqAccordion      from '@/components/FaqAccordion'
 import TableOfContents   from '@/components/TableOfContents'
 import { fishHealthHref, consolidatedHealthUrl, careGuideHref } from '@/lib/consolidated'
 import { healthOverviewHref } from '@/lib/health-overview'
+import { isNoindexHealthPage } from '@/lib/health-noindex'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.fishcareai.com'
 
@@ -99,6 +100,7 @@ export async function generateMetadata(
     title: { absolute: title },
     description,
     alternates: { canonical },
+    ...(isNoindexHealthPage(content.slug) && { robots: { index: false, follow: true } }),
     openGraph: {
       type: 'article',
       title,

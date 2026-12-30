@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import sql from '@/lib/db'
 import { consolidatedHealthUrl, consolidatedFishUrl, RETIRED_HEALTH_SLUGS } from '@/lib/consolidated'
 import { rewriteUpdatedDates } from '@/lib/health-rewrites'
+import { isNoindexHealthPage } from '@/lib/health-noindex'
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.fishcareai.com'
 
@@ -46,6 +47,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       const prev = newestPerFish.get(r.fish_slug)
       if (!prev || lastModified > prev) newestPerFish.set(r.fish_slug, lastModified)
     }
+    if (isNoindexHealthPage(r.slug)) continue
     healthUrls.push({
       url: `${SITE_URL}/fish-health/${r.slug}`,
       lastModified,
